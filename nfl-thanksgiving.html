@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="dark" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>NFL Thanksgiving Dashboard</title>
@@ -12,50 +12,28 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <style>
-      :root {
-        --bg: #eef1f5;
-        --panel: #ffffff;
-        --panel-2: #f5f7fa;
-        --ink: #131c28;
-        --ink-2: #46536a;
-        --ink-3: #6d7a8d;
-        --line: #d7dde6;
-        --navy: #0a2240;
-        --red: #c8102e;
-        --gold-bg: #fdf3d3;
-        --gold-line: #e3c566;
-        --gold-ink: #7a5b00;
-        --lean: #b45309;
-        --lean-bg: #fdf0dd;
-        --good: #166534;
-        --good-bg: #e5f3e8;
-        --warn-bg: #fdecec;
-        --warn-ink: #9b1c1c;
-        --chip: #e8edf3;
+      :root { color-scheme: dark;
+        --bg: #0b1017;
+        --panel: #141c28;
+        --panel-2: #1a2434;
+        --ink: #e8edf4;
+        --ink-2: #a9b6c8;
+        --ink-3: #7e8ca1;
+        --line: #2a3648;
+        --navy: #9db9dd;
+        --red: #f06a7e;
+        --gold-bg: #3a2f10;
+        --gold-line: #8a6d1f;
+        --gold-ink: #f2cd6b;
+        --lean: #f0b269;
+        --lean-bg: #3d2c12;
+        --good: #7fd79a;
+        --good-bg: #173324;
+        --warn-bg: #3d1a1a;
+        --warn-ink: #f2a0a0;
+        --chip: #22304a;
       }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #0b1017;
-          --panel: #141c28;
-          --panel-2: #1a2434;
-          --ink: #e8edf4;
-          --ink-2: #a9b6c8;
-          --ink-3: #7e8ca1;
-          --line: #2a3648;
-          --navy: #9db9dd;
-          --red: #f06a7e;
-          --gold-bg: #3a2f10;
-          --gold-line: #8a6d1f;
-          --gold-ink: #f2cd6b;
-          --lean: #f0b269;
-          --lean-bg: #3d2c12;
-          --good: #7fd79a;
-          --good-bg: #173324;
-          --warn-bg: #3d1a1a;
-          --warn-ink: #f2a0a0;
-          --chip: #22304a;
-        }
-      }
+      
       * { box-sizing: border-box; }
       html { -webkit-text-size-adjust: 100%; }
       body {
