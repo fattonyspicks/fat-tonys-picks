@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="dark" />
 <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <title>Strong Picks Today</title>
@@ -12,20 +12,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#eef0f3; --surface:#ffffff; --surface-2:#f6f7f9; --ink:#14181f; --ink-2:#3d4654; --muted:#6b7482;
-    --line:#dde1e7; --line-strong:#c9cfd8; --green:#0e7a3e; --green-bg:#e6f4ec; --green-border:#b9dfc9;
-    --fan-bg:#fdf3e0; --fan-border:#ecd29a; --fan-ink:#7a5410; --best-bg:#0e7a3e; --best-ink:#ffffff;
-    --unv:#8a5a12; --unv-bg:#fdf6e3; --shadow:0 1px 2px rgba(20,24,31,.05),0 4px 14px rgba(20,24,31,.05);
+  :root{ color-scheme: dark;
+    --bg:#0f1216; --surface:#171b21; --surface-2:#1d222a; --ink:#eef1f5; --ink-2:#c3cad4; --muted:#8d97a5;
+    --line:#2a303a; --line-strong:#3a424f; --green:#3ecf7f; --green-bg:#123524; --green-border:#1f5c3a;
+    --fan-bg:#2e2410; --fan-border:#5c4a1e; --fan-ink:#f0c96a; --best-bg:#1d9e52; --best-ink:#ffffff;
+    --unv:#f0c96a; --unv-bg:#2e2410; --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
   }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#0f1216; --surface:#171b21; --surface-2:#1d222a; --ink:#eef1f5; --ink-2:#c3cad4; --muted:#8d97a5;
-      --line:#2a303a; --line-strong:#3a424f; --green:#3ecf7f; --green-bg:#123524; --green-border:#1f5c3a;
-      --fan-bg:#2e2410; --fan-border:#5c4a1e; --fan-ink:#f0c96a; --best-bg:#1d9e52; --best-ink:#ffffff;
-      --unv:#f0c96a; --unv-bg:#2e2410; --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
-    }
-  }
+  
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:13.5px;line-height:1.45}
@@ -63,8 +56,7 @@
   .book-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;margin-bottom:6px;background:var(--surface-2);min-height:36px}
   
   .bname{font-weight:700;font-size:12.5px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-  .bname 
-  @media (prefers-color-scheme: dark){ .bname  }
+  
   .bprice{font-weight:700;font-size:13px;text-align:right;display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}
   .bprice .on-line{font-weight:600;font-size:11.5px;color:var(--muted)}
   .best-pill{background:var(--best-bg);color:var(--best-ink);font-size:9.5px;font-weight:700;letter-spacing:.06em;padding:3px 6px;border-radius:4px;line-height:1;text-transform:uppercase}
