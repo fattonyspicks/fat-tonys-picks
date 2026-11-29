@@ -1,111 +1,30 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="dark" />
-    <link rel="icon" type="image/png" href="favicon.png" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <title>NCAA Men's Basketball — Saturday, Nov 28, 2026</title>
+<title>NCAA Men's Basketball — Saturday, Nov 28, 2026</title>
     <meta name="description" content="Fat Tony's Picks — College Basketball board: top picks, player props and every game at the best verified price." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <style>
-      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
-      a { padding-block: 0.35rem; }
-      :root { color-scheme: dark;
-        --bg: #14120e; --surface: #1e1b16; --surface-2: #2a261e; --ink: #f0ead9; --ink-2: #b3ab97; --line: #3d382c;
-        --accent: #e05a38; --accent-ink: #ffffff; --fan: #33270f; --fan-line: #b97f22; --fan-ink: #f2c979;
-        --good: #7fc98f; --good-bg: #1d3323; --lean: #eec27a; --lean-bg: #38300f; --nobet: #b3ab97; --nobet-bg: #2a261e; --unv: #ef9a8a;
-      }
-      
-      * { box-sizing: border-box; }
-      html { -webkit-text-size-adjust: 100%; }
-      body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Barlow", system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.45; }
-      .wrap { max-width: 880px; margin: 0 auto; padding: 20px 16px 48px; }
-      .num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
-      .head-row { display: flex; gap: 14px; align-items: center; border-bottom: 3px solid var(--ink); padding-bottom: 10px; }
-      .head-logo { flex: none; width: 118px; height: auto; display: block; }
-      .head-logo { background: #fffdf8; border-radius: 4px; padding: 4px 6px; }
-      @media (max-width: 480px) { .head-logo { width: 92px; } }
-      .head-line { font-size: 0.92rem; line-height: 1.5; color: var(--ink-2); margin: 0; }
-      .head-line strong { color: var(--ink); }
-      .top { margin-top: 22px; background: var(--surface); border: 2px solid var(--ink); border-radius: 6px; overflow: hidden; }
-      .top-head { background: var(--ink); color: var(--bg); padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
-      .top-head h2 { font-family: "Barlow Condensed", sans-serif; font-size: 1.55rem; font-weight: 700; margin: 0; letter-spacing: 0.03em; text-transform: uppercase; }
-      .top-sec { padding: 6px 16px 14px; }
-      .top-sec + .top-sec { border-top: 1px solid var(--line); }
-      .top-sec h3 { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin: 12px 0 4px; }
-      .pick { display: grid; grid-template-columns: 2rem 1fr auto; gap: 4px 10px; padding: 10px 0; border-bottom: 1px dashed var(--line); align-items: baseline; }
-    @media (max-width: 640px) { .pick { grid-template-columns: 2rem 1fr; } .pick .conf { grid-column: 2; justify-self: start; } .play .price { white-space: normal; } }
-      .pick:last-child { border-bottom: 0; }
-      .pick .rank { font-family: "Barlow Condensed", sans-serif; font-size: 1.5rem; font-weight: 700; color: var(--accent); }
-      .pick .play { font-size: 1.12rem; font-weight: 700; }
-      .pick .play .price { color: var(--accent); white-space: nowrap; }
-      .pick .meta { grid-column: 2 / 3; color: var(--ink-2); font-size: 0.92rem; }
-      .conf { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 4px 9px; border-radius: 999px; white-space: nowrap; align-self: center; }
-      .conf.high { background: var(--good-bg); color: var(--good); }
-      .conf.med { background: var(--lean-bg); color: var(--lean); }
-      .nopick { padding: 8px 0 4px; font-size: 1rem; }
-      .nopick strong { font-weight: 700; }
-      .props { margin-top: 22px; background: var(--surface); border: 2px solid var(--ink); border-radius: 6px; overflow: hidden; }
-      .props-head { background: var(--accent); color: #ffffff; padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
-      .props-head h2 { font-family: "Barlow Condensed", sans-serif; font-size: 1.55rem; font-weight: 700; margin: 0; letter-spacing: 0.03em; text-transform: uppercase; }
-      .props-head span { font-size: 0.85rem; opacity: 0.9; }
-      .props-body { padding: 6px 16px 14px; }
-      .cards-head { font-family: "Barlow Condensed", sans-serif; font-size: 1.5rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; margin: 34px 0 14px; }
-      .card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px; margin-bottom: 16px; }
-      .card-top { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: flex-start; }
-      .card h3 { font-family: "Barlow Condensed", sans-serif; font-size: 1.45rem; font-weight: 700; line-height: 1.05; margin: 0; flex: 1 1 260px; }
-      .grade { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 10px; border-radius: 4px; white-space: nowrap; }
-    @media (max-width: 640px) { .grade { white-space: normal; } }
-      .grade.strong { background: var(--good-bg); color: var(--good); }
-      .grade.lean { background: var(--lean-bg); color: var(--lean); }
-      .grade.nobet { background: var(--nobet-bg); color: var(--nobet); }
-      .when { color: var(--ink-2); font-size: 0.92rem; margin: 3px 0 12px; }
-      .mynum { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-bottom: 12px; }
-      .mynum .cell { background: var(--surface-2); border-radius: 4px; padding: 8px 11px; }
-      .mynum .k { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-2); display: block; }
-      .mynum .v { font-size: 1.18rem; font-weight: 700; }
-      .mynum .v small { font-size: 0.85rem; font-weight: 500; color: var(--ink-2); }
-      .edge-pos { color: var(--good); }
-      .edge-nil { color: var(--ink-2); }
-      .books { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; margin-bottom: 12px; }
-      .books .brow { display: grid; grid-template-columns: 92px 1fr 1fr 1fr; gap: 0; border-bottom: 1px solid var(--line); }
-      .books .brow:last-child { border-bottom: 0; }
-      .books .brow > div { padding: 7px 9px; font-size: 0.94rem; }
-      .books .brow.head { background: var(--surface-2); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
-      .books .brow .mkt { font-weight: 600; color: var(--ink-2); font-size: 0.85rem; }
-      
-      
-      .books .p { font-weight: 600; }
-      .books .unv { color: var(--unv); font-weight: 700; font-size: 0.78rem; letter-spacing: 0.05em; }
-      .books .cons { grid-column: 1 / -1; font-size: 0.85rem; color: var(--ink-2); background: var(--surface); border-top: 1px dashed var(--line); padding: 6px 9px; }
-      
-      .glance { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; margin-top: 22px; }
-      .glance h2 { font-family: "Barlow Condensed", sans-serif; font-size: 1.3rem; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.03em; }
-      .glance ul { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 28px; font-size: 0.94rem; }
-      .glance li { padding: 3px 0; break-inside: avoid; }
-      .glance .t { font-weight: 700; }
-      @media (max-width: 560px) { .glance ul { columns: 1; } }
-      footer { margin-top: 26px; border-top: 3px solid var(--ink); padding-top: 12px; font-size: 0.88rem; color: var(--ink-2); }
-      footer p { margin: 0 0 8px; }
-      .age { font-weight: 700; color: var(--ink); }
-      @media (max-width: 480px) {
-        .books .brow { grid-template-columns: 74px 1fr 1fr 1fr; }
-        .books .brow > div { padding: 6px 6px; font-size: 0.86rem; }
-        .pick { grid-template-columns: 1.6rem 1fr auto; }
-      }
-    
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{ color-scheme: dark;--bg:#121417;--surface:#1b1e23;--surface2:#23262c;--ink:#ece9e1;--muted:#a3abb5;--faint:#7c8590;--line:#2f333a;--accent:#f07d2b;--accent-ink:#ffb37a;--good:#4ade9e;--good-bg:#12291e;--warn:#f5c451;--warn-bg:#2b230e;--bad:#ff8a7a;--bad-bg:#2e1512;--fan:#2a2116;--fan-line:#6b4a1e}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:120px}}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,sans-serif;font-size:14.5px;line-height:1.45}.mono{font-family:"JetBrains Mono",monospace;font-variant-numeric:tabular-nums}.wrap{max-width:1060px;margin:0 auto;padding:18px 16px 48px}.header-wrap{display:flex;gap:14px;align-items:flex-start;border-bottom:2px solid var(--ink);padding-bottom:12px}.header-logo{height:54px;width:auto;display:block}.header-line{margin:0;font-size:.92rem;color:var(--muted)}.top{margin-top:18px;background:var(--surface);border:2px solid var(--ink);border-radius:14px;overflow:hidden}.top-head{background:var(--ink);color:var(--bg);padding:13px 18px}.top-head h2{font-family:"Barlow Condensed",sans-serif;font-size:1.5rem;margin:0;text-transform:uppercase}.top-body{padding:4px 18px 16px}.subhead{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--muted);margin:16px 0 6px;display:flex;align-items:center;gap:10px}.subhead::after{content:"";flex:1;height:1px;background:var(--line)}.pick{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}.pick:last-of-type{border-bottom:none}.rank{flex:0 0 32px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-size:1.1rem;font-weight:700}.pick-main{flex:1;min-width:0}.pick-line{font-weight:700;font-size:.98rem}.pick-line .price{color:var(--accent-ink)}.pick-sub{color:var(--muted);font-size:.84rem;margin-top:2px}.conf{flex:0 0 auto;text-align:right}.badge{display:inline-block;border-radius:999px;padding:3px 9px;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.badge.lean,.badge.med{background:var(--warn-bg);color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 35%,transparent)}.stake{display:block;font-size:.75rem;color:var(--muted);margin-top:4px;font-weight:600}.none-note{background:var(--surface2);border:1px dashed var(--line);border-radius:10px;padding:11px 13px;color:var(--muted);font-size:.88rem}.none-note b{color:var(--ink)}section{margin-top:30px}.sec-title{font-family:"Barlow Condensed",sans-serif;font-size:1.45rem;text-transform:uppercase;margin:0 0 10px}.game{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}.game-head{padding:14px 16px 10px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between}.game-head h3{font-family:"Barlow Condensed",sans-serif;font-size:1.3rem;margin:0;text-transform:uppercase}.game-head .when{font-weight:700;color:var(--accent-ink);font-size:.9rem}.game-head .venue{color:var(--muted);font-size:.82rem;width:100%}.rec{color:var(--faint);font-weight:600;font-size:.92em}.game-body{padding:12px 16px 16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:720px){.game-body{grid-template-columns:1fr}.pick{flex-wrap:wrap}.pick-main{flex:1 1 calc(100% - 44px)}.conf{flex:1 1 100%;text-align:left;margin-left:44px;display:flex;gap:6px;flex-wrap:wrap}.conf .stake{margin-top:0}}.box{background:var(--surface2);border-radius:10px;padding:12px 13px}.box h4{margin:0 0 7px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.box p{margin:0 0 6px;font-size:.87rem}.my-num{display:flex;gap:14px;flex-wrap:wrap}.my-num div b{font-family:"Barlow Condensed",sans-serif;font-size:1.35rem;display:block;line-height:1.05}.my-num div span{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600}.edge-pos{color:var(--good);font-weight:700}.edge-neg{color:var(--bad);font-weight:700}.books{display:grid;gap:5px}.bookrow{display:grid;grid-template-columns:80px 1fr;gap:8px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:.82rem}.bookrow .bk{font-weight:700;font-size:.78rem}.bookrow .bk small{display:block;font-weight:600;color:var(--accent-ink);font-size:.64rem;letter-spacing:.05em;text-transform:uppercase}.best-tag{display:inline-block;background:var(--good-bg);color:var(--good);border-radius:4px;padding:0 5px;font-size:.68rem;font-weight:700;margin-left:5px}.full{grid-column:1/-1}.inj{font-size:.86rem}.inj li{margin-bottom:3px}ul{margin:5px 0 0;padding-left:17px}.tag{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.05em;padding:1px 6px;border-radius:999px;vertical-align:1px}.tag.out{background:var(--bad-bg);color:var(--bad)}.tag.q{background:var(--warn-bg);color:var(--warn)}.tag.prob,.tag.in{background:var(--good-bg);color:var(--good)}.tag.unv{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}.tag.live{background:var(--bad-bg);color:var(--bad)}.tag.final{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}.note{font-size:.82rem;color:var(--muted)}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.panel h3{margin:0 0 7px;font-family:"Barlow Condensed",sans-serif;font-size:1.15rem;text-transform:uppercase}.panel p,.panel li{font-size:.87rem}.prop-best{border:2px solid var(--ink)}.watch{font-size:.86rem}.watch li{margin-bottom:7px}.prop-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}.prop-card h3{margin:0 0 6px;font-size:1rem}.prop-card p{font-size:.87rem;margin:0 0 6px}
+
 /* dark-theme rollout: inverted band -> darkest band */
 .top-head{background:#0c0d0f;color:var(--ink)}
+
+.badge.strong{background:var(--good-bg);color:var(--good);border:1px solid color-mix(in srgb,var(--good) 35%,transparent)}
 </style>
-  
+
 <style>
 .ftp-topbar{position:sticky;top:0;z-index:999;background:rgba(12,13,15,.97);border-bottom:2px solid #c9a227;font-family:Arial,Helvetica,sans-serif}
 .ftp-topbar-in{max-width:1100px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:20px;min-height:52px;flex-wrap:wrap}
-html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:120px}}
 .ftp-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#f5f2ea;flex-shrink:0}
 .ftp-mark{width:32px;height:32px;border-radius:8px;background:#c9a227;color:#1a1405;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;letter-spacing:.03em}
 .ftp-name{font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;line-height:1;white-space:nowrap}
@@ -126,7 +45,7 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
     <meta name="twitter:description" content="Fat Tony's Picks — College Basketball board: top picks, player props and every game at the best verified price." />
     <meta name="twitter:image" content="https://fattonyspicks.github.io/fat-tonys-picks/og-image-v2.png" />
   </head>
-  <body>
+<body>
 <header class="ftp-topbar">
   <div class="ftp-topbar-in">
     <a class="ftp-brand" href="index.html" aria-label="Fat Tony's Picks — home">
@@ -142,350 +61,522 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
   </div>
 </header>
 
-    <main class="wrap">
-      <div class="head-row">
-        <span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">COLLEGE BASKETBALL</span>
-        <p class="head-line"><strong>Last refreshed: Saturday, November 28, 2026 at 4:02 PM CST</strong></p>
+<div class="wrap">
+<header class="header-wrap">
+  <span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">COLLEGE BASKETBALL</span>
+  <p class="header-line">Last refreshed: Saturday, November 28, 2026 at 4:02 PM CST</p>
+</header>
+<div class="top" id="top-picks">
+  <div class="top-head"><h2>★ Top Picks for the Day</h2></div>
+  <div class="top-body">
+    <div class="subhead">Teams</div>
+    <div class="pick">
+      <div class="rank">1</div>
+      <div class="pick-main">
+        <div class="pick-line">Army −6.5 vs Rider — <span class="price">DraftKings −112 ★</span></div>
+        <div class="pick-sub">Rider at Army · 6:00 PM CST · My Number Army −10.3 vs the market −6.5 · Edge 3.8 points — the market crashed 3 points through My Number this afternoon.</div>
       </div>
+      <div class="conf"><span class="badge strong">Strong</span></div>
+    </div>
+    <div class="pick">
+      <div class="rank">2</div>
+      <div class="pick-main">
+        <div class="pick-line">Creighton +6.5 vs Louisville — <span class="price">DraftKings −105 ★</span></div>
+        <div class="pick-sub">Creighton vs. Louisville · 9:30 PM CST · My Number Louisville −2.9 vs the market −6.5 · Edge 3.6 points — Louisville steamed 2 points past the models.</div>
+      </div>
+      <div class="conf"><span class="badge strong">Strong</span></div>
+    </div>
+    <div class="pick">
+      <div class="rank">3</div>
+      <div class="pick-main">
+        <div class="pick-line">Stonehill +30.5 at Notre Dame — <span class="price">FanDuel −110 ★</span></div>
+        <div class="pick-sub">Stonehill at Notre Dame · 7:00 PM CST · My Number Notre Dame −27.5 vs the market −30.5 · Edge 3.0 points on the full blend, 2.2 without the weakest model — Lean.</div>
+      </div>
+      <div class="conf"><span class="badge lean">Lean</span></div>
+    </div>
+    <div class="pick">
+      <div class="rank">4</div>
+      <div class="pick-main">
+        <div class="pick-line">Over 135.5 — Rider at Army — <span class="price">DraftKings −109 ★</span></div>
+        <div class="pick-sub">Rider at Army · 6:00 PM CST · My Total 137.5 vs the market 135.5 · Edge 2.0 points — the two models disagree by 5 on this total.</div>
+      </div>
+      <div class="conf"><span class="badge lean">Lean</span></div>
+    </div>
+    <div class="subhead">Players</div>
+    <div class="none-note"><b>No player prop clears the bar today.</b></div>
+  </div>
+</div>
 
-      <section class="top" aria-label="Top picks for the day">
-        <div class="top-head"><h2>★ Top Picks for the Day</h2></div>
-        <div class="top-sec">
-          <h3>Teams</h3>
-          <div class="pick">
-            <div class="rank">1</div>
-            <div class="play">Army −6.5 — vs. Rider <span class="price num">−112 · DraftKings ★</span></div>
-            <div class="conf high">Strong</div>
-            <div class="meta">Rider at Army · 6:00 PM CST · My Number Army −10.3 vs the market −6.5 · Edge 3.8 points — the market crashed 3 points through My Number this afternoon.</div>
-          </div>
-          <div class="pick">
-            <div class="rank">2</div>
-            <div class="play">Creighton +6.5 — vs. Louisville <span class="price num">−105 · DraftKings ★</span></div>
-            <div class="conf high">Strong</div>
-            <div class="meta">Creighton vs. Louisville · 9:30 PM CST · My Number Louisville −2.9 vs the market −6.5 · Edge 3.6 points — Louisville steamed 2 points past the models.</div>
-          </div>
-          <div class="pick">
-            <div class="rank">3</div>
-            <div class="play">Stonehill +30.5 — at Notre Dame <span class="price num">−110 · FanDuel ★</span></div>
-            <div class="conf med">Lean</div>
-            <div class="meta">Stonehill at Notre Dame · 7:00 PM CST · My Number Notre Dame −27.5 vs the market −30.5 · Edge 3.0 points on the full blend, 2.2 without the weakest model — Lean.</div>
-          </div>
-          <div class="pick">
-            <div class="rank">4</div>
-            <div class="play">Over 135.5 — Rider at Army <span class="price num">−109 · DraftKings ★</span></div>
-            <div class="conf med">Lean</div>
-            <div class="meta">Rider at Army · 6:00 PM CST · My Total 137.5 vs the market 135.5 · Edge 2.0 points — the two models disagree by 5 on this total.</div>
-          </div>
+<section id="games">
+  <h2 class="sec-title">Game Cards — Strongest to Weakest</h2>
+  <div class="game" id="game-siena-at-seton-hall">
+    <div class="game-head">
+      <h3>Siena at Seton Hall <span class="tag final">FINAL</span></h3>
+      <span class="when">FINAL — Seton Hall 92, Siena 89</span>
+    </div>
+    <div class="game-body">
+      <div class="box full">
+        <h4>Board Pick</h4>
+        <p><b>Strong: Under 156.5 — Siena at Seton Hall (DraftKings −105 ★).</b> My Total 149.6 vs the market 156.5 · Edge 6.9 points. Final score: Seton Hall 92, Siena 89.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-rider-at-army">
+    <div class="game-head">
+      <h3>Rider at Army</h3>
+      <span class="when">6:00 PM CST</span>
+      <span class="venue">Christl Arena, West Point · Rider at Army</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>Army −10.3</b><span>My Spread (blend)</span></div>
+          <div><b>Army −6.5</b><span>Market</span></div>
+          <div><b>3.8 pts → Army</b><span>Edge</span></div>
+          <div><b>Army 82.7% (Dimers)</b><span>Model win prob</span></div>
+          <div><b>137.5</b><span>My Total (blend)</span></div>
+          <div><b>135.5</b><span>Market Total</span></div>
+          <div><b>2.0 pts → Over · Lean</b><span>Edge</span></div>
+          <div><b>Dimers · Predictium — totals disagree by 5</b><span>Sources</span></div>
         </div>
-        <div class="top-sec">
-          <h3>Players</h3>
-          <p class="nopick"><strong>No player prop clears the bar today.</strong></p>
+        <p><b>Strong · Army −6.5 vs. Rider</b></p>
+        <p>The biggest move of the day: the market took 3 points off Army and ran straight through the reused My Number. Injuries: none found — UNVERIFIED.</p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings ★</span><span>Spread: ARMY −6.5 −112 <span class="best-tag">Best</span> · Total 135.5: O −109 <span class="best-tag">Best</span> · Moneyline: RIDER +275 / ARMY −345</span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread: RIDER +6.5 −102 · Total 135.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: RIDER +290 / ARMY −295</span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 135.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
         </div>
-      </section>
-
-      <h2 class="cards-head">Detailed Game Cards</h2>
-
-      <article class="card" id="game-rider-at-army">
-        <div class="card-top"><h3>Rider at Army</h3><span class="grade strong">Strong · Army −6.5 vs. Rider</span></div>
-        <p class="when num">6:00 PM CST · Christl Arena, West Point · Rider at Army</p>
-        <p class="when num">The biggest move of the day: the market took 3 points off Army and ran straight through the reused My Number. Injuries: none found — UNVERIFIED.</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Spread (blend)</span><span class="v">Army −10.3</span></div>
-          <div class="cell"><span class="k">Market</span><span class="v">Army −6.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">3.8 pts → Army</span></div>
-          <div class="cell"><span class="k">Model win prob</span><span class="v">Army 82.7% (Dimers)</span></div>
+        <p class="note" style="margin-top:8px">Consensus: Army −6.5 / 135.5 (opened Rider +9 / 137; this morning Army −9.5 DK / −8.5 FD). Pinnacle UNVERIFIED. Prices: WiseGuyTeam per-book table 2:18 PM CT; Dimers odds box.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-creighton-at-louisville">
+    <div class="game-head">
+      <h3>Creighton vs. Louisville</h3>
+      <span class="when">9:30 PM CST</span>
+      <span class="venue">ESPN · Michelob ULTRA Arena, Las Vegas (neutral) · Players Era 16 Championship · Creighton vs. Louisville</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>Louisville −2.9</b><span>My Spread (blend)</span></div>
+          <div><b>Louisville −6.5</b><span>Market</span></div>
+          <div><b>3.6 pts → Creighton</b><span>Edge</span></div>
+          <div><b>Louisville ~60%</b><span>Model win prob</span></div>
+          <div><b>160.3</b><span>My Total (blend)</span></div>
+          <div><b>158.5</b><span>Market Total</span></div>
+          <div><b>1.8 pts → Over — below bar</b><span>Edge</span></div>
+          <div><b>8 models: KenPom · Torvik · Data Skrive · BetMGM · SignalHoops · RudeBets · The Machine · BetBetter</b><span>Sources</span></div>
         </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Total (blend)</span><span class="v">137.5</span></div>
-          <div class="cell"><span class="k">Market Total</span><span class="v">135.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">2.0 pts → Over · Lean</span></div>
-          <div class="cell"><span class="k">Sources</span><span class="v">Dimers · Predictium — totals disagree by 5</span></div>
+        <p><b>Strong · Creighton +6.5 vs. Louisville</b></p>
+        <p>This morning this was a No Bet at +4.5 (1.6 pts) — Louisville money pushed it to −6.5 and created the edge; the models never moved. Injuries: Louisville F Gabe Dynes OUT (shoulder), G Isaac Ellis OUT for the tournament per most sources, G De'Shayne Montgomery NOT expected to play (listed Out by Boyd's/Action Network; questionable only at PickDawgz) — Louisville played the semifinal with nine scholarship players. Creighton: clean. Both teams on their 3rd game in 3 days.</p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings ★</span><span>Spread: CRE +6.5 −105 <span class="best-tag">Best</span> · Total 158.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: CRE +195 / LOU −238</span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread: CRE +6.5 −112 · Total 158.5: U −105 · Moneyline: CRE +215 / LOU −265</span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 158.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
         </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread</div><div><span class="p">ARMY −6.5 −112 ★ BEST</span></div><div><span class="p">RIDER +6.5 −102</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Total 135.5</div><div><span class="p">O −109 ★ BEST</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Moneyline</div><div><span class="p">RIDER +275 / ARMY −345</span></div><div><span class="p">RIDER +290 / ARMY −295</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="cons">Consensus: Army −6.5 / 135.5 (opened Rider +9 / 137; this morning Army −9.5 DK / −8.5 FD). Pinnacle UNVERIFIED. Prices: WiseGuyTeam per-book table 2:18 PM CT; Dimers odds box.</div></div>
+        <p class="note" style="margin-top:8px">Consensus: Louisville −6.5 / 158.5 (this morning: DK −4.5 / 160.5, consensus −5.5 / 158.5). Pinnacle UNVERIFIED. Prices: TheOddsGap per-book tables, ~3:00 PM CT; FanDuel spread from a posted bet slip ~3:00 PM CT.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-marist-at-george-mason">
+    <div class="game-head">
+      <h3>Marist at George Mason <span class="tag final">FINAL</span></h3>
+      <span class="when">FINAL — George Mason 75, Marist 42</span>
+    </div>
+    <div class="game-body">
+      <div class="box full">
+        <h4>Board Pick</h4>
+        <p><b>Strong: Marist +20.5 at George Mason (FanDuel −110 ★).</b> Final score: George Mason 75, Marist 42.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-stonehill-at-notre-dame">
+    <div class="game-head">
+      <h3>Stonehill at Notre Dame</h3>
+      <span class="when">7:00 PM CST</span>
+      <span class="venue">ACCNX · Purcell Pavilion, South Bend · Stonehill at Notre Dame</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>Notre Dame −27.5</b><span>My Spread (blend)</span></div>
+          <div><b>Notre Dame −30.5 FD · −29.5 DK</b><span>Market</span></div>
+          <div><b>3.0 full blend · 2.2 without BetBetter → Lean</b><span>Edge</span></div>
+          <div><b>Notre Dame 97%</b><span>Model win prob</span></div>
+          <div><b>152.5</b><span>My Total (blend)</span></div>
+          <div><b>149.5</b><span>Market Total</span></div>
+          <div><b>3.0 full blend · 0.9 without BetBetter — not listed</b><span>Edge</span></div>
+          <div><b>The Breakdown · Marty sim · sportsanalysis · BetBetter</b><span>Sources</span></div>
         </div>
-      </article>
-
-      <article class="card" id="game-creighton-at-louisville">
-        <div class="card-top"><h3>Creighton vs. Louisville</h3><span class="grade strong">Strong · Creighton +6.5 vs. Louisville</span></div>
-        <p class="when num">9:30 PM CST · ESPN · Michelob ULTRA Arena, Las Vegas (neutral) · Players Era 16 Championship · Creighton vs. Louisville</p>
-        <p class="when num">This morning this was a No Bet at +4.5 (1.6 pts) — Louisville money pushed it to −6.5 and created the edge; the models never moved. Injuries: Louisville F Gabe Dynes OUT (shoulder), G Isaac Ellis OUT for the tournament per most sources, G De'Shayne Montgomery NOT expected to play (listed Out by Boyd's/Action Network; questionable only at PickDawgz) — Louisville played the semifinal with nine scholarship players. Creighton: clean. Both teams on their 3rd game in 3 days.</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Spread (blend)</span><span class="v">Louisville −2.9</span></div>
-          <div class="cell"><span class="k">Market</span><span class="v">Louisville −6.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">3.6 pts → Creighton</span></div>
-          <div class="cell"><span class="k">Model win prob</span><span class="v">Louisville ~60%</span></div>
+        <p><b>Lean · Stonehill +30.5 at Notre Dame</b></p>
+        <p>Same call as this morning: both paper edges lean on the BetBetter outlier, so the spread stays a Lean at the FanDuel price only and the Over is not listed. Injuries: none found — UNVERIFIED.</p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings</span><span>Spread: STONE +29.5 −109 · Total 149.5: −110/−110 · Moneyline: Not posted</span></div>
+          <div class="bookrow"><span class="bk">FanDuel ★<small>aggregator-sourced</small></span><span>Spread: STONE +30.5 −110 <span class="best-tag">Best</span> · Total 149.5: −110/−110 · Moneyline: STONE +3500 / ND −50000</span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 149.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
         </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Total (blend)</span><span class="v">160.3</span></div>
-          <div class="cell"><span class="k">Market Total</span><span class="v">158.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">1.8 pts → Over — below bar</span></div>
-          <div class="cell"><span class="k">Sources</span><span class="v">8 models: KenPom · Torvik · Data Skrive · BetMGM · SignalHoops · RudeBets · The Machine · BetBetter</span></div>
+        <p class="note" style="margin-top:8px">Consensus: Notre Dame −30.5 / 149.5 (opened Stonehill +30 / 149.5). Pinnacle UNVERIFIED. bet365 UNVERIFIED this afternoon (this morning's −30.5 quote is stale). Prices: sportsanalysis.info per-book table, ~3:00 PM CT.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-california-at-minnesota">
+    <div class="game-head">
+      <h3>California vs. Minnesota</h3>
+      <span class="when">7:00 PM CST</span>
+      <span class="venue">BTN · Sanford Pentagon, Sioux Falls (neutral) · California vs. Minnesota</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>Minnesota −6.6</b><span>My Spread (blend)</span></div>
+          <div><b>Minnesota −6.5 all three books</b><span>Market</span></div>
+          <div><b>0.1 pts — below bar</b><span>Edge</span></div>
+          <div><b>Minnesota 71%</b><span>Model win prob</span></div>
+          <div><b>143.5</b><span>My Total (blend)</span></div>
+          <div><b>143.5</b><span>Market Total</span></div>
+          <div><b>0.0 — dead on My Number</b><span>Edge</span></div>
+          <div><b>No edge — market agrees</b><span>Status</span></div>
         </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread</div><div><span class="p">CRE +6.5 −105 ★ BEST</span></div><div><span class="p">CRE +6.5 −112</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Total 158.5</div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p">U −105</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Moneyline</div><div><span class="p">CRE +195 / LOU −238</span></div><div><span class="p">CRE +215 / LOU −265</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="cons">Consensus: Louisville −6.5 / 158.5 (this morning: DK −4.5 / 160.5, consensus −5.5 / 158.5). Pinnacle UNVERIFIED. Prices: TheOddsGap per-book tables, ~3:00 PM CT; FanDuel spread from a posted bet slip ~3:00 PM CT.</div></div>
+        <p><b>No Bet</b></p>
+        <p>The market converged exactly onto the reused My Number. Injuries: neither team lists a player on the injury report — California fully healthy.</p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings</span><span>Spread: MINN −6.5 −107 · Total 143.5: O −106 / U −114 · Moneyline: CAL +225 / MINN −278</span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread: MINN −6.5 −108 · Total 143.5: −110/−110 · Moneyline: CAL +215 / MINN −265</span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread: MINN −6.5 −107 · Total 143.5: −110/−110 · Moneyline: CAL +205 / MINN −250</span></div>
         </div>
-      </article>
-
-      <article class="card" id="game-stonehill-at-notre-dame">
-        <div class="card-top"><h3>Stonehill at Notre Dame</h3><span class="grade lean">Lean · Stonehill +30.5 at Notre Dame</span></div>
-        <p class="when num">7:00 PM CST · ACCNX · Purcell Pavilion, South Bend · Stonehill at Notre Dame</p>
-        <p class="when num">Same call as this morning: both paper edges lean on the BetBetter outlier, so the spread stays a Lean at the FanDuel price only and the Over is not listed. Injuries: none found — UNVERIFIED.</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Spread (blend)</span><span class="v">Notre Dame −27.5</span></div>
-          <div class="cell"><span class="k">Market</span><span class="v">Notre Dame −30.5 <small>FD</small> · −29.5 <small>DK</small></span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">3.0 full blend · 2.2 without BetBetter → Lean</span></div>
-          <div class="cell"><span class="k">Model win prob</span><span class="v">Notre Dame 97%</span></div>
+        <p class="note" style="margin-top:8px">Consensus: Minnesota −6.5 / 143.5 at all three books (opened Cal +10 / 145; this morning DK −7.5). Prices: WiseGuyTeam per-book table, 2:24 PM CT.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-north-dakota-state-at-drake">
+    <div class="game-head">
+      <h3>North Dakota State vs. Drake</h3>
+      <span class="when">5:00 PM CST</span>
+      <span class="venue">Idaho Falls (neutral) · North Dakota State vs. Drake</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>Drake −1.5</b><span>My Spread (1 model)</span></div>
+          <div><b>Drake −4.5</b><span>Market</span></div>
+          <div><b>3.0 pts on paper — one model only</b><span>Edge</span></div>
+          <div><b>Low — single model</b><span>Confidence</span></div>
+          <div><b>146.0</b><span>My Total (1 model)</span></div>
+          <div><b>141.5</b><span>Market Total</span></div>
+          <div><b>4.5 pts on paper — one model only</b><span>Edge</span></div>
+          <div><b>Predictium only</b><span>Source</span></div>
         </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Total (blend)</span><span class="v">152.5</span></div>
-          <div class="cell"><span class="k">Market Total</span><span class="v">149.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">3.0 full blend · 0.9 without BetBetter — not listed</span></div>
-          <div class="cell"><span class="k">Sources</span><span class="v">The Breakdown · Marty sim · sportsanalysis · BetBetter</span></div>
+        <p><b>Single model</b></p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings</span><span>Spread: NDSU +4.5 −116 · Total 141.5: O −115 / U −105 · Moneyline: NDSU +185 / DRAKE −225</span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 141.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: NDSU +184 / DRAKE −220 (7:23 AM tape)</span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 141.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
         </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread</div><div><span class="p">STONE +29.5 −109</span></div><div><span class="p">STONE +30.5 −110 ★ BEST</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Total 149.5</div><div><span class="p">−110/−110</span></div><div><span class="p">−110/−110</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Moneyline</div><div><span class="p">Not posted</span></div><div><span class="p">STONE +3500 / ND −50000</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="cons">Consensus: Notre Dame −30.5 / 149.5 (opened Stonehill +30 / 149.5). Pinnacle UNVERIFIED. bet365 UNVERIFIED this afternoon (this morning's −30.5 quote is stale). Prices: sportsanalysis.info per-book table, ~3:00 PM CT.</div></div>
+        <p class="note" style="margin-top:8px">Consensus: Drake −4.5 / 141.5 (this morning: −5.5 / 142.5). Pinnacle UNVERIFIED. FanDuel spread/total UNVERIFIED this afternoon. Single model. Injuries: none found — UNVERIFIED.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-south-alabama-at-south-dakota-state">
+    <div class="game-head">
+      <h3>South Alabama vs. South Dakota State</h3>
+      <span class="when">5:00 PM CST</span>
+      <span class="venue">New Orleans (neutral) · South Alabama vs. South Dakota State</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>141.0</b><span>My Total (1 model)</span></div>
+          <div><b>137.5 DK · 138.5</b><span>Market Total</span></div>
+          <div><b>3.5 pts on paper at DK — one model only</b><span>Edge</span></div>
+          <div><b>Low — single model</b><span>Confidence</span></div>
+          <div><b>South Dakota State −0.5</b><span>My Spread (1 model)</span></div>
+          <div><b>South Dakota State −0.5 to −1.5</b><span>Market</span></div>
+          <div><b>≤1.0 pts — below bar</b><span>Edge</span></div>
+          <div><b>Predictium only</b><span>Source</span></div>
         </div>
-      </article>
-
-      <article class="card" id="game-california-at-minnesota">
-        <div class="card-top"><h3>California vs. Minnesota</h3><span class="grade nobet">No Bet</span></div>
-        <p class="when num">7:00 PM CST · BTN · Sanford Pentagon, Sioux Falls (neutral) · California vs. Minnesota</p>
-        <p class="when num">The market converged exactly onto the reused My Number. Injuries: neither team lists a player on the injury report — California fully healthy.</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Spread (blend)</span><span class="v">Minnesota −6.6</span></div>
-          <div class="cell"><span class="k">Market</span><span class="v">Minnesota −6.5 <small>all three books</small></span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">0.1 pts — below bar</span></div>
-          <div class="cell"><span class="k">Model win prob</span><span class="v">Minnesota 71%</span></div>
+        <p><b>Single model</b></p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings</span><span>Spread: SDSU −1.5 −106 · Total: 137.5 · O −116 / U −104 · Moneyline: USA +102 / SDSU −122</span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread: SDSU −0.5 −118 · Total: 138.5 · O −115 / U −105 · Moneyline: USA −104 / SDSU −115</span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread: SDSU −1.5 −104 · Total: 138.5 · −110/−110 · Moneyline: USA −108 / SDSU −112</span></div>
         </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Total (blend)</span><span class="v">143.5</span></div>
-          <div class="cell"><span class="k">Market Total</span><span class="v">143.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">0.0 — dead on My Number</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">No edge — market agrees</span></div>
+        <p class="note" style="margin-top:8px">Pinnacle: South Dakota State −1 / 138.5 (betwatch, 1:51 PM CT). Consensus total down ~1–2 pts from this morning. Single model. Injuries: none found — UNVERIFIED.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-loyola-marymount-at-uc-san-diego">
+    <div class="game-head">
+      <h3>Loyola Marymount at UC San Diego</h3>
+      <span class="when">9:00 PM CST</span>
+      <span class="venue">LionTree Arena, La Jolla · Loyola Marymount at UC San Diego</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>149.0</b><span>My Total (1 model)</span></div>
+          <div><b>153.5</b><span>Market Total</span></div>
+          <div><b>4.5 pts on paper — one model only</b><span>Edge</span></div>
+          <div><b>Low — single model</b><span>Confidence</span></div>
+          <div><b>Loyola Marymount −1.5</b><span>My Spread (1 model)</span></div>
+          <div><b>UC San Diego −2</b><span>Market</span></div>
+          <div><b>3.5 pts on paper — one model only; model flips the favorite</b><span>Edge</span></div>
+          <div><b>Predictium only</b><span>Source</span></div>
         </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread</div><div><span class="p">MINN −6.5 −107</span></div><div><span class="p">MINN −6.5 −108</span></div><div><span class="p">MINN −6.5 −107</span></div></div>
-          <div class="brow"><div class="mkt">Total 143.5</div><div><span class="p">O −106 / U −114</span></div><div><span class="p">−110/−110</span></div><div><span class="p">−110/−110</span></div></div>
-          <div class="brow"><div class="mkt">Moneyline</div><div><span class="p">CAL +225 / MINN −278</span></div><div><span class="p">CAL +215 / MINN −265</span></div><div><span class="p">CAL +205 / MINN −250</span></div></div>
-          <div class="brow"><div class="cons">Consensus: Minnesota −6.5 / 143.5 at all three books (opened Cal +10 / 145; this morning DK −7.5). Prices: WiseGuyTeam per-book table, 2:24 PM CT.</div></div>
+        <p><b>Single model</b></p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings</span><span>Spread: UCSD −2 −110 · Total 153.5: 153.5 · Moneyline: LMU +112 / UCSD −131</span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 153.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 153.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
         </div>
-      </article>
-
-      <article class="card" id="game-north-dakota-state-at-drake">
-        <div class="card-top"><h3>North Dakota State vs. Drake</h3><span class="grade nobet">Single model</span></div>
-        <p class="when num">5:00 PM CST · Idaho Falls (neutral) · North Dakota State vs. Drake</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Spread (1 model)</span><span class="v">Drake −1.5</span></div>
-          <div class="cell"><span class="k">Market</span><span class="v">Drake −4.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">3.0 pts on paper — one model only</span></div>
-          <div class="cell"><span class="k">Confidence</span><span class="v">Low — single model</span></div>
+        <p class="note" style="margin-top:8px">Consensus: UC San Diego −2 / 153.5 (this morning: −1.5 / 154.5 DK). Pinnacle UNVERIFIED. FanDuel UNVERIFIED this afternoon. Single model. Injuries: none found — UNVERIFIED.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-saint-josephs-at-monmouth">
+    <div class="game-head">
+      <h3>Saint Joseph's at Monmouth</h3>
+      <span class="when">6:00 PM CST</span>
+      <span class="venue">ESPN+ · OceanFirst Bank Center, West Long Branch · Saint Joseph's at Monmouth</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>—</b><span>My Spread</span></div>
+          <div><b>Saint Joseph's −4.5</b><span>Market</span></div>
+          <div><b>No My Number — single model</b><span>Edge</span></div>
+          <div><b>No published model found</b><span>Status</span></div>
+          <div><b>—</b><span>My Total</span></div>
+          <div><b>146.5</b><span>Market Total</span></div>
+          <div><b>No My Number — single model</b><span>Edge</span></div>
+          <div><b>No Bet</b><span>Status</span></div>
         </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Total (1 model)</span><span class="v">146.0</span></div>
-          <div class="cell"><span class="k">Market Total</span><span class="v">141.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">4.5 pts on paper — one model only</span></div>
-          <div class="cell"><span class="k">Source</span><span class="v">Predictium only</span></div>
+        <p><b>No Bet — no published model</b></p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings</span><span>Spread: SJU −4.5 · Total 146.5: 146.5 · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 146.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 146.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
         </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread</div><div><span class="p">NDSU +4.5 −116</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Total 141.5</div><div><span class="p">O −115 / U −105</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Moneyline</div><div><span class="p">NDSU +185 / DRAKE −225</span></div><div><span class="p">NDSU +184 / DRAKE −220 <small>(7:23 AM tape)</small></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="cons">Consensus: Drake −4.5 / 141.5 (this morning: −5.5 / 142.5). Pinnacle UNVERIFIED. FanDuel spread/total UNVERIFIED this afternoon. Single model. Injuries: none found — UNVERIFIED.</div></div>
+        <p class="note" style="margin-top:8px">Consensus: Saint Joseph's −4.5 / 146.5 (this morning: −2.5 / 147.5 — two full points toward Saint Joseph's). DraftKings: Bluewire DK feed, 3:00 PM CT. FanDuel UNVERIFIED this afternoon.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-utah-tech-at-santa-clara">
+    <div class="game-head">
+      <h3>Utah Tech at Santa Clara</h3>
+      <span class="when">6:00 PM CST</span>
+      <span class="venue">Leavey Center, Santa Clara · Utah Tech at Santa Clara</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>—</b><span>My Spread</span></div>
+          <div><b>Santa Clara −16.5</b><span>Market</span></div>
+          <div><b>No My Number — single model</b><span>Edge</span></div>
+          <div><b>No published model found</b><span>Status</span></div>
+          <div><b>—</b><span>My Total</span></div>
+          <div><b>165.5</b><span>Market Total</span></div>
+          <div><b>No My Number — single model</b><span>Edge</span></div>
+          <div><b>No Bet</b><span>Status</span></div>
         </div>
-      </article>
-
-      <article class="card" id="game-south-alabama-at-south-dakota-state">
-        <div class="card-top"><h3>South Alabama vs. South Dakota State</h3><span class="grade nobet">Single model</span></div>
-        <p class="when num">5:00 PM CST · New Orleans (neutral) · South Alabama vs. South Dakota State</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Total (1 model)</span><span class="v">141.0</span></div>
-          <div class="cell"><span class="k">Market Total</span><span class="v">137.5 <small>DK</small> · 138.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">3.5 pts on paper at DK — one model only</span></div>
-          <div class="cell"><span class="k">Confidence</span><span class="v">Low — single model</span></div>
+        <p><b>No Bet — no published model</b></p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings</span><span>Spread: SC −16.5 · Total 165.5: 165.5 · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 165.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 165.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
         </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Spread (1 model)</span><span class="v">South Dakota State −0.5</span></div>
-          <div class="cell"><span class="k">Market</span><span class="v">South Dakota State −0.5 to −1.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">≤1.0 pts — below bar</span></div>
-          <div class="cell"><span class="k">Source</span><span class="v">Predictium only</span></div>
+        <p class="note" style="margin-top:8px">Consensus: Santa Clara −16.5 / 165.5 (this morning: −17.5). DraftKings: Bluewire DK feed, 3:00 PM CT. FanDuel UNVERIFIED this afternoon.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-south-carolina-state-at-duquesne">
+    <div class="game-head">
+      <h3>South Carolina State at Duquesne</h3>
+      <span class="when">6:30 PM CST</span>
+      <span class="venue">UPMC Cooper Fieldhouse, Pittsburgh · South Carolina State at Duquesne</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>—</b><span>My Spread</span></div>
+          <div><b>Duquesne −17.5</b><span>Market</span></div>
+          <div><b>No My Number — single model</b><span>Edge</span></div>
+          <div><b>No published model found</b><span>Status</span></div>
+          <div><b>—</b><span>My Total</span></div>
+          <div><b>141.5</b><span>Market Total</span></div>
+          <div><b>No My Number — single model</b><span>Edge</span></div>
+          <div><b>No Bet</b><span>Status</span></div>
         </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread</div><div><span class="p">SDSU −1.5 −106</span></div><div><span class="p">SDSU −0.5 −118</span></div><div><span class="p">SDSU −1.5 −104</span></div></div>
-          <div class="brow"><div class="mkt">Total</div><div><span class="p">137.5 · O −116 / U −104</span></div><div><span class="p">138.5 · O −115 / U −105</span></div><div><span class="p">138.5 · −110/−110</span></div></div>
-          <div class="brow"><div class="mkt">Moneyline</div><div><span class="p">USA +102 / SDSU −122</span></div><div><span class="p">USA −104 / SDSU −115</span></div><div><span class="p">USA −108 / SDSU −112</span></div></div>
-          <div class="brow"><div class="cons">Pinnacle: South Dakota State −1 / 138.5 (betwatch, 1:51 PM CT). Consensus total down ~1–2 pts from this morning. Single model. Injuries: none found — UNVERIFIED.</div></div>
+        <p><b>No Bet — no published model</b></p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings</span><span>Spread: DUQ −17.5 · Total 141.5: 141.5 · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 141.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread: <span class="tag unv">UNVERIFIED</span> · Total 141.5: <span class="tag unv">UNVERIFIED</span> · Moneyline: <span class="tag unv">UNVERIFIED</span></span></div>
         </div>
-      </article>
-
-      <article class="card" id="game-loyola-marymount-at-uc-san-diego">
-        <div class="card-top"><h3>Loyola Marymount at UC San Diego</h3><span class="grade nobet">Single model</span></div>
-        <p class="when num">9:00 PM CST · LionTree Arena, La Jolla · Loyola Marymount at UC San Diego</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Total (1 model)</span><span class="v">149.0</span></div>
-          <div class="cell"><span class="k">Market Total</span><span class="v">153.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">4.5 pts on paper — one model only</span></div>
-          <div class="cell"><span class="k">Confidence</span><span class="v">Low — single model</span></div>
+        <p class="note" style="margin-top:8px">Consensus: Duquesne −17.5 / 141.5 (this morning: −19.5/−20.5 / 142.5 — money toward SC State). DraftKings: Bluewire DK feed, 3:00 PM CT. FanDuel UNVERIFIED this afternoon.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-liberty-at-uncw">
+    <div class="game-head">
+      <h3>Liberty at UNCW</h3>
+      <span class="when">LIVE — tied 72–72, 4:29 left 2nd half at refresh</span>
+      <span class="venue">Flo · Trask Coliseum, Wilmington · Liberty at UNCW</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>UNCW −5.5 / 149.5–150.5</b><span>Pregame market</span></div>
+          <div><b>UNCW −4.5 · Total 147.0</b><span>Predictium (1 model)</span></div>
+          <div><b>Single model</b><span>Edge</span></div>
+          <div><b>Live — not bettable</b><span>Status</span></div>
+          <div><b>Liberty 72, UNCW 72</b><span>Score at refresh</span></div>
+          <div><b>Under 3.5 pts on paper — one model only</b><span>Pregame paper edge</span></div>
+          <div><b>—</b><span>Edge</span></div>
+          <div><b>Live</b><span>Status</span></div>
         </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Spread (1 model)</span><span class="v">Loyola Marymount −1.5</span></div>
-          <div class="cell"><span class="k">Market</span><span class="v">UC San Diego −2</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">3.5 pts on paper — one model only; model flips the favorite</span></div>
-          <div class="cell"><span class="k">Source</span><span class="v">Predictium only</span></div>
+        <p><b>Live · Single model</b></p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings</span><span>Spread (pregame): UNCW −5.5 −110 · Total (pregame): 149.5 · Moneyline (pregame): LIB +200 / UNCW −245</span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread (pregame): UNCW −5.5 −120 · Total (pregame): 150.5 · Moneyline (pregame): LIB +205 / UNCW −250</span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread (pregame): <span class="tag unv">UNVERIFIED</span> · Total (pregame): <span class="tag unv">UNVERIFIED</span> · Moneyline (pregame): <span class="tag unv">UNVERIFIED</span></span></div>
         </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread</div><div><span class="p">UCSD −2 −110</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Total 153.5</div><div><span class="p">153.5</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Moneyline</div><div><span class="p">LMU +112 / UCSD −131</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="cons">Consensus: UC San Diego −2 / 153.5 (this morning: −1.5 / 154.5 DK). Pinnacle UNVERIFIED. FanDuel UNVERIFIED this afternoon. Single model. Injuries: none found — UNVERIFIED.</div></div>
+        <p class="note" style="margin-top:8px">Pregame consensus: UNCW −5.5 / 149.5. Single model.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-north-texas-at-boise-state">
+    <div class="game-head">
+      <h3>North Texas vs. Boise State</h3>
+      <span class="when">LIVE — Boise State 46, North Texas 35, early 2nd half at refresh (halftime 38–33)</span>
+      <span class="venue">USA Network · Idaho Falls (neutral) · North Texas vs. Boise State</span>
+    </div>
+    <div class="game-body">
+      <div class="box">
+        <h4>My Number</h4>
+        <div class="my-num">
+          <div><b>Boise State −4.5 / 153.5</b><span>Pregame market</span></div>
+          <div><b>Boise State −4.5 · Total 151.0</b><span>Predictium (1 model)</span></div>
+          <div><b>Spread 0.0 — market agreed exactly</b><span>Edge</span></div>
+          <div><b>Live — not bettable</b><span>Status</span></div>
+          <div><b>Boise State 46, North Texas 35</b><span>Score at refresh</span></div>
+          <div><b>Under 2.5 pts on paper — one model only</b><span>Pregame paper edge</span></div>
+          <div><b>—</b><span>Edge</span></div>
+          <div><b>Live</b><span>Status</span></div>
         </div>
-      </article>
-
-      <article class="card" id="game-saint-josephs-at-monmouth">
-        <div class="card-top"><h3>Saint Joseph's at Monmouth</h3><span class="grade nobet">No Bet — no published model</span></div>
-        <p class="when num">6:00 PM CST · ESPN+ · OceanFirst Bank Center, West Long Branch · Saint Joseph's at Monmouth</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Spread</span><span class="v">—</span></div>
-          <div class="cell"><span class="k">Market</span><span class="v">Saint Joseph's −4.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">No My Number — single model</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">No published model found</span></div>
+        <p><b>Live · Single model</b></p>
+      </div>
+      <div class="box">
+        <h4>Books</h4>
+        <div class="books">
+          <div class="bookrow"><span class="bk">DraftKings</span><span>Spread (pregame): BOISE −4.5 −111 · Total 153.5 (pregame): O −113 / U −107 · Moneyline (pregame): NT +164 / BOISE −198</span></div>
+          <div class="bookrow"><span class="bk">FanDuel<small>aggregator-sourced</small></span><span>Spread (pregame): BOISE −4.5 −120 · Total 153.5 (pregame): O −115 / U −105 · Moneyline (pregame): NT +172 / BOISE −210</span></div>
+          <div class="bookrow"><span class="bk">bet365</span><span>Spread (pregame): <span class="tag unv">UNVERIFIED</span> · Total 153.5 (pregame): <span class="tag unv">UNVERIFIED</span> · Moneyline (pregame): <span class="tag unv">UNVERIFIED</span></span></div>
         </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Total</span><span class="v">—</span></div>
-          <div class="cell"><span class="k">Market Total</span><span class="v">146.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">No My Number — single model</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">No Bet</span></div>
-        </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread</div><div><span class="p">SJU −4.5</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Total 146.5</div><div><span class="p">146.5</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Moneyline</div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="cons">Consensus: Saint Joseph's −4.5 / 146.5 (this morning: −2.5 / 147.5 — two full points toward Saint Joseph's). DraftKings: Bluewire DK feed, 3:00 PM CT. FanDuel UNVERIFIED this afternoon.</div></div>
-        </div>
-      </article>
-
-      <article class="card" id="game-utah-tech-at-santa-clara">
-        <div class="card-top"><h3>Utah Tech at Santa Clara</h3><span class="grade nobet">No Bet — no published model</span></div>
-        <p class="when num">6:00 PM CST · Leavey Center, Santa Clara · Utah Tech at Santa Clara</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Spread</span><span class="v">—</span></div>
-          <div class="cell"><span class="k">Market</span><span class="v">Santa Clara −16.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">No My Number — single model</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">No published model found</span></div>
-        </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Total</span><span class="v">—</span></div>
-          <div class="cell"><span class="k">Market Total</span><span class="v">165.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">No My Number — single model</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">No Bet</span></div>
-        </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread</div><div><span class="p">SC −16.5</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Total 165.5</div><div><span class="p">165.5</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Moneyline</div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="cons">Consensus: Santa Clara −16.5 / 165.5 (this morning: −17.5). DraftKings: Bluewire DK feed, 3:00 PM CT. FanDuel UNVERIFIED this afternoon.</div></div>
-        </div>
-      </article>
-
-      <article class="card" id="game-south-carolina-state-at-duquesne">
-        <div class="card-top"><h3>South Carolina State at Duquesne</h3><span class="grade nobet">No Bet — no published model</span></div>
-        <p class="when num">6:30 PM CST · UPMC Cooper Fieldhouse, Pittsburgh · South Carolina State at Duquesne</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Spread</span><span class="v">—</span></div>
-          <div class="cell"><span class="k">Market</span><span class="v">Duquesne −17.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">No My Number — single model</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">No published model found</span></div>
-        </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">My Total</span><span class="v">—</span></div>
-          <div class="cell"><span class="k">Market Total</span><span class="v">141.5</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">No My Number — single model</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">No Bet</span></div>
-        </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread</div><div><span class="p">DUQ −17.5</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Total 141.5</div><div><span class="p">141.5</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Moneyline</div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="cons">Consensus: Duquesne −17.5 / 141.5 (this morning: −19.5/−20.5 / 142.5 — money toward SC State). DraftKings: Bluewire DK feed, 3:00 PM CT. FanDuel UNVERIFIED this afternoon.</div></div>
-        </div>
-      </article>
-
-      <article class="card" id="game-liberty-at-uncw">
-        <div class="card-top"><h3>Liberty at UNCW</h3><span class="grade nobet">Live · Single model</span></div>
-        <p class="when num">LIVE — tied 72–72, 4:29 left 2nd half at refresh · Flo · Trask Coliseum, Wilmington · Liberty at UNCW</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">Pregame market</span><span class="v">UNCW −5.5 / 149.5–150.5</span></div>
-          <div class="cell"><span class="k">Predictium (1 model)</span><span class="v">UNCW −4.5 · Total 147.0</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">Single model</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">Live — not bettable</span></div>
-        </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">Score at refresh</span><span class="v">Liberty 72, UNCW 72</span></div>
-          <div class="cell"><span class="k">Pregame paper edge</span><span class="v">Under 3.5 pts on paper — one model only</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">—</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">Live</span></div>
-        </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread <small>(pregame)</small></div><div><span class="p">UNCW −5.5 −110</span></div><div><span class="p">UNCW −5.5 −120</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Total <small>(pregame)</small></div><div><span class="p">149.5</span></div><div><span class="p">150.5</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Moneyline <small>(pregame)</small></div><div><span class="p">LIB +200 / UNCW −245</span></div><div><span class="p">LIB +205 / UNCW −250</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="cons">Pregame consensus: UNCW −5.5 / 149.5. Single model.</div></div>
-        </div>
-      </article>
-
-      <article class="card" id="game-north-texas-at-boise-state">
-        <div class="card-top"><h3>North Texas vs. Boise State</h3><span class="grade nobet">Live · Single model</span></div>
-        <p class="when num">LIVE — Boise State 46, North Texas 35, early 2nd half at refresh (halftime 38–33) · USA Network · Idaho Falls (neutral) · North Texas vs. Boise State</p>
-        <div class="mynum num">
-          <div class="cell"><span class="k">Pregame market</span><span class="v">Boise State −4.5 / 153.5</span></div>
-          <div class="cell"><span class="k">Predictium (1 model)</span><span class="v">Boise State −4.5 · Total 151.0</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">Spread 0.0 — market agreed exactly</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">Live — not bettable</span></div>
-        </div>
-        <div class="mynum num">
-          <div class="cell"><span class="k">Score at refresh</span><span class="v">Boise State 46, North Texas 35</span></div>
-          <div class="cell"><span class="k">Pregame paper edge</span><span class="v">Under 2.5 pts on paper — one model only</span></div>
-          <div class="cell"><span class="k">Edge</span><span class="v">—</span></div>
-          <div class="cell"><span class="k">Status</span><span class="v">Live</span></div>
-        </div>
-        <div class="books num">
-          <div class="brow head"><div>Market</div><div>DraftKings</div><div>FanDuel <small>aggregator</small></div><div>bet365</div></div>
-          <div class="brow"><div class="mkt">Spread <small>(pregame)</small></div><div><span class="p">BOISE −4.5 −111</span></div><div><span class="p">BOISE −4.5 −120</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Total 153.5 <small>(pregame)</small></div><div><span class="p">O −113 / U −107</span></div><div><span class="p">O −115 / U −105</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="mkt">Moneyline <small>(pregame)</small></div><div><span class="p">NT +164 / BOISE −198</span></div><div><span class="p">NT +172 / BOISE −210</span></div><div><span class="p"><span class="unv">UNVERIFIED</span></span></div></div>
-          <div class="brow"><div class="cons">Pregame consensus: Boise State −4.5 / 153.5. Single model.</div></div>
-        </div>
-      </article>
-
-      <section class="glance">
-        <h2>Saturday Finals — Morning Slate</h2>
-        <ul class="num">
-          <li><span class="t">Final</span> — Seton Hall 92, Siena 89 (total 181) · Princeton 77, St. Thomas 76 · NC State 96, Elon 72 · George Mason 75, Marist 42 · Iowa 88, Prairie View A&amp;M 47 · Chicago State 57, Bradley 49 · UNLV 100, UTRGV 76</li>
-        </ul>
-      </section>
-
-      <footer><p><span class="age">21+.</span></p></footer>
-
-    </main>
-  </body>
+        <p class="note" style="margin-top:8px">Pregame consensus: Boise State −4.5 / 153.5. Single model.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-princeton-at-st-thomas">
+    <div class="game-head">
+      <h3>Princeton vs. St. Thomas <span class="tag final">FINAL</span></h3>
+      <span class="when">FINAL — Princeton 77, St. Thomas 76</span>
+    </div>
+    <div class="game-body">
+      <div class="box full">
+        <p><b>No Bet</b> — no pick on this game. Final score: Princeton 77, St. Thomas 76.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-nc-state-at-elon">
+    <div class="game-head">
+      <h3>NC State vs. Elon <span class="tag final">FINAL</span></h3>
+      <span class="when">FINAL — NC State 96, Elon 72</span>
+    </div>
+    <div class="game-body">
+      <div class="box full">
+        <p><b>No Bet</b> — no pick on this game. Final score: NC State 96, Elon 72.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-iowa-at-prairie-view-am">
+    <div class="game-head">
+      <h3>Iowa vs. Prairie View A&amp;M <span class="tag final">FINAL</span></h3>
+      <span class="when">FINAL — Iowa 88, Prairie View A&amp;M 47</span>
+    </div>
+    <div class="game-body">
+      <div class="box full">
+        <p><b>No Bet</b> — no pick on this game. Final score: Iowa 88, Prairie View A&amp;M 47.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-chicago-state-at-bradley">
+    <div class="game-head">
+      <h3>Chicago State vs. Bradley <span class="tag final">FINAL</span></h3>
+      <span class="when">FINAL — Chicago State 57, Bradley 49</span>
+    </div>
+    <div class="game-body">
+      <div class="box full">
+        <p><b>No Bet</b> — no pick on this game. Final score: Chicago State 57, Bradley 49.</p>
+      </div>
+    </div>
+  </div>
+  <div class="game" id="game-unlv-at-utrgv">
+    <div class="game-head">
+      <h3>UNLV vs. UTRGV <span class="tag final">FINAL</span></h3>
+      <span class="when">FINAL — UNLV 100, UTRGV 76</span>
+    </div>
+    <div class="game-body">
+      <div class="box full">
+        <p><b>No Bet</b> — no pick on this game. Final score: UNLV 100, UTRGV 76.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+</body>
 </html>
