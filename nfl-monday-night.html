@@ -8,172 +8,48 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>NFL Monday Night Dashboard</title>
     <meta name="description" content="Fat Tony's Picks — Monday Night Football board: top picks, props and touchdown scorers for the Monday night game." />
-    <style>
-      :root { color-scheme: dark;
-        --bg: #101112;
-        --surface: #1a1b1d;
-        --surface-2: #242628;
-        --ink: #f0f0ee;
-        --ink-2: #c3c6cb;
-        --ink-3: #9298a0;
-        --line: #33363a;
-        --gold: #d9b23a;
-        --gold-soft: #3a3212;
-        --gold-ink: #ecd27a;
-        --black: #f0f0ee;
-        --strong: #7ed79b;
-        --strong-bg: #173324;
-        --lean: #eec25e;
-        --lean-bg: #3a2f10;
-        --unv: #f09595;
-        --unv-bg: #3d1e1e;
-        --fan: #ecd27a;
-        --fan-bg: #3a3212;
-        --crazy: #cda8f2;
-        --crazy-bg: #2e1f42;
-      }
-      
-      * { box-sizing: border-box; }
-      html { -webkit-text-size-adjust: 100%; }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
-        font-size: 13px;
-        line-height: 1.45;
-      }
-      .wrap { max-width: 880px; margin: 0 auto; padding: 12px 12px 28px; }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{ color-scheme: dark;--bg:#121417;--surface:#1b1e23;--surface2:#23262c;--ink:#ece9e1;--muted:#a3abb5;--faint:#7c8590;--line:#2f333a;--accent:#f07d2b;--accent-ink:#ffb37a;--good:#4ade9e;--good-bg:#12291e;--warn:#f5c451;--warn-bg:#2b230e;--bad:#ff8a7a;--bad-bg:#2e1512;--fan:#2a2116;--fan-line:#6b4a1e}
 
-      /* Header — refresh line only */
-      .topbar {
-        display: flex; align-items: center; gap: 8px;
-        padding: 6px 2px 10px;
-        border-bottom: 3px solid var(--gold);
-        margin-bottom: 12px;
-      }
-      .topbar img { width: 20px; height: auto; display: block; }
-      .refresh { font-size: 12px; font-weight: 600; color: var(--ink-2); letter-spacing: 0.01em; }
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:120px}}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,sans-serif;font-size:14.5px;line-height:1.45}.mono{font-family:"JetBrains Mono",monospace;font-variant-numeric:tabular-nums}.wrap{max-width:1060px;margin:0 auto;padding:18px 16px 48px}.header-wrap{display:flex;gap:14px;align-items:flex-start;border-bottom:2px solid var(--ink);padding-bottom:12px}.header-logo{height:54px;width:auto;display:block}.header-line{margin:0;font-size:.92rem;color:var(--muted)}.top{margin-top:18px;background:var(--surface);border:2px solid var(--ink);border-radius:14px;overflow:hidden}.top-head{background:var(--ink);color:var(--bg);padding:13px 18px}.top-head h2{font-family:"Barlow Condensed",sans-serif;font-size:1.5rem;margin:0;text-transform:uppercase}.top-body{padding:4px 18px 16px}.subhead{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--muted);margin:16px 0 6px;display:flex;align-items:center;gap:10px}.subhead::after{content:"";flex:1;height:1px;background:var(--line)}.pick{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}.pick:last-of-type{border-bottom:none}.rank{flex:0 0 32px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-size:1.1rem;font-weight:700}.pick-main{flex:1;min-width:0}.pick-line{font-weight:700;font-size:.98rem}.pick-line .price{color:var(--accent-ink)}.pick-sub{color:var(--muted);font-size:.84rem;margin-top:2px}.conf{flex:0 0 auto;text-align:right}.badge{display:inline-block;border-radius:999px;padding:3px 9px;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.badge.strong{background:var(--good-bg);color:var(--good);border:1px solid color-mix(in srgb,var(--good) 35%,transparent)}
+.badge.lean,.badge.med{background:var(--warn-bg);color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 35%,transparent)}.stake{display:block;font-size:.75rem;color:var(--muted);margin-top:4px;font-weight:600}.none-note{background:var(--surface2);border:1px dashed var(--line);border-radius:10px;padding:11px 13px;color:var(--muted);font-size:.88rem}.none-note b{color:var(--ink)}section{margin-top:30px}.sec-title{font-family:"Barlow Condensed",sans-serif;font-size:1.45rem;text-transform:uppercase;margin:0 0 10px}.game{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}.game-head{padding:14px 16px 10px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between}.game-head h3{font-family:"Barlow Condensed",sans-serif;font-size:1.3rem;margin:0;text-transform:uppercase}.game-head .when{font-weight:700;color:var(--accent-ink);font-size:.9rem}.game-head .venue{color:var(--muted);font-size:.82rem;width:100%}.rec{color:var(--faint);font-weight:600;font-size:.92em}.game-body{padding:12px 16px 16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:720px){.game-body{grid-template-columns:1fr}.pick{flex-wrap:wrap}.pick-main{flex:1 1 calc(100% - 44px)}.conf{flex:1 1 100%;text-align:left;margin-left:44px;display:flex;gap:6px;flex-wrap:wrap}.conf .stake{margin-top:0}}.box{background:var(--surface2);border-radius:10px;padding:12px 13px}.box h4{margin:0 0 7px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.box p{margin:0 0 6px;font-size:.87rem}.my-num{display:flex;gap:14px;flex-wrap:wrap}.my-num div b{font-family:"Barlow Condensed",sans-serif;font-size:1.35rem;display:block;line-height:1.05}.my-num div span{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600}.edge-pos{color:var(--good);font-weight:700}.edge-neg{color:var(--bad);font-weight:700}.books{display:grid;gap:5px}.bookrow{display:grid;grid-template-columns:80px 1fr;gap:8px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:.82rem}.bookrow .bk{font-weight:700;font-size:.78rem}.bookrow .bk small{display:block;font-weight:600;color:var(--accent-ink);font-size:.64rem;letter-spacing:.05em;text-transform:uppercase}.best-tag{display:inline-block;background:var(--good-bg);color:var(--good);border-radius:4px;padding:0 5px;font-size:.68rem;font-weight:700;margin-left:5px}.full{grid-column:1/-1}.inj{font-size:.86rem}.inj li{margin-bottom:3px}ul{margin:5px 0 0;padding-left:17px}.tag{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.05em;padding:1px 6px;border-radius:999px;vertical-align:1px}.tag.out{background:var(--bad-bg);color:var(--bad)}.tag.q{background:var(--warn-bg);color:var(--warn)}.tag.prob,.tag.in{background:var(--good-bg);color:var(--good)}.tag.unv{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}.tag.live{background:var(--bad-bg);color:var(--bad)}.tag.final{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}.note{font-size:.82rem;color:var(--muted)}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.panel h3{margin:0 0 7px;font-family:"Barlow Condensed",sans-serif;font-size:1.15rem;text-transform:uppercase}.panel p,.panel li{font-size:.87rem}.prop-best{border:2px solid var(--ink)}.watch{font-size:.86rem}.watch li{margin-bottom:7px}.prop-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}.prop-card h3{margin:0 0 6px;font-size:1rem}.prop-card p{font-size:.87rem;margin:0 0 6px}
 
-      h1 {
-        font-size: 17px; line-height: 1.2; margin: 0 0 2px;
-        font-weight: 800; letter-spacing: -0.01em;
-      }
-      h2 {
-        font-size: 14px; margin: 18px 0 8px; font-weight: 800;
-        text-transform: uppercase; letter-spacing: 0.06em;
-        display: flex; align-items: center; gap: 8px;
-      }
-      h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-      h3 {
-        font-size: 11px; margin: 12px 0 6px; font-weight: 800;
-        text-transform: uppercase; letter-spacing: 0.09em; color: var(--ink-2);
-      }
-      .matchup-sub { font-size: 12px; color: var(--ink-2); margin: 0 0 4px; }
-      .matchup-sub b { color: var(--ink); }
+/* dark-theme rollout: inverted band -> darkest band */
+.top-head{background:#0c0d0f;color:var(--ink)}
 
-      .card {
-        background: var(--surface);
-        border: 1px solid var(--line);
-        border-radius: 10px;
-        padding: 10px 12px;
-        margin-bottom: 10px;
-      }
+/* ===== conform compat ===== */
 
-      /* Pick rows */
-      .pick {
-        display: flex; gap: 8px; align-items: flex-start;
-        padding: 7px 0;
-        border-bottom: 1px solid var(--line);
-      }
-      .pick:last-child { border-bottom: none; }
-      .rank {
-        flex: 0 0 auto; width: 20px; height: 20px; border-radius: 50%;
-        background: var(--black); color: var(--bg);
-        font-size: 11px; font-weight: 800;
-        display: flex; align-items: center; justify-content: center;
-        margin-top: 1px;
-      }
-      .pick-main { flex: 1 1 auto; min-width: 0; }
-      .pick-line { font-size: 13px; font-weight: 700; }
-      .pick-line .price { white-space: nowrap; }
-      .pick-meta { font-size: 11.5px; color: var(--ink-2); margin-top: 1px; }
-      .pick-note { font-size: 11.5px; color: var(--ink-2); margin-top: 2px; }
-      .star { color: var(--gold); }
-      .best-flag {
-        font-size: 10px; font-weight: 800; letter-spacing: 0.05em;
-        color: var(--gold-ink); background: var(--gold-soft);
-        border-radius: 4px; padding: 1px 5px; white-space: nowrap;
-        text-transform: uppercase;
-      }
-      .tag {
-        display: inline-block; font-size: 10px; font-weight: 800;
-        letter-spacing: 0.05em; text-transform: uppercase;
-        border-radius: 4px; padding: 1px 5px; white-space: nowrap;
-        vertical-align: 1px;
-      }
-      .tag-strong { color: var(--strong); background: var(--strong-bg); }
-      .tag-lean { color: var(--lean); background: var(--lean-bg); }
-      .tag-unv { color: var(--unv); background: var(--unv-bg); }
-      .tag-crazy { color: var(--crazy); background: var(--crazy-bg); }
-      .conf { font-size: 11px; font-weight: 700; color: var(--ink-2); white-space: nowrap; }
-      .plain-note {
-        font-size: 12px; color: var(--ink-2);
-        padding: 6px 0 2px;
-      }
-      .plain-note b { color: var(--ink); }
+/* NFL smaller-text sizing within the template */
+body{font-size:13.5px}
+.top-head h2{font-size:1.35rem}
+.sec-title{font-size:1.3rem}
+.game-head h3{font-size:1.15rem}
 
-      /* Price chips */
-      .books { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
-      .book {
-        font-size: 11px; border: 1px solid var(--line); border-radius: 6px;
-        padding: 2px 6px; color: var(--ink-2); background: var(--surface);
-        white-space: nowrap;
-      }
-      .book b { color: var(--ink); font-weight: 700; }
-      
-      
-      .book.best { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); }
-      .book .unv { color: var(--unv); font-weight: 700; }
-
-      /* Crazy bets */
-      .crazy-card { border-left: 4px solid var(--crazy); }
-      .crazy-head { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
-      .crazy-odds { font-size: 15px; font-weight: 800; }
-      .crazy-book { font-size: 11px; font-weight: 700; color: var(--ink-2); text-transform: uppercase; letter-spacing: 0.05em; }
-      .legs { margin: 5px 0 0; padding: 0; list-style: none; }
-      .legs li { font-size: 12px; padding: 2px 0 2px 14px; position: relative; color: var(--ink-2); }
-      .legs li::before { content: "+"; position: absolute; left: 2px; font-weight: 800; color: var(--crazy); }
-      .legs li:first-child::before { content: "•"; }
-      .legs li b { color: var(--ink); }
-
-      /* Detail card */
-      .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-      @media (max-width: 620px) { .detail-grid { grid-template-columns: 1fr; } }
-      .detail-block h3 { margin-top: 0; }
-      .detail-block p { margin: 0 0 6px; font-size: 12px; color: var(--ink-2); }
-      .detail-block p b { color: var(--ink); }
-      .detail-block p:last-child { margin-bottom: 0; }
-      .kv { width: 100%; border-collapse: collapse; font-size: 12px; }
-      .kv th, .kv td { text-align: left; padding: 3px 6px 3px 0; vertical-align: top; }
-      .kv th { color: var(--ink-3); font-weight: 700; white-space: nowrap; width: 34%; }
-      .kv td { color: var(--ink); }
-      .kv tr { border-bottom: 1px solid var(--line); }
-      .kv tr:last-child { border-bottom: none; }
-      ul.tight { margin: 0; padding-left: 15px; font-size: 12px; color: var(--ink-2); }
-      ul.tight li { margin-bottom: 3px; }
-      ul.tight li b { color: var(--ink); }
-      .game-picks { margin: 0; padding: 0; list-style: none; }
-      .game-picks li {
-        font-size: 12px; padding: 4px 0; border-bottom: 1px solid var(--line);
-        display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline;
-      }
-      .game-picks li:last-child { border-bottom: none; }
-      .game-picks .gp-name { font-weight: 700; }
-      .game-picks .gp-edge { color: var(--ink-2); font-size: 11.5px; }
-    
-/* dark-theme rollout: rank chip -> raised dark */
-.rank{background:var(--surface-2);color:var(--ink)}
+h1{font-family:"Barlow Condensed",sans-serif;font-size:1.9rem;text-transform:uppercase;margin:18px 0 6px}
+.matchup-sub{color:var(--muted);font-size:.92rem;margin:0 0 6px}
+.plain-note{font-size:.88rem;color:var(--muted)}
+.crazy-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.crazy-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.crazy-odds{font-family:"Barlow Condensed",sans-serif;font-size:1.35rem;font-weight:700;color:var(--accent-ink)}
+.crazy-book{color:var(--muted);font-size:.8rem;font-weight:600}
+.pick-note{font-size:.82rem;color:var(--muted);margin:6px 0 0}
+.tag-lean{background:var(--warn-bg);color:var(--warn)}
+.tag-unv{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+.tag-crazy{background:var(--fan);color:var(--warn);border:1px solid var(--fan-line)}
+table.kv{width:100%;border-collapse:collapse;font-size:.87rem}
+table.kv th{text-align:left;color:var(--muted);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:6px 8px 6px 0;vertical-align:top;white-space:nowrap}
+table.kv td{padding:6px 0;border-top:1px solid var(--line)}
+table.kv tr:first-child td,table.kv tr:first-child th{border-top:none}
+.box h3,.detail-block h3{font-family:"Barlow Condensed",sans-serif;font-size:1.15rem;text-transform:uppercase;margin:0 0 7px}
+.game-picks{list-style:none;padding:0;margin:0}
+.game-picks li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:.88rem}
+.game-picks li:last-child{border-bottom:none}
+.gp-edge{color:var(--muted);font-size:.8rem}
+ul.tight{margin:5px 0 0;padding-left:17px}
+ul.tight li{margin-bottom:3px;font-size:.87rem}
 </style>
   
 <style>
@@ -218,54 +94,65 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
 
     <div class="wrap">
 
-      <div class="topbar">
-        <span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">NFL</span>
-        <span class="refresh">Last refreshed: Thursday, November 26, 2026 at 10:33 AM CST</span>
-      </div>
+      <header class="header-wrap">
+<span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">NFL</span>
+<p class="header-line">Last refreshed: Thursday, November 26, 2026 at 10:33 AM CST</p>
+</header>
 
       <h1>Monday Night Football</h1>
       <p class="matchup-sub"><b>Carolina Panthers (5-5) at Tampa Bay Buccaneers (3-7)</b> — 7:15 PM CST · Raymond James Stadium, Tampa, FL · ESPN</p>
 
       <!-- ============ TOP PICKS ============ -->
-<h2>Top Picks for the Day</h2>
+<div class="top">
+<div class="top-head"><h2>★ Top Picks for the Day</h2></div>
+<div class="top-body">
 
-<h3>Teams</h3>
+<div class="subhead">Teams</div>
 
-<p class="plain-note">No team market clears the bar tonight — My Number (TB −3.8 / total 43.6 / TB 63%) sits within a point of the market on everything, and the one dissenting model points the other way entirely. All three are No Bet, stated plainly.</p>
+<div class="none-note">No team market clears the bar tonight — My Number (TB −3.8 / total 43.6 / TB 63%) sits within a point of the market on everything, and the one dissenting model points the other way entirely. All three are No Bet, stated plainly.</div>
 
-<h3>Players</h3>
+<div class="subhead">Players</div>
 
 <div class="pick">
 <span class="rank">1</span>
 <div class="pick-main">
-<div class="pick-line">★ Best — Tetairoa McMillan (Panthers) Over 54.5 receiving yards at Buccaneers <span class="price">— DraftKings -113 (aggregator)</span> <span class="tag tag-lean">Lean</span> <span class="tag tag-unv">Price UNVERIFIED</span></div>
-<div class="pick-meta">Panthers at Buccaneers · Mon 7:15 PM CST · Projections 61–74 receiving yards (Stats Insider / NFLDraftBuzz) vs line 54.5 · Contingent: McMillan is Questionable — if he doesn't play, no play</div>
+<div class="pick-line">★ Best — Tetairoa McMillan (Panthers) Over 54.5 receiving yards at Buccaneers <span class="price">— DraftKings -113 (aggregator)</span> <span class="tag tag-unv">Price UNVERIFIED</span></div>
+<div class="pick-sub">Panthers at Buccaneers · Mon 7:15 PM CST · Projections 61–74 receiving yards (Stats Insider / NFLDraftBuzz) vs line 54.5 · Contingent: McMillan is Questionable — if he doesn't play, no play</div>
 </div>
+
+<div class="conf"><span class="badge lean">Lean</span></div>
 </div>
 
 <div class="pick">
 <span class="rank">2</span>
 <div class="pick-main">
-<div class="pick-line">Bucky Irving (Buccaneers) Over 81.5 rushing yards vs Panthers <span class="price">— -113 (aggregator)</span> <span class="tag tag-lean">Lean</span> <span class="tag tag-unv">Price UNVERIFIED</span></div>
-<div class="pick-meta">Panthers at Buccaneers · Mon 7:15 PM CST · Projected ~85 rushing yards (DraftBuzz) vs line 81.5 · Edge +3.5 yds</div>
+<div class="pick-line">Bucky Irving (Buccaneers) Over 81.5 rushing yards vs Panthers <span class="price">— -113 (aggregator)</span> <span class="tag tag-unv">Price UNVERIFIED</span></div>
+<div class="pick-sub">Panthers at Buccaneers · Mon 7:15 PM CST · Projected ~85 rushing yards (DraftBuzz) vs line 81.5 · Edge +3.5 yds</div>
 </div>
+
+<div class="conf"><span class="badge lean">Lean</span></div>
 </div>
 
 <div class="pick">
 <span class="rank">3</span>
 <div class="pick-main">
-<div class="pick-line">Chuba Hubbard (Panthers) Over 2.5 receptions at Buccaneers <span class="price">— theScore -140 (aggregator)</span> <span class="tag tag-lean">Lean</span> <span class="tag tag-unv">Price UNVERIFIED</span></div>
-<div class="pick-meta">Panthers at Buccaneers · Mon 7:15 PM CST · Averaging 3.1 receptions per game (4.0 over his last 5) vs line 2.5</div>
-</div>
+<div class="pick-line">Chuba Hubbard (Panthers) Over 2.5 receptions at Buccaneers <span class="price">— theScore -140 (aggregator)</span> <span class="tag tag-unv">Price UNVERIFIED</span></div>
+<div class="pick-sub">Panthers at Buccaneers · Mon 7:15 PM CST · Averaging 3.1 receptions per game (4.0 over his last 5) vs line 2.5</div>
 </div>
 
-<h3>Touchdown Scorers</h3>
+<div class="conf"><span class="badge lean">Lean</span></div>
+</div>
 
-<p class="plain-note">No touchdown scorer clears the bar tonight — at every published price the implied probability meets or beats the best published model probability, and no price is live-verified at the three books. First TD and 2+ TDs: no pick (UNVERIFIED).</p>
+<div class="subhead">Touchdown Scorers</div>
+
+<div class="none-note">No touchdown scorer clears the bar tonight — at every published price the implied probability meets or beats the best published model probability, and no price is live-verified at the three books. First TD and 2+ TDs: no pick (UNVERIFIED).</div>
+</div>
+</div>
 
 <!-- ============ CRAZY BETS ============ -->
-<h2>Crazy Bets</h2>
-<p class="plain-note" style="padding-top:0;">Lottery-ticket parlays — high-variance, <b>not</b> Strong/Lean picks. Panthers at Buccaneers, 7:15 PM CST. Combined odds computed from the legs' prices; every ticket carries at least one UNVERIFIED leg — check the ticket before placing.</p>
+<section>
+<h2 class="sec-title">Crazy Bets</h2>
+<p class="note">Lottery-ticket parlays — high-variance, <b>not</b> Strong/Lean picks. Panthers at Buccaneers, 7:15 PM CST. Combined odds computed from the legs' prices; every ticket carries at least one UNVERIFIED leg — check the ticket before placing.</p>
 
 <div class="card crazy-card">
 <div class="crazy-head"><span class="crazy-odds">+588</span> <span class="crazy-book">computed · UNVERIFIED</span> <span class="tag tag-crazy">Lottery ticket</span></div>
@@ -305,15 +192,19 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
 </ul>
 <p class="pick-note">Math: 5.75 × 1.935 = 11.12 → computed +1012.</p>
 </div>
+</section>
 
 <!-- ============ DETAILED GAME CARD ============ -->
-<h2>Game Card</h2>
-<div class="card">
-<h1 style="font-size:15px;">Carolina Panthers (5-5) at Tampa Bay Buccaneers (3-7)</h1>
-<p class="matchup-sub">7:15 PM CST · Raymond James Stadium, Tampa, FL · ESPN · Monday, November 30, 2026</p>
+<section>
+<h2 class="sec-title">Game Card</h2>
+<div class="game">
+<div class="game-head">
+<h3>Carolina Panthers (5-5) at Tampa Bay Buccaneers (3-7)</h3>
+<span class="venue">7:15 PM CST · Raymond James Stadium, Tampa, FL · ESPN · Monday, November 30, 2026</span>
+</div>
+<div class="game-body">
 
-<div class="detail-grid">
-<div class="detail-block">
+<div class="box">
 <h3>My Number — published models (Thu Nov 26)</h3>
 <table class="kv">
 <tr><th>Spread</th><td>Buccaneers by <b>3.8</b> (median of seven published models) vs market TB −3</td></tr>
@@ -323,18 +214,19 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
 <p style="margin-top:6px;"><b>Cross-checks:</b> ESPN FPI TB by 4.5, 67% win · Dimers TB by 3 (total 43) · Covers AI TB by 6 (total 46) · Innerpulse TB by 6, 68% · Stats Insider TB by 2 (total 42). <b>Outlier:</b> NFLDraftBuzz sim has <b>Carolina by 4.1, 66%</b> — the opposite side; that disagreement is why confidence is cut. DAEPA / DepthRoom / Prediction Tracker: no published number found Thu — UNVERIFIED. <b>No numeric injury adjustment is claimed</b> — no named source quantifies Mayfield's limitation in snaps lost; that is a stated gap, not a hidden one. Rest: both teams played Sun Nov 22 (8 days), no adjustment.</p>
 </div>
 
-<div class="detail-block">
+<div class="box">
 <h3>Lines</h3>
 <table class="kv">
-<tr><th>Spread</th><td>DraftKings: <b>TB −3 −107 / CAR +3 −112</b> (verified live Thu) · FanDuel aggregator: CAR +3 −104 · Fanatics: UNVERIFIED (no odds board today)</td></tr>
+<tr><th>Spread</th><td>DraftKings: <b>TB −3 −107 / CAR +3 −112</b> (verified live Thu) · FanDuel: CAR +3 −104</td></tr>
 <tr><th>Total</th><td><b>43.5</b> — DK Over −110 / Under −109 (live) · FanDuel aggregator O −115 / U −105</td></tr>
-<tr><th>Moneyline</th><td>DK: <b>TB −157 / CAR +132</b> (live) · FanDuel aggregator: TB −162 / CAR +136 · Fanatics UNVERIFIED</td></tr>
+<tr><th>Moneyline</th><td>DK: <b>TB −157 / CAR +132</b> (live) · FanDuel: TB −162 / CAR +136</td></tr>
 <tr><th>Consensus</th><td>VegasInsider Week 12: TB −3, total 43.5, ML −157/+132 — matches DraftKings; no staleness flag</td></tr>
 <tr><th>Movement</th><td>Spread −2.5 → −3 (lands ON the key number 3 — push now live); total 44.5 → 43.5 (ESPN). Openers conflict across sources (spread −1.5 to −2.5; totals 42.5–44.5) — no single opener verified</td></tr>
 </table>
+<p class="note">Not verified this run: Fanatics.</p>
 </div>
 
-<div class="detail-block">
+<div class="box">
 <h3>Public vs Sharp</h3>
 <ul class="tight">
 <li><b>CONFLICTING — no clean sharp conclusion is claimed.</b></li>
@@ -344,12 +236,12 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
 </ul>
 </div>
 
-<div class="detail-block">
+<div class="box">
 <h3>Weather</h3>
 <p><b>Monday night, Tampa (Weather.com, read Thu):</b> rain <b>80%</b> (0.38 in), low 68°F, wind ENE 6 mph, humidity 94%. Wind is a non-factor; rain is the factor — wet ball, run lean (Tampa Bay is the No. 1 rushing offense at 159.5 yds/game, per VegasOdds). Qualitative −0 to −1 on the total only — it does not create a bet at 43.5.</p>
 </div>
 
-<div class="detail-block">
+<div class="box">
 <h3>Injuries</h3>
 <ul class="tight">
 <li><b>Baker Mayfield (TB QB) — plantar fasciitis / foot, plus an earlier dislocated right thumb.</b> Played Week 11 at Detroit after a DNP Wednesday (20/33, 187 yds, 2 TD) wearing a special orthotic; Bowles says he is "managing" both. <b>Week 12 status UNCONFIRMED</b> — because of the Monday game, Tampa Bay's first official report is due Thursday afternoon. Backup if he can't go: Jalon Daniels.</li>
@@ -359,13 +251,11 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
 </ul>
 </div>
 
-<div class="detail-block">
+<div class="box">
 <h3>Key Numbers</h3>
 <p>The spread sits <b>on 3</b> — the biggest key number in football — so the push is live on the single most likely margin, and My Number (−3.8) doesn't clear it by enough to bet. Both teams are on equal rest. Carolina allows a <b>league-high 14 rushing TDs to RBs</b> (USA Today) and Tampa Bay ran for <b>258 yards</b> in the Week 7 meeting (Covers AI) — matchup color behind the Irving rushing Lean, not a team bet.</p>
 </div>
-</div>
-
-<div class="detail-block" style="margin-top:10px;">
+<div class="box full">
 <h3>Picks for This Game</h3>
 <ul class="game-picks">
 <li><span class="gp-name">Tetairoa McMillan Over 54.5 receiving yards — DraftKings -113 (aggregator)</span> <span class="tag tag-lean">Lean</span> <span class="gp-edge">Price UNVERIFIED · contingent on McMillan playing</span></li>
@@ -375,6 +265,8 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
 <p class="plain-note">No team bet and no TD bet tonight: spread edge 0.8 pts, total edge 0.1 pt, and every TD price's implied probability meets or beats the model. No Bet is the board's answer on those markets.</p>
 </div>
 </div>
+</div>
+</section>
 
 </div>
 </body>
