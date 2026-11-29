@@ -8,162 +8,49 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>NFL Thanksgiving Dashboard</title>
     <meta name="description" content="Fat Tony's Picks — Thanksgiving football board: a full section for every Thanksgiving game." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <style>
-      :root { color-scheme: dark;
-        --bg: #0b1017;
-        --panel: #141c28;
-        --panel-2: #1a2434;
-        --ink: #e8edf4;
-        --ink-2: #a9b6c8;
-        --ink-3: #7e8ca1;
-        --line: #2a3648;
-        --navy: #9db9dd;
-        --red: #f06a7e;
-        --gold-bg: #3a2f10;
-        --gold-line: #8a6d1f;
-        --gold-ink: #f2cd6b;
-        --lean: #f0b269;
-        --lean-bg: #3d2c12;
-        --good: #7fd79a;
-        --good-bg: #173324;
-        --warn-bg: #3d1a1a;
-        --warn-ink: #f2a0a0;
-        --chip: #22304a;
-      }
-      
-      * { box-sizing: border-box; }
-      html { -webkit-text-size-adjust: 100%; }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
-        font-size: 13px;
-        line-height: 1.42;
-      }
-      .wrap { max-width: 880px; margin: 0 auto; padding: 10px 12px 28px; }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{ color-scheme: dark;--bg:#121417;--surface:#1b1e23;--surface2:#23262c;--ink:#ece9e1;--muted:#a3abb5;--faint:#7c8590;--line:#2f333a;--accent:#f07d2b;--accent-ink:#ffb37a;--good:#4ade9e;--good-bg:#12291e;--warn:#f5c451;--warn-bg:#2b230e;--bad:#ff8a7a;--bad-bg:#2e1512;--fan:#2a2116;--fan-line:#6b4a1e}
 
-      /* Header: logo + refresh line only */
-      .topbar {
-        display: flex; align-items: center; gap: 10px;
-        padding: 4px 2px 10px;
-        border-bottom: 2px solid var(--navy);
-      }
-      .topbar img { height: 34px; width: auto; display: block; }
-      .refresh { margin-left: auto; text-align: right; font-size: 12px; color: var(--ink-2); font-weight: 600; }
-      .refresh b { color: var(--ink); }
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:120px}}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,sans-serif;font-size:14.5px;line-height:1.45}.mono{font-family:"JetBrains Mono",monospace;font-variant-numeric:tabular-nums}.wrap{max-width:1060px;margin:0 auto;padding:18px 16px 48px}.header-wrap{display:flex;gap:14px;align-items:flex-start;border-bottom:2px solid var(--ink);padding-bottom:12px}.header-logo{height:54px;width:auto;display:block}.header-line{margin:0;font-size:.92rem;color:var(--muted)}.top{margin-top:18px;background:var(--surface);border:2px solid var(--ink);border-radius:14px;overflow:hidden}.top-head{background:var(--ink);color:var(--bg);padding:13px 18px}.top-head h2{font-family:"Barlow Condensed",sans-serif;font-size:1.5rem;margin:0;text-transform:uppercase}.top-body{padding:4px 18px 16px}.subhead{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--muted);margin:16px 0 6px;display:flex;align-items:center;gap:10px}.subhead::after{content:"";flex:1;height:1px;background:var(--line)}.pick{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}.pick:last-of-type{border-bottom:none}.rank{flex:0 0 32px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-size:1.1rem;font-weight:700}.pick-main{flex:1;min-width:0}.pick-line{font-weight:700;font-size:.98rem}.pick-line .price{color:var(--accent-ink)}.pick-sub{color:var(--muted);font-size:.84rem;margin-top:2px}.conf{flex:0 0 auto;text-align:right}.badge{display:inline-block;border-radius:999px;padding:3px 9px;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}.badge.strong{background:var(--good-bg);color:var(--good);border:1px solid color-mix(in srgb,var(--good) 35%,transparent)}
+.badge.lean,.badge.med{background:var(--warn-bg);color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 35%,transparent)}.stake{display:block;font-size:.75rem;color:var(--muted);margin-top:4px;font-weight:600}.none-note{background:var(--surface2);border:1px dashed var(--line);border-radius:10px;padding:11px 13px;color:var(--muted);font-size:.88rem}.none-note b{color:var(--ink)}section{margin-top:30px}.sec-title{font-family:"Barlow Condensed",sans-serif;font-size:1.45rem;text-transform:uppercase;margin:0 0 10px}.game{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}.game-head{padding:14px 16px 10px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between}.game-head h3{font-family:"Barlow Condensed",sans-serif;font-size:1.3rem;margin:0;text-transform:uppercase}.game-head .when{font-weight:700;color:var(--accent-ink);font-size:.9rem}.game-head .venue{color:var(--muted);font-size:.82rem;width:100%}.rec{color:var(--faint);font-weight:600;font-size:.92em}.game-body{padding:12px 16px 16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:720px){.game-body{grid-template-columns:1fr}.pick{flex-wrap:wrap}.pick-main{flex:1 1 calc(100% - 44px)}.conf{flex:1 1 100%;text-align:left;margin-left:44px;display:flex;gap:6px;flex-wrap:wrap}.conf .stake{margin-top:0}}.box{background:var(--surface2);border-radius:10px;padding:12px 13px}.box h4{margin:0 0 7px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.box p{margin:0 0 6px;font-size:.87rem}.my-num{display:flex;gap:14px;flex-wrap:wrap}.my-num div b{font-family:"Barlow Condensed",sans-serif;font-size:1.35rem;display:block;line-height:1.05}.my-num div span{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600}.edge-pos{color:var(--good);font-weight:700}.edge-neg{color:var(--bad);font-weight:700}.books{display:grid;gap:5px}.bookrow{display:grid;grid-template-columns:80px 1fr;gap:8px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:.82rem}.bookrow .bk{font-weight:700;font-size:.78rem}.bookrow .bk small{display:block;font-weight:600;color:var(--accent-ink);font-size:.64rem;letter-spacing:.05em;text-transform:uppercase}.best-tag{display:inline-block;background:var(--good-bg);color:var(--good);border-radius:4px;padding:0 5px;font-size:.68rem;font-weight:700;margin-left:5px}.full{grid-column:1/-1}.inj{font-size:.86rem}.inj li{margin-bottom:3px}ul{margin:5px 0 0;padding-left:17px}.tag{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.05em;padding:1px 6px;border-radius:999px;vertical-align:1px}.tag.out{background:var(--bad-bg);color:var(--bad)}.tag.q{background:var(--warn-bg);color:var(--warn)}.tag.prob,.tag.in{background:var(--good-bg);color:var(--good)}.tag.unv{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}.tag.live{background:var(--bad-bg);color:var(--bad)}.tag.final{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}.note{font-size:.82rem;color:var(--muted)}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.panel h3{margin:0 0 7px;font-family:"Barlow Condensed",sans-serif;font-size:1.15rem;text-transform:uppercase}.panel p,.panel li{font-size:.87rem}.prop-best{border:2px solid var(--ink)}.watch{font-size:.86rem}.watch li{margin-bottom:7px}.prop-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}.prop-card h3{margin:0 0 6px;font-size:1rem}.prop-card p{font-size:.87rem;margin:0 0 6px}
 
-      h1 {
-        font-family: "Barlow Condensed", "Barlow", sans-serif;
-        font-size: 26px; font-weight: 700; letter-spacing: .4px;
-        margin: 12px 0 2px; text-transform: uppercase; color: var(--ink);
-      }
-      .slate-line { font-size: 12.5px; color: var(--ink-2); margin: 0 0 4px; }
+/* dark-theme rollout: inverted band -> darkest band */
+.top-head{background:#0c0d0f;color:var(--ink)}
 
-      h2 {
-        font-family: "Barlow Condensed", "Barlow", sans-serif;
-        font-size: 19px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase;
-        margin: 20px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line);
-        display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap;
-      }
-      h2 .sub { font-family: "Barlow", sans-serif; font-size: 11.5px; font-weight: 500; text-transform: none; letter-spacing: 0; color: var(--ink-2); }
-      h3 {
-        font-family: "Barlow Condensed", "Barlow", sans-serif;
-        font-size: 15.5px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase;
-        margin: 14px 0 6px; color: var(--navy);
-      }
+/* ===== conform compat ===== */
 
-      .card {
-        background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
-        padding: 10px 12px; margin: 0 0 10px;
-      }
-      .plain {
-        font-weight: 600; font-size: 12.5px; margin: 2px 0 8px;
-      }
-      .plain.dim { color: var(--ink-2); font-weight: 500; }
+/* NFL smaller-text sizing within the template */
+body{font-size:13.5px}
+.top-head h2{font-size:1.35rem}
+.sec-title{font-size:1.3rem}
+.game-head h3{font-size:1.15rem}
 
-      /* Pick rows */
-      .pick { display: flex; gap: 8px; padding: 7px 0; border-top: 1px dashed var(--line); }
-      .pick:first-of-type { border-top: none; }
-      .rank {
-        flex: 0 0 auto; width: 20px; height: 20px; border-radius: 50%;
-        background: var(--chip); color: var(--ink-2);
-        font-size: 11.5px; font-weight: 700; text-align: center; line-height: 20px; margin-top: 1px;
-      }
-      .rank.star { background: var(--red); color: #fff; }
-      .pick-main { flex: 1 1 auto; min-width: 0; }
-      .pick-line { font-size: 13px; font-weight: 600; }
-      .pick-line .price { font-weight: 700; }
-      .pick-meta { font-size: 11.5px; color: var(--ink-2); margin-top: 1px; }
-      .pick-note { font-size: 12px; color: var(--ink-2); margin-top: 2px; }
-      .pick-note b { color: var(--ink); }
-
-      .tag {
-        display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .4px;
-        padding: 1px 5px; border-radius: 3px; vertical-align: 1px; white-space: nowrap;
-      }
-      .tag-lean { background: var(--lean-bg); color: var(--lean); }
-      .tag-unv { background: var(--warn-bg); color: var(--warn-ink); }
-      .tag-best { background: var(--red); color: #fff; }
-      .tag-fan { background: var(--gold-bg); color: var(--gold-ink); border: 1px solid var(--gold-line); }
-      .tag-live { background: var(--good-bg); color: var(--good); }
-      .tag-nobet { background: var(--chip); color: var(--ink-2); }
-
-      .nobet { font-size: 12.5px; padding: 5px 0; border-top: 1px dashed var(--line); color: var(--ink-2); }
-      .nobet b { color: var(--ink); }
-
-      /* Crazy bets */
-      .crazy-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-      .crazy-odds { font-family: "Barlow Condensed", sans-serif; font-size: 20px; font-weight: 700; color: var(--red); white-space: nowrap; }
-      .legs { margin: 4px 0 0; padding: 0; list-style: none; font-size: 12.5px; }
-      .legs li { padding: 2px 0; }
-      .legs .tm { color: var(--ink-3); font-size: 11.5px; }
-      .math { font-size: 11.5px; color: var(--ink-2); margin-top: 5px; }
-      .math b { color: var(--ink); }
-
-      /* Game cards */
-      .game-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
-      .matchup { font-family: "Barlow Condensed", sans-serif; font-size: 19px; font-weight: 700; letter-spacing: .3px; line-height: 1.15; }
-      .matchup .rec { font-size: 13px; color: var(--ink-3); font-weight: 600; }
-      .game-meta { font-size: 11.5px; color: var(--ink-2); text-align: right; }
-      .mynum {
-        display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 2px;
-      }
-      .mynum .cell {
-        background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px;
-        padding: 4px 8px; font-size: 11.5px; color: var(--ink-2);
-      }
-      .mynum .cell b { color: var(--ink); font-size: 12.5px; }
-
-      table.odds { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 11.8px; }
-      table.odds th, table.odds td { padding: 5px 6px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
-      table.odds thead th { border-top: none; font-size: 10.5px; text-transform: uppercase; letter-spacing: .5px; color: var(--ink-3); font-weight: 700; }
-      table.odds td.book, table.odds th.book { font-weight: 700; white-space: nowrap; }
-      @media (max-width: 640px) { table.odds { display: block; overflow-x: auto; } }
-      table.odds 
-      table.odds td .src { display: block; font-size: 10px; color: var(--ink-3); font-weight: 500; }
-      .mv { font-size: 11.8px; color: var(--ink-2); margin-top: 7px; }
-      .mv b { color: var(--ink); }
-
-      .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; margin-top: 8px; }
-      @media (max-width: 560px) { .detail-grid { grid-template-columns: 1fr; } }
-      .detail h4 {
-        font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: var(--ink-3);
-        margin: 4px 0 3px; font-weight: 700;
-      }
-      .detail p { margin: 0; font-size: 12px; color: var(--ink-2); }
-      .detail p b { color: var(--ink); }
-      .out { color: var(--warn-ink); font-weight: 600; }
-      .q { color: var(--lean); font-weight: 600; }
-
-      .verdict { margin-top: 9px; padding: 7px 9px; border-radius: 6px; background: var(--panel-2); border: 1px solid var(--line); font-size: 12.5px; }
-      .verdict b { font-weight: 700; }
-
-      .foot { margin-top: 16px; font-size: 11px; color: var(--ink-3); }
-    </style>
+:root{--ink-2:var(--muted)}
+h1{font-family:"Barlow Condensed",sans-serif;font-size:1.9rem;text-transform:uppercase;margin:18px 0 6px}
+.slate-line{color:var(--muted);font-size:.88rem;margin:0 0 4px}
+.top-body .card{background:none;border:none;border-radius:0;padding:0;margin:0 0 6px}
+.nobet{padding:8px 2px;border-bottom:1px dashed var(--line);font-size:.88rem;color:var(--muted)}
+.tag-live{background:var(--good-bg);color:var(--good)}
+.tag-nobet{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+.crazy-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.crazy-odds{font-family:"Barlow Condensed",sans-serif;font-size:1.35rem;font-weight:700;color:var(--accent-ink)}
+ul.legs{margin:5px 0 0;padding-left:17px}
+ul.legs li{margin-bottom:3px;font-size:.88rem}
+.tm{color:var(--faint);font-size:.78rem}
+.math{font-size:.82rem;color:var(--muted);margin-top:6px}
+.game-body-flow{padding:12px 16px 16px}
+.game-body-flow h3{font-family:"Barlow Condensed",sans-serif;font-size:1.15rem;text-transform:uppercase;margin:16px 0 6px}
+.mynum{display:flex;gap:10px 22px;flex-wrap:wrap;background:var(--surface2);border-radius:10px;padding:11px 13px;margin-bottom:12px;font-size:.85rem;color:var(--muted)}
+.mynum .cell b{font-family:"Barlow Condensed",sans-serif;font-size:1.15rem;color:var(--ink);margin-left:5px}
+table.odds{width:100%;border-collapse:collapse;font-size:.88rem;background:var(--surface2);border-radius:10px}
+table.odds th{text-align:left;color:var(--muted);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;padding:8px}
+table.odds td{padding:7px 8px;border-top:1px solid var(--line);vertical-align:top}
+.src{display:block;color:var(--faint);font-size:.72rem;font-weight:400}
+.mv{font-size:.86rem;color:var(--muted)}
+</style>
   
 <style>
 .ftp-topbar{position:sticky;top:0;z-index:999;background:rgba(12,13,15,.97);border-bottom:2px solid #c9a227;font-family:Arial,Helvetica,sans-serif}
@@ -206,61 +93,71 @@
 
     <div class="wrap">
 
-      <div class="topbar">
-        <span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">NFL</span>
-        <div class="refresh">Last refreshed: <b>Thursday, November 26, 2026 at 9:45 AM CST</b></div>
-      </div>
+      <header class="header-wrap">
+<span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">NFL</span>
+<p class="header-line">Last refreshed: <b>Thursday, November 26, 2026 at 9:45 AM CST</b></p>
+</header>
 
             <h1>Thanksgiving Day Football</h1>
       <p class="slate-line">Thursday, November 26, 2026 · Bears at Lions 12:00 PM CT · Eagles at Cowboys 3:30 PM CT · Chiefs at Bills 7:20 PM CT</p>
       <nav aria-label="Jump to a game" style="margin:14px 0 4px;"><a href="#bears-lions" style="display:inline-block;padding:8px 16px;margin:0 6px 6px 0;border:1.5px solid #c9a227;border-radius:999px;color:inherit;text-decoration:none;font-weight:700;font-size:13.5px;">Bears at Lions</a><a href="#eagles-cowboys" style="display:inline-block;padding:8px 16px;margin:0 6px 6px 0;border:1.5px solid #c9a227;border-radius:999px;color:inherit;text-decoration:none;font-weight:700;font-size:13.5px;">Eagles at Cowboys</a><a href="#chiefs-bills" style="display:inline-block;padding:8px 16px;margin:0 6px 6px 0;border:1.5px solid #c9a227;border-radius:999px;color:inherit;text-decoration:none;font-weight:700;font-size:13.5px;">Chiefs at Bills</a></nav>
 
       <!-- ============ TOP PICKS ============ -->
-      <h2>Top Picks for the Day</h2>
+      <div class="top">
+<div class="top-head"><h2>★ Top Picks for the Day</h2></div>
+<div class="top-body">
 
-      <h3>All Games</h3>
+      <div class="subhead">All Games</div>
       <div class="card">
-        <p class="plain">No Strong team pick on the Thanksgiving slate.</p>
+        <p class="note">No Strong team pick on the Thanksgiving slate.</p>
         <div class="pick">
           <div class="rank">1</div>
           <div class="pick-main">
-            <div class="pick-line">Detroit Lions ML vs Chicago Bears <span class="price">+101</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span> <span class="tag tag-lean">LEAN · MEDIUM</span></div>
-            <div class="pick-meta">Chicago Bears at Detroit Lions · 12:00 PM CT · 0.5 unit or pass</div>
-            <div class="pick-note">No-vig DET 47.8% vs My 52.7% = <b>+4.9 pts</b>, EV <b>+$0.059/$1</b>. Price unchanged Thu morning. Capped at Lean — Depthroom, one of the four model inputs, favors Chicago outright.</div>
+            <div class="pick-line">Detroit Lions ML vs Chicago Bears <span class="price">+101</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span></div>
+            <div class="pick-sub">Chicago Bears at Detroit Lions · 12:00 PM CT · 0.5 unit or pass</div>
+            <div class="pick-sub">No-vig DET 47.8% vs My 52.7% = <b>+4.9 pts</b>, EV <b>+$0.059/$1</b>. Price unchanged Thu morning. Capped at Lean — Depthroom, one of the four model inputs, favors Chicago outright.</div>
           </div>
-        </div>
+        
+<div class="conf"><span class="badge lean">Lean</span><span class="stake">Medium</span></div>
+</div>
         <div class="pick">
           <div class="rank">2</div>
           <div class="pick-main">
-            <div class="pick-line">Under 56.5 — Chicago Bears at Detroit Lions <span class="price">−113</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span> <span class="tag tag-lean">LEAN · MEDIUM</span></div>
-            <div class="pick-meta">Chicago Bears at Detroit Lions · 12:00 PM CT · 0.5 unit or pass</div>
-            <div class="pick-note">My Total 54.2 vs 56.5 = <b>+2.3 pts</b> after the total moved 55.5 → 56.5 Thu morning. Points edge only — EV <span class="tag tag-unv">UNVERIFIED</span> (no published cover probability).</div>
+            <div class="pick-line">Under 56.5 — Chicago Bears at Detroit Lions <span class="price">−113</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span></div>
+            <div class="pick-sub">Chicago Bears at Detroit Lions · 12:00 PM CT · 0.5 unit or pass</div>
+            <div class="pick-sub">My Total 54.2 vs 56.5 = <b>+2.3 pts</b> after the total moved 55.5 → 56.5 Thu morning. Points edge only — EV <span class="tag unv">UNVERIFIED</span> (no published cover probability).</div>
           </div>
-        </div>
+        
+<div class="conf"><span class="badge lean">Lean</span><span class="stake">Medium</span></div>
+</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Bears at Lions spread</b> — My DET −1.8 vs market CHI −1.5; market agrees within 0.3 pt of flipping the favorite. (DET +1.5 −115 is a Lean alternative to the ML, same Depthroom cap.)</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Eagles at Cowboys, all markets</b> — My DAL −7.1 / 76.0% vs market −8.5 / 79.5% no-vig; PHI +8.5 holds only ~1.4 pts of value, below the bar.</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Chiefs at Bills, all markets</b> — My BUF −3.0 = market −3 exactly; BUF ML edge +0.3 pt with EV −$0.035 at −154.</div>
       </div>
 
-      <h3>Players</h3>
+      <div class="subhead">Players</div>
       <div class="card">
-        <p class="plain">No player prop clears even the Lean bar at a verified price today — zero graded player props. Closest candidates, in each game's section below:</p>
+        <p class="note">No player prop clears even the Lean bar at a verified price today — zero graded player props. Closest candidates, in each game's section below:</p>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>James Cook (Bills) rushing Over vs Chiefs</b> — WinDaily proj 96.0 yds, +2.3% edge, but the price (82.5 −114) sits at FanDuel, which is <span class="tag tag-unv">UNVERIFIED</span> live. Cannot clear without a verified price.</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Travis Kelce (Chiefs) Over 43.5 receiving yards at Bills</b> — downgraded: WinDaily projects 42.0 yds, Over edge <b>−3.6%</b> (projection below the line), plus the Buffalo wind/rain downgrade.</div>
       </div>
 
-      <h3>Touchdown Scorers</h3>
+      <div class="subhead">Touchdown Scorers</div>
       <div class="card">
-        <p class="plain">Best TD pick: NONE — no touchdown scorer clears even the Lean bar today.</p>
+        <p class="note">Best TD pick: NONE — no touchdown scorer clears even the Lean bar today.</p>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Josh Allen (Bills) anytime TD vs Chiefs</b> <span class="price">−120</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span> — WinDaily 56% vs 55% implied = +1.7%, just under the Lean bar. Closest TD on the slate.</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>James Cook (Bills) anytime TD vs Chiefs</b> <span class="price">−105</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span> — WinDaily 53% vs 51% implied = +1.7%, under the bar.</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Colston Loveland (Bears) anytime TD at Lions</b> <span class="price">+130</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span> — Dimers 35.5% vs 43.5% implied = negative edge. Wednesday's candidate no longer Leans; the matchup (DET: 11 TDs allowed to TEs, most in the league) is still the best on the slate.</div>
       </div>
+</div>
+</div>
 
-      <!-- ============ CRAZY BETS ============ -->
-      <h2>Crazy Bets <span class="sub">Lottery-ticket parlays — not v2 picks. Combined odds computed from verified DraftKings singles — check the ticket before placing. No verified Fanatics price exists today (board inaccessible), so no Fanatics price is shown.</span></h2>
+<!-- ============ CRAZY BETS ============ -->
+      <section>
+<h2 class="sec-title">Crazy Bets</h2>
+<p class="note">Lottery-ticket parlays — not v2 picks. Combined odds computed from verified DraftKings singles — check the ticket before placing. No verified Fanatics price exists today (board inaccessible), so no Fanatics price is shown.</p>
 
-      <div class="card">
+      <div class="prop-card">
         <div class="crazy-head">
           <b>TD treble — one scorer in each game</b>
           <span class="crazy-odds">+1123 <span style="font-size:11px; color:var(--ink-2); font-family:Barlow;">computed · DK legs</span></span>
@@ -273,7 +170,7 @@
         <div class="math">2.30 × 2.90 × 1.833 = 12.23 → <b>+1123</b>. Two legs are opponents in the same game — confirm parlay eligibility at the book.</div>
       </div>
 
-      <div class="card">
+      <div class="prop-card">
         <div class="crazy-head">
           <b>Running back TD treble</b>
           <span class="crazy-odds">+843 <span style="font-size:11px; color:var(--ink-2); font-family:Barlow;">computed · DK legs</span></span>
@@ -286,7 +183,7 @@
         <div class="math">2.10 × 1.952 × 2.30 = 9.43 → <b>+843</b>.</div>
       </div>
 
-      <div class="card">
+      <div class="prop-card">
         <div class="crazy-head">
           <b>Double-dog moneylines</b>
           <span class="crazy-odds">+979 <span style="font-size:11px; color:var(--ink-2); font-family:Barlow;">computed · DK legs</span></span>
@@ -298,7 +195,7 @@
         <div class="math">4.69 × 2.30 = 10.79 → <b>+979</b>.</div>
       </div>
 
-      <div class="card">
+      <div class="prop-card">
         <div class="crazy-head">
           <b>Thanksgiving sweep — all three favorites' side</b>
           <span class="crazy-odds">+664 <span style="font-size:11px; color:var(--ink-2); font-family:Barlow;">computed · DK legs</span></span>
@@ -310,48 +207,39 @@
         </ul>
         <div class="math">2.01 × 1.901 × 2.00 = 7.64 → <b>+664</b>.</div>
       </div>
+</section>
 
-      <!-- ============ GAME 1: CHI @ DET ============ -->
-      <h2 id="bears-lions">Bears at Lions — 12:00 PM CT</h2>
-      <div class="card">
+<!-- ============ GAME 1: CHI @ DET ============ -->
+      <section>
+<h2 class="sec-title" id="bears-lions">Bears at Lions — 12:00 PM CT</h2>
+      <div class="game">
         <div class="game-head">
-          <div>
-            <div class="matchup">Chicago Bears <span class="rec">(8-2)</span> at Detroit Lions <span class="rec">(8-2)</span></div>
-            <div style="font-size:11.5px; color:var(--ink-2);">Ford Field, Detroit · Dome · CBS</div>
-          </div>
-          <div class="game-meta">Thu Nov 26<br /><b>12:00 PM CT</b></div>
-        </div>
+<h3>Chicago Bears <span class="rec">(8-2)</span> at Detroit Lions <span class="rec">(8-2)</span></h3>
+<span class="when">Thu Nov 26 · 12:00 PM CT</span>
+<span class="venue">Ford Field, Detroit · Dome · CBS</span>
+</div>
+<div class="game-body-flow">
         <div class="mynum">
           <span class="cell">My Spread <b>DET −1.8</b></span>
           <span class="cell">My Total <b>54.2</b></span>
           <span class="cell">My Win % <b>DET 52.7%</b></span>
           <span class="cell">Models split — Depthroom alone favors CHI; other three DET −1.4 to −4.2</span>
         </div>
-        <table class="odds">
-          <thead>
+        <table class="odds"><thead>
             <tr><th class="book">Book</th><th>Spread</th><th>Total 56.5</th><th>Moneyline</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="book">Fanatics <span class="src">aggregator — WinDaily Wed 9:29 PM CT · not live-verified</span></td>
-              <td>CHI −1.5 (−105)<br />DET +1.5 (−115)</td>
-              <td>O −110 (at 55.5)<br />U −110</td>
-              <td>CHI −120<br />DET +100</td>
-            </tr>
-            <tr>
+          </thead><tbody><tr>
               <td class="book">DraftKings <span class="src">verified live Thu morning CT</span></td>
               <td>CHI −1.5 (−104)<br />DET +1.5 (−115)</td>
               <td>O −106<br />U −113</td>
               <td>CHI −119<br />DET +101</td>
             </tr>
-            <tr>
-              <td class="book">FanDuel <span class="src">aggregator — FTW/USA Today Thu · not live-verified</span></td>
+<tr>
+              <td class="book">FanDuel</td>
               <td>CHI −1.5 (−108)<br />DET +1.5 (−112)</td>
               <td>O −112 (at 55.5)<br />U −108</td>
               <td>CHI −122<br />DET +104</td>
-            </tr>
-          </tbody>
-        </table>
+            </tr></tbody></table>
+<p class="note">Not verified this run: Fanatics.</p>
         <p class="mv"><b>Movement:</b> spreads frozen at every book — no key number crossed. Total moved <b>55.5 → 56.5</b> at DraftKings Thu morning (consensus confirms 56.5); the aggregator totals at 55.5 are a point behind.</p>
         <p class="mv"><b>Public vs sharp</b> (CLEATZ, Thu 8:06 AM CT): spread near-balanced — Bears 47% of bets, Lions 53% of handle.</p>
 
@@ -359,54 +247,58 @@
         <div class="pick">
           <div class="rank">1</div>
           <div class="pick-main">
-            <div class="pick-line">Detroit Lions ML vs Chicago Bears <span class="price">+101</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span> <span class="tag tag-lean">LEAN · MEDIUM</span></div>
-            <div class="pick-meta">12:00 PM CT · 0.5 unit or pass</div>
-            <div class="pick-note">No-vig DET 47.8% vs My 52.7% = <b>+4.9 pts</b>, EV <b>+$0.059/$1</b>. Capped at Lean — Depthroom favors Chicago outright.</div>
+            <div class="pick-line">Detroit Lions ML vs Chicago Bears <span class="price">+101</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span></div>
+            <div class="pick-sub">12:00 PM CT · 0.5 unit or pass</div>
+            <div class="pick-sub">No-vig DET 47.8% vs My 52.7% = <b>+4.9 pts</b>, EV <b>+$0.059/$1</b>. Capped at Lean — Depthroom favors Chicago outright.</div>
           </div>
-        </div>
+        
+<div class="conf"><span class="badge lean">Lean</span><span class="stake">Medium</span></div>
+</div>
         <div class="pick">
           <div class="rank">2</div>
           <div class="pick-main">
-            <div class="pick-line">Under 56.5 — Chicago Bears at Detroit Lions <span class="price">−113</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span> <span class="tag tag-lean">LEAN · MEDIUM</span></div>
-            <div class="pick-meta">12:00 PM CT · 0.5 unit or pass</div>
-            <div class="pick-note">My Total 54.2 vs 56.5 = <b>+2.3 pts</b>, created by this morning's move up. Points edge only — EV <span class="tag tag-unv">UNVERIFIED</span>.</div>
+            <div class="pick-line">Under 56.5 — Chicago Bears at Detroit Lions <span class="price">−113</span> — DraftKings <span class="tag tag-live">VERIFIED LIVE</span></div>
+            <div class="pick-sub">12:00 PM CT · 0.5 unit or pass</div>
+            <div class="pick-sub">My Total 54.2 vs 56.5 = <b>+2.3 pts</b>, created by this morning's move up. Points edge only — EV <span class="tag unv">UNVERIFIED</span>.</div>
           </div>
-        </div>
+        
+<div class="conf"><span class="badge lean">Lean</span><span class="stake">Medium</span></div>
+</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Spread</b> — My DET −1.8 vs market CHI −1.5, market agrees. DET +1.5 (−115) is a Lean alternative to the ML at +3.3 pts of spread edge, same Depthroom cap.</div>
 
         <h3>Player props — none clear the bar</h3>
         <div class="pick">
           <div class="pick-main">
-            <div class="pick-line">Jahmyr Gibbs (Lions) Over 19.5 rush attempts vs Bears <span class="price">−112</span> — DraftKings (via SI) <span class="tag tag-unv">EDGE UNVERIFIED</span></div>
-            <div class="pick-meta">12:00 PM CT</div>
-            <div class="pick-note">SI's top prop for this game; the volume case is real (Gibbs is Detroit's workhorse; Covers projects 93.95 rush yds) — but no published model probability, so it cannot be graded.</div>
+            <div class="pick-line">Jahmyr Gibbs (Lions) Over 19.5 rush attempts vs Bears <span class="price">−112</span> — DraftKings (via SI) <span class="tag unv">EDGE UNVERIFIED</span></div>
+            <div class="pick-sub">12:00 PM CT</div>
+            <div class="pick-sub">SI's top prop for this game; the volume case is real (Gibbs is Detroit's workhorse; Covers projects 93.95 rush yds) — but no published model probability, so it cannot be graded.</div>
           </div>
         </div>
         <div class="pick">
           <div class="pick-main">
-            <div class="pick-line">Colston Loveland (Bears) Over 54.5 receiving yards at Lions <span class="price">−110</span> — DraftKings (via SI) <span class="tag tag-unv">EDGE UNVERIFIED</span></div>
-            <div class="pick-meta">12:00 PM CT · the market's common line elsewhere is 52.5</div>
-            <div class="pick-note">Opportunity is there — Kmet out makes Loveland Chicago's TE1 (7.4 targets/game over his last five), and Detroit allows <b>74.0 receiving yards/game to TEs</b>. OPTIMAL projects 60.5 yds, but that's a projection, not a cover probability — no grade at DK's 54.5.</div>
+            <div class="pick-line">Colston Loveland (Bears) Over 54.5 receiving yards at Lions <span class="price">−110</span> — DraftKings (via SI) <span class="tag unv">EDGE UNVERIFIED</span></div>
+            <div class="pick-sub">12:00 PM CT · the market's common line elsewhere is 52.5</div>
+            <div class="pick-sub">Opportunity is there — Kmet out makes Loveland Chicago's TE1 (7.4 targets/game over his last five), and Detroit allows <b>74.0 receiving yards/game to TEs</b>. OPTIMAL projects 60.5 yds, but that's a projection, not a cover probability — no grade at DK's 54.5.</div>
           </div>
         </div>
         <div class="pick">
           <div class="pick-main">
-            <div class="pick-line">D'Andre Swift (Bears) Over 68.5 rush + receiving yards at Lions <span class="price">−111</span> — DraftKings (via StatsBench) <span class="tag tag-unv">EDGE UNVERIFIED</span></div>
-            <div class="pick-meta">12:00 PM CT</div>
-            <div class="pick-note">Roschon Johnson (ankle) is OUT, consolidating the Chicago backfield. No published model probability — no grade.</div>
+            <div class="pick-line">D'Andre Swift (Bears) Over 68.5 rush + receiving yards at Lions <span class="price">−111</span> — DraftKings (via StatsBench) <span class="tag unv">EDGE UNVERIFIED</span></div>
+            <div class="pick-sub">12:00 PM CT</div>
+            <div class="pick-sub">Roschon Johnson (ankle) is OUT, consolidating the Chicago backfield. No published model probability — no grade.</div>
           </div>
         </div>
         <div class="pick">
           <div class="pick-main">
-            <div class="pick-line">Sam LaPorta (Lions) Over 39.5 receiving yards vs Bears — price <span class="tag tag-unv">UNVERIFIED</span></div>
-            <div class="pick-meta">12:00 PM CT</div>
-            <div class="pick-note">Covers' computer projection is 47.23 yds vs the 39.5 line — a projection without a published cover probability, so it cannot clear the bar. LaPorta plays (full practice, no designation).</div>
+            <div class="pick-line">Sam LaPorta (Lions) Over 39.5 receiving yards vs Bears — price <span class="tag unv">UNVERIFIED</span></div>
+            <div class="pick-sub">12:00 PM CT</div>
+            <div class="pick-sub">Covers' computer projection is 47.23 yds vs the 39.5 line — a projection without a published cover probability, so it cannot clear the bar. LaPorta plays (full practice, no designation).</div>
           </div>
         </div>
 
         <h3>Touchdown scorers — none clear the bar</h3>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Colston Loveland (Bears) anytime TD at Lions</b> <span class="price">+130</span> DK live — Dimers 35.5% vs 43.5% implied, negative edge.</div>
-        <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Jameson Williams (Lions) anytime TD vs Bears</b> <span class="price">+190</span> DK live — price shortened from +205 Wednesday; no published model probability, edge <span class="tag tag-unv">UNVERIFIED</span>.</div>
+        <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Jameson Williams (Lions) anytime TD vs Bears</b> <span class="price">+190</span> DK live — price shortened from +205 Wednesday; no published model probability, edge <span class="tag unv">UNVERIFIED</span>.</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Jahmyr Gibbs (Lions) anytime TD vs Bears</b> <span class="price">−265</span> DK live — Dimers 67.3% vs 72.6% implied, negative.</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Amon-Ra St. Brown (Lions) anytime TD vs Bears</b> <span class="price">−135</span> DK live — Dimers 51.0% vs 57.4% implied, negative.</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>D'Andre Swift (Bears) anytime TD at Lions</b> <span class="price">−135</span> DK live — Dimers 53.4%, below the implied price.</div>
@@ -431,48 +323,38 @@
         </div>
         <div class="verdict"><span class="tag tag-lean">LEAN</span> <b>Detroit Lions ML +101 vs Bears</b> and <b>Under 56.5 −113</b> (DraftKings, verified live) — 0.5 unit or pass each. Everything else in this game: No Bet.</div>
       </div>
-
-      <!-- ============ GAME 2: PHI @ DAL ============ -->
-      <h2 id="eagles-cowboys">Eagles at Cowboys — 3:30 PM CT</h2>
-      <div class="card">
+</div>
+</section><!-- ============ GAME 2: PHI @ DAL ============ -->
+      <section>
+<h2 class="sec-title" id="eagles-cowboys">Eagles at Cowboys — 3:30 PM CT</h2>
+      <div class="game">
         <div class="game-head">
-          <div>
-            <div class="matchup">Philadelphia Eagles <span class="rec">(3-7)</span> at Dallas Cowboys <span class="rec">(5-6)</span></div>
-            <div style="font-size:11.5px; color: var(--ink-2);">AT&amp;T Stadium, Arlington · Retractable roof · FOX</div>
-          </div>
-          <div class="game-meta">Thu Nov 26<br /><b>3:30 PM CT</b></div>
-        </div>
+<h3>Philadelphia Eagles <span class="rec">(3-7)</span> at Dallas Cowboys <span class="rec">(5-6)</span></h3>
+<span class="when">Thu Nov 26 · 3:30 PM CT</span>
+<span class="venue">AT&amp;T Stadium, Arlington · Retractable roof · FOX</span>
+</div>
+<div class="game-body-flow">
         <div class="mynum">
           <span class="cell">My Spread <b>DAL −7.1</b></span>
           <span class="cell">My Total <b>48.6</b></span>
           <span class="cell">My Win % <b>DAL 76.0%</b></span>
           <span class="cell">Joe Milton III starts for PHI — Eagles numbers are backup-QB inputs</span>
         </div>
-        <table class="odds">
-          <thead>
+        <table class="odds"><thead>
             <tr><th class="book">Book</th><th>Spread</th><th>Total 49.5</th><th>Moneyline</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="book">Fanatics <span class="src">no Thu-morning price found · not live-verified</span></td>
-              <td><span class="tag tag-unv">UNVERIFIED</span></td>
-              <td><span class="tag tag-unv">UNVERIFIED</span></td>
-              <td><span class="tag tag-unv">UNVERIFIED</span></td>
-            </tr>
-            <tr>
+          </thead><tbody><tr>
               <td class="book">DraftKings <span class="src">verified live Thu morning CT</span></td>
               <td>PHI +8.5 (−108)<br />DAL −8.5 (−111)</td>
               <td>O −113<br />U −107</td>
               <td>PHI +369<br />DAL −478</td>
             </tr>
-            <tr>
-              <td class="book">FanDuel <span class="src">aggregator — FantasyLife Wed evening, STALE · not live-verified</span></td>
+<tr>
+              <td class="book">FanDuel</td>
               <td>PHI +8.5 (−110)<br />DAL −8.5 (−110)</td>
               <td>O −105 (at 48.5)<br />U −115</td>
               <td>PHI +385<br />DAL −500</td>
-            </tr>
-          </tbody>
-        </table>
+            </tr></tbody></table>
+<p class="note">Not verified this run: Fanatics.</p>
         <p class="mv"><b>Movement:</b> spread crossed the key number 7 earlier in the week and sits at DAL −8.5. Total jumped <b>47.5 → 49.5</b> at DraftKings Thu morning — aggregator totals at 47.5–48.5 are now more than a point stale; only the DK 49.5 is live.</p>
         <p class="mv"><b>Public vs sharp</b> (CLEATZ, Thu 8:06 AM CT): Cowboys 64% of bets / 66% of handle on the spread. The Over is the lopsided market — 82% of bets / 89% of handle.</p>
 
@@ -483,7 +365,7 @@
         <p class="plain">No graded prop in this game. Philadelphia's passing props are backup-QB projections — Joe Milton III (52.7% completions, 310 yards, 0 TD in two starts, per DK Network) starts with Jalen Hurts on IR — and no published model probability clears the bar against a verified price for either team.</p>
 
         <h3>Touchdown scorers — none clear the bar</h3>
-        <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Saquon Barkley (Eagles) anytime TD at Cowboys</b> <span class="price">+110</span> DK live — price verified, but no published model probability, edge <span class="tag tag-unv">UNVERIFIED</span>. Barkley plays (full practice, no designation).</div>
+        <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Saquon Barkley (Eagles) anytime TD at Cowboys</b> <span class="price">+110</span> DK live — price verified, but no published model probability, edge <span class="tag unv">UNVERIFIED</span>. Barkley plays (full practice, no designation).</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Javonte Williams (Cowboys) anytime TD vs Eagles</b> <span class="price">−180</span> · <b>CeeDee Lamb (Cowboys) anytime TD vs Eagles</b> <span class="price">−160</span> · <b>George Pickens (Cowboys) anytime TD vs Eagles</b> <span class="price">−115</span> — all DK live prices, no published model edge. Not picks.</div>
 
         <div class="detail-grid">
@@ -506,50 +388,40 @@
         </div>
         <div class="verdict"><span class="tag tag-nobet">NO BET</span> All markets in this game — the market agrees with My Number or prices past it.</div>
       </div>
-
-      <!-- ============ GAME 3: KC @ BUF ============ -->
-      <h2 id="chiefs-bills">Chiefs at Bills — 7:20 PM CT</h2>
-      <div class="card">
+</div>
+</section><!-- ============ GAME 3: KC @ BUF ============ -->
+      <section>
+<h2 class="sec-title" id="chiefs-bills">Chiefs at Bills — 7:20 PM CT</h2>
+      <div class="game">
         <div class="game-head">
-          <div>
-            <div class="matchup">Kansas City Chiefs <span class="rec">(8-2)</span> at Buffalo Bills <span class="rec">(9-1)</span></div>
-            <div style="font-size:11.5px; color: var(--ink-2);">New Highmark Stadium, Orchard Park · Outdoor · NBC / Peacock</div>
-          </div>
-          <div class="game-meta">Thu Nov 26<br /><b>7:20 PM CT</b></div>
-        </div>
+<h3>Kansas City Chiefs <span class="rec">(8-2)</span> at Buffalo Bills <span class="rec">(9-1)</span></h3>
+<span class="when">Thu Nov 26 · 7:20 PM CT</span>
+<span class="venue">New Highmark Stadium, Orchard Park · Outdoor · NBC / Peacock</span>
+</div>
+<div class="game-body-flow">
         <div class="mynum">
           <span class="cell">My Spread <b>BUF −3.0</b></span>
           <span class="cell">My Total <b>46.8</b></span>
           <span class="cell">My Win % <b>BUF 58.5%</b></span>
           <span class="cell">Buffalo has five starters Questionable — inactives ~5:50 PM CT</span>
         </div>
-        <table class="odds">
-          <thead>
+        <table class="odds"><thead>
             <tr><th class="book">Book</th><th>Spread</th><th>Total 45.5</th><th>Moneyline</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="book">Fanatics <span class="src">aggregator — AgentBets Thu 7:00 AM CT · not live-verified</span></td>
-              <td>KC +3<br />BUF −3 (−105)</td>
-              <td>O −115<br />U −105</td>
-              <td>KC +135<br />BUF −165</td>
-            </tr>
-            <tr>
+          </thead><tbody><tr>
               <td class="book">DraftKings <span class="src">verified live Thu morning CT</span></td>
               <td>KC +3 (−120)<br />BUF −3 (+100)</td>
               <td>O −113<br />U −107</td>
               <td>KC +130<br />BUF −154</td>
             </tr>
-            <tr>
-              <td class="book">FanDuel <span class="src">aggregator — TheRundown Thu 6:04 AM CT · not live-verified</span></td>
+<tr>
+              <td class="book">FanDuel</td>
               <td>KC +2.5 (+100)<br />BUF −2.5 (−120)</td>
               <td>O −110<br />U −110</td>
               <td>KC +128<br />BUF −152</td>
-            </tr>
-          </tbody>
-        </table>
+            </tr></tbody></table>
+<p class="note">Not verified this run: Fanatics.</p>
         <p class="mv"><b>Movement:</b> total fell <b>46.5 → 45.5</b> on the weather. Moneyline drifted KC +125 → +130, BUF −149 → −154. Buffalo −3 held at DraftKings (FanDuel's aggregator line sits at −2.5). Fanatics' aggregator BUF ML −165 is 11 cents off DK live — the widest ML gap on the board.</p>
-        <p class="mv"><b>Public vs sharp:</b> named sources conflict — CLEATZ (Thu 8:06 AM CT) shows Bills 55% of bets / 52% of handle, while SportsBettingDime reports KC +3 took 61% of ATS money. No sharp conclusion; sharp handle <span class="tag tag-unv">UNVERIFIED</span>.</p>
+        <p class="mv"><b>Public vs sharp:</b> named sources conflict — CLEATZ (Thu 8:06 AM CT) shows Bills 55% of bets / 52% of handle, while SportsBettingDime reports KC +3 took 61% of ATS money. No sharp conclusion; sharp handle <span class="tag unv">UNVERIFIED</span>.</p>
 
         <h3>This game's picks</h3>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>All markets</b> — My BUF −3.0 is the market's −3 exactly; BUF ML edge is +0.3 pt with EV −$0.035 at −154; the Over (+1.3 pts) runs straight into the Gale Warning downgrade.</div>
@@ -557,30 +429,30 @@
         <h3>Player props — none clear the bar</h3>
         <div class="pick">
           <div class="pick-main">
-            <div class="pick-line">James Cook (Bills) Over rushing yards vs Chiefs — FanDuel 82.5 <span class="price">−114</span> <span class="tag tag-unv">PRICE UNVERIFIED</span></div>
-            <div class="pick-meta">7:20 PM CT</div>
-            <div class="pick-note">The closest thing to a Lean today: WinDaily projects <b>96.0 yards</b> for a +2.3% edge — but the price sits at FanDuel, which could not be verified live, and Kansas City allows just 3.7 yards/carry (6th-fewest RB rushing yards). No analysis as a play without a verified price.</div>
+            <div class="pick-line">James Cook (Bills) Over rushing yards vs Chiefs — FanDuel 82.5 <span class="price">−114</span> <span class="tag unv">PRICE UNVERIFIED</span></div>
+            <div class="pick-sub">7:20 PM CT</div>
+            <div class="pick-sub">The closest thing to a Lean today: WinDaily projects <b>96.0 yards</b> for a +2.3% edge — but the price sits at FanDuel, which could not be verified live, and Kansas City allows just 3.7 yards/carry (6th-fewest RB rushing yards). No analysis as a play without a verified price.</div>
           </div>
         </div>
         <div class="pick">
           <div class="pick-main">
             <div class="pick-line">Travis Kelce (Chiefs) Over 43.5 receiving yards at Bills <span class="price">−111</span> — DraftKings (via SBR) <span class="tag tag-nobet">NO BET</span></div>
-            <div class="pick-meta">7:20 PM CT</div>
-            <div class="pick-note">Downgraded from Wednesday's best candidate: WinDaily projects <b>42.0 yards — below the line</b>, Over edge −3.6%. Rain and ENE wind are the counterweight on top.</div>
+            <div class="pick-sub">7:20 PM CT</div>
+            <div class="pick-sub">Downgraded from Wednesday's best candidate: WinDaily projects <b>42.0 yards — below the line</b>, Over edge −3.6%. Rain and ENE wind are the counterweight on top.</div>
           </div>
         </div>
         <div class="pick">
           <div class="pick-main">
             <div class="pick-line">Josh Allen (Bills) Over 223.5 passing yards vs Chiefs <span class="price">−113</span> — DraftKings (via WinDaily) <span class="tag tag-nobet">NO BET</span></div>
-            <div class="pick-meta">7:20 PM CT</div>
-            <div class="pick-note">WinDaily edge +1.9% — below the Lean bar before the weather downgrade is even applied.</div>
+            <div class="pick-sub">7:20 PM CT</div>
+            <div class="pick-sub">WinDaily edge +1.9% — below the Lean bar before the weather downgrade is even applied.</div>
           </div>
         </div>
 
         <h3>Touchdown scorers — none clear the bar</h3>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Josh Allen (Bills) anytime TD vs Chiefs</b> <span class="price">−120</span> DK live — WinDaily 56% vs 55% implied = +1.7%, under the Lean bar. 11 rushing TDs in 10 games, and the weather helps rushing TDs — but the model number is what counts.</div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>James Cook (Bills) anytime TD vs Chiefs</b> <span class="price">−105</span> DK live — WinDaily 53% vs 51% implied = +1.7%, under the bar.</div>
-        <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Emmett Johnson (Chiefs) anytime TD at Bills</b> <span class="price">−155</span> DK live — he is Kansas City's lead back with Kenneth Walker III out (opportunity checks out), but no published model edge. <span class="tag tag-unv">EDGE UNVERIFIED</span></div>
+        <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Emmett Johnson (Chiefs) anytime TD at Bills</b> <span class="price">−155</span> DK live — he is Kansas City's lead back with Kenneth Walker III out (opportunity checks out), but no published model edge. <span class="tag unv">EDGE UNVERIFIED</span></div>
         <div class="nobet"><span class="tag tag-nobet">NO BET</span> <b>Travis Kelce (Chiefs) anytime TD at Bills</b> <span class="price">+245</span> DK live — price only, no model edge published.</div>
 
         <div class="detail-grid">
@@ -603,6 +475,8 @@
         </div>
         <div class="verdict"><span class="tag tag-nobet">NO BET</span> All markets in this game — My Number and the market agree, and the weather caps everything else.</div>
       </div>
+</div>
+</section>
 
     </div>
   </body>
