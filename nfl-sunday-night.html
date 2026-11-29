@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="dark" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>NFL Sunday Night Dashboard</title>
@@ -12,57 +12,32 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <style>
-      :root {
-        --bg: #f4f5f7;
-        --surface: #ffffff;
-        --surface-2: #eceef2;
-        --ink: #14181f;
-        --ink-2: #454c59;
-        --ink-3: #6b7280;
-        --line: #d8dce3;
-        --navy: #0b1e3a;
+      :root { color-scheme: dark;
+        --bg: #0d1015;
+        --surface: #161b23;
+        --surface-2: #1e2530;
+        --ink: #eef1f5;
+        --ink-2: #b6bdc9;
+        --ink-3: #8b93a1;
+        --line: #2b333f;
+        --navy: #0a1830;
         --navy-ink: #ffffff;
-        --gold: #c99612;
-        --gold-bg: #fdf3d7;
-        --strong: #0e7a3d;
-        --strong-bg: #e2f4e8;
-        --lean: #8a5a00;
-        --lean-bg: #fbf0d3;
-        --best: #0b5cad;
-        --best-bg: #e3eefb;
-        --unv: #b3261e;
-        --unv-bg: #fbe7e5;
-        --vik: #4f2683;
-        --sf: #aa0000;
-        --crazy: #6d28a8;
-        --crazy-bg: #f1e8fa;
+        --gold: #e3b93e;
+        --gold-bg: #3a2f10;
+        --strong: #4cc97e;
+        --strong-bg: #123324;
+        --lean: #e0aa3e;
+        --lean-bg: #38290d;
+        --best: #6db3f2;
+        --best-bg: #12283f;
+        --unv: #ff8a80;
+        --unv-bg: #3d1714;
+        --vik: #b79ce0;
+        --sf: #ff8f8f;
+        --crazy: #c9a0f0;
+        --crazy-bg: #2c1845;
       }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #0d1015;
-          --surface: #161b23;
-          --surface-2: #1e2530;
-          --ink: #eef1f5;
-          --ink-2: #b6bdc9;
-          --ink-3: #8b93a1;
-          --line: #2b333f;
-          --navy: #0a1830;
-          --gold: #e3b93e;
-          --gold-bg: #3a2f10;
-          --strong: #4cc97e;
-          --strong-bg: #123324;
-          --lean: #e0aa3e;
-          --lean-bg: #38290d;
-          --best: #6db3f2;
-          --best-bg: #12283f;
-          --unv: #ff8a80;
-          --unv-bg: #3d1714;
-          --vik: #b79ce0;
-          --sf: #ff8f8f;
-          --crazy: #c9a0f0;
-          --crazy-bg: #2c1845;
-        }
-      }
+      
       * { box-sizing: border-box; }
       html { -webkit-text-size-adjust: 100%; }
       body {
