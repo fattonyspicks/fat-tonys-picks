@@ -132,7 +132,7 @@
       @media (prefers-color-scheme: dark){ .filters button[aria-pressed="true"]{background:var(--gold);color:var(--gold-ink);border-color:var(--gold)} }
 
       /* board cards */
-      .boards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+      .boards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
       @media (max-width:920px){ .boards{grid-template-columns:repeat(2,1fr)} }
       @media (max-width:600px){ .boards{grid-template-columns:1fr} }
       .board{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;text-decoration:none;transition:border-color .12s ease}
@@ -400,7 +400,7 @@
       <!-- BOARDS -->
       <section class="block" id="boards" aria-labelledby="boards-h">
         <div class="sec-head"><h2 id="boards-h">The Boards</h2><span class="rule" aria-hidden="true"></span></div>
-        <p class="sec-sub wide">One board per sport, updated all season. Top picks up top, every game below — spreads, totals, moneylines, props and touchdown scorers, each at the best verified price across the three books.</p>
+        <p class="sec-sub wide">Every board in one place, grouped by sport and updated all season. Top picks up top, every game below — spreads, totals, moneylines, props and touchdown scorers, each at the best verified price across the three books.</p>
         <div class="filters" role="group" aria-label="Filter boards">
           <button type="button" data-filter="all" aria-pressed="true">All boards</button>
           <button type="button" data-filter="football" aria-pressed="false">Football</button>
@@ -410,41 +410,29 @@
         <div class="boards" id="boardGrid">
 
           <div class="board" data-cat="football primetime">
-            <span class="logo-box"><span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">NFL</span></span>
-            <span class="meta">NFL · All week</span>
-            <h3>NFL</h3>
-            <p>Every NFL board in one place — pick your night:</p>
+            <span class="logo-box"><span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">FOOTBALL</span></span>
+            <span class="meta">Football · All week</span>
+            <h3>Football</h3>
+            <p>Every football board in one place — pick your game:</p>
             <ul class="board-links">
               <li><a href="nfl-thursday-night.html"><span><span class="hl-name">Thursday Night Football</span><span class="hl-when">Thursdays · on Prime</span></span><span class="arr" aria-hidden="true">→</span></a></li>
               <li><a href="nfl-sunday.html"><span><span class="hl-name">NFL Sunday</span><span class="hl-when">Sundays · Full slate</span></span><span class="arr" aria-hidden="true">→</span></a></li>
               <li><a href="nfl-sunday-night.html"><span><span class="hl-name">Sunday Night Football</span><span class="hl-when">Sunday night</span></span><span class="arr" aria-hidden="true">→</span></a></li>
               <li><a href="nfl-monday-night.html"><span><span class="hl-name">Monday Night Football</span><span class="hl-when">Monday night</span></span><span class="arr" aria-hidden="true">→</span></a></li>
+              <li><a href="college-football.html"><span><span class="hl-name">College Football</span><span class="hl-when">Saturdays · Full slate</span></span><span class="arr" aria-hidden="true">→</span></a></li>
             </ul>
           </div>
 
-          <a class="board" data-cat="football" href="college-football.html">
-            <span class="logo-box"><span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">NCAA FOOTBALL</span></span>
-            <span class="meta">College Football · Saturdays</span>
-            <h3>College Football</h3>
-            <p>Saturday's board with a heavy touchdown-scorer section and a dedicated Iowa Hawkeyes section — team bets only for the Hawks, the way Iowa law requires.</p>
-            <span class="go">Open the board <span class="arr" aria-hidden="true">→</span></span>
-          </a>
-
-          <a class="board" data-cat="basketball" href="nba.html">
-            <span class="logo-box"><span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">NBA</span></span>
-            <span class="meta">NBA · Nightly</span>
-            <h3>NBA</h3>
-            <p>Nightly NBA picks built on net rating, pace and injury-adjusted minutes — plus a ranked player props section where opportunity counts as much as the matchup.</p>
-            <span class="go">Open the board <span class="arr" aria-hidden="true">→</span></span>
-          </a>
-
-          <a class="board" data-cat="basketball" href="college-basketball.html">
-            <span class="logo-box"><span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">COLLEGE BASKETBALL</span></span>
-            <span class="meta">College Basketball · Nightly</span>
-            <h3>College Basketball</h3>
-            <p>Efficiency-driven college hoops picks — adjusted offense and defense, tempo, and home court — with ranked team picks and player props every night.</p>
-            <span class="go">Open the board <span class="arr" aria-hidden="true">→</span></span>
-          </a>
+          <div class="board" data-cat="basketball">
+            <span class="logo-box"><span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">BASKETBALL</span></span>
+            <span class="meta">Basketball · Nightly</span>
+            <h3>Basketball</h3>
+            <p>Every basketball board in one place — pick your game:</p>
+            <ul class="board-links">
+              <li><a href="nba.html"><span><span class="hl-name">NBA</span><span class="hl-when">Nightly · Pro</span></span><span class="arr" aria-hidden="true">→</span></a></li>
+              <li><a href="college-basketball.html"><span><span class="hl-name">College Basketball</span><span class="hl-when">Nightly · College</span></span><span class="arr" aria-hidden="true">→</span></a></li>
+            </ul>
+          </div>
         </div>
       </section>
 
