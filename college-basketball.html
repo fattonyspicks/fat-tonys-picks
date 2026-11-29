@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="dark" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>NCAA Men's Basketball — Saturday, Nov 28, 2026</title>
@@ -14,18 +14,12 @@
     <style>
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
       a { padding-block: 0.35rem; }
-      :root {
-        --bg: #f4f2ec; --surface: #fffdf8; --surface-2: #eceade; --ink: #1c1a15; --ink-2: #57534a; --line: #d8d3c3;
-        --accent: #b33a1f; --accent-ink: #ffffff; --fan: #fdf3e3; --fan-line: #d99a2b; --fan-ink: #7a4d00;
-        --good: #1e6b3a; --good-bg: #e2efe4; --lean: #8a5a00; --lean-bg: #f7ecd2; --nobet: #5c574d; --nobet-bg: #e9e6dc; --unv: #a33b2e;
+      :root { color-scheme: dark;
+        --bg: #14120e; --surface: #1e1b16; --surface-2: #2a261e; --ink: #f0ead9; --ink-2: #b3ab97; --line: #3d382c;
+        --accent: #e05a38; --accent-ink: #ffffff; --fan: #33270f; --fan-line: #b97f22; --fan-ink: #f2c979;
+        --good: #7fc98f; --good-bg: #1d3323; --lean: #eec27a; --lean-bg: #38300f; --nobet: #b3ab97; --nobet-bg: #2a261e; --unv: #ef9a8a;
       }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #14120e; --surface: #1e1b16; --surface-2: #2a261e; --ink: #f0ead9; --ink-2: #b3ab97; --line: #3d382c;
-          --accent: #e05a38; --fan: #33270f; --fan-line: #b97f22; --fan-ink: #f2c979; --good: #7fc98f; --good-bg: #1d3323;
-          --lean: #eec27a; --lean-bg: #38300f; --nobet: #b3ab97; --nobet-bg: #2a261e; --unv: #ef9a8a;
-        }
-      }
+      
       * { box-sizing: border-box; }
       html { -webkit-text-size-adjust: 100%; }
       body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Barlow", system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.45; }
@@ -33,7 +27,7 @@
       .num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
       .head-row { display: flex; gap: 14px; align-items: center; border-bottom: 3px solid var(--ink); padding-bottom: 10px; }
       .head-logo { flex: none; width: 118px; height: auto; display: block; }
-      @media (prefers-color-scheme: dark) { .head-logo { background: #fffdf8; border-radius: 4px; padding: 4px 6px; } }
+      .head-logo { background: #fffdf8; border-radius: 4px; padding: 4px 6px; }
       @media (max-width: 480px) { .head-logo { width: 92px; } }
       .head-line { font-size: 0.92rem; line-height: 1.5; color: var(--ink-2); margin: 0; }
       .head-line strong { color: var(--ink); }
@@ -103,7 +97,10 @@
         .books .brow > div { padding: 6px 6px; font-size: 0.86rem; }
         .pick { grid-template-columns: 1.6rem 1fr auto; }
       }
-    </style>
+    
+/* dark-theme rollout: inverted band -> darkest band */
+.top-head{background:#0c0d0f;color:var(--ink)}
+</style>
   
 <style>
 .ftp-topbar{position:sticky;top:0;z-index:999;background:rgba(12,13,15,.97);border-bottom:2px solid #c9a227;font-family:Arial,Helvetica,sans-serif}
