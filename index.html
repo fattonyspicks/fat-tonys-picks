@@ -75,6 +75,12 @@
       .sec-sub{color:var(--muted);font-size:16px;margin:0 0 22px;max-width:64ch}
       .sec-sub.wide{max-width:none}
       .sec-sub.lead{font-size:14px;line-height:1.55}
+      .terms-group{font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin:22px 0 6px}
+      .terms{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin:0}
+      .terms>div{padding:9px 0;border-bottom:1px solid var(--line)}
+      .terms dt{font-weight:700;color:var(--ink);font-size:15px}
+      .terms dd{margin:2px 0 0;color:var(--muted);font-size:14px;line-height:1.5}
+      @media (max-width:640px){.terms{grid-template-columns:1fr}}
 
       /* strong picks — contained section, one compact line per pick */
       .strong-list{display:grid;grid-template-columns:1fr;gap:8px}
@@ -212,6 +218,7 @@
           <a href="#strong">Strong Picks</a>
           <a href="#boards">Boards</a>
           <a href="#method">The Method</a>
+          <a href="#terms">Terms</a>
           <a href="#follow">Follow</a>
         </nav>
       </div>
@@ -459,6 +466,38 @@
           <span class="book-chip"><small>Checked</small>bet365</span>
           <span class="book-chip"><small>Fair line</small>Market consensus</span>
         </div>
+      </section>
+
+            <!-- TERMS -->
+      <section class="block" id="terms" aria-labelledby="terms-h">
+        <div class="sec-head"><h2 id="terms-h">Reading the Board</h2><span class="rule" aria-hidden="true"></span></div>
+        <p class="sec-sub wide lead">The words on the game cards, in plain English. If a card ever reads like a foreign language, this is the translation.</p>
+        <h3 class="terms-group">The picks</h3>
+        <dl class="terms">
+          <div><dt>My Number</dt><dd>Our model's own line for a game, built before we ever look at the sportsbooks' prices.</dd></div>
+          <div><dt>Edge</dt><dd>The gap between My Number and the book's line. The bigger the gap, the stronger the opinion.</dd></div>
+          <div><dt>Strong pick</dt><dd>A real edge at high confidence: 3+ points on spreads, totals and moneylines, 5+ on player props, at a price we verified.</dd></div>
+          <div><dt>Lean</dt><dd>A real but smaller edge, 2&ndash;3 points. A lean, not a lock.</dd></div>
+          <div><dt>No Bet</dt><dd>No edge worth playing. Most games land here, and that's the point.</dd></div>
+          <div><dt>Verified price</dt><dd>Odds we actually saw at that book when the board was refreshed. If we can't see it, we don't print it.</dd></div>
+        </dl>
+        <h3 class="terms-group">The numbers on the cards</h3>
+        <dl class="terms">
+          <div><dt>Cover % / Win % / Hit %</dt><dd>The model's chance the pick itself comes in: covering the spread, winning the game, or the prop hitting.</dd></div>
+          <div><dt>EV (expected value)</dt><dd>What a bet is worth over time at that price. Positive EV means the price is tilted in your favor; negative means the book has the edge.</dd></div>
+          <div><dt>Public splits</dt><dd>How everyone else is betting: the share of tickets vs the share of actual money. When the money share is much bigger than the ticket share, the bigger bets are on that side.</dd></div>
+          <div><dt>Consensus line</dt><dd>The market-wide reference price, with the book's cut stripped out. The closest thing to the &quot;true&quot; line.</dd></div>
+        </dl>
+        <h3 class="terms-group">The bets themselves</h3>
+        <dl class="terms">
+          <div><dt>Spread</dt><dd>The handicap. The favorite has to win by more than the number; the underdog can lose by less &mdash; or win outright.</dd></div>
+          <div><dt>Cover</dt><dd>Beating the spread. A &minus;6.5 favorite covers by winning by 7 or more.</dd></div>
+          <div><dt>Moneyline</dt><dd>Just pick the winner, no points involved. Favorites cost more, underdogs pay more.</dd></div>
+          <div><dt>Total (Over/Under)</dt><dd>Both teams' combined score against a set number.</dd></div>
+          <div><dt>Player prop</dt><dd>A bet on one player's stats: yards, points, rebounds, and so on.</dd></div>
+          <div><dt>Anytime TD</dt><dd>The player scores a touchdown at any point in the game.</dd></div>
+          <div><dt>Best price &#9733;</dt><dd>The best odds for that pick among the books we check. The star marks it &mdash; always take the best price you're offered.</dd></div>
+        </dl>
       </section>
 
       <!-- BOOKS -->
