@@ -7,7 +7,7 @@
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>NFL Monday Night Dashboard</title>
-    <meta name="description" content="Fat Tony's Picks — Monday Night Football board: top picks, props and touchdown scorers for the Monday night game." />
+    <meta name="description" content="Fat Tony's Picks — Monday Night Football board, built fresh each week." />
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -28,34 +28,13 @@ body{font-size:13.5px}
 .sec-title{font-size:1.3rem}
 .game-head h3{font-size:1.15rem}
 
-h1{font-family:"Barlow Condensed",sans-serif;font-size:1.9rem;text-transform:uppercase;margin:18px 0 6px}
-.matchup-sub{color:var(--muted);font-size:.92rem;margin:0 0 6px}
-.plain-note{font-size:.88rem;color:var(--muted)}
-.crazy-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
-.crazy-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
-.crazy-odds{font-family:"Barlow Condensed",sans-serif;font-size:1.35rem;font-weight:700;color:var(--accent-ink)}
-.crazy-book{color:var(--muted);font-size:.8rem;font-weight:600}
-.pick-note{font-size:.82rem;color:var(--muted);margin:6px 0 0}
-.tag-lean{background:var(--warn-bg);color:var(--warn)}
-.tag-unv{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
-.tag-crazy{background:var(--fan);color:var(--warn);border:1px solid var(--fan-line)}
-table.kv{width:100%;border-collapse:collapse;font-size:.87rem}
-table.kv th{text-align:left;color:var(--muted);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:6px 8px 6px 0;vertical-align:top;white-space:nowrap}
-table.kv td{padding:6px 0;border-top:1px solid var(--line)}
-table.kv tr:first-child td,table.kv tr:first-child th{border-top:none}
-.box h3,.detail-block h3{font-family:"Barlow Condensed",sans-serif;font-size:1.15rem;text-transform:uppercase;margin:0 0 7px}
-.game-picks{list-style:none;padding:0;margin:0}
-.game-picks li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:.88rem}
-.game-picks li:last-child{border-bottom:none}
-.gp-edge{color:var(--muted);font-size:.8rem}
-ul.tight{margin:5px 0 0;padding-left:17px}
-ul.tight li{margin-bottom:3px;font-size:.87rem}
+h1{font-family:"Barlow Condensed",sans-serif;font-size:1.9rem;text-transform:uppercase;margin:20px 0 8px}
+.matchup-sub{color:var(--muted);font-size:.95rem;max-width:560px}
 </style>
   
 <style>
 .ftp-topbar{position:sticky;top:0;z-index:999;background:rgba(12,13,15,.97);border-bottom:2px solid #c9a227;font-family:Arial,Helvetica,sans-serif}
 .ftp-topbar-in{max-width:1100px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:20px;min-height:52px;flex-wrap:wrap}
-html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:120px}}
 .ftp-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#f5f2ea;flex-shrink:0}
 .ftp-mark{width:32px;height:32px;border-radius:8px;background:#c9a227;color:#1a1405;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;letter-spacing:.03em}
 .ftp-name{font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;line-height:1;white-space:nowrap}
@@ -71,12 +50,12 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Fat Tony's Picks" />
     <meta property="og:title" content="NFL Monday Night Dashboard" />
-    <meta property="og:description" content="Fat Tony's Picks — Monday Night Football board: top picks, props and touchdown scorers for the Monday night game." />
+    <meta property="og:description" content="Fat Tony's Picks — Monday Night Football board, built fresh each week." />
     <meta property="og:url" content="https://fattonyspicks.github.io/fat-tonys-picks/nfl-monday-night.html" />
     <meta property="og:image" content="https://fattonyspicks.github.io/fat-tonys-picks/og-image-v2.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="NFL Monday Night Dashboard" />
-    <meta name="twitter:description" content="Fat Tony's Picks — Monday Night Football board: top picks, props and touchdown scorers for the Monday night game." />
+    <meta name="twitter:description" content="Fat Tony's Picks — Monday Night Football board, built fresh each week." />
     <meta name="twitter:image" content="https://fattonyspicks.github.io/fat-tonys-picks/og-image-v2.png" />
   </head>
   <body>
@@ -99,179 +78,17 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
 
       <header class="header-wrap">
 <span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">NFL</span>
-<p class="header-line">Last refreshed: Thursday, November 26, 2026 at 10:33 AM CST</p>
+<p class="header-line">Last refreshed: Tuesday, December 1, 2026 at 9:08 PM CST</p>
 </header>
 
       <h1>Monday Night Football</h1>
-      <p class="matchup-sub"><b>Carolina Panthers (5-5) at Tampa Bay Buccaneers (3-7)</b> — 7:15 PM CST · Raymond James Stadium, Tampa, FL · ESPN</p>
+      <p class="matchup-sub">The Monday Night board is built fresh each week — new picks post when the NFL week starts. Check back Thursday.</p>
 
-      <!-- ============ TOP PICKS ============ -->
-<div class="top">
-<div class="top-head"><h2>★ Top Picks for the Day</h2></div>
-<div class="top-body">
+      <!-- Game card header template (badge slot — one badge per card, game's best tier):
+           <div class="game"><div class="game-head"><h3>Away at Home</h3><span class="badges"><span class="badge green">Strong pick</span></span><span class="venue">...</span></div><div class="game-body">...</div></div>
+           Tiers: Strong pick = class "badge green"; Lean pick / No Bet = class "badge". -->
 
-<div class="subhead">Teams</div>
 
-<div class="none-note">No team market clears the bar tonight — My Number (TB −3.8 / total 43.6 / TB 63%) sits within a point of the market on everything, and the one dissenting model points the other way entirely. All three are No Bet, stated plainly.</div>
-
-<div class="subhead">Players</div>
-
-<div class="pick">
-<span class="rank">1</span>
-<div class="pick-main">
-<div class="pick-line">★ Best — Tetairoa McMillan (Panthers) Over 54.5 receiving yards at Buccaneers <span class="price">— DraftKings -113 (aggregator)</span> <span class="tag tag-unv">Price UNVERIFIED</span></div>
-<div class="pick-sub">Panthers at Buccaneers · Mon 7:15 PM CST · Projections 61–74 receiving yards (Stats Insider / NFLDraftBuzz) vs line 54.5 · Contingent: McMillan is Questionable — if he doesn't play, no play</div>
-</div>
-
-<div class="conf"><span class="badge lean">Lean</span></div>
-</div>
-
-<div class="pick">
-<span class="rank">2</span>
-<div class="pick-main">
-<div class="pick-line">Bucky Irving (Buccaneers) Over 81.5 rushing yards vs Panthers <span class="price">— -113 (aggregator)</span> <span class="tag tag-unv">Price UNVERIFIED</span></div>
-<div class="pick-sub">Panthers at Buccaneers · Mon 7:15 PM CST · Projected ~85 rushing yards (DraftBuzz) vs line 81.5 · Edge +3.5 yds</div>
-</div>
-
-<div class="conf"><span class="badge lean">Lean</span></div>
-</div>
-
-<div class="pick">
-<span class="rank">3</span>
-<div class="pick-main">
-<div class="pick-line">Chuba Hubbard (Panthers) Over 2.5 receptions at Buccaneers <span class="price">— theScore -140 (aggregator)</span> <span class="tag tag-unv">Price UNVERIFIED</span></div>
-<div class="pick-sub">Panthers at Buccaneers · Mon 7:15 PM CST · Averaging 3.1 receptions per game (4.0 over his last 5) vs line 2.5</div>
-</div>
-
-<div class="conf"><span class="badge lean">Lean</span></div>
-</div>
-
-<div class="subhead">Touchdown Scorers</div>
-
-<div class="none-note">No touchdown scorer clears the bar tonight — at every published price the implied probability meets or beats the best published model probability, and no price is live-verified at the three books. First TD and 2+ TDs: no pick (UNVERIFIED).</div>
-</div>
-</div>
-
-<!-- ============ CRAZY BETS ============ -->
-<section>
-<h2 class="sec-title">Crazy Bets</h2>
-<p class="note">Lottery-ticket parlays — high-variance, <b>not</b> Strong/Lean picks. Panthers at Buccaneers, 7:15 PM CST. Combined odds computed from the legs' prices; every ticket carries at least one UNVERIFIED leg — check the ticket before placing.</p>
-
-<div class="card crazy-card">
-<div class="crazy-head"><span class="crazy-odds">+588</span> <span class="crazy-book">computed · UNVERIFIED</span> <span class="tag tag-crazy">Lottery ticket</span></div>
-<ul class="legs">
-<li><b>Tampa Bay Buccaneers −3 vs Panthers</b> -107 (DraftKings live)</li>
-<li><b>Over 43.5 — Panthers at Buccaneers</b> -110 (DraftKings live)</li>
-<li><b>Bucky Irving Anytime TD vs Panthers</b> -116 (Kalshi via DFStud aggregator — UNVERIFIED)</li>
-</ul>
-<p class="pick-note">Math: 1.935 × 1.909 × 1.862 = 6.88 → computed +588.</p>
-</div>
-
-<div class="card crazy-card">
-<div class="crazy-head"><span class="crazy-odds">+655</span> <span class="crazy-book">computed · UNVERIFIED</span> <span class="tag tag-crazy">Lottery ticket</span></div>
-<ul class="legs">
-<li><b>Carolina Panthers +3 at Buccaneers</b> -112 (DraftKings live)</li>
-<li><b>Under 43.5 — Panthers at Buccaneers</b> -109 (DraftKings live)</li>
-<li><b>Chuba Hubbard Anytime TD at Buccaneers</b> +108 (NoVig aggregator — UNVERIFIED)</li>
-</ul>
-<p class="pick-note">Math: 1.893 × 1.917 × 2.08 = 7.55 → computed +655.</p>
-</div>
-
-<div class="card crazy-card">
-<div class="crazy-head"><span class="crazy-odds">+826</span> <span class="crazy-book">computed · UNVERIFIED</span> <span class="tag tag-crazy">Lottery ticket</span></div>
-<ul class="legs">
-<li><b>Tetairoa McMillan Over 54.5 receiving yards at Buccaneers</b> -113 (DraftKings via DFStud — UNVERIFIED)</li>
-<li><b>Tetairoa McMillan Anytime TD at Buccaneers</b> +200 (BetMGM aggregator — UNVERIFIED)</li>
-<li><b>Tampa Bay Buccaneers ML vs Panthers</b> -157 (DraftKings live)</li>
-</ul>
-<p class="pick-note">Math: 1.885 × 3.00 × 1.637 = 9.26 → computed +826. Dead if McMillan (Questionable, foot) sits.</p>
-</div>
-
-<div class="card crazy-card">
-<div class="crazy-head"><span class="crazy-odds">+1012</span> <span class="crazy-book">computed · UNVERIFIED</span> <span class="tag tag-crazy">Lottery ticket</span></div>
-<ul class="legs">
-<li><b>Bucky Irving First TD vs Panthers</b> +475 (theScore aggregator — UNVERIFIED)</li>
-<li><b>Tampa Bay Buccaneers −3 vs Panthers</b> -107 (DraftKings live)</li>
-</ul>
-<p class="pick-note">Math: 5.75 × 1.935 = 11.12 → computed +1012.</p>
-</div>
-</section>
-
-<!-- ============ DETAILED GAME CARD ============ -->
-<section>
-<h2 class="sec-title">Game Card</h2>
-<div class="game">
-<div class="game-head">
-<h3>Carolina Panthers (5-5) at Tampa Bay Buccaneers (3-7)</h3>
-<span class="badges"><span class="badge">Lean pick</span></span>
-<span class="venue">7:15 PM CST · Raymond James Stadium, Tampa, FL · ESPN · Monday, November 30, 2026</span>
-</div>
-<div class="game-body">
-
-<div class="box">
-<h3>My Number — published models (Thu Nov 26)</h3>
-<table class="kv">
-<tr><th>Spread</th><td>Buccaneers by <b>3.8</b> (median of seven published models) vs market TB −3</td></tr>
-<tr><th>Total</th><td><b>43.6</b> vs market 43.5</td></tr>
-<tr><th>TB win prob.</th><td><b>63%</b> (TheSportsWire core average; FPI 67% high, Dimers 60.4% low)</td></tr>
-</table>
-<p style="margin-top:6px;"><b>Cross-checks:</b> ESPN FPI TB by 4.5, 67% win · Dimers TB by 3 (total 43) · Covers AI TB by 6 (total 46) · Innerpulse TB by 6, 68% · Stats Insider TB by 2 (total 42). <b>Outlier:</b> NFLDraftBuzz sim has <b>Carolina by 4.1, 66%</b> — the opposite side; that disagreement is why confidence is cut. DAEPA / DepthRoom / Prediction Tracker: no published number found Thu — UNVERIFIED. <b>No numeric injury adjustment is claimed</b> — no named source quantifies Mayfield's limitation in snaps lost; that is a stated gap, not a hidden one. Rest: both teams played Sun Nov 22 (8 days), no adjustment.</p>
-</div>
-
-<div class="box">
-<h3>Lines</h3>
-<table class="kv">
-<tr><th>Spread</th><td>DraftKings: <b>TB −3 −107 / CAR +3 −112</b> (verified live Thu) · FanDuel: CAR +3 −104</td></tr>
-<tr><th>Total</th><td><b>43.5</b> — DK Over −110 / Under −109 (live) · FanDuel aggregator O −115 / U −105</td></tr>
-<tr><th>Moneyline</th><td>DK: <b>TB −157 / CAR +132</b> (live) · FanDuel: TB −162 / CAR +136</td></tr>
-<tr><th>Consensus</th><td>VegasInsider Week 12: TB −3, total 43.5, ML −157/+132 — matches DraftKings; no staleness flag</td></tr>
-<tr><th>Movement</th><td>Spread −2.5 → −3 (lands ON the key number 3 — push now live); total 44.5 → 43.5 (ESPN). Openers conflict across sources (spread −1.5 to −2.5; totals 42.5–44.5) — no single opener verified</td></tr>
-</table>
-<p class="note">Not verified this run: Fanatics.</p>
-</div>
-
-<div class="box">
-<h3>Public vs Sharp</h3>
-<ul class="tight">
-<li><b>CONFLICTING — no clean sharp conclusion is claimed.</b></li>
-<li>WiseGuyTeam (Thu 7:48 AM CST): DraftKings spread bets CAR 52% / TB 48%, but <b>money CAR 26% / TB 74%</b>; Circa spread money <b>98% on Tampa Bay</b>.</li>
-<li>TheBettingInsider (36-book consensus): majority of spread bets <b>and</b> money on <b>Carolina</b> — the opposite read; Over drew 81% of bets / 79% of money.</li>
-<li>Covers (Nov 24): Kalshi moneyline TB 58%, spread TB 53%.</li>
-</ul>
-</div>
-
-<div class="box">
-<h3>Weather</h3>
-<p><b>Monday night, Tampa (Weather.com, read Thu):</b> rain <b>80%</b> (0.38 in), low 68°F, wind ENE 6 mph, humidity 94%. Wind is a non-factor; rain is the factor — wet ball, run lean (Tampa Bay is the No. 1 rushing offense at 159.5 yds/game, per VegasOdds). Qualitative −0 to −1 on the total only — it does not create a bet at 43.5.</p>
-</div>
-
-<div class="box">
-<h3>Injuries</h3>
-<ul class="tight">
-<li><b>Baker Mayfield (TB QB) — plantar fasciitis / foot, plus an earlier dislocated right thumb.</b> Played Week 11 at Detroit after a DNP Wednesday (20/33, 187 yds, 2 TD) wearing a special orthotic; Bowles says he is "managing" both. <b>Week 12 status UNCONFIRMED</b> — because of the Monday game, Tampa Bay's first official report is due Thursday afternoon. Backup if he can't go: Jalon Daniels.</li>
-<li><b>Tetairoa McMillan (CAR WR) — Questionable (foot).</b> DNP Wednesday (unofficial report); Canales "optimistic" he plays Monday. 55 rec / 731 yds / 4 TD. If he is limited or out, usage flows to Jalen Coker and Xavier Legette.</li>
-<li><b>Tampa Bay:</b> CB Jacob Parrish (back) returned to practice Wednesday, Bowles optimistic; CB Benjamin Morrison (hamstring) DNP Wednesday; DT Elijah Simmons (concussion) returned Wednesday. WR Jalen McMillan (PCL, IR) opened his 21-day return window Wednesday — a Thursday aggregator claim that he is "ruled out" for Monday is <b>UNVERIFIED</b>. S Antoine Winfield Jr. (ankle) was listed Questionable in the SI / DK Network reports; a "ruled out" aggregator claim is likewise <b>UNVERIFIED</b>.</li>
-<li><b>Carolina:</b> CB Jaycee Horn (quad tear) on IR; G Brady Christensen (hamstring) season-ending IR; RB Jonathon Brooks (core) practice window open, role-dependent — Chuba Hubbard absorbs the RB usage meanwhile; LB Bobby Okereke (foot) Questionable, inactive Weeks 10–11.</li>
-</ul>
-</div>
-
-<div class="box">
-<h3>Key Numbers</h3>
-<p>The spread sits <b>on 3</b> — the biggest key number in football — so the push is live on the single most likely margin, and My Number (−3.8) doesn't clear it by enough to bet. Both teams are on equal rest. Carolina allows a <b>league-high 14 rushing TDs to RBs</b> (USA Today) and Tampa Bay ran for <b>258 yards</b> in the Week 7 meeting (Covers AI) — matchup color behind the Irving rushing Lean, not a team bet.</p>
-</div>
-<div class="box full">
-<h3>Picks for This Game</h3>
-<ul class="game-picks">
-<li><span class="gp-name">Tetairoa McMillan Over 54.5 receiving yards — DraftKings -113 (aggregator)</span> <span class="tag tag-lean">Lean</span> <span class="gp-edge">Price UNVERIFIED · contingent on McMillan playing</span></li>
-<li><span class="gp-name">Bucky Irving Over 81.5 rushing yards — -113 (aggregator)</span> <span class="tag tag-lean">Lean</span> <span class="gp-edge">Thin edge · price UNVERIFIED</span></li>
-<li><span class="gp-name">Chuba Hubbard Over 2.5 receptions — theScore -140 (aggregator)</span> <span class="tag tag-lean">Lean</span> <span class="gp-edge">Volume Lean · price UNVERIFIED</span></li>
-</ul>
-<p class="plain-note">No team bet and no TD bet tonight: spread edge 0.8 pts, total edge 0.1 pt, and every TD price's implied probability meets or beats the model. No Bet is the board's answer on those markets.</p>
-</div>
-</div>
-</div>
-</section>
-
-</div>
+      </div>
 </body>
 </html>
