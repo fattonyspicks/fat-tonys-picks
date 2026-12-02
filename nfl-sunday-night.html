@@ -7,7 +7,7 @@
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>NFL Sunday Night Dashboard</title>
-    <meta name="description" content="Fat Tony's Picks — Sunday Night Football board: top picks, props and touchdown scorers for the Sunday night game." />
+    <meta name="description" content="Fat Tony's Picks — Sunday Night Football board, built fresh each week." />
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -28,16 +28,13 @@ body{font-size:13.5px}
 .sec-title{font-size:1.3rem}
 .game-head h3{font-size:1.15rem}
 
-.badge.crazy{background:var(--fan);color:var(--warn);border:1px solid var(--fan-line)}
-.dim{color:var(--muted)}
-.game-body-flow{padding:12px 16px 16px}
-.tag-unv-note{display:inline-block;margin-top:4px}
+h1{font-family:"Barlow Condensed",sans-serif;font-size:1.9rem;text-transform:uppercase;margin:20px 0 8px}
+.matchup-sub{color:var(--muted);font-size:.95rem;max-width:560px}
 </style>
   
 <style>
 .ftp-topbar{position:sticky;top:0;z-index:999;background:rgba(12,13,15,.97);border-bottom:2px solid #c9a227;font-family:Arial,Helvetica,sans-serif}
 .ftp-topbar-in{max-width:1100px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:20px;min-height:52px;flex-wrap:wrap}
-html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:120px}}
 .ftp-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#f5f2ea;flex-shrink:0}
 .ftp-mark{width:32px;height:32px;border-radius:8px;background:#c9a227;color:#1a1405;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;letter-spacing:.03em}
 .ftp-name{font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;line-height:1;white-space:nowrap}
@@ -53,12 +50,12 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Fat Tony's Picks" />
     <meta property="og:title" content="NFL Sunday Night Dashboard" />
-    <meta property="og:description" content="Fat Tony's Picks — Sunday Night Football board: top picks, props and touchdown scorers for the Sunday night game." />
+    <meta property="og:description" content="Fat Tony's Picks — Sunday Night Football board, built fresh each week." />
     <meta property="og:url" content="https://fattonyspicks.github.io/fat-tonys-picks/nfl-sunday-night.html" />
     <meta property="og:image" content="https://fattonyspicks.github.io/fat-tonys-picks/og-image-v2.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="NFL Sunday Night Dashboard" />
-    <meta name="twitter:description" content="Fat Tony's Picks — Sunday Night Football board: top picks, props and touchdown scorers for the Sunday night game." />
+    <meta name="twitter:description" content="Fat Tony's Picks — Sunday Night Football board, built fresh each week." />
     <meta name="twitter:image" content="https://fattonyspicks.github.io/fat-tonys-picks/og-image-v2.png" />
   </head>
   <body>
@@ -81,130 +78,17 @@ html{scroll-padding-top:80px}@media (max-width:640px){html{scroll-padding-top:12
 
       <header class="header-wrap">
 <span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">NFL</span>
-<p class="header-line">Last refreshed: Thursday, November 26, 2026 at 10:31 AM CST</p>
+<p class="header-line">Last refreshed: Tuesday, December 1, 2026 at 9:08 PM CST</p>
 </header>
 
-      <div class="top">
-<div class="top-head"><h2>★ Top Picks for the Day</h2></div>
-<div class="top-body">
+      <h1>Sunday Night Football</h1>
+      <p class="matchup-sub">The Sunday Night board is built fresh each week — new picks post when the NFL week starts. Check back Thursday.</p>
 
-<p class="note">Las Vegas Raiders (4-7) at Cleveland Browns (6-4) · Sun Nov 29, 7:20 PM CST · Huntington Bank Field, Cleveland · NBC/Peacock. Matchup CONFIRMED Thursday: NBC's SNF schedule (press release, Nov 24) and Raiders.com both have this game flexed into Sunday night — Patriots at Chargers was flexed OUT to Sunday afternoon, which is where the conflicting TV listing came from.</p>
+      <!-- Game card header template (badge slot — one badge per card, game's best tier):
+           <div class="game"><div class="game-head"><h3>Away at Home</h3><span class="badges"><span class="badge green">Strong pick</span></span><span class="venue">...</span></div><div class="game-body">...</div></div>
+           Tiers: Strong pick = class "badge green"; Lean pick / No Bet = class "badge". -->
 
-<div class="subhead">Teams</div>
 
-<div class="none-note">No team pick clears the bar tonight.</div>
-
-<div class="subhead">Players</div>
-
-<div class="pick">
-<div class="rank">1</div>
-<div class="pick-main">
-<div class="pick-line">Brock Bowers (Raiders) Over 66.5 receiving yards at Browns — <span class="price">−110 ★</span> <span class="note">DraftKings via DFStud</span></div>
-<div class="pick-sub">Las Vegas at Cleveland · Sun 7:20 PM CST · Projected 72.6 receiving yards (Optimal-Bet) vs line 66.5 · Edge +6.1 yds · Contingent: Bowers is Questionable — if he is inactive, no play.</div>
-</div>
-<div class="conf"><span class="badge lean">Lean</span><span class="tag unv">Price UNVERIFIED</span></div>
-</div>
-
-<div class="subhead">Touchdown Scorers</div>
-
-<div class="pick">
-<div class="rank">1</div>
-<div class="pick-main">
-<div class="pick-line"><span class="star">★</span> Brock Bowers (Raiders) Anytime TD at Browns — <span class="price">+270 ★</span> <span class="note">Fanatics via DFStud</span></div>
-<div class="pick-sub">Las Vegas at Cleveland · Sun 7:20 PM CST · Model 36% anytime vs 27.0% implied at +270 · Contingent: Bowers is Questionable — if he is inactive, there is no TD pick on this board.</div>
-</div>
-<div class="conf"><span class="badge lean">Lean</span><span class="stake">★ Best TD pick</span><span class="tag unv">Price UNVERIFIED</span></div>
-</div>
-
-<p class="note">First TD and 2+ TDs: no pick — no published model probabilities paired with verified prices at the three books (UNVERIFIED).</p>
-</div>
-</div>
-
-<section>
-<h2 class="sec-title">Crazy Bets</h2>
-<div class="panel">
-
-<p class="note">Lottery tickets — NOT Strong/Lean picks. Combined odds computed from the legs' prices and labeled computed; every ticket below carries at least one UNVERIFIED leg, so check the ticket before placing.</p>
-
-<div class="pick">
-<div class="rank">1</div>
-<div class="pick-main">
-<div class="pick-line">Browns −4.5 × Under 40.5 × Judkins Anytime TD — <span class="price">+624</span></div>
-<div class="pick-sub">Legs: CLE −4.5 −105 (DraftKings live) × Under 40.5 −117 (DraftKings live) × Quinshon Judkins Anytime TD +100 (BetMGM aggregator — UNVERIFIED). Math: 1.952 × 1.855 × 2.00 = 7.24 → computed +624.</div>
-</div>
-<div class="conf"><span class="badge crazy">Crazy Bet · computed · UNVERIFIED</span></div>
-</div>
-
-<div class="pick">
-<div class="rank">2</div>
-<div class="pick-main">
-<div class="pick-line">Raiders +4.5 × Over 40.5 × Bowers Anytime TD — <span class="price">+1269</span></div>
-<div class="pick-sub">Legs: LV +4.5 −114 (DraftKings live) × Over 40.5 −103 (DraftKings live) × Brock Bowers Anytime TD +270 (Fanatics aggregator — UNVERIFIED; void as a board construction if Bowers is inactive). Math: 1.877 × 1.971 × 3.70 = 13.69 → computed +1269.</div>
-</div>
-<div class="conf"><span class="badge crazy">Crazy Bet · computed · UNVERIFIED</span></div>
-</div>
-
-<div class="pick">
-<div class="rank">3</div>
-<div class="pick-main">
-<div class="pick-line">Browns ML × Bowers Over 66.5 rec yds × Jeanty Anytime TD — <span class="price">+613</span></div>
-<div class="pick-sub">Legs: CLE ML −244 (DraftKings live) × Brock Bowers Over 66.5 receiving yards −110 (DraftKings via DFStud aggregator — UNVERIFIED) × Ashton Jeanty Anytime TD +165 (Fanatics aggregator — UNVERIFIED). Math: 1.410 × 1.909 × 2.65 = 7.13 → computed +613.</div>
-</div>
-<div class="conf"><span class="badge crazy">Crazy Bet · computed · UNVERIFIED</span></div>
-</div>
-</div>
-</section>
-
-<section>
-<h2 class="sec-title">Game Card</h2>
-
-<div class="game">
-<div class="game-head">
-<h3>Las Vegas Raiders (4-7) at Cleveland Browns (6-4)</h3>
-<span class="badges"><span class="badge">Lean pick</span></span>
-<span class="venue">Huntington Bank Field, Cleveland · Sun Nov 29, 7:20 PM CST · NBC/Peacock · Flexed into Sunday Night Football (confirmed Thu)</span>
-</div>
-<div class="game-body">
-<div class="box">
-<h4>My Number</h4>
-<p>My Spread: Cleveland −4.5 · My Total: 41.5 · My Win Prob: Cleveland 67%.</p>
-<p class="dim">Inputs: ESPN FPI Cleveland by 4.5 / 68% · NFLDraftBuzz sim Cleveland by 8.1 / 80% (total 33) · Innerpulse Cleveland by 7.9 / 73% (total 43.2) · TheSportsWire core average Cleveland by 4.0 / 63% · Covers AI Cleveland by 4 (total 44) · Mike Clay Cleveland by 9 / 79% (total 51.6). DAEPA / DepthRoom / Prediction Tracker: no published number found Thu — UNVERIFIED. My Total was 43.5 pre-weather, cut −2 for rain/wind. Rest/travel: Cleveland is off its bye; Las Vegas plays its third road game in four weeks (+0.5 qualitative to Cleveland, absorbed in rounding).</p>
-
-<div class="box">
-</div>
-<h4>Market</h4>
-<p>DraftKings (verified live Thu morning): LV +4.5 −114 / CLE −4.5 −105 · Total 40.5 (Over −103 / Under −117) · ML LV +201 / CLE −244.</p>
-<p class="dim">Movement: Cleveland −2.5 → −4.5 (crossed the key number 3); total 39.5 → 40.5. Spread opener conflicts across sources (−1.5 vs −2.5) — UNVERIFIED. Consensus reference (VegasOdds, Thu 4:26 AM CT): Cleveland −4.5, ML Cleveland −233 — inside the 15¢ staleness band vs DraftKings.</p>
-
-<div class="box full">
-</div>
-<h4>Lines</h4>
-<div class="books">
-<div class="bookrow"><span class="bk">DraftKings</span><span>Spread <b>CLE -4.5 -105</b> · LV +4.5 -114 · Total <b>40.5</b> · Under -117 · ML <b>CLE -244</b> · LV +201</span></div>
-</div>
-<p class="note">Not verified this run: Fanatics, FanDuel. Aggregator TD prices for this game (WinDaily/DFStud) appear in the picks above, flagged.</p>
-
-<div class="box">
-</div>
-<h4>Game Notes</h4>
-<p>Weather (Weather.com, read Thu): Sunday night rain 90% (0.31 in), low 42°F, wind WSW 20 mph at an outdoor lakeside stadium — the largest weather adjustment on the Week 12 board (−2 to My Total) and a cut to both passing games.</p>
-<p>Quarterbacks: rookie Fernando Mendoza (No. 1 pick) starts for Las Vegas — 267 yards and 3 TD at Denver in Week 11, but 11 sacks taken in 2 starts. Deshaun Watson starts for Cleveland — no TD pass in four straight starts.</p>
-<p class="dim">Public vs sharp: unavailable from named sources Thursday — WiseGuy lists no bets/handle % for this game. UNVERIFIED; no claim made.</p>
-
-<div class="box">
-</div>
-<h4>Injuries</h4>
-<ul class="inj">
-<li><b>Las Vegas questionable:</b> TE Brock Bowers (ankle/quad) — inactive vs Denver, limited Wednesday, Kubiak "optimistic" he plays. If he is out, Jack Bech (8 rec / 88 yds vs Denver) and Ashton Jeanty absorb his targets.</li>
-<li><b>Las Vegas DNP Wednesday:</b> DT Adam Butler (concussion), DT Tim Keenan III (knee); DT Tonka Hemingway (stinger) limited.</li>
-<li><b>Cleveland DNP Wednesday:</b> WR Denzel Boston (quad), DE Derek Barnett (hamstring), G Austin Barber (knee), DE Isaiah McGuire (calf). Cleveland's Wednesday report is its first of the week (off the bye).</li>
-<li><b>Cleveland questionable (aggregator reports):</b> TE Harold Fannin Jr., S Ronnie Hickman (concussion). If Boston is out, KC Concepcion and Jerry Jeudy absorb WR usage.</li>
-</ul>
-</div>
-</div>
-
-</div>
+      </div>
 </body>
 </html>
-</div>
-</section>
