@@ -36,6 +36,7 @@
       .topbar-in{display:flex;align-items:center;gap:20px;min-height:58px}
       .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--hero-ink);flex-shrink:0}
       .brand-mark{width:36px;height:36px;border-radius:9px;background:var(--gold);color:var(--gold-ink);display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:19px;letter-spacing:.02em}
+      img.brand-mark{object-fit:cover;background:none}
       .brand-name{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:23px;letter-spacing:.04em;text-transform:uppercase;line-height:1;white-space:nowrap}
       .brand-name em{font-style:normal;color:var(--gold-bright)}
       .topnav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
@@ -180,18 +181,22 @@
       
 
       /* follow */
-      .follow{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+      .follow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+      @media (max-width:1000px){ .follow{grid-template-columns:repeat(2,1fr)} }
       @media (max-width:820px){ .follow{grid-template-columns:1fr} }
       .social{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
       .social .plat{font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;margin:0 0 4px}
       .social .handle{font-weight:700;color:var(--gold-bright);font-size:16px;margin:0 0 8px}
       .social p{margin:0;font-size:14.5px;color:var(--ink-2);line-height:1.55}
+      a.social{display:block;text-decoration:none;color:inherit}
+      a.social:hover{border-color:var(--gold)}
       .social .first{display:inline-block;margin-top:12px;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;background:var(--gold);color:var(--gold-ink);padding:5px 9px;border-radius:6px}
 
       footer{margin-top:56px;background:var(--hero-bg);color:#b9b5a6}
       .foot-in{padding:34px 0 40px}
       .foot-brand{font-family:"Barlow Condensed",sans-serif;font-size:26px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--hero-ink)}
       .foot-brand em{font-style:normal;color:var(--gold-bright)}
+      .foot-logo{width:38px;height:38px;border-radius:9px;vertical-align:-10px;margin-right:11px}
       footer p{font-size:13.5px;line-height:1.6;max-width:none;margin:10px 0 0}
       footer .fine{color:#7e7a6c;font-size:12.5px;margin-top:16px}
     </style>
@@ -211,7 +216,7 @@
     <header class="topbar">
       <div class="wrap topbar-in">
         <a class="brand" href="#top" aria-label="Fat Tony's Picks — home">
-          <span class="brand-mark" aria-hidden="true">FT</span>
+          <img class="brand-mark" src="logo.png" alt="" aria-hidden="true">
           <span class="brand-name">Fat Tony's <em>Picks</em></span>
         </a>
         <nav class="topnav" aria-label="Site">
@@ -549,33 +554,39 @@
       <!-- FOLLOW -->
       <section class="block" id="follow" aria-labelledby="follow-h">
         <div class="sec-head"><h2 id="follow-h">Follow Along</h2><span class="rule" aria-hidden="true"></span></div>
-        <p class="sec-sub wide lead">The accounts are rolling out now, X first. The daily 60-second board tour and the day's top picks, posted where the conversation is — and every platform points back here. This site is home base.</p>
+        <p class="sec-sub wide lead">Every account is live now. The daily 60-second board tour and the day's top picks, posted where the conversation is — and every platform points back here. This site is home base.</p>
         <div class="follow">
-          <div class="social">
+          <a class="social" href="https://x.com/FatTonysPicks" target="_blank" rel="noopener">
             <h3 class="plat">X</h3>
             <p class="handle">@FatTonysPicks</p>
             <p>Where it starts. Real-time picks, live game talk and the daily board tour video — the fastest-moving sports conversation anywhere.</p>
-            <span class="first">Launching first</span>
-          </div>
-          <div class="social">
+            <span class="first">Follow on X</span>
+          </a>
+          <a class="social" href="https://www.instagram.com/fattonyspicks/" target="_blank" rel="noopener">
+            <h3 class="plat">Instagram</h3>
+            <p class="handle">@fattonyspicks</p>
+            <p>The day's top picks in the feed and the board tour in Reels — the same model numbers, nothing dressed up.</p>
+            <span class="first">Follow on Instagram</span>
+          </a>
+          <a class="social" href="https://www.youtube.com/@FatTonysPicks" target="_blank" rel="noopener">
             <h3 class="plat">YouTube</h3>
             <p class="handle">@FatTonysPicks</p>
             <p>The weekly recap and the longer breakdowns — every board walked through pick by pick.</p>
-            <span class="first">Coming next</span>
-          </div>
-          <div class="social">
+            <span class="first">Follow on YouTube</span>
+          </a>
+          <a class="social" href="https://www.tiktok.com/@fattonyspicks" target="_blank" rel="noopener">
             <h3 class="plat">TikTok</h3>
-            <p class="handle">@FatTonysPicks</p>
+            <p class="handle">@fattonyspicks</p>
             <p>The 60-second tour in short form — analysis and stats only, pointed back at the boards here for the full card.</p>
-            <span class="first">Coming next</span>
-          </div>
+            <span class="first">Follow on TikTok</span>
+          </a>
         </div>
       </section>
     </main>
 
     <footer>
       <div class="wrap foot-in">
-        <div class="foot-brand">Fat Tony's <em>Picks</em></div>
+        <div class="foot-brand"><img class="foot-logo" src="logo.png" alt="">Fat Tony's <em>Picks</em></div>
         <p>Fat Tony's Picks publishes sports analysis and opinions for entertainment. Picks are not a guarantee of any outcome, and no pick here is financial advice. Prices shown on the boards are verified at the time of each refresh and move fast — check your book before you play.</p>
         <p class="fine">21+ only. If gambling stops being fun, help is available at 1-800-GAMBLER. © 2026 Fat Tony's Picks.</p>
       </div>
