@@ -209,6 +209,13 @@
 .book-cell span{display:block;margin-top:4px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#a3a093}
 @media (max-width:900px){.books-row{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:520px){.books-row{grid-template-columns:repeat(2,1fr)}}
+
+      .board-row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#1a1b1f;border:1px solid #2c2d33;border-radius:10px;padding:14px 16px;margin:8px 0 0;text-decoration:none;color:#f0efe9}
+      .board-name{font-weight:700;font-size:16.5px}
+      .board-go{color:#e8bc3a;font-weight:800;font-size:18px}
+      .follow-row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#1a1b1f;border:1px solid #2c2d33;border-radius:10px;padding:14px 16px;margin:8px 0 0;text-decoration:none;color:#f0efe9}
+      .follow-plat{font-weight:700;font-size:16.5px}
+      .follow-handle{color:#a3a093;font-size:14.5px;margin-left:10px}
 </style>
   
     <meta property="og:type" content="website" />
@@ -435,44 +442,16 @@
       <!-- BOARDS -->
       <section class="block" id="boards" aria-labelledby="boards-h">
         <div class="sec-head"><h2 id="boards-h">The Boards</h2><span class="rule" aria-hidden="true"></span></div>
-        <p class="sec-sub wide">Every board in one place, grouped by sport and updated all season. Top picks up top, every game below — spreads, totals, moneylines, props and touchdown scorers, each at the best verified price across the three books.</p>
-        <div class="filters" role="group" aria-label="Filter boards">
-          <button type="button" data-filter="all" aria-pressed="true">All boards</button>
-          <button type="button" data-filter="football" aria-pressed="false">Football</button>
-          <button type="button" data-filter="basketball" aria-pressed="false">Basketball</button>
-        </div>
-        <div class="boards" id="boardGrid">
-
-          <div class="board" data-cat="football">
-            <span class="logo-box"><span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">FOOTBALL</span></span>
-            <span class="meta">Football · All week</span>
-            <h3>Football</h3>
-            <p>Every football board in one place — pick your game:</p>
-            <details class="board-drop">
-              <summary><span><span class="hl-name">NFL</span><span class="hl-when">All four boards · Thu–Mon</span></span><span class="chev" aria-hidden="true">▾</span></summary>
-              <ul class="board-links">
-              <li><a href="nfl-thursday-night.html"><span><span class="hl-name">Thursday Night Football</span><span class="hl-when">Thursdays</span></span><span class="arr" aria-hidden="true">→</span></a></li>
-              <li><a href="nfl-sunday.html"><span><span class="hl-name">NFL Sunday</span><span class="hl-when">Sundays · Full slate</span></span><span class="arr" aria-hidden="true">→</span></a></li>
-              <li><a href="nfl-sunday-night.html"><span><span class="hl-name">Sunday Night Football</span><span class="hl-when">Sunday night</span></span><span class="arr" aria-hidden="true">→</span></a></li>
-              <li><a href="nfl-monday-night.html"><span><span class="hl-name">Monday Night Football</span><span class="hl-when">Monday night</span></span><span class="arr" aria-hidden="true">→</span></a></li>
-              </ul>
-            </details>
-            <ul class="board-links">
-              <li><a href="college-football.html"><span><span class="hl-name">College Football</span><span class="hl-when">Saturdays · Full slate</span></span><span class="arr" aria-hidden="true">→</span></a></li>
-            </ul>
-          </div>
-
-          <div class="board" data-cat="basketball">
-            <span class="logo-box"><span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">BASKETBALL</span></span>
-            <span class="meta">Basketball · Nightly</span>
-            <h3>Basketball</h3>
-            <p>Every basketball board in one place — pick your game:</p>
-            <ul class="board-links">
-              <li><a href="nba.html"><span><span class="hl-name">NBA</span><span class="hl-when">Nightly · Pro</span></span><span class="arr" aria-hidden="true">→</span></a></li>
-              <li><a href="college-basketball.html"><span><span class="hl-name">College Basketball</span><span class="hl-when">Nightly · College</span></span><span class="arr" aria-hidden="true">→</span></a></li>
-            </ul>
-          </div>
-        </div>
+        <p class="sec-sub wide">Full slates, every game card, all the numbers — one tap to any board.</p>
+        <div class="sport-divider">Football</div>
+        <a class="board-row" href="nfl-sunday.html"><span class="board-name">NFL Sunday</span><span class="board-go" aria-hidden="true">→</span></a>
+        <a class="board-row" href="nfl-thursday-night.html"><span class="board-name">NFL Thursday Night</span><span class="board-go" aria-hidden="true">→</span></a>
+        <a class="board-row" href="nfl-sunday-night.html"><span class="board-name">NFL Sunday Night</span><span class="board-go" aria-hidden="true">→</span></a>
+        <a class="board-row" href="nfl-monday-night.html"><span class="board-name">NFL Monday Night</span><span class="board-go" aria-hidden="true">→</span></a>
+        <a class="board-row" href="college-football.html"><span class="board-name">College Football</span><span class="board-go" aria-hidden="true">→</span></a>
+        <div class="sport-divider">Basketball</div>
+        <a class="board-row" href="nba.html"><span class="board-name">NBA</span><span class="board-go" aria-hidden="true">→</span></a>
+        <a class="board-row" href="college-basketball.html"><span class="board-name">College Basketball</span><span class="board-go" aria-hidden="true">→</span></a>
       </section>
 
       <!-- METHOD -->
@@ -492,33 +471,11 @@
 
       <section class="block" id="follow" aria-labelledby="follow-h">
         <div class="sec-head"><h2 id="follow-h">Follow Along</h2><span class="rule" aria-hidden="true"></span></div>
-        <p class="sec-sub wide lead">Every account is live now. The daily 60-second board tour and the day's top picks, posted where the conversation is — and every platform points back here. This site is home base.</p>
-        <div class="follow">
-          <a class="social" href="https://x.com/FatTonysPicks" target="_blank" rel="noopener">
-            <h3 class="plat">X</h3>
-            <p class="handle">@FatTonysPicks</p>
-            <p>Where it starts. Real-time picks, live game talk and the daily board tour video — the fastest-moving sports conversation anywhere.</p>
-            <span class="first">Follow on X</span>
-          </a>
-          <a class="social" href="https://www.instagram.com/fattonyspicks/" target="_blank" rel="noopener">
-            <h3 class="plat">Instagram</h3>
-            <p class="handle">@fattonyspicks</p>
-            <p>The day's top picks in the feed and the board tour in Reels — the same model numbers, nothing dressed up.</p>
-            <span class="first">Follow on Instagram</span>
-          </a>
-          <a class="social" href="https://www.youtube.com/@FatTonysPicks" target="_blank" rel="noopener">
-            <h3 class="plat">YouTube</h3>
-            <p class="handle">@FatTonysPicks</p>
-            <p>The weekly recap and the longer breakdowns — every board walked through pick by pick.</p>
-            <span class="first">Follow on YouTube</span>
-          </a>
-          <a class="social" href="https://www.tiktok.com/@fattonyspicks" target="_blank" rel="noopener">
-            <h3 class="plat">TikTok</h3>
-            <p class="handle">@fattonyspicks</p>
-            <p>The 60-second tour in short form — analysis and stats only, pointed back at the boards here for the full card.</p>
-            <span class="first">Follow on TikTok</span>
-          </a>
-        </div>
+        <p class="sec-sub wide lead">The day's picks and the 60-second board tour, posted daily. Same handle everywhere.</p>
+        <a class="follow-row" href="https://x.com/FatTonysPicks" target="_blank" rel="noopener"><span><span class="follow-plat">X</span><span class="follow-handle">@FatTonysPicks</span></span><span class="board-go" aria-hidden="true">→</span></a>
+        <a class="follow-row" href="https://www.instagram.com/fattonyspicks/" target="_blank" rel="noopener"><span><span class="follow-plat">Instagram</span><span class="follow-handle">@fattonyspicks</span></span><span class="board-go" aria-hidden="true">→</span></a>
+        <a class="follow-row" href="https://www.youtube.com/@FatTonysPicks" target="_blank" rel="noopener"><span><span class="follow-plat">YouTube</span><span class="follow-handle">@FatTonysPicks</span></span><span class="board-go" aria-hidden="true">→</span></a>
+        <a class="follow-row" href="https://www.tiktok.com/@fattonyspicks" target="_blank" rel="noopener"><span><span class="follow-plat">TikTok</span><span class="follow-handle">@fattonyspicks</span></span><span class="board-go" aria-hidden="true">→</span></a>
       </section>
 
       <section class="block" id="method" aria-labelledby="method-h">
@@ -588,24 +545,6 @@
       </div>
     </footer>
 
-    <script>
-      (function () {
-        var buttons = document.querySelectorAll('.filters button');
-        var cards = document.querySelectorAll('#boardGrid .board');
-        buttons.forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            buttons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
-            btn.setAttribute('aria-pressed', 'true');
-            var f = btn.getAttribute('data-filter');
-            cards.forEach(function (card) {
-              var cats = (card.getAttribute('data-cat') || '').split(' ');
-              var show = f === 'all' || cats.indexOf(f) !== -1 || cats.indexOf('all') !== -1;
-              card.hidden = !show;
-            });
-          });
-        });
-      })();
-    </script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
