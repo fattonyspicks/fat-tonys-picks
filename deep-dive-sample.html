@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  @page { size: 420mm 4400mm; margin: 0; }
+  @page { size: 420mm 5800mm; margin: 0; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
   html, body { margin: 0; padding: 0; background: #101114; }
   body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
@@ -76,6 +76,14 @@
   .tp-main { flex: 1; font-size: 17.5px; }
   .tp-main b { color: #fff; }
   .tp-gap { font-family: 'Barlow Condensed', sans-serif; font-size: 21px; font-weight: 700; color: #7dd87d; white-space: nowrap; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .promise { border: 1.5px solid #c9a227; background: linear-gradient(180deg, rgba(201,162,39,.20), rgba(201,162,39,.06)); border-radius: 10px; padding: 13px 17px; margin-top: 14px; font-size: 17.5px; line-height: 1.5; }
+  .promise .pr-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
   .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
   .leak .stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
   .leak p { margin: 6px 0; font-size: 17.5px; }
@@ -122,13 +130,14 @@
             <div class="meta">Monday Night Football &middot; Monday, December 7, 2026 &middot; Kickoff 7:15 PM CST (5:15 PM local) &middot; Lumen Field, Seattle, WA &middot; ESPN / ABC</div>
           </div>
           <div class="mynum">
-            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">SEA &minus;5.0</div></div>
-            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">50.5</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">SEA &minus;5.0</div><div class="mkt">Market: SEA &minus;7</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">50.5</div><div class="mkt">Market: 51.5</div></div>
             <div class="box"><div class="lbl">Seattle Win Probability</div><div class="val">63%</div></div>
             <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#ff9c9c;">NO BET</div></div>
           </div>
+          <p class="mynum-read">Our number makes Seattle 2 points cheaper than the market &mdash; that gap is the whole game.</p>
           <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
-            This game is the league's best defense against its loudest offense, and the market is in love with the offense. The side is a pass &mdash; but underneath it sit a bell-cow running back running at the worst run defense in football, and the two best receivers in the league in the same game. That's where this pack makes its money.</div>
+            This game is the league's best defense against its loudest offense, and the market is in love with the offense. The side is a pass &mdash; but underneath it sit Emanuel Wilson, suddenly Seattle's only healthy back, running at the worst run defense in football, and the two best receivers in the league in the same game. That's where this pack makes its money.</div>
           <p class="small muted" style="margin-top:10px;">Records: Dallas 5&ndash;7 (3rd, NFC East) &middot; Seattle 6&ndash;5 (NFC West). My Number and verdict from the official Fat Tony's Picks Monday Night board &mdash; lines verified Sun Dec 6, 5:30 AM CST.</p>
         </div>
       </div>
@@ -166,18 +175,38 @@
       <p><span class="tag nobet">NO BET</span> &nbsp;<b>Spread — Dallas +7 / Seattle −7: NO BET.</b> My Number makes Seattle −5.0, so on paper Dallas +7 shows two points of edge. That edge is fake. It exists only because DraftKings nudged the line from −6.5 to −7 on Sunday — the market moved through our number, but no fresh model update moved with it. That's the steam cap: a line move is not an edge. We don't bet a number just because it drifted.</p>
       <p><span class="tag nobet">NO BET</span> &nbsp;<b>Total — Over/Under 51.5: NO BET.</b> My Total is 50.5, one point under the market. One point isn't a bet at −110, and Seattle's defense (17.7 points allowed per game, #4) against a Dallas offense that has to throw into the league's #1 pass defense is not the profile we force an over on. Public money is 76% on the Over — the public doesn't move our number.</p>
       <p><span class="tag nobet">NO BET</span> &nbsp;<b>Moneyline: NO BET.</b> My model gives Seattle a 63% win probability. At −348 (DraftKings), the book is charging you for ~78%. Dallas +235 the other way doesn't pay enough for a 37% shot on the road in that building. No value either direction.</p>
-      <p><span class="tag angle">ANGLE — NOT A BOARD PICK</span> &nbsp;<b>Zach Charbonnet Over 79.5 rushing yards.</b> The one prop angle we'd flag for your own judgment: with Jadarian Price out for the season, Charbonnet is the whole Seattle backfield — his rushing-attempts line sits at 18.5, a bell-cow number — and Dallas allows 144.6 rushing yards per game, dead last in the NFL. DraftEdge's projection: 125.0 rushing yards. Best price seen: −110. Angle only — it never made the board, and it isn't graded as one.</p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Sam Darnold Over 245.5 passing yards.</b> The one prop angle we'd flag for your own judgment: Darnold faces the 31st-ranked pass defense in football &mdash; Dallas allows 243.2 passing yards a game &mdash; and DraftEdge projects 268.3 yards, 22.8 over the line, with Jaxon Smith-Njigba, the NFL's receiving leader, as the engine. The counter is real: Dallas's pass rush is the hottest in the league and Darnold wilts under pressure (Section 5), which is exactly why this is an angle and not a board pick. Best price seen: &minus;108 at FanDuel. Angle only &mdash; it never made the board, and it isn't graded as one.</p>
       <p>We could force a Strong pick here. Everybody else on the internet will &mdash; it's Monday night, the lights are on, and they need your click. That's how everybody else ends up at 48 out of 100.</p>
       <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles — research we found interesting that did not clear the bar for a published pick. There's a difference, and we print it.</p>
+      <div class="promise"><span class="pr-lbl">&#9733; FAT TONY'S PROMISE</span>
+        If the Cut ever comes back No Bet across the board, this dive didn't earn its money &mdash; your next one is on us. We'd rather owe you a dive than sell you a coin flip dressed up as a pick.</div>
     </div>
     <div class="topplays">
       <h3>&#9733; TOP PLAYS FROM THE DATA</h3>
-      <p class="small muted" style="margin:0 0 4px;">The five biggest projection-versus-line gaps in the entire pack, ranked. &#9733; = best price. Screenshot this one.</p>
-      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Zach Charbonnet Over 79.5 rushing yards</b> &mdash; &#9733; &minus;108 at Caesars &middot; Projection 125.0 (DraftEdge) vs line 79.5</div><div class="tp-gap">+45.5</div></div>
-      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Dak Prescott Under 252.5 passing yards</b> &mdash; &#9733; &minus;112 at DraftKings &middot; Projection 209.2 (DraftEdge) vs line 252.5, into the #1 pass defense</div><div class="tp-gap">&minus;43.3</div></div>
-      <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Sam Darnold Over 245.5 passing yards</b> &mdash; &#9733; &minus;108 at FanDuel &middot; Projection 268.3 (DraftEdge) vs line 245.5, against the #31 pass defense</div><div class="tp-gap">+22.8</div></div>
-      <div class="tp-row"><div class="tp-rank">4</div><div class="tp-main"><b>CeeDee Lamb Over 84.5 receiving yards</b> &mdash; &#9733; &minus;111 at DraftKings &middot; Projection 103.2 (DraftEdge) vs line 84.5</div><div class="tp-gap">+18.7</div></div>
-      <div class="tp-row"><div class="tp-rank">5</div><div class="tp-main"><b>Smith-Njigba + Lamb combined Over 198.0 receiving yards</b> (combo) &mdash; projection sum 214.9 (DraftEdge) vs combined line 198.0 &middot; full math in Section 9</div><div class="tp-gap">+16.9</div></div>
+      <p class="small muted" style="margin:0 0 4px;">What this box is: every prop in the pack measured the same way &mdash; a named model's projection against the book's line &mdash; and the five biggest gaps, ranked. It's where the numbers disagree with the market the loudest; the Cut above is still the only official call sheet. &#9733; = best price. Screenshot this one.</p>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Dak Prescott Under 252.5 passing yards</b> &mdash; &#9733; &minus;112 at DraftKings &middot; Projection 209.2 (DraftEdge) vs line 252.5, into the #1 pass defense</div><div class="tp-gap">&minus;43.3</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Sam Darnold Over 245.5 passing yards</b> &mdash; &#9733; &minus;108 at FanDuel &middot; Projection 268.3 (DraftEdge) vs line 245.5, against the #31 pass defense</div><div class="tp-gap">+22.8</div></div>
+      <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>CeeDee Lamb Over 84.5 receiving yards</b> &mdash; &#9733; &minus;110 at FanDuel &middot; Projection 103.2 (DraftEdge) vs line 84.5</div><div class="tp-gap">+18.7</div></div>
+      <div class="tp-row"><div class="tp-rank">4</div><div class="tp-main"><b>Smith-Njigba + Lamb combined Over 198.0 receiving yards</b> (combo) &mdash; projection sum 214.9 (DraftEdge) vs combined line 198.0 &middot; full math in Section 9</div><div class="tp-gap">+16.9</div></div>
+      <div class="tp-row"><div class="tp-rank">5</div><div class="tp-main"><b>Emanuel Wilson Over 64.5 rushing yards</b> &mdash; &#9733; &minus;108 at FanDuel &middot; Projection 78.4 (DraftEdge) vs line 64.5, into the #32 run defense</div><div class="tp-gap">+13.9</div></div>
+    </div>
+    <div class="cols">
+      <div class="topplays" style="flex:1; min-width:300px;">
+        <h3 style="font-size:21px;">TOP 5 &mdash; SEATTLE</h3>
+        <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Sam Darnold Over 245.5 pass yards</b> &mdash; &#9733; &minus;108 FanDuel &middot; 268.3 vs 245.5</div><div class="tp-gap">+22.8</div></div>
+        <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Emanuel Wilson Over 64.5 rush yards</b> &mdash; &#9733; &minus;108 FanDuel &middot; 78.4 vs 64.5</div><div class="tp-gap">+13.9</div></div>
+        <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Jaxon Smith-Njigba Under 113.5 rec yards</b> &mdash; 111.7 vs 113.5</div><div class="tp-gap">&minus;1.8</div></div>
+        <div class="tp-row"><div class="tp-rank">4</div><div class="tp-main"><b>Sam Darnold Under 2.5 pass TDs</b> &mdash; 1.9 vs 2.5</div><div class="tp-gap">&minus;0.6</div></div>
+        <div class="tp-row"><div class="tp-rank">5</div><div class="tp-main"><b>Sam Darnold Under 20.5 completions</b> &mdash; 20.1 vs 20.5</div><div class="tp-gap">&minus;0.4</div></div>
+      </div>
+      <div class="topplays" style="flex:1; min-width:300px;">
+        <h3 style="font-size:21px;">TOP 5 &mdash; DALLAS</h3>
+        <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Dak Prescott Under 252.5 pass yards</b> &mdash; &#9733; &minus;112 DraftKings &middot; 209.2 vs 252.5</div><div class="tp-gap">&minus;43.3</div></div>
+        <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>CeeDee Lamb Over 84.5 rec yards</b> &mdash; &#9733; &minus;110 FanDuel &middot; 103.2 vs 84.5</div><div class="tp-gap">+18.7</div></div>
+        <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Dak Prescott Over 7.5 rush yards</b> &mdash; &#9733; &minus;110 &middot; 8.6 vs 7.5</div><div class="tp-gap">+1.1</div></div>
+        <div class="tp-row"><div class="tp-rank">4</div><div class="tp-main"><b>Dak Prescott Under 23.5 completions</b> &mdash; 22.8 vs 23.5</div><div class="tp-gap">&minus;0.7</div></div>
+        <div class="tp-row"><div class="tp-rank">5</div><div class="tp-main"><b>Dak Prescott Under 37.5 attempts</b> &mdash; 37.0 vs 37.5</div><div class="tp-gap">&minus;0.5</div></div>
+      </div>
     </div>
     <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
   </section>
@@ -188,6 +217,7 @@
     <div class="card">
       <table>
         <tr><th>Book</th><th>Spread</th><th class="num">Price</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);"><td><b style="color:#e8bc3a;">MY NUMBER</b></td><td><b>SEA &minus;5.0</b></td><td class="num">&mdash;</td><td>Win probability 63%</td><td class="num"><b>50.5</b></td><td>Our number against the market's &mdash; the gap is the whole game</td></tr>
         <tr><td><b>DraftKings</b></td><td>SEA −7</td><td class="num">−108</td><td>SEA −348</td><td class="num">51.5</td><td>Moved off −6.5 Sunday</td></tr>
         <tr><td><b>FanDuel</b></td><td>SEA −6.5</td><td class="num">−116</td><td>SEA −345</td><td class="num">51.5</td><td>Best Seattle spread number</td></tr>
         <tr><td><b>BetMGM</b></td><td>SEA −7 / DAL +7</td><td class="num">−105 / −115</td><td>&mdash;</td><td class="num">51.5</td><td>&mdash;</td></tr>
@@ -216,82 +246,81 @@
   <section>
     <div class="sec-head"><h2>4 &middot; Every Offensive Prop — Both Teams</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
 
+    <div class="legend"><span class="lg-lbl">HOW TO READ THESE TABLES</span>
+      &#9733; = best price in the row &middot; <span class="best">Green</span> = best price &middot; The gap = the model's projection vs the book's line &mdash; the bigger the gap, the more the book is asking you to ignore.</div>
+    <p class="small" style="margin:0 0 12px;">A <b>projection</b> is the stat line a named model expects from that player &mdash; printed right next to the book's line so you can see the gap yourself. Rows are ranked by that gap, biggest first; rows with no published projection sit at the bottom of each table.</p>
     <div class="card">
       <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PASSING</h3>
       <table>
-        <tr><th>Player — Market</th><th class="num">Line</th><th class="num">DK</th><th class="num">FD</th><th class="num">bet365</th><th class="num">BetMGM</th><th class="num">Caesars</th><th>Projection (Source)</th></tr>
-        <tr><td><b>Dak Prescott</b> — Pass Yards</td><td class="num">252.5</td><td class="num">−112</td><td class="num">−110</td><td class="num">−110</td><td class="num">−115</td><td class="num">−110</td><td>209.2 (DraftEdge) — <b>43.3 under</b> the line</td></tr>
-        <tr><td><b>Dak Prescott</b> — Pass Attempts</td><td class="num">37.5</td><td class="num">−110</td><td class="num">−112</td><td class="num">−110</td><td class="num">−110</td><td class="num">−108</td><td>37.0 (Covers) — 0.5 under</td></tr>
-        <tr><td><b>Dak Prescott</b> — Completions</td><td class="num">23.5</td><td class="num">−108</td><td class="num">−110</td><td class="num">−115</td><td class="num">−110</td><td class="num">−110</td><td>22.8 (Covers) — 0.7 under</td></tr>
-        <tr><td><b>Dak Prescott</b> — Passing TDs</td><td class="num">1.5</td><td class="num">−105</td><td class="num">−102</td><td class="num">−105</td><td class="num best">&#9733; +100</td><td class="num">−105</td><td>1.7 (DraftEdge) — +0.2 over</td></tr>
-        <tr><td><b>Dak Prescott</b> — Interceptions Thrown</td><td class="num">0.5</td><td class="num">+105</td><td class="num">+100</td><td class="num">+105</td><td class="num">−105</td><td class="num">+100</td><td>7 INT in 12 games this season</td></tr>
-        <tr><td><b>Dak Prescott</b> — Rush Yards</td><td class="num">7.5</td><td class="num">−110</td><td class="num">−110</td><td class="num">−110</td><td class="num">−115</td><td class="num">−112</td><td>8.6 (DraftEdge) — +1.1 over</td></tr>
-        <tr><td><b>Sam Darnold</b> — Pass Yards</td><td class="num">245.5</td><td class="num">−110</td><td class="num">−108</td><td class="num">−110</td><td class="num">−110</td><td class="num">−112</td><td>268.3 (DraftEdge) — <b>+22.8 over</b> the line</td></tr>
-        <tr><td><b>Sam Darnold</b> — Pass Attempts</td><td class="num">30.5</td><td class="num">−110</td><td class="num">−110</td><td class="num">−108</td><td class="num">−112</td><td class="num">−110</td><td>Seattle runs on 49% of plays — volume caps here</td></tr>
-        <tr><td><b>Sam Darnold</b> — Completions</td><td class="num">20.5</td><td class="num">−112</td><td class="num">−110</td><td class="num">−110</td><td class="num">−108</td><td class="num">−110</td><td>20.1 (Covers) — 0.4 under</td></tr>
-        <tr><td><b>Sam Darnold</b> — Passing TDs</td><td class="num">2.5</td><td class="num">+165</td><td class="num">+160</td><td class="num">+165</td><td class="num">+155</td><td class="num">+160</td><td>1.9 (DraftEdge) — 0.6 under; the +170 was Circa — price it, don't chase it</td></tr>
-        <tr><td><b>Sam Darnold</b> — Interceptions Thrown</td><td class="num">0.5</td><td class="num">−105</td><td class="num">−110</td><td class="num">−105</td><td class="num">−110</td><td class="num">−108</td><td>0.41 (Covers) — 0.09 under, but 11 INT this season is the live risk</td></tr>
-        <tr><td><b>Sam Darnold</b> — Rush Yards</td><td class="num">6.5</td><td class="num">−111</td><td class="num">−110</td><td class="num">−110</td><td class="num">−108</td><td class="num">−110</td><td>Scrambles rise vs Dallas pressure (see Section 5)</td></tr>
+        <tr><th>Player — Market</th><th class="num">Line</th><th class="num">DK</th><th class="num">FD</th><th class="num">bet365</th><th class="num">BetMGM</th><th class="num">Caesars</th><th>Model projection</th></tr>
+        <tr><td><b>Dak Prescott</b> — Pass Yards</b></td><td class="num">252.5</td><td class="num">&minus;112</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td>209.2 (DraftEdge) &mdash; <b>43.3 under</b> the line. Seattle allows 155.5 passing yards a game, #1 in football &mdash; the projection is pricing the defense, not Dak</td></tr>
+        <tr><td><b>Sam Darnold</b> — Pass Yards</b></td><td class="num">245.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td>268.3 (DraftEdge) &mdash; <b>+22.8 over</b> the line, against the #31 pass defense (243.2 yds/g allowed)</td></tr>
+        <tr><td><b>Dak Prescott</b> — Rush Yards</b></td><td class="num">7.5</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;112</td><td>8.6 (DraftEdge) &mdash; +1.1 over</td></tr>
+        <tr><td><b>Dak Prescott</b> — Completions</b></td><td class="num">23.5</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td>22.8 (Covers) &mdash; 0.7 under</td></tr>
+        <tr><td><b>Sam Darnold</b> — Passing TDs</b></td><td class="num">2.5</td><td class="num best">&#9733; +165</td><td class="num">+160</td><td class="num">+165</td><td class="num">+155</td><td class="num">+160</td><td>1.9 (DraftEdge) &mdash; 0.6 under; the +170 was Circa &mdash; price it, don't chase it</td></tr>
+        <tr><td><b>Dak Prescott</b> — Pass Attempts</b></td><td class="num">37.5</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td>37.0 (Covers) &mdash; 0.5 under</td></tr>
+        <tr><td><b>Sam Darnold</b> — Completions</b></td><td class="num">20.5</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td>20.1 (Covers) &mdash; 0.4 under</td></tr>
+        <tr><td><b>Dak Prescott</b> — Passing TDs</b></td><td class="num">1.5</td><td class="num">&minus;105</td><td class="num">&minus;102</td><td class="num">&minus;105</td><td class="num best">&#9733; +100</td><td class="num">&minus;105</td><td>1.7 (DraftEdge) &mdash; +0.2 over</td></tr>
+        <tr><td><b>Sam Darnold</b> — Interceptions Thrown</b></td><td class="num">0.5</td><td class="num best">&#9733; &minus;105</td><td class="num">&minus;110</td><td class="num">&minus;105</td><td class="num">&minus;110</td><td class="num">&minus;108</td><td>0.41 (Covers) &mdash; 0.09 under, but 11 INT this season is the live risk</td></tr>
+        <tr><td><b>Dak Prescott</b> — Interceptions Thrown</b></td><td class="num">0.5</td><td class="num best">&#9733; +105</td><td class="num">+100</td><td class="num">+105</td><td class="num">&minus;105</td><td class="num">+100</td><td>7 INT in 12 games &mdash; a career-low rate. Seattle has 9 picks, but the exposure here is volume (37.5 attempts), not recklessness</td></tr>
+        <tr><td><b>Sam Darnold</b> — Pass Attempts</b></td><td class="num">30.5</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td>Seattle runs on 49% of plays and plays from ahead at home &mdash; Darnold has topped 30 attempts once in five weeks. The script caps him, not the coverage</td></tr>
+        <tr><td><b>Sam Darnold</b> — Rush Yards</b></td><td class="num">6.5</td><td class="num">&minus;111</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td>Scrambles rise vs Dallas pressure &mdash; Darnold faces the league's highest pressure rate (Section 5), and the rush attempts spike when the first read is covered</td></tr>
       </table>
     </div>
 
     <div class="card">
       <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">RUSHING</h3>
       <table>
-        <tr><th>Player — Market</th><th class="num">Line</th><th class="num">DK</th><th class="num">FD</th><th class="num">bet365</th><th class="num">BetMGM</th><th class="num">Caesars</th><th>Projection (Source)</th></tr>
-        <tr><td><b>Zach Charbonnet</b> — Rush Yards</td><td class="num">79.5</td><td class="num">−110</td><td class="num">−112</td><td class="num">−110</td><td class="num">−110</td><td class="num best">&#9733; −108</td><td><b>125.0 (DraftEdge) — +45.5 over the line</b>, the biggest gap in the pack</td></tr>
-        <tr><td><b>Zach Charbonnet</b> — Rush Attempts</td><td class="num">18.5</td><td class="num">−112</td><td class="num">−110</td><td class="num">−115</td><td class="num">−110</td><td class="num">−110</td><td>Price (knee) is out for the season — no timeshare left</td></tr>
-        <tr><td><b>Javonte Williams</b> — Rush Yards</td><td class="num">59.5</td><td class="num">−108</td><td class="num">−110</td><td class="num">−110</td><td class="num best">&#9733; +100</td><td class="num">−112</td><td>Into the #3 rush defense (88.0 yds/g allowed)</td></tr>
-        <tr><td><b>Javonte Williams</b> — Rush Attempts</td><td class="num">13.5</td><td class="num">−110</td><td class="num">−115</td><td class="num">−110</td><td class="num">−110</td><td class="num">−110</td><td>217 carries this season — the clear Dallas lead back</td></tr>
-        <tr><td><b>Emanuel Wilson</b> — Rush Yards</td><td class="num">19.5</td><td class="num">−110</td><td class="num">−108</td><td class="num">−110</td><td class="num">−112</td><td class="num">−110</td><td>Change-of-pace only with Charbonnet healthy</td></tr>
+        <tr><th>Player — Market</th><th class="num">Line</th><th class="num">DK</th><th class="num">FD</th><th class="num">bet365</th><th class="num">BetMGM</th><th class="num">Caesars</th><th>Model projection</th></tr>
+        <tr><td><b>Emanuel Wilson</b> — Rush Yards</b></td><td class="num">64.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td><b>78.4 (DraftEdge) &mdash; +13.9 over the line.</b> The backfield is his &mdash; both backs ahead of him are done for the year &mdash; and Dallas allows 144.6 rushing yards a game, dead last in the NFL</td></tr>
+        <tr><td><b>Javonte Williams</b> — Rush Yards</b></td><td class="num">59.5</td><td class="num">&minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; +100</td><td class="num">&minus;112</td><td>Into the #3 rush defense (88.0 yds/g allowed) &mdash; and Dallas throws on 58% of plays, so the carries have to be efficient. The ceiling is the story, not the talent</td></tr>
+        <tr><td><b>Emanuel Wilson</b> — Rush Attempts</b></td><td class="num">14.5</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td>A lead-back number &mdash; Seattle leans run at home, and with no second back to rotate in, the attempts concentrate on one man</td></tr>
+        <tr><td><b>Javonte Williams</b> — Rush Attempts</b></td><td class="num">13.5</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td>217 carries this season &mdash; the clear Dallas lead back, no committee. Seattle's front is why 13.5 carries only buy a 59.5 yards line</td></tr>
       </table>
     </div>
 
     <div class="card">
       <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">RECEIVING &amp; RECEPTIONS</h3>
       <table>
-        <tr><th>Player — Market</th><th class="num">Line</th><th class="num">DK</th><th class="num">FD</th><th class="num">bet365</th><th class="num">BetMGM</th><th class="num">Caesars</th><th>Projection (Source)</th></tr>
-        <tr><td><b>Jaxon Smith-Njigba</b> — Rec Yards</td><td class="num">113.5</td><td class="num">−112</td><td class="num">−110</td><td class="num">−110</td><td class="num">−115</td><td class="num">−110</td><td>111.7 (DraftEdge) — 1.8 under; the NFL's receiving leader (1,345 yds)</td></tr>
-        <tr><td><b>Jaxon Smith-Njigba</b> — Receptions</td><td class="num">7.5</td><td class="num">−125</td><td class="num">−130</td><td class="num">−125</td><td class="num">−128</td><td class="num">−122</td><td>7.1 (DraftEdge) — 0.4 under</td></tr>
-        <tr><td><b>CeeDee Lamb</b> — Rec Yards</td><td class="num">84.5</td><td class="num">−111</td><td class="num">−110</td><td class="num">−110</td><td class="num">−110</td><td class="num">−115</td><td>103.2 (DraftEdge) — <b>+18.7 over</b> the line; volume vs coverage: #2 WR vs #1 pass D</td></tr>
-        <tr><td><b>CeeDee Lamb</b> — Receptions</td><td class="num">7.5</td><td class="num">+105</td><td class="num">+100</td><td class="num">+105</td><td class="num">+102</td><td class="num best">&#9733; +110</td><td>7.9 (DraftEdge) — +0.4 over; 95 catches this season</td></tr>
-        <tr><td><b>George Pickens</b> — Rec Yards</td><td class="num">63.5</td><td class="num">−110</td><td class="num">−108</td><td class="num">−110</td><td class="num">−112</td><td class="num">−110</td><td>The downfield shot when Seattle doubles Lamb</td></tr>
-        <tr><td><b>George Pickens</b> — Receptions</td><td class="num">5.5</td><td class="num">+118</td><td class="num best">&#9733; +124</td><td class="num">+115</td><td class="num">+110</td><td class="num">+112</td><td>5.4 (DraftEdge) — 0.1 under</td></tr>
-        <tr><td><b>Cooper Kupp</b> — Rec Yards</td><td class="num">26.5</td><td class="num">−110</td><td class="num">−108</td><td class="num">−110</td><td class="num">−110</td><td class="num">−112</td><td>Cleared from the hip injury — no game designation</td></tr>
-        <tr><td><b>Cooper Kupp</b> — Receptions</td><td class="num">2.5</td><td class="num">−105</td><td class="num">−102</td><td class="num">−105</td><td class="num">−108</td><td class="num">−105</td><td>Third option behind JSN and the run game</td></tr>
-        <tr><td><b>AJ Barner</b> — Rec Yards</td><td class="num">25.5</td><td class="num">−109</td><td class="num">−110</td><td class="num">−110</td><td class="num">−112</td><td class="num">−110</td><td>Dallas is #4 vs tight ends — tough spot (DraftEdge)</td></tr>
-        <tr><td><b>AJ Barner</b> — Receptions</td><td class="num">2.5</td><td class="num">−115</td><td class="num">−118</td><td class="num">−110</td><td class="num">−115</td><td class="num">−112</td><td>DraftEdge leans Under</td></tr>
-        <tr><td><b>Rashid Shaheed</b> — Rec Yards</td><td class="num">22.5</td><td class="num">−110</td><td class="num">−110</td><td class="num">−112</td><td class="num">−110</td><td class="num">−108</td><td>One deep shot a game is the whole profile</td></tr>
-        <tr><td><b>Ryan Flournoy</b> — Rec Yards</td><td class="num">24.5</td><td class="num">−108</td><td class="num">−110</td><td class="num">−110</td><td class="num">−110</td><td class="num">−110</td><td>Snaps open up with Mingo and Turpin out</td></tr>
-        <tr><td><b>Zach Charbonnet</b> — Rec Yards</td><td class="num">12.5</td><td class="num">−110</td><td class="num">−110</td><td class="num">−108</td><td class="num">−112</td><td class="num">−110</td><td>13.4 (DraftEdge) — +0.9 over</td></tr>
-        <tr><td><b>Zach Charbonnet</b> — Receptions</td><td class="num">1.5</td><td class="num">−155</td><td class="num">−160</td><td class="num">−155</td><td class="num">−158</td><td class="num">−150</td><td>3.5 (DraftEdge) — +2.0 over; check-down volume in a pass script</td></tr>
-        <tr><td><b>Javonte Williams</b> — Rec Yards</td><td class="num">10.5</td><td class="num">−110</td><td class="num">−108</td><td class="num">−110</td><td class="num">−110</td><td class="num">−112</td><td>31 receptions this season</td></tr>
-        <tr><td><b>Javonte Williams</b> — Receptions</td><td class="num">2.5</td><td class="num">−108</td><td class="num">−110</td><td class="num">−105</td><td class="num">−110</td><td class="num">−110</td><td>&mdash;</td></tr>
-        <tr><td><b>Tory Horton</b> — Rec Yards</td><td class="num">3.5</td><td class="num">−108</td><td class="num">−110</td><td class="num">−110</td><td class="num">−112</td><td class="num">−110</td><td>Deep reserve — one target can cash it</td></tr>
-        <tr><td><b>Tory Horton</b> — Receptions</td><td class="num">0.5</td><td class="num">−120</td><td class="num">−118</td><td class="num">−120</td><td class="num">−122</td><td class="num">−125</td><td>&mdash;</td></tr>
-        <tr><td><b>Brevyn Spann-Ford</b> — Rec Yards</td><td class="num">12.5</td><td class="num">−110</td><td class="num">−110</td><td class="num">−108</td><td class="num">−110</td><td class="num">−112</td><td>Starts at TE with Ferguson out (see Section 10)</td></tr>
+        <tr><th>Player — Market</th><th class="num">Line</th><th class="num">DK</th><th class="num">FD</th><th class="num">bet365</th><th class="num">BetMGM</th><th class="num">Caesars</th><th>Model projection</th></tr>
+        <tr><td><b>CeeDee Lamb</b> — Rec Yards</b></td><td class="num">84.5</td><td class="num">&minus;111</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td>103.2 (DraftEdge) &mdash; <b>+18.7 over</b> the line; volume vs coverage: the #2 WR in football against a #1 pass defense that has to pick its poison</td></tr>
+        <tr><td><b>Jaxon Smith-Njigba</b> — Rec Yards</b></td><td class="num">113.5</td><td class="num">&minus;112</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td>111.7 (DraftEdge) &mdash; 1.8 under; the NFL's receiving leader (1,345 yds) &mdash; the line prices the season, the projection prices this matchup</td></tr>
+        <tr><td><b>CeeDee Lamb</b> — Receptions</b></td><td class="num">7.5</td><td class="num">+105</td><td class="num">+100</td><td class="num">+105</td><td class="num">+102</td><td class="num best">&#9733; +110</td><td>7.9 (DraftEdge) &mdash; +0.4 over; 95 catches this season &mdash; the volume is structural (58% pass rate)</td></tr>
+        <tr><td><b>Jaxon Smith-Njigba</b> — Receptions</b></td><td class="num">7.5</td><td class="num">&minus;125</td><td class="num">&minus;130</td><td class="num">&minus;125</td><td class="num">&minus;128</td><td class="num best">&#9733; &minus;122</td><td>7.1 (DraftEdge) &mdash; 0.4 under</td></tr>
+        <tr><td><b>George Pickens</b> — Receptions</b></td><td class="num">5.5</td><td class="num">+118</td><td class="num best">&#9733; +124</td><td class="num">+115</td><td class="num">+110</td><td class="num">+112</td><td>5.4 (DraftEdge) &mdash; 0.1 under</td></tr>
+        <tr><td><b>George Pickens</b> — Rec Yards</b></td><td class="num">63.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td>The downfield shot when Seattle doubles Lamb &mdash; Witherspoon travels with Lamb, so Pickens draws Jobe, the corner Dallas hunts (Section 5)</td></tr>
+        <tr><td><b>Cooper Kupp</b> — Rec Yards</b></td><td class="num">26.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td>Cleared from the hip &mdash; no game designation, but he was limited Saturday; 26.5 already prices in the snap risk</td></tr>
+        <tr><td><b>Cooper Kupp</b> — Receptions</b></td><td class="num">2.5</td><td class="num">&minus;105</td><td class="num best">&#9733; &minus;102</td><td class="num">&minus;105</td><td class="num">&minus;108</td><td class="num">&minus;105</td><td>Third option behind JSN and the run game &mdash; a low bar he clears on short-area work, but the targets have thinned since the hip</td></tr>
+        <tr><td><b>AJ Barner</b> — Rec Yards</b></td><td class="num">25.5</td><td class="num best">&#9733; &minus;109</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td>Dallas is #4 vs tight ends &mdash; tough spot (DraftEdge); his routes live underneath, where Dallas's linebackers sit</td></tr>
+        <tr><td><b>AJ Barner</b> — Receptions</b></td><td class="num">2.5</td><td class="num">&minus;115</td><td class="num">&minus;118</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;115</td><td class="num">&minus;112</td><td>DraftEdge leans Under &mdash; check-down depth only; the yards line is the likelier path than the volume line</td></tr>
+        <tr><td><b>Rashid Shaheed</b> — Rec Yards</b></td><td class="num">22.5</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td>One deep shot a game is the whole profile &mdash; 22.5 is a single catch for Seattle's designated field-stretcher</td></tr>
+        <tr><td><b>Ryan Flournoy</b> — Rec Yards</b></td><td class="num">24.5</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td>Snaps jump with Mingo and Turpin out &mdash; WR3 by default, and Seattle's coverage still has to account for Lamb and Pickens first</td></tr>
+        <tr><td><b>Javonte Williams</b> — Rec Yards</b></td><td class="num">10.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td>31 receptions this season &mdash; genuine check-down work; Dak goes to him when Seattle's rush closes the pocket</td></tr>
+        <tr><td><b>Javonte Williams</b> — Receptions</b></td><td class="num">2.5</td><td class="num">&minus;108</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;105</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td>31 catches in 12 games (2.6/g) &mdash; the line is his average. Printed for completeness; no edge claimed</td></tr>
+        <tr><td><b>Tory Horton</b> — Rec Yards</b></td><td class="num">3.5</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td>Deep reserve &mdash; one target can cash it; he runs the clear-out routes that open JSN's side of the field</td></tr>
+        <tr><td><b>Tory Horton</b> — Receptions</b></td><td class="num">0.5</td><td class="num">&minus;120</td><td class="num best">&#9733; &minus;118</td><td class="num">&minus;120</td><td class="num">&minus;122</td><td class="num">&minus;125</td><td>A single catch &mdash; he has 4 on the season. A lottery ticket, priced like one</td></tr>
+        <tr><td><b>Brevyn Spann-Ford</b> — Rec Yards</b></td><td class="num">12.5</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td>Starts at TE with Ferguson out (Section 10) &mdash; inherits a TE room that saw real target share all season; the price hasn't caught up to the role</td></tr>
       </table>
-      <p class="small muted">Prices shown are the over price at each book (unders mirror within a few cents). Green = best price in the row. Projections are the named source's — we print them next to the line so you can see the gap yourself.</p>
+      <p class="small muted">Prices shown are the over price at each book (unders mirror within a few cents). &#9733; and green = best price in the row. Model projections are the named source's — we print them next to the line so you can see the gap yourself.</p>
     </div>
 
     <div class="card">
       <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">TOUCHDOWN SCORERS</h3>
       <table>
         <tr><th>Player</th><th class="num">Anytime TD</th><th class="num">First TD</th><th class="num">2+ TDs</th><th>Note</th></tr>
-        <tr><td><b>Jaxon Smith-Njigba</b> (SEA)</td><td class="num">−185</td><td class="num">+525</td><td class="num">+320 (FD)</td><td>Action Network's featured TD prop is the 2+ at FanDuel</td></tr>
-        <tr><td><b>Zach Charbonnet</b> (SEA)</td><td class="num">−145</td><td class="num">+500</td><td class="num">+240</td><td>Shortest first-TD price on the board</td></tr>
-        <tr><td><b>Javonte Williams</b> (DAL)</td><td class="num">−145</td><td class="num">+525</td><td class="num">+260</td><td>12 rushing TDs this season</td></tr>
-        <tr><td><b>CeeDee Lamb</b> (DAL)</td><td class="num">+120</td><td class="num">+825</td><td class="num">+600</td><td>9 receiving TDs this season</td></tr>
-        <tr><td><b>George Pickens</b> (DAL)</td><td class="num">+170</td><td class="num">+1050</td><td class="num">+800</td><td>Red-zone jump balls are his whole job</td></tr>
-        <tr><td><b>AJ Barner</b> (SEA)</td><td class="num">+220</td><td class="num">+1400</td><td class="num">+1400</td><td>Play-action leak-out target near the goal line</td></tr>
-        <tr><td><b>Cooper Kupp</b> (SEA)</td><td class="num">+290</td><td class="num">+1700</td><td class="num">+1600</td><td>Playing through the hip — monitor inactives</td></tr>
-        <tr><td><b>Rashid Shaheed</b> (SEA)</td><td class="num">+291</td><td class="num">+1845</td><td class="num">+1800</td><td>Scores from 50 out or not at all</td></tr>
-        <tr><td><b>Emanuel Wilson</b> (SEA)</td><td class="num">+350</td><td class="num">+2500</td><td class="num">+2200</td><td>Goal-line vulture risk sits here, not with Charbonnet</td></tr>
-        <tr><td><b>Ryan Flournoy</b> (DAL)</td><td class="num">+401</td><td class="num">+2800</td><td class="num">+2500</td><td>WR3 snaps with two receivers out</td></tr>
-        <tr><td><b>Brevyn Spann-Ford</b> (DAL)</td><td class="num">+650</td><td class="num">+3300</td><td class="num">+4000</td><td>Starting TE by default — the price hasn't caught up everywhere</td></tr>
-        <tr><td><b>Dak Prescott</b> (DAL)</td><td class="num">+750</td><td class="num">+4000</td><td class="num">&mdash;</td><td>3 rushing TDs this season</td></tr>
-        <tr><td><b>Tory Horton</b> (SEA)</td><td class="num">+750</td><td class="num">+4757</td><td class="num">&mdash;</td><td>Lottery ticket pricing</td></tr>
-        <tr><td><b>Sam Darnold</b> (SEA)</td><td class="num">+1200</td><td class="num">+6000</td><td class="num">&mdash;</td><td>Sneak or scramble only</td></tr>
+        <tr><td><b>Jaxon Smith-Njigba</b> (SEA)</b></td><td class="num">&minus;185</td><td class="num">+525</td><td class="num">+320 (FD)</td><td>Darnold's first, second and third read (Section 10) against the #31 pass defense &mdash; if Seattle throws one in, it usually starts with him</td></tr>
+        <tr><td><b>Javonte Williams</b> (DAL)</b></td><td class="num">&minus;145</td><td class="num">+525</td><td class="num">+260</td><td>12 rushing TDs &mdash; Dallas's goal-line work is his, full stop; there is no committee</td></tr>
+        <tr><td><b>Emanuel Wilson</b> (SEA)</b></td><td class="num">+110</td><td class="num">+700</td><td class="num">+900</td><td>Seattle's lead back with both other backs done for the year &mdash; the goal-line carries are his, into the league's worst run defense</td></tr>
+        <tr><td><b>CeeDee Lamb</b> (DAL)</b></td><td class="num">+120</td><td class="num">+825</td><td class="num">+600</td><td>9 receiving TDs &mdash; Dallas slides him into the slot to beat Witherspoon's press; the red-zone fade is his route</td></tr>
+        <tr><td><b>George Pickens</b> (DAL)</b></td><td class="num">+170</td><td class="num">+1050</td><td class="num">+800</td><td>Red-zone jump balls are his whole job &mdash; when Seattle doubles Lamb, the single-covered throw is his</td></tr>
+        <tr><td><b>AJ Barner</b> (SEA)</b></td><td class="num">+220</td><td class="num">+1400</td><td class="num">+1400</td><td>Play-action leak-out target near the goal line &mdash; Seattle's run look buys him free releases</td></tr>
+        <tr><td><b>Cooper Kupp</b> (SEA)</b></td><td class="num">+290</td><td class="num">+1700</td><td class="num">+1600</td><td>Playing through the hip &mdash; monitor inactives; his scores come on goal-line option routes, not volume</td></tr>
+        <tr><td><b>Rashid Shaheed</b> (SEA)</b></td><td class="num">+291</td><td class="num">+1845</td><td class="num">+1800</td><td>Scores from 50 out or not at all</td></tr>
+        <tr><td><b>Ryan Flournoy</b> (DAL)</b></td><td class="num">+401</td><td class="num">+2800</td><td class="num">+2500</td><td>WR3 snaps with two receivers out &mdash; red-zone snaps are the path, not target volume</td></tr>
+        <tr><td><b>Brevyn Spann-Ford</b> (DAL)</b></td><td class="num">+650</td><td class="num">+3300</td><td class="num">+4000</td><td>Starting TE by default with Ferguson out &mdash; the price hasn't caught up everywhere</td></tr>
+        <tr><td><b>Dak Prescott</b> (DAL)</b></td><td class="num">+750</td><td class="num">+4000</td><td class="num">&mdash;</td><td>3 rushing TDs this season &mdash; designed keepers near the goal line only</td></tr>
+        <tr><td><b>Tory Horton</b> (SEA)</b></td><td class="num">+750</td><td class="num">+4757</td><td class="num">&mdash;</td><td>Lottery ticket pricing</td></tr>
+        <tr><td><b>Sam Darnold</b> (SEA)</b></td><td class="num">+1200</td><td class="num">+6000</td><td class="num">&mdash;</td><td>Sneak or scramble only</td></tr>
       </table>
       <p class="small muted">Anytime/first TD prices are the best price seen across the five books unless a book is named. Seattle's red-zone leak (64.3% TD rate allowed, Section 1) is the reason Dallas's secondary names are priced shorter than their season numbers suggest.</p>
     </div>
@@ -341,19 +370,25 @@
   <!-- ============ 6. TEAM TOTALS ============ -->
   <section>
     <div class="sec-head"><h2>6 &middot; Team Totals</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>&#9733; TOP 3 &mdash; TEAM TOTALS</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Dallas team passing yards &mdash; 259.5</b> &mdash; the game's central collision: the #2 passing offense (270.4/g) into the #1 pass defense (155.5/g allowed). Whichever extreme bends decides this whole section</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Seattle team rushing yards &mdash; 114.5</b> &mdash; the line is Seattle's season average (114.4/g) &mdash; but the matchup is the #32 run defense and a one-man backfield. The average isn't the argument; the opponent is</div></div>
+      <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Seattle team total points &mdash; 28.5</b> &mdash; the market implies 29.0, My Number's split says 27.75 &mdash; the one points total in this section where our number and the market actually argue</div></div>
+    </div>
     <div class="card">
       <table>
         <tr><th>Market</th><th class="num">Line</th><th class="num">Over</th><th class="num">Under</th><th>Context</th></tr>
-        <tr><td><b>Seattle team total points</b></td><td class="num">28.5</td><td class="num">−115</td><td class="num">−105</td><td>Market-implied 29.0 (DraftEdge); My Number's split is SEA 27.75</td></tr>
-        <tr><td><b>Dallas team total points</b></td><td class="num">22.5</td><td class="num">−110</td><td class="num">−110</td><td>Market-implied 22.5; My Number's split is DAL 22.75 — no gap, no bet</td></tr>
-        <tr><td><b>Seattle team total — 1st half</b></td><td class="num">14.5</td><td class="num">−110</td><td class="num">−110</td><td>Seattle starts slow: 21.8 pts/g is a second-half offense</td></tr>
-        <tr><td><b>Dallas team total — 1st half</b></td><td class="num">10.5</td><td class="num">−115</td><td class="num">−105</td><td>Dallas's 31.2 pts/g comes in bunches, not drives</td></tr>
-        <tr><td><b>Seattle team rushing yards</b></td><td class="num">114.5</td><td class="num">−110</td><td class="num">−110</td><td>Season average: 114.4/g — the line is the average; the matchup (DAL #32 vs run) is the argument</td></tr>
-        <tr><td><b>Dallas team rushing yards</b></td><td class="num">99.5</td><td class="num">−110</td><td class="num">−110</td><td>Season average: 111.2/g, but Seattle allows 88.0/g</td></tr>
-        <tr><td><b>Dallas team passing yards</b></td><td class="num">259.5</td><td class="num">−110</td><td class="num">−110</td><td>Season: 270.4/g (#2) vs a defense allowing 155.5/g (#1) — the game's central collision</td></tr>
-        <tr><td><b>Seattle team passing yards</b></td><td class="num">239.5</td><td class="num">−110</td><td class="num">−110</td><td>Season: 218.5/g vs a defense allowing 243.2/g (#31)</td></tr>
-        <tr><td><b>Dallas team total yards</b></td><td class="num">359.5</td><td class="num">−110</td><td class="num">−110</td><td>381.6/g gained vs 243.5/g allowed — both season extremes meet</td></tr>
-        <tr><td><b>Seattle team total yards</b></td><td class="num">349.5</td><td class="num">−110</td><td class="num">−110</td><td>326.2/g gained vs 387.8/g allowed</td></tr>
+        <tr><td><b>Seattle team total points</b></td><td class="num">28.5</td><td class="num">−115</td><td class="num">−105</td><td>Market-implied 29.0 (DraftEdge); My Number's split is SEA 27.75. Dallas allows 29.2 a game (#31), so the market is pricing Seattle's offense up &mdash; and our number isn't buying all of it</td></tr>
+        <tr><td><b>Dallas team total points</b></td><td class="num">22.5</td><td class="num">−110</td><td class="num">−110</td><td>Market-implied 22.5; My Number's split is DAL 22.75 — no gap, no bet. The cleanest line in the section: market, model and split all land within a quarter point of each other</td></tr>
+        <tr><td><b>Seattle team total — 1st half</b></td><td class="num">14.5</td><td class="num">−110</td><td class="num">−110</td><td>Seattle starts slow: 21.8 pts/g is a second-half offense. They're a halftime-adjustment team &mdash; the full-game number is the safer expression of the same read</td></tr>
+        <tr><td><b>Dallas team total — 1st half</b></td><td class="num">10.5</td><td class="num">−115</td><td class="num">−105</td><td>Dallas's 31.2 pts/g comes in bunches, not drives &mdash; early explosives or nothing. A 10.5 first-half line against the #1 defense is a coin flip with juice on it</td></tr>
+        <tr><td><b>Seattle team rushing yards</b></td><td class="num">114.5</td><td class="num">−110</td><td class="num">−110</td><td>Season average: 114.4/g — the line is the average; the matchup (DAL #32 vs run) is the argument. And the backfield is one man now (Wilson), so the volume concentrates instead of splitting</td></tr>
+        <tr><td><b>Dallas team rushing yards</b></td><td class="num">99.5</td><td class="num">−110</td><td class="num">−110</td><td>Season average: 111.2/g, but Seattle allows 88.0/g. Javonte's individual 59.5 line in Section 4 tells the same story from the other side</td></tr>
+        <tr><td><b>Dallas team passing yards</b></td><td class="num">259.5</td><td class="num">−110</td><td class="num">−110</td><td>Season: 270.4/g (#2) vs a defense allowing 155.5/g (#1) — the game's central collision. Dak's 252.5 individual line against a 209.2 projection (Section 4) is this fight in miniature</td></tr>
+        <tr><td><b>Seattle team passing yards</b></td><td class="num">239.5</td><td class="num">−110</td><td class="num">−110</td><td>Season: 218.5/g vs a defense allowing 243.2/g (#31). Darnold's 268.3 projection in Section 4 &mdash; and the Cut's one angle &mdash; is built on exactly this gap</td></tr>
+        <tr><td><b>Dallas team total yards</b></td><td class="num">359.5</td><td class="num">−110</td><td class="num">−110</td><td>381.6/g gained vs 243.5/g allowed — both season extremes meet. Whichever extreme bends first tells you who won the game</td></tr>
+        <tr><td><b>Seattle team total yards</b></td><td class="num">349.5</td><td class="num">−110</td><td class="num">−110</td><td>326.2/g gained vs 387.8/g allowed. Seattle doesn't need 350 to win this game &mdash; their defense has been winning games at 300 all season</td></tr>
       </table>
       <p class="small muted">Team yardage markets post late and move fast — in the live product they're re-verified Monday afternoon. The points totals are the liquid ones; the yardage totals are where stale numbers hide, which is exactly why we print the season context next to every line.</p>
     </div>
@@ -363,6 +398,12 @@
   <!-- ============ 7. KICKERS ============ -->
   <section>
     <div class="sec-head"><h2>7 &middot; Kickers</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>&#9733; TOP 3 &mdash; KICKERS</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Jason Myers &mdash; Longest FG made Over 44.5</b> &mdash; perfect 3-for-3 from 50+ this season with a 57-yard long; the line sits under his proven range</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Brandon Aubrey &mdash; Longest FG made Over 46.5</b> &mdash; a 60-yard long (2nd in the NFL) and 11 attempts from 50+ &mdash; Dallas lets him swing. The wind gusts in Section 1 are the only tax</div></div>
+      <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Brandon Aubrey &mdash; Kicking points Over 7.5</b> &mdash; 99 points on the season behind a 31.2 pts/g offense &mdash; volume is the whole case</div></div>
+    </div>
     <div class="cols">
       <div class="card">
         <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">BRANDON AUBREY — DALLAS</h3>
@@ -407,6 +448,12 @@
   <!-- ============ 8. TEAM DEFENSE / SPECIALS ============ -->
   <section>
     <div class="sec-head"><h2>8 &middot; Team Defense &amp; Game Specials</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>&#9733; TOP 3 &mdash; TEAM DEFENSE &amp; SPECIALS</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Dallas team sacks &mdash; Over 2.5</b> &mdash; 22 sacks in five games from this front, aimed at the quarterback facing the league's highest pressure rate. The pressure point of the night</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Seattle team sacks &mdash; Under 2.5</b> &mdash; the sharp side of the pair: Dak has taken 1.5 sacks a game behind the league's 2nd-best protection rate</div></div>
+      <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Dallas turnovers forced &mdash; Over 0.5 (&minus;160)</b> &mdash; a defense with 10 takeaways all year vs a quarterback with 11 interceptions. Somebody's streak ends tonight</div></div>
+    </div>
     <div class="card">
       <table>
         <tr><th>Market</th><th class="num">Line / Price</th><th>Context</th></tr>
@@ -418,7 +465,7 @@
         <tr><td><b>Defensive / special teams TD — Seattle</b></td><td class="num">+350</td><td>The pressure profile is how these happen</td></tr>
         <tr><td><b>Defensive / special teams TD — Dallas</b></td><td class="num">+450</td><td>Needs a Darnold mistake deep in his own end</td></tr>
         <tr><td><b>First score of the game</b></td><td class="num">TD −165 / FG +145</td><td>Two red-zone offenses that finish (DAL) and stall (SEA) in opposite ways</td></tr>
-        <tr><td><b>First TD scorer</b></td><td class="num">Charbonnet +500</td><td>Full first-TD board is in Section 4</td></tr>
+        <tr><td><b>First TD scorer</b></td><td class="num">Wilson +700</td><td>Seattle's lead back gets the first look inside the 10 &mdash; full first-TD board is in Section 4</td></tr>
         <tr><td><b>Race to 10 points</b></td><td class="num">SEA −170 / DAL +140</td><td>Seattle's defense travels in the first quarter even at home</td></tr>
         <tr><td><b>Race to 20 points</b></td><td class="num">SEA −150 / DAL +120 / Neither +900</td><td>My Total of 50.5 says somebody gets there</td></tr>
         <tr><td><b>Race to 30 points</b></td><td class="num">SEA +160 / DAL +350 / Neither +110</td><td>Neither is live if Seattle's defense plays to its numbers</td></tr>
@@ -436,8 +483,8 @@
         <tr><th>Combo Market</th><th class="num">Sum of Lines</th><th class="num">Sum of Projections</th><th>Read</th></tr>
         <tr><td><b>Both QBs combined passing yards</b> (Prescott + Darnold)</td><td class="num">498.0</td><td class="num">477.5</td><td>Projection math: 209.2 + 268.3 (DraftEdge). The sum sits <i>under</i> the combined line — Dak's projection drags it. Combo overs need Dak to beat the #1 pass defense; pass.</td></tr>
         <tr><td><b>JSN + Lamb combined receiving yards</b></td><td class="num">198.0</td><td class="num">214.9</td><td>Projection math: 111.7 + 103.2 (DraftEdge). The one combo where the projections clear the combined line by 17 yards — the two best receivers in football, one of them facing the #31 pass defense. This is the shape we hunt.</td></tr>
-        <tr><td><b>Charbonnet + Javonte combined rushing yards</b></td><td class="num">139.0</td><td class="num">165.0*</td><td>*Charbonnet projection 125.0 (DraftEdge) + Javonte at his line 59.5, haircut to 40 for the Seattle front. One-way traffic: the Seattle leg does the work.</td></tr>
-        <tr><td><b>Four principals combined TDs</b> (Charbonnet, JSN, Javonte, Lamb)</td><td class="num">O/U 3.5 (−120)</td><td class="num">&mdash;</td><td>The "quad": four shortest anytime prices on the board in one ticket. Correlated to the over — if the game goes under 51.5, this almost always dies with it.</td></tr>
+        <tr><td><b>Wilson + Javonte combined rushing yards</b></td><td class="num">124.0</td><td class="num">118.4*</td><td>*Wilson projection 78.4 (DraftEdge) + Javonte haircut to 40 against the Seattle front (his line is 59.5). The sum sits <i>under</i> the combined line &mdash; the Seattle leg is live, the Dallas leg is the drag. Not the window.</td></tr>
+        <tr><td><b>Four principals combined TDs</b> (Wilson, JSN, Javonte, Lamb)</td><td class="num">O/U 3.5 (−120)</td><td class="num">&mdash;</td><td>The "quad": four shortest anytime prices on the board in one ticket. Correlated to the over — if the game goes under 51.5, this almost always dies with it.</td></tr>
         <tr><td><b>Both QBs to throw 2+ TDs</b></td><td class="num">+310</td><td class="num">&mdash;</td><td>Dak's 1.5 line is juiced over; Darnold's 2.5 line is the problem leg (projection 1.9)</td></tr>
         <tr><td><b>Both teams to score 20+</b></td><td class="num">−135</td><td class="num">&mdash;</td><td>My Number's split (27.75 / 22.75) clears it both ways</td></tr>
         <tr><td><b>JSN 100+ rec yds + Lamb 100+ rec yds</b></td><td class="num">+425</td><td class="num">&mdash;</td><td>JSN has nine 100-yard games in 11; Lamb's projection is 103.2 — the math in the row above is why this exists in the dive</td></tr>
@@ -474,7 +521,7 @@
       <div class="card">
         <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">SEATTLE — FINAL INJURY REPORT</h3>
         <ul class="tight">
-          <li><b>OUT:</b> RB Jadarian Price (knee — rest of season) · G Anthony Bradford (knee — rest of season)</li>
+          <li><b>OUT:</b> RB Jadarian Price (knee — rest of season) &middot; RB Zach Charbonnet (out for the season) · G Anthony Bradford (knee — rest of season)</li>
           <li><b>OUT:</b> T Abraham Lucas (ankle) · DT Jarran Reed (toe) — second straight missed game for both</li>
           <li><b>BACK:</b> G Quenton Nelson (knee) — full practice Friday and Saturday after missing three games; no designation</li>
           <li><b>NO DESIGNATION:</b> WR Cooper Kupp (hip, limited Saturday) — playing · LB DeMarcus Lawrence (shoulder, full) — playing · JSN (rest) — playing</li>
@@ -483,7 +530,7 @@
         <h3 class="cond" style="margin:10px 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">SEATTLE USAGE</h3>
         <ul class="tight">
           <li><b>Pace:</b> 62.0 plays/game (15th), 51% pass rate — deliberately slower, run-leaning with a lead</li>
-          <li><b>Zach Charbonnet:</b> with Price done for the year, the backfield is his — an 18.5 attempts line is a workhorse number, and Emanuel Wilson is change-of-pace only</li>
+          <li><b>Zach Charbonnet:</b> OUT for the season &mdash; with Price also done for the year, Emanuel Wilson is the lead back and the entire Seattle ground game; his lines live in Section 4</li>
           <li><b>Jaxon Smith-Njigba:</b> 1,345 receiving yards — leads the NFL; the offense's first, second and third read</li>
           <li><b>Sam Darnold:</b> 1,689 yards, 12 TD, 11 INT — the interceptions are the season-long leak (Section 5)</li>
           <li><b>Offensive line:</b> Nelson's return matters — but Bradford and Lucas are both out, so the interior Dallas attacks is still a backup unit</li>
