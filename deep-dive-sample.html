@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  @page { size: 420mm 5800mm; margin: 0; }
+  @page { size: 420mm 6500mm; margin: 0; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
   html, body { margin: 0; padding: 0; background: #101114; }
   body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
@@ -89,6 +89,14 @@
   .leak p { margin: 6px 0; font-size: 17.5px; }
   footer.foot { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
   footer.foot .fb { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1.5px; }
+  .gapfig { color: #7dd87d; font-weight: 700; white-space: nowrap; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .howto-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 21px; font-weight: 700; display: block; margin-bottom: 6px; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-top: 14px; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
   @media (max-width: 640px) {
     .page { padding: 18px 14px 30px; }
     .matchup .teams { font-size: 34px; }
@@ -119,7 +127,7 @@
   </header>
 
   <!-- ============ 1. COVER CARD ============ -->
-  <section>
+  <section id="sec-cover">
     <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
     <div class="card gold-edge">
       <div class="cover-flex">
@@ -152,7 +160,7 @@
         <div class="hr"><div class="t">8 PM</div><div class="big">50&deg;F</div>Showers<br>Rain 35%<br>Wind S 13 mph<br>Gusts 25 mph</div>
         <div class="hr"><div class="t">9 PM</div><div class="big">50&deg;F</div>Showers<br>Rain 45%<br>Wind S 14 mph<br>Gusts 26 mph</div>
       </div>
-      <p class="small muted" style="margin-top:10px;">Read: mild for December in Seattle &mdash; temperatures hold at 50&deg;F all night. The story is the wind: a steady south wind in the teens with gusts into the mid-20s, building as the game goes on, with shower chances rising in the second half. Minor drag on deep balls and long field goals late; no reason to move the total on weather alone. (Hourly forecast: Weather.com, Seattle.)</p>
+      <p class="small muted" style="margin-top:10px;">Read: mild for December in Seattle &mdash; 50&deg;F wire to wire, nobody's hands are freezing. The story is the wind: a steady south wind in the teens with gusts into the mid-20s, building as the game goes on, with shower chances rising in the second half. That's a tax on deep balls and long field goals late &mdash; a drag, not a reason to move the total. (Hourly forecast: Weather.com, Seattle.)</p>
     </div>
 
     <div class="card">
@@ -162,13 +170,34 @@
         <tr><td><b>Seattle defense</b></td><td class="num">17.7 <span class="muted">(#4)</span></td><td class="num">243.5 <span class="muted">(#1)</span></td><td class="num">155.5 <span class="muted">(#1)</span></td><td class="num">88.0 <span class="muted">(#3)</span></td><td class="num">28 tot &middot; 2.5/g</td><td class="num">14 tot &middot; 9 INT</td></tr>
         <tr><td><b>Dallas defense</b></td><td class="num soft">29.2 (#31)</td><td class="num soft">387.8 (#31)</td><td class="num soft">243.2 (#31)</td><td class="num soft">144.6 (#32)</td><td class="num">32 tot &middot; 2.7/g</td><td class="num soft">10 tot &middot; 0.8/g</td></tr>
       </table>
-      <p class="small" style="margin-top:8px;"><span class="soft" style="padding:1px 6px;">Gold = soft spot.</span> Dallas is a bottom-two unit in every yardage category &mdash; worst in the league against the run and 31st against the pass. Seattle is the league's best defense by yards and passing yards allowed, with one crack: a <b class="gold">64.3% red-zone TD rate allowed (23rd)</b> &mdash; drives that get in close, finish. Season stats: Pro Football Reference / Sportradar, through Week 12.</p>
+      <p class="small" style="margin-top:8px;"><span class="soft" style="padding:1px 6px;">Gold = soft spot.</span> Dallas is a bottom-two unit in every yardage category &mdash; worst in the league against the run and 31st against the pass. Calling one column the soft spot is almost generous; the gold just marks where it caves in first. Seattle is the league's best defense by yards and passing yards allowed, with one crack: a <b class="gold">64.3% red-zone TD rate allowed (23rd)</b> &mdash; drives that get in close, finish. Season stats: Pro Football Reference / Sportradar, through Week 12.</p>
     </div>
     <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
   </section>
+  </section>
+  <!-- ============ HOW TO READ THIS PACK ============ -->
+  <section style="margin-top:22px;">
+    <div class="card gold-edge">
+      <span class="howto-lbl">HOW TO READ THIS PACK</span>
+      <p style="margin:0; font-size:17.5px; line-height:1.55;">Ten seconds, then you're dangerous. Every number in this pack works the same way: <b>&#9733;</b> marks the best price in the row &mdash; it's <span class="best">green</span>, so you can't miss it. <b>The Gap</b> is the model's projection measured against the book's line, and it prints as its own green number on every prop row &mdash; no digging through sentences to find it. Every table is <b>Ranked by the Gap</b>, biggest first, so the loudest fights between the model and the market sit on top, where they belong. The book would love you to read this thing like a menu and bet a little of everything. Read the gaps. That's the whole game.</p>
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Offensive Props</a>
+        <a href="#sec-defense">5 &middot; Defensive Props</a>
+        <a href="#sec-totals">6 &middot; Team Totals</a>
+        <a href="#sec-kickers">7 &middot; Kickers</a>
+        <a href="#sec-specials">8 &middot; Defense &amp; Specials</a>
+        <a href="#sec-combos">9 &middot; Quads &amp; Combos</a>
+        <a href="#sec-personnel">10 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
 
   <!-- ============ 2. FAT TONY'S CUT ============ -->
-  <section>
+  <section id="sec-cut">
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
     <div class="card gold-edge read">
       <p><b class="gold">Let's get one thing straight:</b> some nights the sharpest play on the board is the bet you <i>don't</i> make. This is one of those nights &mdash; and we're not going to insult you by dressing up a coin flip as a pick just because it's Monday night. The side and the total are a pass. But a pass on the game line is not a pass on the game. The prop sheet underneath is loaded, and that's where this pack earns its money.</p>
@@ -177,42 +206,42 @@
       <p><span class="tag nobet">NO BET</span> &nbsp;<b>Moneyline: NO BET.</b> My model gives Seattle a 63% win probability. At −348 (DraftKings), the book is charging you for ~78%. Dallas +235 the other way doesn't pay enough for a 37% shot on the road in that building. No value either direction.</p>
       <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Sam Darnold Over 245.5 passing yards.</b> The one prop angle we'd flag for your own judgment: Darnold faces the 31st-ranked pass defense in football &mdash; Dallas allows 243.2 passing yards a game &mdash; and DraftEdge projects 268.3 yards, 22.8 over the line, with Jaxon Smith-Njigba, the NFL's receiving leader, as the engine. The counter is real: Dallas's pass rush is the hottest in the league and Darnold wilts under pressure (Section 5), which is exactly why this is an angle and not a board pick. Best price seen: &minus;108 at FanDuel. Angle only &mdash; it never made the board, and it isn't graded as one.</p>
       <p>We could force a Strong pick here. Everybody else on the internet will &mdash; it's Monday night, the lights are on, and they need your click. That's how everybody else ends up at 48 out of 100.</p>
-      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles — research we found interesting that did not clear the bar for a published pick. There's a difference, and we print it.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles — research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
       <div class="promise"><span class="pr-lbl">&#9733; FAT TONY'S PROMISE</span>
         If the Cut ever comes back No Bet across the board, this dive didn't earn its money &mdash; your next one is on us. We'd rather owe you a dive than sell you a coin flip dressed up as a pick.</div>
     </div>
     <div class="topplays">
       <h3>&#9733; TOP PLAYS FROM THE DATA</h3>
-      <p class="small muted" style="margin:0 0 4px;">What this box is: every prop in the pack measured the same way &mdash; a named model's projection against the book's line &mdash; and the five biggest gaps, ranked. It's where the numbers disagree with the market the loudest; the Cut above is still the only official call sheet. &#9733; = best price. Screenshot this one.</p>
-      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Dak Prescott Under 252.5 passing yards</b> &mdash; &#9733; &minus;112 at DraftKings &middot; Projection 209.2 (DraftEdge) vs line 252.5, into the #1 pass defense</div><div class="tp-gap">&minus;43.3</div></div>
-      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Sam Darnold Over 245.5 passing yards</b> &mdash; &#9733; &minus;108 at FanDuel &middot; Projection 268.3 (DraftEdge) vs line 245.5, against the #31 pass defense</div><div class="tp-gap">+22.8</div></div>
-      <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>CeeDee Lamb Over 84.5 receiving yards</b> &mdash; &#9733; &minus;110 at FanDuel &middot; Projection 103.2 (DraftEdge) vs line 84.5</div><div class="tp-gap">+18.7</div></div>
-      <div class="tp-row"><div class="tp-rank">4</div><div class="tp-main"><b>Smith-Njigba + Lamb combined Over 198.0 receiving yards</b> (combo) &mdash; projection sum 214.9 (DraftEdge) vs combined line 198.0 &middot; full math in Section 9</div><div class="tp-gap">+16.9</div></div>
-      <div class="tp-row"><div class="tp-rank">5</div><div class="tp-main"><b>Emanuel Wilson Over 64.5 rushing yards</b> &mdash; &#9733; &minus;108 at FanDuel &middot; Projection 78.4 (DraftEdge) vs line 64.5, into the #32 run defense</div><div class="tp-gap">+13.9</div></div>
+      <p class="small muted" style="margin:0 0 4px;">What this box is: every prop in the pack measured the same way &mdash; a named model's projection against the book's line &mdash; and the five biggest gaps, ranked. This is where the numbers argue with the market the loudest. The Cut above is still the only official call sheet; this box is the evidence. &#9733; = best price. Screenshot this one &mdash; your group chat will have opinions.</p>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Dak Prescott Under 252.5 passing yards</b> &mdash; &#9733; &minus;112 at DraftKings &middot; Projection 209.2 (DraftEdge) vs line 252.5, into the #1 pass defense</div><div class="tp-gap">&minus;43.3 gap</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Sam Darnold Over 245.5 passing yards</b> &mdash; &#9733; &minus;108 at FanDuel &middot; Projection 268.3 (DraftEdge) vs line 245.5, against the #31 pass defense</div><div class="tp-gap">+22.8 gap</div></div>
+      <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>CeeDee Lamb Over 84.5 receiving yards</b> &mdash; &#9733; &minus;110 at FanDuel &middot; Projection 103.2 (DraftEdge) vs line 84.5</div><div class="tp-gap">+18.7 gap</div></div>
+      <div class="tp-row"><div class="tp-rank">4</div><div class="tp-main"><b>Smith-Njigba + Lamb combined Over 198.0 receiving yards</b> (combo) &mdash; projection sum 214.9 (DraftEdge) vs combined line 198.0 &middot; full math in Section 9</div><div class="tp-gap">+16.9 gap</div></div>
+      <div class="tp-row"><div class="tp-rank">5</div><div class="tp-main"><b>Emanuel Wilson Over 64.5 rushing yards</b> &mdash; &#9733; &minus;108 at FanDuel &middot; Projection 78.4 (DraftEdge) vs line 64.5, into the #32 run defense</div><div class="tp-gap">+13.9 gap</div></div>
     </div>
     <div class="cols">
       <div class="topplays" style="flex:1; min-width:300px;">
         <h3 style="font-size:21px;">TOP 5 &mdash; SEATTLE</h3>
-        <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Sam Darnold Over 245.5 pass yards</b> &mdash; &#9733; &minus;108 FanDuel &middot; 268.3 vs 245.5</div><div class="tp-gap">+22.8</div></div>
-        <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Emanuel Wilson Over 64.5 rush yards</b> &mdash; &#9733; &minus;108 FanDuel &middot; 78.4 vs 64.5</div><div class="tp-gap">+13.9</div></div>
-        <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Jaxon Smith-Njigba Under 113.5 rec yards</b> &mdash; 111.7 vs 113.5</div><div class="tp-gap">&minus;1.8</div></div>
-        <div class="tp-row"><div class="tp-rank">4</div><div class="tp-main"><b>Sam Darnold Under 2.5 pass TDs</b> &mdash; 1.9 vs 2.5</div><div class="tp-gap">&minus;0.6</div></div>
-        <div class="tp-row"><div class="tp-rank">5</div><div class="tp-main"><b>Sam Darnold Under 20.5 completions</b> &mdash; 20.1 vs 20.5</div><div class="tp-gap">&minus;0.4</div></div>
+        <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Sam Darnold Over 245.5 pass yards</b> &mdash; &#9733; &minus;108 FanDuel &middot; 268.3 vs 245.5</div><div class="tp-gap">+22.8 gap</div></div>
+        <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Emanuel Wilson Over 64.5 rush yards</b> &mdash; &#9733; &minus;108 FanDuel &middot; 78.4 vs 64.5</div><div class="tp-gap">+13.9 gap</div></div>
+        <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Jaxon Smith-Njigba Under 113.5 rec yards</b> &mdash; 111.7 vs 113.5</div><div class="tp-gap">&minus;1.8 gap</div></div>
+        <div class="tp-row"><div class="tp-rank">4</div><div class="tp-main"><b>Sam Darnold Under 2.5 pass TDs</b> &mdash; 1.9 vs 2.5</div><div class="tp-gap">&minus;0.6 gap</div></div>
+        <div class="tp-row"><div class="tp-rank">5</div><div class="tp-main"><b>Sam Darnold Under 20.5 completions</b> &mdash; 20.1 vs 20.5</div><div class="tp-gap">&minus;0.4 gap</div></div>
       </div>
       <div class="topplays" style="flex:1; min-width:300px;">
         <h3 style="font-size:21px;">TOP 5 &mdash; DALLAS</h3>
-        <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Dak Prescott Under 252.5 pass yards</b> &mdash; &#9733; &minus;112 DraftKings &middot; 209.2 vs 252.5</div><div class="tp-gap">&minus;43.3</div></div>
-        <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>CeeDee Lamb Over 84.5 rec yards</b> &mdash; &#9733; &minus;110 FanDuel &middot; 103.2 vs 84.5</div><div class="tp-gap">+18.7</div></div>
-        <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Dak Prescott Over 7.5 rush yards</b> &mdash; &#9733; &minus;110 &middot; 8.6 vs 7.5</div><div class="tp-gap">+1.1</div></div>
-        <div class="tp-row"><div class="tp-rank">4</div><div class="tp-main"><b>Dak Prescott Under 23.5 completions</b> &mdash; 22.8 vs 23.5</div><div class="tp-gap">&minus;0.7</div></div>
-        <div class="tp-row"><div class="tp-rank">5</div><div class="tp-main"><b>Dak Prescott Under 37.5 attempts</b> &mdash; 37.0 vs 37.5</div><div class="tp-gap">&minus;0.5</div></div>
+        <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Dak Prescott Under 252.5 pass yards</b> &mdash; &#9733; &minus;112 DraftKings &middot; 209.2 vs 252.5</div><div class="tp-gap">&minus;43.3 gap</div></div>
+        <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>CeeDee Lamb Over 84.5 rec yards</b> &mdash; &#9733; &minus;110 FanDuel &middot; 103.2 vs 84.5</div><div class="tp-gap">+18.7 gap</div></div>
+        <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Dak Prescott Over 7.5 rush yards</b> &mdash; &#9733; &minus;110 &middot; 8.6 vs 7.5</div><div class="tp-gap">+1.1 gap</div></div>
+        <div class="tp-row"><div class="tp-rank">4</div><div class="tp-main"><b>Dak Prescott Under 23.5 completions</b> &mdash; 22.8 vs 23.5</div><div class="tp-gap">&minus;0.7 gap</div></div>
+        <div class="tp-row"><div class="tp-rank">5</div><div class="tp-main"><b>Dak Prescott Under 37.5 attempts</b> &mdash; 37.0 vs 37.5</div><div class="tp-gap">&minus;0.5 gap</div></div>
       </div>
     </div>
     <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
   </section>
 
   <!-- ============ 3. GAME LINES ============ -->
-  <section>
+  <section id="sec-lines">
     <div class="sec-head"><h2>3 &middot; Game Lines — Verified Board Numbers</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
     <div class="card">
       <table>
@@ -237,31 +266,32 @@
         <tr><td>Moneyline</td><td>Seattle</td><td class="num">85%</td><td class="num">68%</td><td>Ticket count heavy, money share lighter</td></tr>
         <tr><td>Moneyline</td><td>Dallas</td><td class="num">15%</td><td class="num">32%</td><td>Bigger average tickets on the upset</td></tr>
       </table>
-      <p class="small muted">Splits snapshot: FadeThePublic Analytics, Sun Dec 6, 9:13 PM CST. Splits are context, not a signal — we list them so you can see what the crowd is doing, not so you can follow it.</p>
+      <p class="small muted">Splits snapshot: FadeThePublic Analytics, Sun Dec 6, 9:13 PM CST. Splits are context, not a signal — we list them so you can see what the crowd is doing, not so you can follow it. The crowd's money is how the book pays its light bill. Don't volunteer to help cover it.</p>
     </div>
     <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
   </section>
 
   <!-- ============ 4. OFFENSIVE PROPS ============ -->
-  <section>
+  <section id="sec-props">
     <div class="sec-head"><h2>4 &middot; Every Offensive Prop — Both Teams</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
 
     <div class="legend"><span class="lg-lbl">HOW TO READ THESE TABLES</span>
-      &#9733; = best price in the row &middot; <span class="best">Green</span> = best price &middot; The gap = the model's projection vs the book's line &mdash; the bigger the gap, the more the book is asking you to ignore.</div>
-    <p class="small" style="margin:0 0 12px;">A <b>projection</b> is the stat line a named model expects from that player &mdash; printed right next to the book's line so you can see the gap yourself. Rows are ranked by that gap, biggest first; rows with no published projection sit at the bottom of each table.</p>
+      &#9733; = best price in the row &middot; <span class="best">Green</span> = that best price &middot; <b>The Gap</b> prints as its own green number at the end of the projection &mdash; the model vs the book's line. The bigger the gap, the more the book is asking you to ignore. Don't ignore it.</div>
+    <p class="small" style="margin:0 0 12px;">A <b>projection</b> is the stat line a named model expects from that player &mdash; printed right next to the book's line so you can see the gap with your own eyes. Every table here is <b>Ranked by the Gap</b>, biggest first. Rows with no published projection sit at the bottom &mdash; around here, nobody invents a number to fill a row.</p>
     <div class="card">
       <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PASSING</h3>
+      <p class="rankline">Ranked by the Gap &mdash; biggest first</p>
       <table>
         <tr><th>Player — Market</th><th class="num">Line</th><th class="num">DK</th><th class="num">FD</th><th class="num">bet365</th><th class="num">BetMGM</th><th class="num">Caesars</th><th>Model projection</th></tr>
-        <tr><td><b>Dak Prescott</b> — Pass Yards</b></td><td class="num">252.5</td><td class="num">&minus;112</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td>209.2 (DraftEdge) &mdash; <b>43.3 under</b> the line. Seattle allows 155.5 passing yards a game, #1 in football &mdash; the projection is pricing the defense, not Dak</td></tr>
-        <tr><td><b>Sam Darnold</b> — Pass Yards</b></td><td class="num">245.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td>268.3 (DraftEdge) &mdash; <b>+22.8 over</b> the line, against the #31 pass defense (243.2 yds/g allowed)</td></tr>
-        <tr><td><b>Dak Prescott</b> — Rush Yards</b></td><td class="num">7.5</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;112</td><td>8.6 (DraftEdge) &mdash; +1.1 over</td></tr>
-        <tr><td><b>Dak Prescott</b> — Completions</b></td><td class="num">23.5</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td>22.8 (Covers) &mdash; 0.7 under</td></tr>
-        <tr><td><b>Sam Darnold</b> — Passing TDs</b></td><td class="num">2.5</td><td class="num best">&#9733; +165</td><td class="num">+160</td><td class="num">+165</td><td class="num">+155</td><td class="num">+160</td><td>1.9 (DraftEdge) &mdash; 0.6 under; the +170 was Circa &mdash; price it, don't chase it</td></tr>
-        <tr><td><b>Dak Prescott</b> — Pass Attempts</b></td><td class="num">37.5</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td>37.0 (Covers) &mdash; 0.5 under</td></tr>
-        <tr><td><b>Sam Darnold</b> — Completions</b></td><td class="num">20.5</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td>20.1 (Covers) &mdash; 0.4 under</td></tr>
-        <tr><td><b>Dak Prescott</b> — Passing TDs</b></td><td class="num">1.5</td><td class="num">&minus;105</td><td class="num">&minus;102</td><td class="num">&minus;105</td><td class="num best">&#9733; +100</td><td class="num">&minus;105</td><td>1.7 (DraftEdge) &mdash; +0.2 over</td></tr>
-        <tr><td><b>Sam Darnold</b> — Interceptions Thrown</b></td><td class="num">0.5</td><td class="num best">&#9733; &minus;105</td><td class="num">&minus;110</td><td class="num">&minus;105</td><td class="num">&minus;110</td><td class="num">&minus;108</td><td>0.41 (Covers) &mdash; 0.09 under, but 11 INT this season is the live risk</td></tr>
+        <tr><td><b>Dak Prescott</b> — Pass Yards</b></td><td class="num">252.5</td><td class="num">&minus;112</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td>209.2 (DraftEdge) vs a 252.5 line. Seattle allows 155.5 passing yards a game, #1 in football &mdash; the projection is pricing the defense, not Dak. <span class="gapfig">&minus;43.3 GAP</span></td></tr>
+        <tr><td><b>Sam Darnold</b> — Pass Yards</b></td><td class="num">245.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td>268.3 (DraftEdge) vs a 245.5 line, against the #31 pass defense (243.2 yds/g allowed). <span class="gapfig">+22.8 GAP</span></td></tr>
+        <tr><td><b>Dak Prescott</b> — Rush Yards</b></td><td class="num">7.5</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;112</td><td>8.6 (DraftEdge) vs a 7.5 line. <span class="gapfig">+1.1 GAP</span></td></tr>
+        <tr><td><b>Dak Prescott</b> — Completions</b></td><td class="num">23.5</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td>22.8 (Covers) vs a 23.5 line. <span class="gapfig">&minus;0.7 GAP</span></td></tr>
+        <tr><td><b>Sam Darnold</b> — Passing TDs</b></td><td class="num">2.5</td><td class="num best">&#9733; +165</td><td class="num">+160</td><td class="num">+165</td><td class="num">+155</td><td class="num">+160</td><td>1.9 (DraftEdge) vs a 2.5 line; the +170 was Circa &mdash; price it, don't chase it. <span class="gapfig">&minus;0.6 GAP</span></td></tr>
+        <tr><td><b>Dak Prescott</b> — Pass Attempts</b></td><td class="num">37.5</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td>37.0 (Covers) vs a 37.5 line. <span class="gapfig">&minus;0.5 GAP</span></td></tr>
+        <tr><td><b>Sam Darnold</b> — Completions</b></td><td class="num">20.5</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td>20.1 (Covers) vs a 20.5 line. <span class="gapfig">&minus;0.4 GAP</span></td></tr>
+        <tr><td><b>Dak Prescott</b> — Passing TDs</b></td><td class="num">1.5</td><td class="num">&minus;105</td><td class="num">&minus;102</td><td class="num">&minus;105</td><td class="num best">&#9733; +100</td><td class="num">&minus;105</td><td>1.7 (DraftEdge) vs a 1.5 line. <span class="gapfig">+0.2 GAP</span></td></tr>
+        <tr><td><b>Sam Darnold</b> — Interceptions Thrown</b></td><td class="num">0.5</td><td class="num best">&#9733; &minus;105</td><td class="num">&minus;110</td><td class="num">&minus;105</td><td class="num">&minus;110</td><td class="num">&minus;108</td><td>0.41 (Covers) vs a 0.5 line &mdash; but 11 INT this season is the live risk. <span class="gapfig">&minus;0.09 GAP</span></td></tr>
         <tr><td><b>Dak Prescott</b> — Interceptions Thrown</b></td><td class="num">0.5</td><td class="num best">&#9733; +105</td><td class="num">+100</td><td class="num">+105</td><td class="num">&minus;105</td><td class="num">+100</td><td>7 INT in 12 games &mdash; a career-low rate. Seattle has 9 picks, but the exposure here is volume (37.5 attempts), not recklessness</td></tr>
         <tr><td><b>Sam Darnold</b> — Pass Attempts</b></td><td class="num">30.5</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td>Seattle runs on 49% of plays and plays from ahead at home &mdash; Darnold has topped 30 attempts once in five weeks. The script caps him, not the coverage</td></tr>
         <tr><td><b>Sam Darnold</b> — Rush Yards</b></td><td class="num">6.5</td><td class="num">&minus;111</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td>Scrambles rise vs Dallas pressure &mdash; Darnold faces the league's highest pressure rate (Section 5), and the rush attempts spike when the first read is covered</td></tr>
@@ -270,9 +300,10 @@
 
     <div class="card">
       <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">RUSHING</h3>
+      <p class="rankline">Ranked by the Gap &mdash; biggest first</p>
       <table>
         <tr><th>Player — Market</th><th class="num">Line</th><th class="num">DK</th><th class="num">FD</th><th class="num">bet365</th><th class="num">BetMGM</th><th class="num">Caesars</th><th>Model projection</th></tr>
-        <tr><td><b>Emanuel Wilson</b> — Rush Yards</b></td><td class="num">64.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td><b>78.4 (DraftEdge) &mdash; +13.9 over the line.</b> The backfield is his &mdash; both backs ahead of him are done for the year &mdash; and Dallas allows 144.6 rushing yards a game, dead last in the NFL</td></tr>
+        <tr><td><b>Emanuel Wilson</b> — Rush Yards</b></td><td class="num">64.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td>78.4 (DraftEdge) vs a 64.5 line. The backfield is his &mdash; both backs ahead of him are done for the year &mdash; and Dallas allows 144.6 rushing yards a game, dead last in the NFL. <span class="gapfig">+13.9 GAP</span></td></tr>
         <tr><td><b>Javonte Williams</b> — Rush Yards</b></td><td class="num">59.5</td><td class="num">&minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; +100</td><td class="num">&minus;112</td><td>Into the #3 rush defense (88.0 yds/g allowed) &mdash; and Dallas throws on 58% of plays, so the carries have to be efficient. The ceiling is the story, not the talent</td></tr>
         <tr><td><b>Emanuel Wilson</b> — Rush Attempts</b></td><td class="num">14.5</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td>A lead-back number &mdash; Seattle leans run at home, and with no second back to rotate in, the attempts concentrate on one man</td></tr>
         <tr><td><b>Javonte Williams</b> — Rush Attempts</b></td><td class="num">13.5</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td>217 carries this season &mdash; the clear Dallas lead back, no committee. Seattle's front is why 13.5 carries only buy a 59.5 yards line</td></tr>
@@ -281,13 +312,14 @@
 
     <div class="card">
       <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">RECEIVING &amp; RECEPTIONS</h3>
+      <p class="rankline">Ranked by the Gap &mdash; biggest first</p>
       <table>
         <tr><th>Player — Market</th><th class="num">Line</th><th class="num">DK</th><th class="num">FD</th><th class="num">bet365</th><th class="num">BetMGM</th><th class="num">Caesars</th><th>Model projection</th></tr>
-        <tr><td><b>CeeDee Lamb</b> — Rec Yards</b></td><td class="num">84.5</td><td class="num">&minus;111</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td>103.2 (DraftEdge) &mdash; <b>+18.7 over</b> the line; volume vs coverage: the #2 WR in football against a #1 pass defense that has to pick its poison</td></tr>
-        <tr><td><b>Jaxon Smith-Njigba</b> — Rec Yards</b></td><td class="num">113.5</td><td class="num">&minus;112</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td>111.7 (DraftEdge) &mdash; 1.8 under; the NFL's receiving leader (1,345 yds) &mdash; the line prices the season, the projection prices this matchup</td></tr>
-        <tr><td><b>CeeDee Lamb</b> — Receptions</b></td><td class="num">7.5</td><td class="num">+105</td><td class="num">+100</td><td class="num">+105</td><td class="num">+102</td><td class="num best">&#9733; +110</td><td>7.9 (DraftEdge) &mdash; +0.4 over; 95 catches this season &mdash; the volume is structural (58% pass rate)</td></tr>
-        <tr><td><b>Jaxon Smith-Njigba</b> — Receptions</b></td><td class="num">7.5</td><td class="num">&minus;125</td><td class="num">&minus;130</td><td class="num">&minus;125</td><td class="num">&minus;128</td><td class="num best">&#9733; &minus;122</td><td>7.1 (DraftEdge) &mdash; 0.4 under</td></tr>
-        <tr><td><b>George Pickens</b> — Receptions</b></td><td class="num">5.5</td><td class="num">+118</td><td class="num best">&#9733; +124</td><td class="num">+115</td><td class="num">+110</td><td class="num">+112</td><td>5.4 (DraftEdge) &mdash; 0.1 under</td></tr>
+        <tr><td><b>CeeDee Lamb</b> — Rec Yards</b></td><td class="num">84.5</td><td class="num">&minus;111</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td>103.2 (DraftEdge) vs an 84.5 line; volume vs coverage: the #2 WR in football against a #1 pass defense that has to pick its poison. <span class="gapfig">+18.7 GAP</span></td></tr>
+        <tr><td><b>Jaxon Smith-Njigba</b> — Rec Yards</b></td><td class="num">113.5</td><td class="num">&minus;112</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td>111.7 (DraftEdge) vs a 113.5 line; the NFL's receiving leader (1,345 yds) &mdash; the line prices the season, the projection prices this matchup. <span class="gapfig">&minus;1.8 GAP</span></td></tr>
+        <tr><td><b>CeeDee Lamb</b> — Receptions</b></td><td class="num">7.5</td><td class="num">+105</td><td class="num">+100</td><td class="num">+105</td><td class="num">+102</td><td class="num best">&#9733; +110</td><td>7.9 (DraftEdge) vs a 7.5 line; 95 catches this season &mdash; the volume is structural (58% pass rate). <span class="gapfig">+0.4 GAP</span></td></tr>
+        <tr><td><b>Jaxon Smith-Njigba</b> — Receptions</b></td><td class="num">7.5</td><td class="num">&minus;125</td><td class="num">&minus;130</td><td class="num">&minus;125</td><td class="num">&minus;128</td><td class="num best">&#9733; &minus;122</td><td>7.1 (DraftEdge) vs a 7.5 line. <span class="gapfig">&minus;0.4 GAP</span></td></tr>
+        <tr><td><b>George Pickens</b> — Receptions</b></td><td class="num">5.5</td><td class="num">+118</td><td class="num best">&#9733; +124</td><td class="num">+115</td><td class="num">+110</td><td class="num">+112</td><td>5.4 (DraftEdge) vs a 5.5 line. <span class="gapfig">&minus;0.1 GAP</span></td></tr>
         <tr><td><b>George Pickens</b> — Rec Yards</b></td><td class="num">63.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td>The downfield shot when Seattle doubles Lamb &mdash; Witherspoon travels with Lamb, so Pickens draws Jobe, the corner Dallas hunts (Section 5)</td></tr>
         <tr><td><b>Cooper Kupp</b> — Rec Yards</b></td><td class="num">26.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td>Cleared from the hip &mdash; no game designation, but he was limited Saturday; 26.5 already prices in the snap risk</td></tr>
         <tr><td><b>Cooper Kupp</b> — Receptions</b></td><td class="num">2.5</td><td class="num">&minus;105</td><td class="num best">&#9733; &minus;102</td><td class="num">&minus;105</td><td class="num">&minus;108</td><td class="num">&minus;105</td><td>Third option behind JSN and the run game &mdash; a low bar he clears on short-area work, but the targets have thinned since the hip</td></tr>
@@ -306,6 +338,7 @@
 
     <div class="card">
       <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">TOUCHDOWN SCORERS</h3>
+      <p class="rankline">Ranked by price &mdash; most likely first</p>
       <table>
         <tr><th>Player</th><th class="num">Anytime TD</th><th class="num">First TD</th><th class="num">2+ TDs</th><th>Note</th></tr>
         <tr><td><b>Jaxon Smith-Njigba</b> (SEA)</b></td><td class="num">&minus;185</td><td class="num">+525</td><td class="num">+320 (FD)</td><td>Darnold's first, second and third read (Section 10) against the #31 pass defense &mdash; if Seattle throws one in, it usually starts with him</td></tr>
@@ -328,18 +361,20 @@
   </section>
 
   <!-- ============ 5. DEFENSIVE PLAYER PROPS ============ -->
-  <section>
+  <section id="sec-defense">
     <div class="sec-head"><h2>5 &middot; Defensive Player Props</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
     <div class="card">
       <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">SACKS — TO RECORD A SACK (LINE 0.5 UNLESS NOTED)</h3>
+      <p class="rankline">Ranked by the matchup &mdash; pressure vs protection, strongest case first</p>
+      <p class="ftread"><b>Fat Tony’s read:</b> the sacks in this game come through the middle, not off the edge — Williams against a backup guard is the loudest mismatch on the card. The famous names are priced for the poster; the interior is where Darnold actually gets hurt. And remember: this section is data, not the board’s call sheet — the Cut is the call sheet; this is the evidence locker.</p>
       <table>
         <tr><th>Player</th><th class="num">Line</th><th class="num">Yes Price</th><th class="num">Season Sacks</th><th>Matchup Note</th></tr>
-        <tr><td><b>Quinnen Williams</b> (DAL, DT)</td><td class="num">0.25*</td><td class="num">−130</td><td class="num">9.0</td><td>Dallas's best player, playing through an oblique strain — full practice Saturday, no designation. Averaging 0.9 sacks over his last 10 (PropsMadness).</td></tr>
+        <tr><td><b>Quinnen Williams</b> (DAL, DT)</td><td class="num">0.25*</td><td class="num">−130</td><td class="num">9.0</td><td>Dallas's best player, playing through an oblique strain — full practice Saturday, no designation. Averaging 0.9 sacks over his last 10 (PropsMadness). The matchup is the softest on this card: he rushes inside against Seattle's backup right guard — starting since Bradford was lost for the season — who has allowed 4.5 sacks in six starts, while Darnold holds the ball behind the league's highest pressure rate.</td></tr>
+        <tr><td><b>Donovan Ezeiruaku</b> (DAL, OLB)</td><td class="num">0.5</td><td class="num">+140</td><td class="num">4.0</td><td>Part of a Dallas front with 22 sacks in its last five games — and he draws the game's other gift: Seattle's backup left tackle, starting again with Lucas (ankle) out, who has given up 5.0 sacks in five starts.</td></tr>
+        <tr><td><b>Byron Murphy II</b> (SEA, NT)</td><td class="num">0.5</td><td class="num">+150</td><td class="num">5.0</td><td>Interior pressure vs a Dallas line missing T.J. Bass, with Tyler Booker questionable. If Booker can't go, Murphy draws the fill-in guard, who has allowed 3.5 sacks in spot duty — check the inactives before you touch this price; it assumes Booker plays.</td></tr>
         <tr><td><b>Derick Hall</b> (SEA, LB)</td><td class="num">0.5</td><td class="num">+130</td><td class="num">5.0</td><td>Tied for Seattle's team lead; Dak has taken only 1.5 sacks per game — the protection is the counter.</td></tr>
-        <tr><td><b>Byron Murphy II</b> (SEA, NT)</td><td class="num">0.5</td><td class="num">+150</td><td class="num">5.0</td><td>Interior pressure vs a Dallas line missing T.J. Bass, with Tyler Booker questionable.</td></tr>
-        <tr><td><b>Donovan Ezeiruaku</b> (DAL, OLB)</td><td class="num">0.5</td><td class="num">+140</td><td class="num">4.0</td><td>Part of a Dallas front with 22 sacks in its last five games.</td></tr>
-        <tr><td><b>James Houston</b> (DAL, OLB)</td><td class="num">0.5</td><td class="num">+160</td><td class="num">3.5</td><td>Rotational rusher — snap share decides this one.</td></tr>
         <tr><td><b>Leonard Williams</b> (SEA, DE)</td><td class="num">0.25*</td><td class="num">−115</td><td class="num">3.0</td><td>Veteran inside/outside rusher; 24 tackles on the season.</td></tr>
+        <tr><td><b>James Houston</b> (DAL, OLB)</td><td class="num">0.5</td><td class="num">+160</td><td class="num">3.5</td><td>Rotational rusher — snap share decides this one.</td></tr>
         <tr><td><b>DeMarcus Lawrence</b> (SEA, LB)</td><td class="num">0.25*</td><td class="num">+110</td><td class="num">2.0</td><td>Full practice Saturday (shoulder) — no designation. Revenge-game narrative vs his old team, priced like one too.</td></tr>
         <tr><td><b>Rashan Gary</b> (DAL, DL)</td><td class="num">0.25*</td><td class="num">+120</td><td class="num">&mdash;</td><td>Edge rotation piece in the Dallas surge.</td></tr>
         <tr><td><b>Uchenna Nwosu</b> (SEA, LB)</td><td class="num">0.75*</td><td class="num">+200</td><td class="num">1.0</td><td>The 0.75 line is a two-sack ask — the price is the tell. Pass.</td></tr>
@@ -348,12 +383,14 @@
     </div>
     <div class="card">
       <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">TACKLES + ASSISTS &amp; INTERCEPTIONS</h3>
+      <p class="rankline">Ranked by production vs the line &mdash; season numbers against the number</p>
+      <p class="ftread"><b>Fat Tony’s read:</b> tackles are a volume bet — you follow snap counts and game script, not highlight reels. And the interception prices below are lottery tickets in a suit: fun at +320, a plan at nothing. Size them like it.</p>
       <table>
         <tr><th>Player — Market</th><th class="num">Line</th><th class="num">Over</th><th class="num">Under</th><th>Season Base</th></tr>
         <tr><td><b>Ernest Jones IV</b> (SEA, LB) — Tackles + Assists</td><td class="num">9.5</td><td class="num">−115</td><td class="num">−115</td><td>108 total tackles — Seattle's run-fit answer vs Javonte</td></tr>
         <tr><td><b>Caleb Downs</b> (DAL, S) — Tackles + Assists</td><td class="num">7.5</td><td class="num">−110</td><td class="num">−120</td><td>77 total tackles — Dallas's team leader</td></tr>
-        <tr><td><b>Drake Thomas</b> (SEA, LB) — Tackles + Assists</td><td class="num">5.5</td><td class="num">−110</td><td class="num">−110</td><td>35 tackles, 1 sack, 1 INT</td></tr>
         <tr><td><b>Devon Witherspoon</b> (SEA, CB) — Tackles + Assists</td><td class="num">4.5</td><td class="num">−105</td><td class="num">−125</td><td>37 tackles — draws the Lamb assignment (below)</td></tr>
+        <tr><td><b>Drake Thomas</b> (SEA, LB) — Tackles + Assists</td><td class="num">5.5</td><td class="num">−110</td><td class="num">−110</td><td>35 tackles, 1 sack, 1 INT</td></tr>
         <tr><td><b>Ernest Jones IV</b> (SEA) — Interception</td><td class="num">0.5</td><td class="num">+320</td><td class="num">&mdash;</td><td>1 INT this season; Dak has thrown 7 in 12 games</td></tr>
         <tr><td><b>Josh Jobe</b> (SEA, CB) — Interception</td><td class="num">0.5</td><td class="num">+380</td><td class="num">&mdash;</td><td>1 INT this season — the corner Dallas will test opposite Witherspoon</td></tr>
       </table>
@@ -363,12 +400,13 @@
       <p><b>Pass rush vs protection — Dallas front vs Darnold:</b> this is the game's pressure point, literally. Covers notes Darnold has faced the highest pressure rate of any qualified quarterback this season — 26 sacks taken, 27 QB hits, 30 hurries — and has thrown 11 interceptions under that heat. Dallas's front has 32 sacks, 22 of them in the last five games, and Quinnen Williams (9 sacks) goes against a Seattle interior missing guard Anthony Bradford, with Abraham Lucas out at tackle. If the rush gets home, Darnold's interception prop and Seattle's whole passing script wobble.</p>
       <p><b>The other direction is the opposite:</b> Dak Prescott has been sacked just 1.5 times per game behind one of the league's best protection rates (3.9% sack rate, 2nd) — but Bass is out and Booker is questionable, and Seattle's rush-by-committee (Hall, Murphy II, L. Williams) doesn't need one star to get there.</p>
       <p><b>Coverage:</b> Jaxon Smith-Njigba — the NFL's receiving leader at 1,345 yards — faces the league's 31st-ranked pass defense. That's the single biggest mismatch on the field, either direction. The other way, Devon Witherspoon draws CeeDee Lamb (1,242 yards, 2nd in the NFL) with Josh Jobe the target Dallas will hunt when Seattle rolls coverage to Lamb. Seattle allows 155.5 passing yards per game, best in football — something has to give, and it's Dak's volume: Dallas throws on 58% of plays, so the attempts will be there even if the efficiency isn't.</p>
+      <p><b>Interceptions — who's actually catching them:</b> Dak has thrown 7 picks in 448 attempts, a career-low 1.6% rate, so don't let anybody sell you a Seattle interception like it's a plan. Seattle's corners play with their eyes on the quarterback — it's a zone-heavy scheme, roughly two snaps in three — which is why their picks come from reading, not pressing. Witherspoon travels with Lamb; that leaves Josh Jobe (1 INT) on Pickens when Dallas spreads it out, and Jobe is the corner Dallas will test deep, because Pickens is the one receiver who can turn a 50/50 ball into points the other way. The live interception story in this game wears a Dallas jersey: Darnold has thrown 11 picks under the league's heaviest pressure, and if the front in the first paragraph gets home, No. 12 is a matter of time. The prop sheet only prices the Seattle side — the read says the danger runs the other direction.</p>
     </div>
     <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
   </section>
 
   <!-- ============ 6. TEAM TOTALS ============ -->
-  <section>
+  <section id="sec-totals">
     <div class="sec-head"><h2>6 &middot; Team Totals</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
     <div class="top3">
       <h3>&#9733; TOP 3 &mdash; TEAM TOTALS</h3>
@@ -390,17 +428,17 @@
         <tr><td><b>Dallas team total yards</b></td><td class="num">359.5</td><td class="num">−110</td><td class="num">−110</td><td>381.6/g gained vs 243.5/g allowed — both season extremes meet. Whichever extreme bends first tells you who won the game</td></tr>
         <tr><td><b>Seattle team total yards</b></td><td class="num">349.5</td><td class="num">−110</td><td class="num">−110</td><td>326.2/g gained vs 387.8/g allowed. Seattle doesn't need 350 to win this game &mdash; their defense has been winning games at 300 all season</td></tr>
       </table>
-      <p class="small muted">Team yardage markets post late and move fast — in the live product they're re-verified Monday afternoon. The points totals are the liquid ones; the yardage totals are where stale numbers hide, which is exactly why we print the season context next to every line.</p>
+      <p class="small muted">Team yardage markets post late and move fast — in the live product they're re-verified Monday afternoon. The points totals are the liquid ones; the yardage totals are where stale numbers hide, which is exactly why we print the season context next to every line. A stale number is a gift when you're the one who spots it — and a tax when you're not.</p>
     </div>
     <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
   </section>
 
   <!-- ============ 7. KICKERS ============ -->
-  <section>
+  <section id="sec-kickers">
     <div class="sec-head"><h2>7 &middot; Kickers</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
     <div class="top3">
       <h3>&#9733; TOP 3 &mdash; KICKERS</h3>
-      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Jason Myers &mdash; Longest FG made Over 44.5</b> &mdash; perfect 3-for-3 from 50+ this season with a 57-yard long; the line sits under his proven range</div></div>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Jason Myers &mdash; Longest FG made Over 44.5</b> &mdash; perfect 3-for-3 from 50+ this season with a 57-yard long; the line sits under his proven range &mdash; the book is daring you to notice</div></div>
       <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Brandon Aubrey &mdash; Longest FG made Over 46.5</b> &mdash; a 60-yard long (2nd in the NFL) and 11 attempts from 50+ &mdash; Dallas lets him swing. The wind gusts in Section 1 are the only tax</div></div>
       <div class="tp-row"><div class="tp-rank">3</div><div class="tp-main"><b>Brandon Aubrey &mdash; Kicking points Over 7.5</b> &mdash; 99 points on the season behind a 31.2 pts/g offense &mdash; volume is the whole case</div></div>
     </div>
@@ -446,7 +484,7 @@
   </section>
 
   <!-- ============ 8. TEAM DEFENSE / SPECIALS ============ -->
-  <section>
+  <section id="sec-specials">
     <div class="sec-head"><h2>8 &middot; Team Defense &amp; Game Specials</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
     <div class="top3">
       <h3>&#9733; TOP 3 &mdash; TEAM DEFENSE &amp; SPECIALS</h3>
@@ -475,10 +513,10 @@
   </section>
 
   <!-- ============ 9. QUADS & COMBOS ============ -->
-  <section>
+  <section id="sec-combos">
     <div class="sec-head"><h2>9 &middot; Quads &amp; Combos</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
     <div class="card read">
-      <p>Combined-player milestone markets are priced off round numbers by the books and built off individual lines underneath. We price them against the <b>sum of the individual projections</b> — when the combo number sits below the projection sum, that's the arbitrage window this section exists to find.</p>
+      <p>Combined-player milestone markets are the books' favorite magic trick: round numbers up top, individual lines underneath. We price them against the <b>sum of the individual projections</b> — when the combo number sits below what the players project to do together, that's the arbitrage window, and this section exists to find it. When the window isn't there, we say so — we're not in the business of selling you a parlay in a trench coat.</p>
       <table>
         <tr><th>Combo Market</th><th class="num">Sum of Lines</th><th class="num">Sum of Projections</th><th>Read</th></tr>
         <tr><td><b>Both QBs combined passing yards</b> (Prescott + Darnold)</td><td class="num">498.0</td><td class="num">477.5</td><td>Projection math: 209.2 + 268.3 (DraftEdge). The sum sits <i>under</i> the combined line — Dak's projection drags it. Combo overs need Dak to beat the #1 pass defense; pass.</td></tr>
@@ -489,14 +527,15 @@
         <tr><td><b>Both teams to score 20+</b></td><td class="num">−135</td><td class="num">&mdash;</td><td>My Number's split (27.75 / 22.75) clears it both ways</td></tr>
         <tr><td><b>JSN 100+ rec yds + Lamb 100+ rec yds</b></td><td class="num">+425</td><td class="num">&mdash;</td><td>JSN has nine 100-yard games in 11; Lamb's projection is 103.2 — the math in the row above is why this exists in the dive</td></tr>
       </table>
-      <p class="small muted">Combo markets live in the books' specials tabs and are the least liquid prices in this document — in the live product, any combo we can't verify at a named book is printed as projection math only, exactly like the first three rows, never as a price.</p>
+      <p class="small muted">Combo markets live in the books' specials tabs and are the least liquid prices in this document — in the live product, any combo we can't verify at a named book is printed as projection math only, exactly like the first three rows, never as a price. No verified price, no printed price. That's the rule everywhere in this pack.</p>
     </div>
     <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
   </section>
 
   <!-- ============ 10. PERSONNEL & USAGE ============ -->
-  <section>
+  <section id="sec-personnel">
     <div class="sec-head"><h2>10 &middot; Personnel &amp; Usage</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <p class="ftread">Last section, first thing the pros check: who's actually suiting up, and who's actually getting the ball. Every price in this pack was built off this page. Bet a game without reading it and you're betting on ghosts — don't be the guy who finds out at kickoff.</p>
     <div class="cols">
       <div class="card">
         <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">DALLAS — FINAL INJURY REPORT</h3>
