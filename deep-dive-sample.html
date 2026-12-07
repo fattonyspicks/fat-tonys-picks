@@ -36,7 +36,7 @@
   .card.gold-edge { border: 1.5px solid #c9a227; }
   table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
   th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
-  td { padding: 7px 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
   tr:last-child td { border-bottom: none; }
   td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   .soft { background: rgba(201,162,39,.20); color: #ffd94d; font-weight: 700; border-radius: 4px; }
@@ -70,7 +70,7 @@
   .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
   .topplays { border: 2px solid #c9a227; background: #17181c; border-radius: 12px; padding: 18px 20px 10px; margin-bottom: 16px; }
   .topplays h3 { margin: 0 0 6px; font-size: 24px; letter-spacing: 1px; color: #e8bc3a; }
-  .tp-row { display: flex; gap: 14px; padding: 10px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
   .tp-row:last-child { border-bottom: none; }
   .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
   .tp-main { flex: 1; font-size: 17.5px; }
@@ -91,12 +91,24 @@
   footer.foot .fb { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1.5px; }
   .gapfig { color: #7dd87d; font-weight: 700; white-space: nowrap; }
   .gapfig .gappct { color: #e8bc3a; }
-  .gapfig.big { background: rgba(201,162,39,.18); border: 1px solid rgba(201,162,39,.5); border-radius: 5px; padding: 1px 7px; }
+  .gapfig.big { background: rgba(201,162,39,.11); border: 1px solid rgba(201,162,39,.30); border-radius: 5px; padding: 1px 7px; }
   .tp-mag { flex: none; width: 112px; text-align: center; }
   .tp-mag .pct { font-family: 'Barlow Condensed', sans-serif; font-size: 31px; font-weight: 700; color: #e8bc3a; line-height: 1; }
   .tp-mag .cap { font-size: 10.5px; letter-spacing: 1.5px; color: #9b978a; font-weight: 700; text-transform: uppercase; margin-top: 3px; }
   .tp-mag .bar { height: 5px; background: #2c2d33; border-radius: 3px; margin-top: 6px; overflow: hidden; text-align: left; }
   .tp-mag .bar i { display: block; height: 100%; background: linear-gradient(90deg, #c9a227, #e8bc3a); border-radius: 3px; }
+  /* Round 5 polish — hierarchy: the hero Top Plays keeps full volume; every echo of it runs quieter,
+     and the deep-data sections trade the flagship headline treatment for a calmer one. */
+  .cols .topplays { border-width: 1.5px; }
+  .cols .tp-mag { width: 84px; }
+  .cols .tp-mag .pct { font-size: 20px; }
+  .cols .tp-mag .cap { font-size: 9.5px; letter-spacing: 1.2px; margin-top: 2px; }
+  .cols .tp-mag .bar { height: 3px; margin-top: 5px; }
+  .top3 { border: 1px solid #2c2d33; }
+  .top3 .tp-rank { font-size: 23px; }
+  #sec-props, #sec-defense, #sec-totals, #sec-kickers, #sec-specials, #sec-combos, #sec-personnel { margin-top: 42px; }
+  #sec-props .sec-head, #sec-defense .sec-head, #sec-totals .sec-head, #sec-kickers .sec-head, #sec-specials .sec-head, #sec-combos .sec-head, #sec-personnel .sec-head { border-bottom: 1px solid rgba(201,162,39,.55); }
+  #sec-props .sec-head h2, #sec-defense .sec-head h2, #sec-totals .sec-head h2, #sec-kickers .sec-head h2, #sec-specials .sec-head h2, #sec-combos .sec-head h2, #sec-personnel .sec-head h2 { font-size: 26px; }
   .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
   .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
   .ftread b { color: #e8bc3a; }
@@ -114,6 +126,9 @@
     .sec-head .sec-brand { display: none; }
     .tp-mag { width: 86px; }
     .tp-mag .pct { font-size: 26px; }
+    .cols .tp-mag { width: 66px; }
+    .cols .tp-mag .pct { font-size: 18px; }
+    #sec-props .sec-head h2, #sec-defense .sec-head h2, #sec-totals .sec-head h2, #sec-kickers .sec-head h2, #sec-specials .sec-head h2, #sec-combos .sec-head h2, #sec-personnel .sec-head h2 { font-size: 23px; }
   }
 </style>
 </head>
@@ -294,13 +309,13 @@
         <tr><th>Player — Market</th><th class="num">Line</th><th class="num">DK</th><th class="num">FD</th><th class="num">bet365</th><th class="num">BetMGM</th><th class="num">Caesars</th><th>Model projection</th></tr>
         <tr><td><b>Dak Prescott</b> — Pass Yards</b></td><td class="num">252.5</td><td class="num">&minus;112</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td>209.2 (DraftEdge) vs a 252.5 line. Seattle allows 155.5 passing yards a game, #1 in football &mdash; the projection is pricing the defense, not Dak. <span class="gapfig big">&minus;43.3 GAP &middot; <span class="gappct">17% UNDER</span></span></td></tr>
         <tr><td><b>Sam Darnold</b> — Pass Yards</b></td><td class="num">245.5</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td>268.3 (DraftEdge) vs a 245.5 line, against the #31 pass defense (243.2 yds/g allowed). <span class="gapfig">+22.8 GAP &middot; <span class="gappct">9% OVER</span></span></td></tr>
-        <tr><td><b>Dak Prescott</b> — Rush Yards</b></td><td class="num">7.5</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;112</td><td>8.6 (DraftEdge) vs a 7.5 line. <span class="gapfig big">+1.1 GAP &middot; <span class="gappct">15% OVER</span></span></td></tr>
+        <tr><td><b>Dak Prescott</b> — Rush Yards</b></td><td class="num">7.5</td><td class="num best">&#9733; &minus;110</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;112</td><td>8.6 (DraftEdge) vs a 7.5 line. <span class="gapfig">+1.1 GAP &middot; <span class="gappct">15% OVER</span></span></td></tr>
         <tr><td><b>Dak Prescott</b> — Completions</b></td><td class="num">23.5</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td class="num">&minus;115</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td>22.8 (Covers) vs a 23.5 line. <span class="gapfig">&minus;0.7 GAP &middot; <span class="gappct">3% UNDER</span></span></td></tr>
-        <tr><td><b>Sam Darnold</b> — Passing TDs</b></td><td class="num">2.5</td><td class="num best">&#9733; +165</td><td class="num">+160</td><td class="num">+165</td><td class="num">+155</td><td class="num">+160</td><td>1.9 (DraftEdge) vs a 2.5 line; the +170 was Circa &mdash; price it, don't chase it. <span class="gapfig big">&minus;0.6 GAP &middot; <span class="gappct">24% UNDER</span></span></td></tr>
+        <tr><td><b>Sam Darnold</b> — Passing TDs</b></td><td class="num">2.5</td><td class="num best">&#9733; +165</td><td class="num">+160</td><td class="num">+165</td><td class="num">+155</td><td class="num">+160</td><td>1.9 (DraftEdge) vs a 2.5 line; the +170 was Circa &mdash; price it, don't chase it. <span class="gapfig">&minus;0.6 GAP &middot; <span class="gappct">24% UNDER</span></span></td></tr>
         <tr><td><b>Dak Prescott</b> — Pass Attempts</b></td><td class="num">37.5</td><td class="num">&minus;110</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td>37.0 (Covers) vs a 37.5 line. <span class="gapfig">&minus;0.5 GAP &middot; <span class="gappct">1% UNDER</span></span></td></tr>
         <tr><td><b>Sam Darnold</b> — Completions</b></td><td class="num">20.5</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td>20.1 (Covers) vs a 20.5 line. <span class="gapfig">&minus;0.4 GAP &middot; <span class="gappct">2% UNDER</span></span></td></tr>
         <tr><td><b>Dak Prescott</b> — Passing TDs</b></td><td class="num">1.5</td><td class="num">&minus;105</td><td class="num">&minus;102</td><td class="num">&minus;105</td><td class="num best">&#9733; +100</td><td class="num">&minus;105</td><td>1.7 (DraftEdge) vs a 1.5 line. <span class="gapfig">+0.2 GAP &middot; <span class="gappct">13% OVER</span></span></td></tr>
-        <tr><td><b>Sam Darnold</b> — Interceptions Thrown</b></td><td class="num">0.5</td><td class="num best">&#9733; &minus;105</td><td class="num">&minus;110</td><td class="num">&minus;105</td><td class="num">&minus;110</td><td class="num">&minus;108</td><td>0.41 (Covers) vs a 0.5 line &mdash; but 11 INT this season is the live risk. <span class="gapfig big">&minus;0.09 GAP &middot; <span class="gappct">18% UNDER</span></span></td></tr>
+        <tr><td><b>Sam Darnold</b> — Interceptions Thrown</b></td><td class="num">0.5</td><td class="num best">&#9733; &minus;105</td><td class="num">&minus;110</td><td class="num">&minus;105</td><td class="num">&minus;110</td><td class="num">&minus;108</td><td>0.41 (Covers) vs a 0.5 line &mdash; but 11 INT this season is the live risk. <span class="gapfig">&minus;0.09 GAP &middot; <span class="gappct">18% UNDER</span></span></td></tr>
         <tr><td><b>Dak Prescott</b> — Interceptions Thrown</b></td><td class="num">0.5</td><td class="num best">&#9733; +105</td><td class="num">+100</td><td class="num">+105</td><td class="num">&minus;105</td><td class="num">+100</td><td>7 INT in 12 games &mdash; a career-low rate. Seattle has 9 picks, but the exposure here is volume (37.5 attempts), not recklessness</td></tr>
         <tr><td><b>Sam Darnold</b> — Pass Attempts</b></td><td class="num">30.5</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;112</td><td class="num">&minus;110</td><td>Seattle runs on 49% of plays and plays from ahead at home &mdash; Darnold has topped 30 attempts once in five weeks. The script caps him, not the coverage</td></tr>
         <tr><td><b>Sam Darnold</b> — Rush Yards</b></td><td class="num">6.5</td><td class="num">&minus;111</td><td class="num">&minus;110</td><td class="num">&minus;110</td><td class="num best">&#9733; &minus;108</td><td class="num">&minus;110</td><td>Scrambles rise vs Dallas pressure &mdash; Darnold faces the league's highest pressure rate (Section 5), and the rush attempts spike when the first read is covered</td></tr>
