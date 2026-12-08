@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Northeastern at Boston College</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">NORTHEASTERN HUSKIES <span class="at">AT</span> BOSTON COLLEGE EAGLES</span><span class="gs-when"> &middot; WED DEC 9 &middot; 8:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">NORTHEASTERN <span class="at">AT</span> BOSTON COLLEGE</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 8:00 PM CST (9:00 PM ET) &middot; Conte Forum, Chestnut Hill, MA &middot; ACC Network</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Boston College −14.5</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">158</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Boston College Win Probability</div><div class="val">91%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Boston College 86, Northeastern 72 — Boston College −14.5, total 158. The panel is aligned: College Hoops Lab 80-65, BetBetter 81-67, GetTheBreakdown 78-65 — Boston College by 13 to 15, totals 143-148. My Number matches the panel on the side (−14.5) and breaks from it only on the total (158.0), where the formula build is the high outlier.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY: The ratings say blowout — Boston College +10.8 net against Northeastern's −6.4, a 301st-ranked defense against an 81st-ranked one — and My Number lands Boston College 86, Northeastern 72, BC −14.5, BC 91% to win. The panel agrees on the side (BC by 13 to 15 in every model retrieved) and the reported Dec 7 line was BC −13.5, a single point from My Number. The honest complications are real: it is a crosstown game, Northeastern's road losses have been close, and Rashad King scores 20.8 a night. None of that creates a bet, because no verified US book price was retrieved for this game. Nothing cleared the bar — there was no posted price to measure the one-point gap against anyway.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>A true Boston crosstown game: Northeastern's campus is a few miles from Conte Forum in Chestnut Hill, and the Sports Gambling Podcast crew openly debated whether this is 'really a road game at all' — Northeastern stayed within a couple of possessions of Butler at Hinkle and lost by four at Northwestern earlier this season, per their Dec 8 breakdown.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: Northeastern 4-6 (CAA) &middot; Boston College 8-2 (ACC). Boston College is 8-2 and 6-1 at home (BetBetter form log), under coach Luke Murray per the Sports Gambling Podcast breakdown, with a notable overtime push of Georgia in its retrieved form. Northeastern is 4-6 overall per schedule listings (College Hoops Lab's game page shows 4-5; both retrieved figures are reported here) and winless on the road (0-5 per Sports Gambling Podcast, 0-6 away per BetBetter). College Hoops Lab rates BC No. 92 (+10.8 net) and Northeastern No. 224 (−6.4 net). BC's SI preview notes George Washington ranks just above the Eagles in the first NET rankings; neither team's own NET was retrieved and is not claimed.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Northeastern:</b> No Northeastern availability flag was reported in the sources retrieved for this game on Dec 8.</p>
+        <p><b>Boston College:</b> No Boston College availability flag was reported in the sources retrieved for this game on Dec 8.</p>
+        <p class="gn-market">Read Tuesday Dec 8, 2026 at about 1 PM CST. No verified spread, moneyline or total from DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle was retrieved, so every book is recorded as not posted / not verified. The only spread retrieved was a reported line of Boston College −13.5 from the Sports Gambling Podcast's Dec 7 taping, carried in extra_prices as a reported line only. ProbableStats had not published a Dec 9 page for this game when read on Dec 8.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; CONTE FORUM</h3>
+      <p style="margin:6px 0;">Conte Forum in Chestnut Hill is Boston College's on-campus home, and BC is 6-1 at home per BetBetter's form log. For Northeastern it is the shortest 'road' trip in Division I — across the city, no hotel, no time zone, no altitude — which is why the building paragraph matters here: the home-court add in My Number assumes a real road environment this game does not fully have.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: Boston College is 8-2, rates 92nd with a +10.8 net, and holds a 17.2-point efficiency gap over a 4-6 Northeastern team that has not won a road game. The only argument on the other side is geography and one scorer — Rashad King at 20.8 a game — and geography is doing more work in this matchup than it usually does.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; My Number is Boston College −14.5 against a reported podcast line of Boston College −13.5 from Dec 7 — a 1-point gap, inside the 2-point Lean bar, and there is no verified US book spread in this pack to grade against in the first place. Spread verdict: Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; My Number total is 158.0, built off Northeastern's 113.2 defense at a blended 67 possessions. The named panel is lower — College Hoops Lab 145 (80-65), BetBetter 148 (81-67), GetTheBreakdown 143 (78-65) — because Boston College plays the slowest tempo in this set (63.9) and the formula's blend still credits Northeastern's 71.2 pace. No verified book total was retrieved. Total verdict: Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; My Number gives Boston College a 91% home win, matching the market-style estimate retrieved on Worm (91% Boston College) and sitting just above College Hoops Lab's 88%. No verified sportsbook moneyline was retrieved, so there is no price to lay at any of those numbers. Moneyline verdict: Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle, not a pick: a 'road' game across town.</b> Northeastern is 0-5 or 0-6 on the road depending on the retrieved source (Sports Gambling Podcast says 0-5; BetBetter's matchup page says 0-6 away) — but the 'road' trip here is across Boston, and Northeastern's retrieved road losses include a four-point loss at Northwestern and a close game at Butler's Hinkle Fieldhouse per the same podcast breakdown. A crosstown game with a big number is a real pattern; it is an angle, not a cleared pick.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Boston College Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Boston College 80, Northeastern 65</td><td class="num" data-label="Spread">Boston College −15</td><td class="num" data-label="Total">145</td><td class="num" data-label="Boston College Win %">Boston College 88%</td><td data-label="Note">Ratings through Dec 7, 2026; record shown 4-5 for Northeastern on the game page vs 4-6 elsewhere — both retrieved figures are noted in records_line.</td></tr>
+        <tr><td data-label="Model"><b>BetBetter model</b></td><td data-label="Projected Score">Boston College 81, Northeastern 67</td><td class="num" data-label="Spread">Boston College −14</td><td class="num" data-label="Total">148</td><td class="num" data-label="Boston College Win %">Boston College ~80%</td><td data-label="Note">Team-ratings model; games average 144.0 total points in its tracked set.</td></tr>
+        <tr><td data-label="Model"><b>GetTheBreakdown projection</b></td><td data-label="Projected Score">Boston College 78, Northeastern 65</td><td class="num" data-label="Spread">Boston College −13</td><td class="num" data-label="Total">143</td><td class="num" data-label="Boston College Win %">—</td><td data-label="Note">Listed on Northeastern's team page as 'Proj 65-78.'</td></tr>
+        <tr><td data-label="Model"><b>NCAAB.co model</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Boston College Win %">Boston College 86%</td><td data-label="Note">Team-page win chance.</td></tr>
+        <tr><td data-label="Model"><b>ProbableStats</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Boston College Win %">—</td><td data-label="Note">Dec 9 game page not published / not retrieved Dec 8; not invented.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Boston College 86, Northeastern 72</td><td class="num" data-label="Spread"><b>Boston College −14.5</b></td><td class="num" data-label="Total"><b>158</b></td><td class="num" data-label="Boston College Win %"><b>91%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel is aligned: College Hoops Lab 80-65, BetBetter 81-67, GetTheBreakdown 78-65 — Boston College by 13 to 15, totals 143-148. My Number matches the panel on the side (−14.5) and breaks from it only on the total (158.0), where the formula build is the high outlier. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Boston College −14.5</b></td><td data-label="Moneyline">Boston College win probability 91%</td><td class="num" data-label="Total"><b>158</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Sports Gambling Podcast (taped Dec 7, published Dec 8)</b></td><td data-label="What It Is">Reported spread, Boston College favorite</td><td data-label="The Number">Boston College −13.5 (reported, not a verified book post)</td></tr>
+        <tr><td data-label="Source"><b>Worm market page, read Dec 8</b></td><td data-label="What It Is">Market win probability</td><td data-label="The Number">Boston College 91% to win</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Boston College &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Boston College individual season lines were not retrieved in the sources read before the cutoff (team-level data only); left blank rather than invented.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not retrieved.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not retrieved.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not retrieved.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not retrieved.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Northeastern &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Rashad King</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>20.8</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season scoring average per NCAAB.co/Boston College preview coverage: 20.8 a game is the highest individual average in this six-game set — Northeastern's whole case runs through him.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Remaining Northeastern rotation lines were not retrieved in the sources read before the cutoff; left blank rather than invented.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not retrieved.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not retrieved.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not retrieved.</td></tr>
+      </table>
+      <p class="small muted">ProbableStats Dec 9 player projections were not published / not retrieved on Dec 8 and no US book prop prices were retrieved. The one verified individual line retrieved is Rashad King's 20.8 points per game (NCAAB.co preview); Boston College individual lines were not retrieved, and those rows are marked as such rather than filled with invented numbers. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Boston College 86.25, Northeastern 71.75.</b> That is My Number (Boston College 86, Northeastern 72) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel is aligned: College Hoops Lab 80-65, BetBetter 81-67, GetTheBreakdown 78-65 — Boston College by 13 to 15, totals 143-148. My Number matches the panel on the side (−14.5) and breaks from it only on the total (158.0), where the formula build is the high outlier. When the US books post a total Wednesday, the refresh measures it against our 158 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Boston College team total points</b></td><td class="num" data-label="Line">86.25</td><td data-label="Source">Derived from My Number (Boston College −14.5, total 158) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Northeastern team total points</b></td><td class="num" data-label="Line">71.75</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Northeastern</th><th class="num">Boston College</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency</b></td><td class="num" data-label="Northeastern">106.8 (161st)</td><td class="num" data-label="Boston College">112.2 (94th)</td><td data-label="The Read">College Hoops Lab: BC's offense is top-100; Northeastern's is mid-pack.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency</b></td><td class="num" data-label="Northeastern">113.2 (301st)</td><td class="num" data-label="Boston College">101.4 (81st)</td><td data-label="The Read">The game in one row: Northeastern's defense is 301st; BC's is 81st.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="Northeastern">—</td><td class="num" data-label="Boston College">—</td><td data-label="The Read">Four-factor shooting lines not retrieved for either team; marked — rather than invented.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="Northeastern">—</td><td class="num" data-label="Boston College">—</td><td data-label="The Read">Not retrieved.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Northeastern">—</td><td class="num" data-label="Boston College">—</td><td data-label="The Read">Not retrieved.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Northeastern">—</td><td class="num" data-label="Boston College">—</td><td data-label="The Read">Not retrieved.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (poss per 40)</b></td><td class="num" data-label="Northeastern">71.2</td><td class="num" data-label="Boston College">63.9</td><td data-label="The Read">The widest style clash in the set after Citadel/GT: Northeastern runs (71.2), BC grinds (63.9, slowest here).</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Northeastern&rsquo;s expected efficiency is its 106.8 offense against Boston College&rsquo;s 101.4 defense (107.2 per 100 after the league-average blend); Boston College&rsquo;s is 112.2 against 113.2 (124.4 per 100). At 67 possessions, plus 3 for home court, that lands on Boston College −14.5 and a 158 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Northeastern &mdash; Report Card</p>
+      <p>Northeastern is 4-6 (4-5 on College Hoops Lab's game page), −6.4 net at No. 224, with a 106.8 offense and a 113.2 defense that ranks 301st per College Hoops Lab. The Huskies have not won a road game — 0-5 per the podcast breakdown, 0-6 away per BetBetter — yet the retrieved road losses are competitive: within a couple of possessions of Butler at Hinkle and a four-point loss at Northwestern.</p>
+      <p>Rashad King is the offense at 20.8 points a game per the retrieved preview coverage — the highest individual average in this six-game set. When one player carries that much, the game script is simple: King has to be great for Northeastern to live inside a two-touchdown number.</p>
+      <p>Starters (from retrieved sources; official starters not published in sources read): Rashad King (G) is the verified core; remaining spots not confirmed and not guessed.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Boston College &mdash; Report Card</p>
+      <p>Boston College is 8-2 and 6-1 at home, +10.8 net at No. 92 per College Hoops Lab, with a 112.2 offense and a 101.4 defense — a solid, unspectacular profile that wins this game on defense and pace control. The Eagles play the slowest tempo in this set (63.9), which is how an 8-2 team keeps totals in the 140s.</p>
+      <p>Luke Murray's group pushed Georgia to overtime in its retrieved form log and could be 9-1 per the podcast breakdown. No individual BC season lines were retrieved in this pass, so no player numbers are claimed here — the case is team-level: defense (81st), home form, and a 17.2-point net-rating gap.</p>
+      <p>Starters: not confirmed in the sources retrieved; not guessed here.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Northeastern</b></td><td data-label="Line">4-6 SU (4-5 on College Hoops Lab's game page); 0-5 road per Sports Gambling Podcast / 0-6 away per BetBetter; ATS/O-U not retrieved and not claimed.</td><td data-label="Source">NCAAB.co; BetBetter; Sports Gambling Podcast; College Hoops Lab</td></tr>
+        <tr><td data-label="Team"><b>Boston College</b></td><td data-label="Line">8-2 SU; 6-1 at home per BetBetter form log; ATS/O-U not retrieved and not claimed.</td><td data-label="Source">BetBetter matchup page; College Hoops Lab</td></tr>
+      </table>
+      <p class="small muted">Travel is negligible — a crosstown trip within Boston — and neither team's rest count was pinned down in the sources retrieved, so no rest edge is claimed. The one sourced schedule fact is the tip itself: a late 9:00 PM ET start at Conte Forum per BC's schedule and the ESPN listings.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Northeastern at Boston College, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Tue Dec 8, 2026 (~1 PM CST): College Hoops Lab ratings and game page, BetBetter matchup page, NCAAB.co team page and preview, GetTheBreakdown Northeastern page, Sports Gambling Podcast Dec 7-taped picks page, Sports Illustrated BC preview, ESPN Press Room TV listings and BC athletics schedule. ProbableStats Dec 9 page and verified US book lines were not published / not retrieved and are noted as such. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
