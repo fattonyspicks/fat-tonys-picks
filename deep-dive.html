@@ -25,7 +25,10 @@
   * { margin:0; padding:0; box-sizing:border-box; }
   body { background:#101114; color:#f0efe9; font-family:'Barlow',Arial,sans-serif; }
   .page { max-width:1080px; margin:0 auto; padding:0 20px 60px; }
-  .kicker { color:#e8bc3a; font-weight:700; letter-spacing:3px; font-size:14px; margin-top:44px; }
+  .hero-date { display:flex; align-items:center; gap:9px; font-size:12px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#e8bc3a; margin-top:36px; }
+  .hero-date .rule { flex:1; height:1px; background:#2b2716; }
+  .hero-date .dot { width:7px; height:7px; border-radius:50%; background:#e8bc3a; }
+  .kicker { color:#e8bc3a; font-weight:700; letter-spacing:3px; font-size:14px; margin-top:20px; }
   h1 { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:76px; line-height:.95; margin-top:8px; }
   h1 span { color:#e8bc3a; }
   .sub { color:#d8d5cb; font-size:19px; line-height:1.55; max-width:760px; margin-top:16px; }
@@ -143,6 +146,8 @@ img.ftp-mark{object-fit:cover;background:none}
   </div>
 </header>
 <div class="page">
+  <!-- DATELINE: any future edit or refresh run of this page must bump the date in the hero-date line below to that run's date (same rule as the board headers). -->
+  <div class="hero-date"><span class="dot" aria-hidden="true"></span> Updated: Monday, December 7, 2026 <span class="rule" aria-hidden="true"></span></div>
   <div class="kicker">PAID RESEARCH &middot; PER GAME</div>
   <h1>THE <span>DEEP DIVE</span></h1>
   <p class="sub">One game, taken apart. Every prop for both teams at verified prices across five books, the defensive soft spots, the weather, the usage &mdash; and <b>Fat Tony's Cut</b> on top. The full data pack, every time. <b>We never short you on data.</b> This is arbitrage hunting &mdash; finding the gaps between what the books hang and what the data says. Not the risk-free kind &mdash; the find-the-gap kind.</p>
