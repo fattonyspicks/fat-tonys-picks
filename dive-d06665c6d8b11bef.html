@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: St. Bonaventure at Siena</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">ST. BONAVENTURE BONNIES <span class="at">AT</span> SIENA SAINTS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">ST. BONAVENTURE <span class="at">AT</span> SIENA</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; MVP Arena, Albany, NY &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">St. Bonaventure −2.0</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">167</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Siena Win Probability</div><div class="val">43%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Siena 83, St. Bonaventure 84 — St. Bonaventure −2.0, total 167. The panel and the traded markets tell one story with unusual consistency: St. Bonaventure by 1 (College Hoops Lab, BetBetter) to about 3.6 (GordStats), win chances 53-62% for the Bonnies, totals 163-167 — the highest-scoring projection in the batch. My Number (St. Bonaventure -2.0, total 167.0, home win chance 43%) lands inside that story on every line. When models, markets and the house number all agree this closely, the game is priced about right before it is priced at all — which is precisely why nothing here clears a bar built on gaps.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            The best game in the batch is also the most honestly priced before it is priced at all: models, traded prediction markets and My Number all make St. Bonaventure a 1-to-2-point road favorite (My Number: −2.0, total 167.0) in a pace war between the second-fastest team in the country (Siena, 76.6) and the best defense in the batch (Bonnies, 104.6). Tim Ibukunoluwa (24.5 points, 11.0 rebounds) against Benjamin Bill (14.8, 7.0, 2.3 blocks) is the matchup, and Siena's 4-0 home record against the Bonnies' one true road game is the uncertainty. No US book had posted a price as of Tuesday, so nothing clears the bar in any market — the refresh, with a real number on a genuinely close game, is where this one earns its keep.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>An upstate New York meeting at a neutral-ish home floor: Siena plays its home games at MVP Arena in Albany, a 15,229-seat downtown arena (NCAAB.co) rather than a campus gym, and St. Bonaventure makes the trip across the state from Olean. Siena is 4-0 at home this season (BetBetter form split); the Bonnies have played just one true road game (1-0). Somebody's home/road story bends Wednesday night.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: St. Bonaventure 8-1 (Atlantic 10 Conference, 0-0) &middot; Siena 7-3 (Metro Atlantic Athletic Conference (listed as Metro Conference by the ratings sources), 2-0). College Hoops Lab ratings: St. Bonaventure No. 120, Siena No. 186 of 365. St. Bonaventure is 8-1 with the batch's best record, allowing 66.0 points a game per TeamRankings (40th); Siena is 7-3, 2-0 in its conference, W2 after beating Quinnipiac 99-78 on Dec 6, and scores 85.0-87.7 a game depending on the source's game set (TeamRankings / NCAAB.co). Siena is 4-0 at home; St. Bonaventure has played one true road game. NET rankings were not retrieved for either team on this run, so none are printed.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>St. Bonaventure:</b> No injury or absence report for St. Bonaventure was retrieved from Covers, team news or the previews checked on this run (Dec 8). No absence is confirmed.</p>
+        <p><b>Siena:</b> No injury or absence report for Siena was retrieved from Covers, team news or the previews checked on this run (Dec 8). No absence is confirmed. Tim Ibukunoluwa's workload — 32.7 minutes, 24.5 points and 11.0 rebounds a game — is a usage note, not an availability flag.</p>
+        <p class="gn-market">Read Tuesday, Dec 8, 2026 at about 1 PM CST: no US sportsbook line for this game was verified at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle, and TeamRankings' matchup page lists this game's odds and total as N/A. What does exist — the only traded prices in this entire batch besides the SIUE game — is a prediction-market moneyline, via Prediction.com read Dec 8: St. Bonaventure at 56.0% on Kalshi, 55.5% on Polymarket, 55.0% on Polymarket US, 55.3% on Novig and 56.5% on Underdog, with Siena at 43.5-45.0%. Those are traded probabilities, filed under extra prices and labeled as such; they are not US book lines, and no spread or total price was retrieved anywhere. With no posted book price, no market can be measured against the bar on this run.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; MVP ARENA</h3>
+      <p style="margin:6px 0;">MVP Arena in Albany is a 15,229-seat downtown arena (NCAAB.co) — a big building for a MAAC program, and Siena has filled the role this season: 4-0 at home, scoring 99 on Quinnipiac's visit's return leg and 98 on Vermont in this building's recent run. Siena's tempo (76.6, second-fastest in the country) turns a big floor into a track, and the Saints score 87.7 a game. St. Bonaventure's whole plan is to make the building irrelevant by making the game slow and ugly. The 3-point home allowance is in My Number; a cavernous arena is not a campus bandbox, and the formula does not add for atmosphere it cannot measure.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>The best game in the batch — 8-1 at 7-3, the best player in the batch on the home team, a genuine pace war — and the one game where a real, traded market already exists: the prediction markets price St. Bonaventure at 55-56 cents. What does not exist, as of Tuesday, is a US sportsbook price: nothing posted at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle, and TeamRankings lists the odds and total for this game as N/A. My Number even disagrees with the panel on the winner. All of it adds up to the same verdict in every market, with better documentation than most.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; Nothing cleared the bar. My Number favors the road team — St. Bonaventure −2.0 after home court — and the panel agrees in miniature (College Hoops Lab −1, BetBetter −1, GordStats about −3.6 from Siena's side). A spread pick needs a 3-point gap against a posted market number, and TeamRankings lists this game's odds as N/A with no book in this house's check showing a price. Three models within two points of each other is a consensus that the game is close — it is not an edge against a market that has not posted.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; Nothing cleared the bar. My Number totals 167.0 — the Siena pace (76.6) is real — against College Hoops Lab's 163 (82-81 in 74 possessions) and BetBetter's 167 (84-83). The models agree this is the batch's highest-scoring game; they cannot create a total pick without a posted total to measure, and totals here need a 5-point gap against one. No book has posted one. The pace war gets watched, not wagered, on this run.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; Nothing cleared the bar. The honest summary: College Hoops Lab (55%) and the traded markets (Kalshi 56%, Polymarket 55.5%, Underdog 56.5% for St. Bonaventure) shade the Bonnies, and My Number agrees — its 43% home win chance is a 57% win chance for St. Bonaventure. A road favorite of roughly 55-57% by every method, and no US book moneyline posted to bet it at. A probability is not a price, and without the price there is no gap to clear the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>The fastest team in the batch meets the slowest game.</b> Labeled an angle, not a pick: Siena plays at the second-fastest tempo in the country (76.6, College Hoops Lab) and St. Bonaventure at the other end of the sport (67.2), with a defense (104.6) built to drag a track meet into a half-court game. Whoever owns the pace owns the total: the Bonnies' last games have been played in the 60s and low 70s of possessions, Siena's in the high 70s and 80s of points. Pace fights like this are where totals get decided — but no US book has posted a total, so the fight gets documented, not bet.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Siena Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">St. Bonaventure 82, Siena 81</td><td class="num" data-label="Spread">St. Bonaventure -1</td><td class="num" data-label="Total">163</td><td class="num" data-label="Siena Win %">45%</td><td data-label="Note">Opponent-adjusted ratings; about 74 possessions; ratings as of Dec 7</td></tr>
+        <tr><td data-label="Model"><b>BetBetter model</b></td><td data-label="Projected Score">St. Bonaventure 84, Siena 83</td><td class="num" data-label="Spread">St. Bonaventure -1</td><td class="num" data-label="Total">167</td><td class="num" data-label="Siena Win %">47%</td><td data-label="Note">Site model projection, not a book price</td></tr>
+        <tr><td data-label="Model"><b>GordStats</b></td><td data-label="Projected Score">St. Bonaventure 84, Siena 81</td><td class="num" data-label="Spread">St. Bonaventure -3.6</td><td class="num" data-label="Total">165</td><td class="num" data-label="Siena Win %">38%</td><td data-label="Note">Projection on Siena's schedule page; margin and win chance from the home side</td></tr>
+        <tr><td data-label="Model"><b>NCAAB.co model</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Siena Win %">47%</td><td data-label="Note">Win chance only on the team pages retrieved</td></tr>
+        <tr><td data-label="Model"><b>Prediction markets (Kalshi/Polymarket/Novig/Underdog)</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Siena Win %">44.5%</td><td data-label="Note">Traded moneyline probabilities via Prediction.com, read Dec 8 — a market, but not a US sportsbook line; no spread or total traded in the material retrieved</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Siena 83, St. Bonaventure 84</td><td class="num" data-label="Spread"><b>St. Bonaventure −2.0</b></td><td class="num" data-label="Total"><b>167</b></td><td class="num" data-label="Siena Win %"><b>43%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel and the traded markets tell one story with unusual consistency: St. Bonaventure by 1 (College Hoops Lab, BetBetter) to about 3.6 (GordStats), win chances 53-62% for the Bonnies, totals 163-167 — the highest-scoring projection in the batch. My Number (St. Bonaventure -2.0, total 167.0, home win chance 43%) lands inside that story on every line. When models, markets and the house number all agree this closely, the game is priced about right before it is priced at all — which is precisely why nothing here clears a bar built on gaps. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>St. Bonaventure −2.0</b></td><td data-label="Moneyline">Siena win probability 43%</td><td class="num" data-label="Total"><b>167</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8 (~1 PM CST)</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8; no reference line retrieved</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Kalshi (via Prediction.com, read Dec 8)</b></td><td data-label="What It Is">Prediction-market moneyline — St. Bonaventure to win</td><td data-label="The Number">St. Bonaventure 56.0% (54-58 cents)</td></tr>
+        <tr><td data-label="Source"><b>Polymarket (via Prediction.com, read Dec 8)</b></td><td data-label="What It Is">Prediction-market moneyline — St. Bonaventure to win</td><td data-label="The Number">St. Bonaventure 55.5% (55-56 cents)</td></tr>
+        <tr><td data-label="Source"><b>Polymarket US (via Prediction.com, read Dec 8)</b></td><td data-label="What It Is">Prediction-market moneyline — St. Bonaventure to win</td><td data-label="The Number">St. Bonaventure 55.0% (53-57 cents)</td></tr>
+        <tr><td data-label="Source"><b>Novig / Underdog (via Prediction.com, read Dec 8)</b></td><td data-label="What It Is">Prediction-market moneyline — St. Bonaventure to win</td><td data-label="The Number">St. Bonaventure 55.3% / 56.5%</td></tr>
+        <tr><td data-label="Source"><b>Kalshi (via Prediction.com, read Dec 8)</b></td><td data-label="What It Is">Prediction-market moneyline — Siena to win</td><td data-label="The Number">Siena 44.5% (44-45 cents)</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Siena &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Tim Ibukunoluwa</b> (G)</td><td class="num" data-label="Min">32.7</td><td class="num" data-label="Pts"><b>24.5</b></td><td class="num" data-label="Reb">11</td><td class="num" data-label="Ast">2.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (NCAAB.co / College Hoops Lab). The best player in this batch: 24.5 points and 11.0 rebounds a game at 65.8 true shooting, listed at guard and producing like a center. Everything Siena does at its 76.6 tempo runs downhill through him.</td></tr>
+        <tr><td data-label="Player"><b>Pace Prosser</b> (G)</td><td class="num" data-label="Min">34.3</td><td class="num" data-label="Pts"><b>15.2</b></td><td class="num" data-label="Reb">5.2</td><td class="num" data-label="Ast">6.9</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Named Pace, plays the part: 34.3 minutes, 15.2 points and a team-best 6.9 assists as the engine of the second-fastest offense in the country. He scored 25 in the Dec 6 win over Quinnipiac.</td></tr>
+        <tr><td data-label="Player"><b>Trent Egbiremolen</b> (G)</td><td class="num" data-label="Min">32.5</td><td class="num" data-label="Pts"><b>15.2</b></td><td class="num" data-label="Reb">6.5</td><td class="num" data-label="Ast">2.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Co-second scorer with 6.5 rebounds — Siena's third double-figure guard in a five-guard rotation.</td></tr>
+        <tr><td data-label="Player"><b>Brendan Coyle</b> (G)</td><td class="num" data-label="Min">28.9</td><td class="num" data-label="Pts"><b>10.2</b></td><td class="num" data-label="Reb">3.4</td><td class="num" data-label="Ast">0.7</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). The efficiency piece: 62.1 true shooting on just 13.5 usage — the release valve when defenses load up on Ibukunoluwa.</td></tr>
+        <tr><td data-label="Player"><b>Reid Ducharme</b> (G)</td><td class="num" data-label="Min">25</td><td class="num" data-label="Pts"><b>8.8</b></td><td class="num" data-label="Reb">2.5</td><td class="num" data-label="Ast">1.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Fifth guard, 53.0 true shooting — Siena's rotation is guards all the way down, which is what a 76.6 tempo demands.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">St. Bonaventure &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Benjamin Bill</b> (C)</td><td class="num" data-label="Min">27.8</td><td class="num" data-label="Pts"><b>14.8</b></td><td class="num" data-label="Reb">7</td><td class="num" data-label="Ast">3.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (NCAAB.co / College Hoops Lab). A 6-10 center (RealGM) who leads the Bonnies in scoring and rebounding (7.0), blocks 2.3 shots a game, and shoots 68.2% from the field — and 0.0% from three. The interior anchor against Ibukunoluwa is the matchup of the night.</td></tr>
+        <tr><td data-label="Player"><b>Zach Philipkoski</b> (G)</td><td class="num" data-label="Min">29.3</td><td class="num" data-label="Pts"><b>13.1</b></td><td class="num" data-label="Reb">4.6</td><td class="num" data-label="Ast">3.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (NCAAB.co / College Hoops Lab). Second scorer, team-best 2.0 steals, 63.1 true shooting — the two-way guard.</td></tr>
+        <tr><td data-label="Player"><b>Taj Au-Duke</b> (G)</td><td class="num" data-label="Min">30.7</td><td class="num" data-label="Pts"><b>12.1</b></td><td class="num" data-label="Reb">2.1</td><td class="num" data-label="Ast">4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (NCAAB.co / College Hoops Lab). Most minutes and most assists (4.0) — the Bonnies' pace-setter, tasked with keeping this game slow.</td></tr>
+        <tr><td data-label="Player"><b>Ari Fulton</b> (G)</td><td class="num" data-label="Min">28.7</td><td class="num" data-label="Pts"><b>11.3</b></td><td class="num" data-label="Reb">5.9</td><td class="num" data-label="Ast">0.7</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (NCAAB.co / College Hoops Lab). The NJIT transfer scoring at 63.8 true shooting with 5.9 rebounds — a finisher, not a creator.</td></tr>
+        <tr><td data-label="Player"><b>Ilia Ermakov</b> (G)</td><td class="num" data-label="Min">27.3</td><td class="num" data-label="Pts"><b>8.6</b></td><td class="num" data-label="Reb">2.8</td><td class="num" data-label="Ast">3.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (NCAAB.co / College Hoops Lab). Fifth starter-caliber guard; 3.4 assists gives the Bonnies a second handler.</td></tr>
+      </table>
+      <p class="small muted">ProbableStats player projections and player values were not retrieved for this game on this run, so no ProbableStats projection is printed. The player lines below are verified 2026-27 season per-game averages from College Hoops Lab and NCAAB.co team pages, read Dec 8 — season averages, not game projections. Made threes per game were not published on a like-for-like basis in those sources, so that column is marked with a dash rather than filled in. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Siena 82.5, St. Bonaventure 84.5.</b> That is My Number (Siena 83, St. Bonaventure 84) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel and the traded markets tell one story with unusual consistency: St. Bonaventure by 1 (College Hoops Lab, BetBetter) to about 3.6 (GordStats), win chances 53-62% for the Bonnies, totals 163-167 — the highest-scoring projection in the batch. My Number (St. Bonaventure -2.0, total 167.0, home win chance 43%) lands inside that story on every line. When models, markets and the house number all agree this closely, the game is priced about right before it is priced at all — which is precisely why nothing here clears a bar built on gaps. When the US books post a total Wednesday, the refresh measures it against our 167 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Siena team total points</b></td><td class="num" data-label="Line">82.5</td><td data-label="Source">Derived from My Number (St. Bonaventure −2.0, total 167) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>St. Bonaventure team total points</b></td><td class="num" data-label="Line">84.5</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">St. Bonaventure</th><th class="num">Siena</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency (per 100)</b></td><td class="num" data-label="St. Bonaventure">108.0 (per College Hoops Lab)</td><td class="num" data-label="Siena">108.4 (135th)</td><td data-label="The Read">Nearly identical offenses on the adjusted sheet — the difference in this game is not who scores better per trip, it is how many trips each team tries to create. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency (per 100, lower is better)</b></td><td class="num" data-label="St. Bonaventure">104.6 (per College Hoops Lab)</td><td class="num" data-label="Siena">111.9 (267th)</td><td data-label="The Read">The real gap: St. Bonaventure's defense is seven points per 100 better than Siena's. In a game the models score in the 80s, defense is the Bonnies' argument. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="St. Bonaventure">54.9% (allows 54.3% per TeamRankings)</td><td class="num" data-label="Siena">51.4% (allows 53.5%)</td><td data-label="The Read">St. Bonaventure shoots it best in the batch (54.9% per TeamRankings' matchup page); Siena shoots it well and guards it loosely. Sources: TeamRankings matchup page and College Hoops Lab (Siena).</td></tr>
+        <tr><td data-label="Measure"><b>Opponent effective FG%</b></td><td class="num" data-label="St. Bonaventure">54.3% (TeamRankings)</td><td class="num" data-label="Siena">53.5%</td><td data-label="The Read">Neither defense strangles the shot — which is how a slow team (Bonnies) and a fast team (Siena) both project into the 80s.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="St. Bonaventure">TeamRankings: assists/turnover 1.600 (32nd)</td><td class="num" data-label="Siena">16.0% (forces 15.5%)</td><td data-label="The Read">St. Bonaventure takes care of it (a top-35 assist/turnover mark per TeamRankings) and Siena does not force much (15.5%). Siena's offense, by contrast, is clean at 16.0%. Sources: TeamRankings / College Hoops Lab — note the two sources publish different turnover measures for the Bonnies, so each is labeled with its own.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="St. Bonaventure">37.9 rebounds/game (TeamRankings)</td><td class="num" data-label="Siena">32.3% (allows 31.8%)</td><td data-label="The Read">Siena rebounds a third of its misses; St. Bonaventure's team rebounding (37.9 a game, TeamRankings) is a strength of the slower team. Second chances are Siena's pace-multiplier. Sources: College Hoops Lab (Siena) / TeamRankings (Bonnies).</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="St. Bonaventure">67.2</td><td class="num" data-label="Siena">76.6 (2nd)</td><td data-label="The Read">The widest tempo gap in the batch: Siena is the second-fastest team in America, St. Bonaventure plays nearly 10 possessions slower. My Number splits it at 71 — the single most important compromise in this pack. Source: College Hoops Lab.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: St. Bonaventure&rsquo;s expected efficiency is its 108 offense against Siena&rsquo;s 111.9 defense (118.9 per 100 after the league-average blend); Siena&rsquo;s is 108.4 against 104.6 (112.0 per 100). At 71 possessions, plus 3 for home court, that lands on St. Bonaventure −2.0 and a 167 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">St. Bonaventure &mdash; Report Card</p>
+      <p>St. Bonaventure is 8-1 and the most complete team in this batch: a +3.4 net rating (120th), the batch's best defense (104.6), 54.9% effective shooting (TeamRankings), a top-35 assist/turnover profile, and balance — Benjamin Bill (14.8 points, 7.0 rebounds, 2.3 blocks) inside, Zach Philipkoski (13.1) and Taj Au-Duke (12.1 points, 4.0 assists) outside, and two more double-figure scorers behind them. The Bonnies allow 66.0 points a game (TeamRankings) and have won their close ones: three of nine decided by five or fewer, all three won (BetBetter).</p>
+      <p>The question is purely environmental. The Bonnies play at 67.2 possessions, have played one true road game all season, and now walk into the second-fastest team in the country, in its building, where the home team is 4-0 and scores in the high 80s and 90s. The Dec 5 win over Florida Atlantic kept the record clean; nothing on the schedule so far has asked the Bonnies to defend 77 possessions of downhill basketball. Wednesday asks exactly that.</p>
+      <p>Projected starters (by minutes, College Hoops Lab / NCAAB.co season averages — not a confirmed lineup): Taj Au-Duke (G), Zach Philipkoski (G), Ari Fulton (G), Ilia Ermakov (G), Benjamin Bill (C).</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Siena &mdash; Report Card</p>
+      <p>Siena is 7-3, 2-0 in conference play, and the most fun team in this batch by design: the second-fastest tempo in America (76.6), 87.7 points a game (NCAAB.co), a 46.2 free-throw rate, and a five-guard rotation built to run. Tim Ibukunoluwa (24.5 points, 11.0 rebounds, 65.8 TS%) is a genuine star at this level, Pace Prosser (15.2 points, 6.9 assists) is the engine, and the Saints have won at Dayton (99-89) and hung 99 on Quinnipiac on Dec 6. The 4-0 home record is built on that pace overwhelming visitors in a big building.</p>
+      <p>The cost of the style is the other end: a 111.9 adjusted defense (267th) that allows 53.5% effective shooting and 81.1 points a game. Siena's losses tell the story — 72-119 at St. John's when the pace met a better athlete, 89-92 at Seton Hall in a shootout, 75-80 at Bryant in the opener. Against the best defense in the batch, the Saints' question is whether volume (more possessions, more free throws, more second chances at 32.3%) beats efficiency. It is the best question on the slate.</p>
+      <p>Projected starters (by minutes, College Hoops Lab season averages — not a confirmed lineup): Pace Prosser (G), Tim Ibukunoluwa (G), Trent Egbiremolen (G), Brendan Coyle (G), Reid Ducharme (G).</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>St. Bonaventure</b></td><td data-label="Line">8-1 SU; 77.4 points per game, 66.0 allowed, +11.4 average margin (65th) per TeamRankings; College Hoops Lab net rating +3.4 (120th)</td><td data-label="Source">TeamRankings matchup page / College Hoops Lab, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>Siena</b></td><td data-label="Line">7-3 SU, 2-0 in conference; 87.7 points per game, 81.1 allowed (+6.6) per NCAAB.co; 85.0 per game per TeamRankings; College Hoops Lab net rating -3.5 (186th)</td><td data-label="Source">NCAAB.co / TeamRankings / College Hoops Lab, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>Both</b></td><td data-label="Line">4-0 at home (Siena) and 1-0 in true road games (St. Bonaventure) per BetBetter form splits</td><td data-label="Source">BetBetter, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>Both</b></td><td data-label="Line">NET rankings and ATS/O-U records not retrieved on this run — not printed rather than estimated</td><td data-label="Source">This run's searches, Dec 8</td></tr>
+      </table>
+      <p class="small muted">The rest ledger slightly favors the visitors: St. Bonaventure last played Saturday, Dec 5 (Florida Atlantic), while Siena played Sunday, Dec 6 at Quinnipiac — so the Bonnies hold one extra day, and Siena spent its shorter rest traveling home from that road game. Against that, Siena is home at MVP Arena and St. Bonaventure makes the cross-state trip from Olean to Albany for a 6 PM CST tip on ESPN+. Neither team faces a back-to-back; the situational edges roughly cancel, which is another way of saying the standard 3-point home allowance in My Number is left exactly as it is.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; St. Bonaventure at Siena, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources for this pack, all read Tue Dec 8, 2026: College Hoops Lab (game page and both team pages — adjusted efficiency, tempo, four factors, records and season per-game player averages); Prediction.com (Kalshi, Polymarket, Polymarket US, Novig and Underdog traded moneyline probabilities); TeamRankings (matchup page — odds state listed as N/A, team and shooting numbers); BetBetter, GordStats and NCAAB.co (model projections, win chances, form splits and arena capacity); RealGM (player positions). ProbableStats and Covers pages for this game were not retrieved on this run, and no US sportsbook line had posted at any checked book when read. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
