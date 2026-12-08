@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Eastern Michigan at Toledo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">EASTERN MICHIGAN EAGLES <span class="at">AT</span> TOLEDO ROCKETS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">EASTERN MICHIGAN <span class="at">AT</span> TOLEDO</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; Savage Arena, Toledo, OH &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Toledo −4.5</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">151</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Toledo Win Probability</div><div class="val">66%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Toledo 78, Eastern Michigan 73 — Toledo −4.5, total 151. A rare consensus: The Breakdown −3.9, College Hoops Lab −3, Hardwood Bricks −4.1, and My Number Toledo −4.5 all sit within a point and a half of each other. Totals split wider — 140-141 from Hardwood Bricks and College Hoops Lab against 146 from The Breakdown and 151.0 from My Number. Player values were not published on the retrieved game page, so value_rows is empty.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY — Two bad offenses, one chaos stat. EMU turns it over on 19.4% of possessions (No. 315) and forces them on 21.3% (No. 21); Toledo protects the ball better than almost anyone (12.5%, No. 11) and cannot shoot (46.5% eFG, 25.8% from three). The panel is unusually united — Toledo by 3 to 4.1 — and My Number says Toledo −4.5, 66% at home, with Habhab (17.4 a game, 33 and 15 last time out) as the single player most likely to wreck it. No US book had posted the game when read, so despite the model agreement there is no price to play: every verdict is Nothing cleared the bar.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>Habhab's homecoming angle is real: the EMU forward is a Dearborn, Michigan product who started his career at Central Michigan, and he enters this game 18 points shy of 600 career points as an Eagle (EMU athletics). He also led all scorers with 21 the last time EMU played at Savage Arena — in a 19-point Toledo win.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: Eastern Michigan 6-3 (Mid-American) &middot; Toledo 4-5 (Mid-American). MAC game with both teams 1-1 in league play (Eastern Michigan athletics). EMU 6-3 overall; Toledo 4-5. No NET ranking for either team was retrieved in this pass — The Breakdown's board has Toledo No. 161 and Eastern Michigan No. 193. Last meeting: Toledo beat Eastern Michigan 94-75 on Feb 21, 2026 at Toledo, with EMU's Mohammad Habhab leading all scorers with 21 (The Breakdown). Habhab enters 18 points shy of 600 career points at EMU (EMU athletics).</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Eastern Michigan:</b> No EMU absence was reported in the sources retrieved in this pass; The Breakdown's game page listed no expected outs for this game, and EMU's own game preview (Dec 7) reported Habhab coming off a career-high 33 points and 15 rebounds at Ball State.</p>
+        <p><b>Toledo:</b> No Toledo absence was reported in the sources retrieved in this pass; The Breakdown's game page listed no expected outs for this game.</p>
+        <p class="gn-market">No US sportsbook line was posted for this game when read on Tuesday Dec 8 at about 1 PM CST. SportsAnalysis stated it plainly: 'no sportsbook in our odds data has priced it' and 'No line yet', Wise Guy Team stated 'the opening line is not posted yet', and ProBettors Academy stated 'No real live market line available yet'. All six books in the set — DraftKings, FanDuel, BetMGM, Caesars, bet365 and Pinnacle — are recorded as not posted, because no price at any of them was retrieved. With no posted US price, every market verdict is Nothing cleared the bar.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; SAVAGE ARENA</h3>
+      <p style="margin:6px 0;">Savage Arena is Toledo's home floor, and Toledo's identity there is ball security and pace: 73.8 possessions per 40 (No. 71) with the No. 11 turnover rate in the country. EMU is 4-0 at home but just 1-2 on the road per its record splits, and its last road game was a double-overtime loss at Ball State on Dec 5 — a heavy-legs spot walking into a team that wants to run.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: when four models agree within a point and a half, the game is priced in everybody's head already — the only edge would come from a book posting something silly. As of this read, no book had posted anything at all.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; My Number is Toledo −4.5 (78-73), a half-point past the widest panel number (Hardwood Bricks −4.1). That is agreement, not edge. Against no posted spread, the verdict is Nothing cleared the bar — and if the opener lands anywhere from −3 to −5, it still will not clear the 3-point Strong bar against My Number.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; My total is 151.0 against a split panel: 146 (The Breakdown) versus 140-141 (College Hoops Lab, Hardwood Bricks). My formula credits Toledo's pace (73.8) more than the other models do. Totals need 5 points against a posted price for Strong; nothing is posted, so the verdict is Nothing cleared the bar — and the honest note is the models disagree with each other here more than they disagree with me.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; No moneyline was posted at any US book. Prediction-market prices — Polymarket US 37% on EMU (price only) and Fanatics Markets 68% on Toledo — sit right on My Number's 66% Toledo win probability. No gap, no play: Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: the turnover war.</b> Angle only, not a pick: EMU forces turnovers on 21.3% of possessions (No. 21) and commits them on 19.4% (No. 315); Toledo commits them on just 12.5% (No. 11). Whichever extreme wins decides whether this is a Toledo track meet or an EMU rock fight — and it is the first thing to check in the live box score, because the pregame models cannot settle it.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Toledo Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>ProbableStats / The Breakdown</b></td><td data-label="Projected Score">Eastern Michigan 71, Toledo 75</td><td class="num" data-label="Spread">Toledo −3.9</td><td class="num" data-label="Total">146</td><td class="num" data-label="Toledo Win %">Toledo 64%</td><td data-label="Note">Projected Dec 8, 11:21 AM ET.</td></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Eastern Michigan 69, Toledo 72</td><td class="num" data-label="Spread">Toledo −3</td><td class="num" data-label="Total">141</td><td class="num" data-label="Toledo Win %">Toledo 62%</td><td data-label="Note">Ratings through Dec 7.</td></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks</b></td><td data-label="Projected Score">Eastern Michigan 68, Toledo 72</td><td class="num" data-label="Spread">Toledo −4.1</td><td class="num" data-label="Total">140</td><td class="num" data-label="Toledo Win %">—</td><td data-label="Note">Model post ahead of Dec 9.</td></tr>
+        <tr><td data-label="Model"><b>ESPN Matchup Predictor (via collegebasketballschedule.net)</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Toledo Win %">Toledo 67.2%</td><td data-label="Note">Pregame estimate as listed Dec 8.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Toledo 78, Eastern Michigan 73</td><td class="num" data-label="Spread"><b>Toledo −4.5</b></td><td class="num" data-label="Total"><b>151</b></td><td class="num" data-label="Toledo Win %"><b>66%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">A rare consensus: The Breakdown −3.9, College Hoops Lab −3, Hardwood Bricks −4.1, and My Number Toledo −4.5 all sit within a point and a half of each other. Totals split wider — 140-141 from Hardwood Bricks and College Hoops Lab against 146 from The Breakdown and 151.0 from My Number. Player values were not published on the retrieved game page, so value_rows is empty. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Toledo −4.5</b></td><td data-label="Moneyline">Toledo win probability 66%</td><td class="num" data-label="Total"><b>151</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Polymarket US (via Wise Guy Team, read Dec 8)</b></td><td data-label="What It Is">Eastern Michigan moneyline, price only (no trade split shown)</td><td data-label="The Number">37%</td></tr>
+        <tr><td data-label="Source"><b>Fanatics Markets (read Dec 8)</b></td><td data-label="What It Is">Winner market — Toledo 68%, Eastern Michigan 34%</td><td data-label="The Number">68% / 34%</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Toledo &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Mynor Strong</b> (G)</td><td class="num" data-label="Min">33.6</td><td class="num" data-label="Pts"><b>15.4</b></td><td class="num" data-label="Reb">2.2</td><td class="num" data-label="Ast">2.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">Toledo's top scorer (15.4) and a steals menace — 3.3 a game per NCAAB.co — against an EMU team that turns it over on 19.4% of possessions (No. 315). That matchup is the game.</td></tr>
+        <tr><td data-label="Player"><b>Angel Montas Jr.</b> (G)</td><td class="num" data-label="Min">24.6</td><td class="num" data-label="Pts"><b>12.7</b></td><td class="num" data-label="Reb">4.7</td><td class="num" data-label="Ast">1.7</td><td class="num" data-label="3s">—</td><td data-label="The Read">12.7 points in 24.6 minutes — Toledo's most efficient bench-to-starter scoring punch.</td></tr>
+        <tr><td data-label="Player"><b>Jaylan Ouwinga</b> (F)</td><td class="num" data-label="Min">30.2</td><td class="num" data-label="Pts"><b>12.2</b></td><td class="num" data-label="Reb">6.2</td><td class="num" data-label="Ast">0.9</td><td class="num" data-label="3s">—</td><td data-label="The Read">12.2 points and 6.2 rebounds; he draws the Habhab assignment at both ends, the hardest job in this game.</td></tr>
+        <tr><td data-label="Player"><b>Sean Jones</b> (G)</td><td class="num" data-label="Min">33.9</td><td class="num" data-label="Pts"><b>10.1</b></td><td class="num" data-label="Reb">4</td><td class="num" data-label="Ast">6.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">The conductor: 6.2 assists against a team-best turnover profile — Toledo's 1.60 assist-to-turnover ratio (No. 46) starts with him.</td></tr>
+        <tr><td data-label="Player"><b>Austin Parks</b> (C)</td><td class="num" data-label="Min">22.6</td><td class="num" data-label="Pts"><b>8.1</b></td><td class="num" data-label="Reb">6.6</td><td class="num" data-label="Ast">1.5</td><td class="num" data-label="3s">—</td><td data-label="The Read">8.1 points and 6.6 rebounds (6.9 per Toledo's official stats) with 1.6 blocks a game per NCAAB.co — rim protection EMU's drivers have to solve.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Eastern Michigan &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Mohammad Habhab</b> (F)</td><td class="num" data-label="Min">29.4</td><td class="num" data-label="Pts"><b>17.4</b></td><td class="num" data-label="Reb">7.3</td><td class="num" data-label="Ast">3</td><td class="num" data-label="3s">—</td><td data-label="The Read">EMU's best player, full stop: 17.4 points, 7.3 rebounds and 3.0 assists (NCAAB.co all-games line), coming off a career-high 33 and 15 at Ball State. He had 21 in this building last February. Toledo's glass problem (24.0% OREB allowed the other way, 65.1% defensive rebounding) is his opening.</td></tr>
+        <tr><td data-label="Player"><b>Emanuel Richards</b> (G)</td><td class="num" data-label="Min">27.3</td><td class="num" data-label="Pts"><b>14</b></td><td class="num" data-label="Reb">4.6</td><td class="num" data-label="Ast">1.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">Second scorer at 14.0 a game — EMU's only other consistent double-figure option.</td></tr>
+        <tr><td data-label="Player"><b>Jabri Fitzpatrick</b> (G)</td><td class="num" data-label="Min">27.8</td><td class="num" data-label="Pts"><b>8</b></td><td class="num" data-label="Reb">3.9</td><td class="num" data-label="Ast">1.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">8.0 points in 27.8 minutes; a starter's workload on a reserve's production, which is EMU's depth problem in one line.</td></tr>
+        <tr><td data-label="Player"><b>Braelon Green</b> (G)</td><td class="num" data-label="Min">28.4</td><td class="num" data-label="Pts"><b>7</b></td><td class="num" data-label="Reb">3.4</td><td class="num" data-label="Ast">3.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">Team-best 3.6 assists in 28.4 minutes — the ballhandler against a Toledo team that almost never turns it over itself (12.5%, No. 11).</td></tr>
+        <tr><td data-label="Player"><b>Jaiden Martin</b> (G)</td><td class="num" data-label="Min">20.3</td><td class="num" data-label="Pts"><b>8.2</b></td><td class="num" data-label="Reb">2</td><td class="num" data-label="Ast">1.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Bench scorer at 8.2 a game in 20.3 minutes; he had 14 off the bench in a recent EMU win per EMU athletics.</td></tr>
+      </table>
+      <p class="small muted">Season per-game averages (College Hoops Lab Division I games unless a player's read says otherwise) — season averages, NOT game projections. The Breakdown's per-player game projections sit inside its engine and were not retrieved, and no sportsbook player-prop prices were posted, so every prop verdict is Nothing cleared the bar. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Toledo 77.75, Eastern Michigan 73.25.</b> That is My Number (Toledo 78, Eastern Michigan 73) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> A rare consensus: The Breakdown −3.9, College Hoops Lab −3, Hardwood Bricks −4.1, and My Number Toledo −4.5 all sit within a point and a half of each other. Totals split wider — 140-141 from Hardwood Bricks and College Hoops Lab against 146 from The Breakdown and 151.0 from My Number. Player values were not published on the retrieved game page, so value_rows is empty. When the US books post a total Wednesday, the refresh measures it against our 151 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Toledo team total points</b></td><td class="num" data-label="Line">77.75</td><td data-label="Source">Derived from My Number (Toledo −4.5, total 151) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Eastern Michigan team total points</b></td><td class="num" data-label="Line">73.25</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+        <tr><td data-label="Market"><b>ProbableStats&rsquo; split</b></td><td class="num" data-label="Line">Eastern Michigan 71, Toledo 75</td><td data-label="Source">That model&rsquo;s projected score (total 146)</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Eastern Michigan</th><th class="num">Toledo</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency</b></td><td class="num" data-label="Eastern Michigan">101.5 (No. 236)</td><td class="num" data-label="Toledo">101.1 (No. 247)</td><td data-label="The Read">Both offenses are bad and basically identical. Nobody is winning this game 90-75.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency</b></td><td class="num" data-label="Eastern Michigan">106.9 (No. 190)</td><td class="num" data-label="Toledo">104.1 (No. 135)</td><td data-label="The Read">Toledo defends a little better; EMU's defense travels worse than its record suggests.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="Eastern Michigan">48.6% (No. 249)</td><td class="num" data-label="Toledo">46.5% (No. 297)</td><td data-label="The Read">Two of the poorer shooting teams in the MAC — Toledo is No. 297 in eFG and No. 353 in three-point percentage (25.8%).</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="Eastern Michigan">49.3% (No. 125)</td><td class="num" data-label="Toledo">49.9% (No. 139)</td><td data-label="The Read">Even. Both defenses hold teams under 50% effective, which is why the low-total models exist.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Eastern Michigan">19.4% (No. 315)</td><td class="num" data-label="Toledo">12.5% (No. 11)</td><td data-label="The Read">The loudest gap in the game: EMU coughs it up on nearly one trip in five; Toledo almost never does — but EMU forces turnovers on 21.3% (No. 21) the other way. Chaos both directions.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Eastern Michigan">32.1% (No. 126)</td><td class="num" data-label="Toledo">24.0% (No. 311)</td><td data-label="The Read">EMU's one clear edge: second chances against a Toledo team that defensive-rebounds at just 65.1% (No. 309). Habhab lives here.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="Eastern Michigan">68.8 (No. 262)</td><td class="num" data-label="Toledo">73.8 (No. 71)</td><td data-label="The Read">Toledo wants to run at home; EMU wants a rock fight. Whoever sets the pace probably covers whatever number eventually posts.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Eastern Michigan&rsquo;s expected efficiency is its 101.5 offense against Toledo&rsquo;s 104.1 defense (104.6 per 100 after the league-average blend); Toledo&rsquo;s is 101.1 against 106.9 (107.0 per 100). At 70 possessions, plus 3 for home court, that lands on Toledo −4.5 and a 151 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Eastern Michigan &mdash; Report Card</p>
+      <p>Eastern Michigan (6-3, 1-1 MAC) under first-year head coach Billy Donlon has been a home team: 4-0 in Ypsilanti, 1-2 on the road, and fresh off an 87-83 double-overtime loss at Ball State where Habhab went for a career-high 33 points and 15 rebounds. EMU scores 74.0 points a game and allows 66.6 on its athletics site's numbers, shooting 45.0% from the field.</p>
+      <p>The Eagles' identity is pressure and second chances: they force turnovers on 21.3% of possessions and rebound 32.1% of their misses, covering for a 101.5 adjusted offense and a turnover problem of their own. An Eagle win would move EMU to 2-1 in the MAC for the first time since 2021-22 (EMU athletics).</p>
+      <p>Starters (from EMU's rotation as listed by NCAAB.co and The Low Post): Mohammad Habhab, Emanuel Richards, Jabri Fitzpatrick, Braelon Green and Kaden Johnson.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Toledo &mdash; Report Card</p>
+      <p>Toledo (4-5, 1-1 MAC) is better than its record and worse than its reputation: the Rockets protect the ball at an elite level (12.5% turnover rate, No. 11; 1.60 assist-to-turnover, No. 46) and defend adequately (104.1), but they shoot 46.5% effective and 25.8% from three — bottom-of-the-country numbers that keep every game close.</p>
+      <p>Sean Jones (6.2 assists) and Mynor Strong (15.4 points, 3.3 steals per NCAAB.co) drive everything, and Toledo has owned this matchup lately, winning the most recent meeting 94-75 in this building. The Rockets' weakness is the glass: a 24.0% offensive rebound rate and 65.1% defensive rebounding invite Habhab to live on second chances.</p>
+      <p>Starters (RealGM depth chart): Sean Jones, Will James Jr., Mynor Strong, Jaylan Ouwinga and Austin Parks.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Eastern Michigan</b></td><td data-label="Line">6-3 SU, 1-1 MAC; ATS and O-U records were not retrieved in this pass. 3-2 over its last five (The Breakdown); 4-0 home, 1-2 road (record splits via The Low Post). Scores 69.8 ppg and allows 69.4 ppg vs Division I (The Breakdown).</td><td data-label="Source">EMU athletics; The Breakdown; The Low Post</td></tr>
+        <tr><td data-label="Team"><b>Toledo</b></td><td data-label="Line">4-5 SU, 1-1 MAC; ATS and O-U records were not retrieved in this pass. 3-2 over its last five (The Breakdown). Scores 72.6 ppg and allows 76.7 ppg vs Division I (The Breakdown); official Toledo stats through Dec 6 confirm 4-5 with a −4.1 scoring margin.</td><td data-label="Source">The Breakdown; Toledo athletics (utrockets.com)</td></tr>
+      </table>
+      <p class="small muted">Both teams last played Saturday Dec 5 — EMU a double-overtime road loss at Ball State, Toledo a home loss to Kent State (72-56) — so both carry three full days into Wednesday. EMU's trip from Ypsilanti to Toledo is roughly an hour down US-23, the shortest road trip in the MAC. The only rest nuance is EMU's double-overtime minutes on Habhab and the starters, noted by EMU's own preview.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Eastern Michigan at Toledo, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Tue Dec 8, 2026: The Breakdown (ProbableStats model) game page for projections, efficiency and four factors; College Hoops Lab and Hardwood Bricks for additional projections; Eastern Michigan athletics (Dec 7 preview) for records, Habhab notes and broadcast; NCAAB.co for player season lines; SportsAnalysis and Wise Guy Team for the no-line-posted market state and the Polymarket US price; Fanatics Markets for its winner market. My Number was computed from The Breakdown's adjusted efficiency and tempo using the standard Fat Tony formula. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
