@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Jacksonville at South Florida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">JACKSONVILLE DOLPHINS <span class="at">AT</span> SOUTH FLORIDA BULLS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">JACKSONVILLE <span class="at">AT</span> SOUTH FLORIDA</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; Yuengling Center, Tampa, FL &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">South Florida −20.0</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">163.5</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">South Florida Win Probability</div><div class="val">97%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it South Florida 92, Jacksonville 72 — South Florida −20.0, total 163.5. The panel is unanimous and wide: South Florida by 17.5 (ProBettors Academy) to 21 (GordStats), win chances 93-96%, totals 156-157. My Number (-20.0, total 163.5, 97%) agrees on the side and the scale, and runs hotter on the total because the blend gives USF's 72.3 tempo full weight against the 323rd-ranked defense. When five models and the house number all land in the same neighborhood, the neighborhood is probably right — and it still is not a pick until a book hangs a price in it.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            This is the batch's mismatch: a top-70 offense (115.3) running at the 47th-fastest tempo in the country, at home, on a week's rest, against the 323rd-ranked defense that allows 55.2% effective shooting and 38.2% offensive rebounding. Every model makes South Florida a 17.5-to-21-point favorite, and My Number says −20.0 with a 97% win chance. It still is not a pick — no US book had posted a price as of Tuesday, and the one personnel flag in the batch (an unnamed USF guard reported out by a single preview source) is exactly the kind of thing the refresh confirms before money moves. Forecast: rout. Verdict: nothing cleared the bar, because there is no bar without a price.</div>
+          
+          <p class="small muted" style="margin-top:10px;">Records: Jacksonville 3-7 (Atlantic Sun Conference, 0-0) &middot; South Florida 6-3 (American Conference, 0-0). College Hoops Lab ratings: Jacksonville No. 286, South Florida No. 79 of 365 — the widest ratings gap in this batch. South Florida has won three straight (Saint Louis 87-84, West Florida 94-60); Jacksonville has lost two straight (at UCF 72-97, FIU 77-79) and is 3-7 against the 35th-hardest schedule in the country per College Hoops Lab. NET rankings were not retrieved for either team on this run, so none are printed.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Jacksonville:</b> No injuries reported for Jacksonville, per ProBettors Academy's Dec 9 preview ('no injuries are reported, so they arrive with a clean bill of health'). No Covers injury listing was retrieved for Jacksonville on this run.</p>
+        <p><b>South Florida:</b> ProBettors Academy's Dec 9 preview reports a guard ruled out entirely and a forward questionable for South Florida, without naming either player in the material retrieved. The names and the exact statuses could not be verified from a second source on this run, so no player is named as out in this pack — the Wednesday refresh must confirm who, if anyone, sits before any number here is treated as final.</p>
+        <p class="gn-market">Read Tuesday, Dec 8, 2026 at about 1 PM CST: no US sportsbook line for this game was verified at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle. ProBettors Academy states it directly on its preview: its USF -17.5 / 156.5 / USF -1710 figures are model projections with 'no real live market line available yet,' and they are filed in this pack as model numbers, not book prices. The rest of the panel is likewise projections (College Hoops Lab 88-68, GordStats 89-68). One personnel caveat travels with every number in this pack: a preview source reports an unnamed USF guard out and an unnamed forward questionable — unverified by name on this run, flagged in the availability section, and a reason the Wednesday refresh re-checks the rotation before trusting any price. With no posted price, no market can be measured against the bar.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; YUENGLING CENTER</h3>
+      <p style="margin:6px 0;">The Yuengling Center in Tampa seats 10,411 (NCAAB.co) and is a real arena, not a gym — and South Florida has turned it into a scoring stage this season: 98-71 over Charleston Southern, 98-71 over Tennessee State, 100-67 over Stetson and 94-60 over West Florida in its last home game. The Bulls play at the 47th-fastest tempo in the country and score in waves at home, which is exactly the environment a Jacksonville team allowing 81.5 points a game (NCAAB.co) does not need. The standard 3-point home allowance is in My Number; the building's recent scoreboard history is noted, not added.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Every model in the panel calls this a rout, and so does My Number — South Florida by 20.0, a 97% home win chance. And the verdict is still nothing, in all three markets, for the one reason this house never waives: as of Tuesday, no US book has posted a price on Jacksonville at South Florida at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle. A 20-point model spread against no market spread is not an edge. It is a forecast. The refresh, with a real number, is where a forecast can become a pick.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; Nothing cleared the bar. My Number is South Florida −20.0, inside a panel that runs from −17.5 (ProBettors Academy projection) to −21 (GordStats, 89-68). The models agree this is a mismatch; they do not agree within the 3-point bar this house requires, and more importantly there is no posted market spread for any of them to be measured against. If Wednesday posts USF short of the panel — say the mid-teens — the refresh re-runs this exact math against that price. Until then, the number is ours, the price is nobody's, and the verdict stands.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; Nothing cleared the bar. My Number totals 163.5, above College Hoops Lab's 156 (88-68) and ProBettors Academy's 156.5 projection, driven by USF's 72.3 tempo (47th) meeting a Jacksonville defense that ranks 323rd. Totals need a 5-point gap against a posted total; no book has posted one. A 7-point model-versus-model gap on a game with an unconfirmed USF rotation note (see Section 1) is two reasons to wait, not one reason to fire.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; Nothing cleared the bar. The win chances are about as one-sided as college basketball gets — 95% College Hoops Lab, 96% JThom composite, 93-96% NCAAB.co, 97% My Number — and there is still no US book moneyline posted to bet into or measure against. A near-certain winner at an unposted price is a trivia answer, not a play.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>The whistle-and-glass double.</b> Labeled an angle, not a pick: AJ Dancler, who scored 15.6 a game for Coastal Carolina last season, is now a South Florida transfer (College Hoops Lab's portal log credits him +1.9 projected impact) — and Jacksonville's other problem is structural: the Dolphins allow a 46.0 free-throw rate and 38.2% offensive rebounding, against a USF team with a 39.4 free-throw rate and 34.0% offensive rebounding. The possession and whistle math compounds for 40 minutes. Interesting, documented, and not a board pick without a price.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">South Florida Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">South Florida 88, Jacksonville 68</td><td class="num" data-label="Spread">South Florida -20</td><td class="num" data-label="Total">156</td><td class="num" data-label="South Florida Win %">95%</td><td data-label="Note">Opponent-adjusted ratings; about 70 possessions; ratings as of Dec 7</td></tr>
+        <tr><td data-label="Model"><b>GordStats</b></td><td data-label="Projected Score">South Florida 89, Jacksonville 68</td><td class="num" data-label="Spread">South Florida -21</td><td class="num" data-label="Total">157</td><td class="num" data-label="South Florida Win %">96%</td><td data-label="Note">Projection on South Florida's schedule page</td></tr>
+        <tr><td data-label="Model"><b>JThom Analytics composite</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="South Florida Win %">96%</td><td data-label="Note">Composite ratings: South Florida No. 91, Jacksonville No. 277; win probability only in the preview retrieved</td></tr>
+        <tr><td data-label="Model"><b>ProBettors Academy model</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">South Florida -17.5</td><td class="num" data-label="Total">156.5</td><td class="num" data-label="South Florida Win %">—</td><td data-label="Note">Power-rating projection (projected moneyline USF -1710); the page itself states no real live market line is available yet</td></tr>
+        <tr><td data-label="Model"><b>NCAAB.co model</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="South Florida Win %">93%</td><td data-label="Note">Win chance only on the team pages retrieved</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">South Florida 92, Jacksonville 72</td><td class="num" data-label="Spread"><b>South Florida −20.0</b></td><td class="num" data-label="Total"><b>163.5</b></td><td class="num" data-label="South Florida Win %"><b>97%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel is unanimous and wide: South Florida by 17.5 (ProBettors Academy) to 21 (GordStats), win chances 93-96%, totals 156-157. My Number (-20.0, total 163.5, 97%) agrees on the side and the scale, and runs hotter on the total because the blend gives USF's 72.3 tempo full weight against the 323rd-ranked defense. When five models and the house number all land in the same neighborhood, the neighborhood is probably right — and it still is not a pick until a book hangs a price in it. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>South Florida −20.0</b></td><td data-label="Moneyline">South Florida win probability 97%</td><td class="num" data-label="Total"><b>163.5</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8 (~1 PM CST)</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8; no reference line retrieved</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">South Florida &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Sonny Wilson</b> (G)</td><td class="num" data-label="Min">33.9</td><td class="num" data-label="Pts"><b>16.3</b></td><td class="num" data-label="Reb">3.1</td><td class="num" data-label="Ast">6.9</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). The engine: team-best points and assists (6.9) at 33.9 minutes — a true lead guard on the best offense in this batch.</td></tr>
+        <tr><td data-label="Player"><b>Chris Davis Jr.</b> (G)</td><td class="num" data-label="Min">29.4</td><td class="num" data-label="Pts"><b>16</b></td><td class="num" data-label="Reb">3.7</td><td class="num" data-label="Ast">1.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Scored 21 in the Dec 2 win over West Florida; 62.9 true shooting makes him the efficiency scorer next to Wilson.</td></tr>
+        <tr><td data-label="Player"><b>Zayden High</b> (F)</td><td class="num" data-label="Min">24.6</td><td class="num" data-label="Pts"><b>14</b></td><td class="num" data-label="Reb">7.1</td><td class="num" data-label="Ast">2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). The North Carolina transfer: 14.0 points, a team-best 7.1 rebounds, and 71.0 true shooting. The frontcourt finisher.</td></tr>
+        <tr><td data-label="Player"><b>Josh Omojafo</b> (G)</td><td class="num" data-label="Min">20.9</td><td class="num" data-label="Pts"><b>10.1</b></td><td class="num" data-label="Reb">2.4</td><td class="num" data-label="Ast">0.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Bench punch at 71.8 true shooting — USF's depth scores, which is how 20-point margins happen.</td></tr>
+        <tr><td data-label="Player"><b>Garrett Johnson</b> (F)</td><td class="num" data-label="Min">24.8</td><td class="num" data-label="Pts"><b>9.8</b></td><td class="num" data-label="Reb">3.7</td><td class="num" data-label="Ast">1.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). The George Washington transfer rounds out a rotation with five double-figure-ish scorers.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Jacksonville &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Jamie Phillips Jr.</b> (G)</td><td class="num" data-label="Min">32.2</td><td class="num" data-label="Pts"><b>19.2</b></td><td class="num" data-label="Reb">4.8</td><td class="num" data-label="Ast">2.9</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab, D1 games; 19.1 across all games per NCAAB.co). Jacksonville's one real scorer — 32.1 usage — who will get his shots in a game his team likely loses big.</td></tr>
+        <tr><td data-label="Player"><b>Hayden Wood</b> (G)</td><td class="num" data-label="Min">29.7</td><td class="num" data-label="Pts"><b>17.8</b></td><td class="num" data-label="Reb">3.5</td><td class="num" data-label="Ast">0.5</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab) over 6 D1 games. The surprise second scorer at 62.9 true shooting — the most efficient Dolphin by a mile.</td></tr>
+        <tr><td data-label="Player"><b>Evan Sterck</b> (G)</td><td class="num" data-label="Min">22.1</td><td class="num" data-label="Pts"><b>6.8</b></td><td class="num" data-label="Reb">2.2</td><td class="num" data-label="Ast">2.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Third guard, secondary handler (2.4 assists).</td></tr>
+        <tr><td data-label="Player"><b>Caleb Williams</b> (G)</td><td class="num" data-label="Min">27.1</td><td class="num" data-label="Pts"><b>6.5</b></td><td class="num" data-label="Reb">2.4</td><td class="num" data-label="Ast">2.5</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab, D1 games). The Lafayette transfer's scoring has not traveled (39.4 TS%) even as his playmaking (2.5 assists) has.</td></tr>
+        <tr><td data-label="Player"><b>Nehemiah Turner</b> (F)</td><td class="num" data-label="Min">12.6</td><td class="num" data-label="Pts"><b>6.5</b></td><td class="num" data-label="Reb">2.6</td><td class="num" data-label="Ast">0.5</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Bench scoring at 26.1 usage in 12.6 minutes — the microwave role on a thin frontcourt.</td></tr>
+      </table>
+      <p class="small muted">ProbableStats player projections and player values were not retrieved for this game on this run, so no ProbableStats projection is printed. The player lines below are verified 2026-27 season per-game averages (Division I games) from College Hoops Lab team pages, read Dec 8 — season averages, not game projections. Made threes per game were not published in that source, so that column is marked with a dash rather than filled in. One caution travels with the home list: a preview source reports an unnamed USF guard out and an unnamed forward questionable (see Section 1); the averages above are season-to-date and do not adjust for that unconfirmed report. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: South Florida 91.75, Jacksonville 71.75.</b> That is My Number (South Florida 92, Jacksonville 72) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel is unanimous and wide: South Florida by 17.5 (ProBettors Academy) to 21 (GordStats), win chances 93-96%, totals 156-157. My Number (-20.0, total 163.5, 97%) agrees on the side and the scale, and runs hotter on the total because the blend gives USF's 72.3 tempo full weight against the 323rd-ranked defense. When five models and the house number all land in the same neighborhood, the neighborhood is probably right — and it still is not a pick until a book hangs a price in it. When the US books post a total Wednesday, the refresh measures it against our 163.5 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>South Florida team total points</b></td><td class="num" data-label="Line">91.75</td><td data-label="Source">Derived from My Number (South Florida −20.0, total 163.5) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Jacksonville team total points</b></td><td class="num" data-label="Line">71.75</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Jacksonville</th><th class="num">South Florida</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency (per 100)</b></td><td class="num" data-label="Jacksonville">103.0 (242nd)</td><td class="num" data-label="South Florida">115.3 (70th)</td><td data-label="The Read">A 12-point gap per 100 possessions — the widest offensive gap in this batch. USF's offense is a top-70 unit; Jacksonville's is bottom-125. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency (per 100, lower is better)</b></td><td class="num" data-label="Jacksonville">114.3 (323rd)</td><td class="num" data-label="South Florida">102.0 (90th)</td><td data-label="The Read">Another 12-point gap, the other way. Jacksonville's defense is the worst rated unit in this game by a distance. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="Jacksonville">45.0% (allows 55.2%)</td><td class="num" data-label="South Florida">54.3% (allows 46.8%)</td><td data-label="The Read">USF shoots 54.3% effective and allows 46.8%; Jacksonville shoots 45.0% and allows 55.2%. Both ends, both directions, all Bulls. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent effective FG%</b></td><td class="num" data-label="Jacksonville">55.2%</td><td class="num" data-label="South Florida">46.8%</td><td data-label="The Read">Jacksonville allows the second-worst opponent shooting mark in this pack. Against a team scoring 86.8 a game (NCAAB.co), that is the mismatch in one number.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Jacksonville">13.1% (forces 14.5%)</td><td class="num" data-label="South Florida">16.7% (forces 17.3%)</td><td data-label="The Read">The one thing Jacksonville does well: it does not turn it over (13.1%, best in this pack). It keeps possessions — it just cannot score or defend enough of them. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Jacksonville">27.7% (allows 38.2%)</td><td class="num" data-label="South Florida">34.0% (allows 28.7%)</td><td data-label="The Read">Jacksonville allows opponents to rebound 38.2% of their misses — a glaring leak against USF's 34.0% crashing. Second-chance points are the rout's accelerant. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="Jacksonville">67.5 (278th)</td><td class="num" data-label="South Florida">72.3 (47th)</td><td data-label="The Read">USF runs, Jacksonville walks, and USF is at home. My Number uses 69 possessions — more trips means more room for the better team to separate. Source: College Hoops Lab.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Jacksonville&rsquo;s expected efficiency is its 103 offense against South Florida&rsquo;s 102 defense (104.0 per 100 after the league-average blend); South Florida&rsquo;s is 115.3 against 114.3 (128.6 per 100). At 69 possessions, plus 3 for home court, that lands on South Florida −20.0 and a 163.5 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Jacksonville &mdash; Report Card</p>
+      <p>Jacksonville is 3-7, and the schedule (35th-hardest per College Hoops Lab) earns the Dolphins some sympathy: Florida, Georgia, Indiana and UCF are all on the loss list, most of them by 20-plus. The sympathy ends at the defensive numbers — a 114.3 adjusted defense (323rd), 55.2% opponent effective shooting, a 46.0 defensive free-throw rate and 38.2% opponent offensive rebounding is not a schedule artifact, it is a profile. Jamie Phillips Jr. (19.2 points) and Hayden Wood (17.8 points, 62.9 TS%) can score; a team allowing 81.5 points a game (NCAAB.co) needs them to score 90.</p>
+      <p>The one genuine strength is ball security — a 13.1% turnover rate is the best in this pack — which at least denies USF the transition fuel its 72.3 tempo craves. If Jacksonville keeps its possessions and slows the game toward its own 67.5 pace, it can make the Bulls earn the margin in the half court. Nothing in its defensive profile says it can do that for 40 minutes.</p>
+      <p>Projected starters (by minutes, College Hoops Lab season averages — not a confirmed lineup): Jamie Phillips Jr. (G), Hayden Wood (G), Caleb Williams (G), Evan Sterck (G), James Morrow (F).</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">South Florida &mdash; Report Card</p>
+      <p>South Florida is 6-3, winners of three straight, and built like a problem: a 115.3 adjusted offense (70th) at a 72.3 tempo (47th), a 102.0 defense (90th), 54.3% effective shooting, and five players averaging between 9.8 and 16.3 points. Sonny Wilson (16.3 points, 6.9 assists) is the best lead guard in this batch, Zayden High (14.0 points, 7.1 rebounds, 71.0 TS%) the most efficient finisher, and the bench (Josh Omojafo at 71.8 TS%) keeps the pressure on when the starters sit. The losses — at DePaul by 2, Saint Joseph's by 3, at George Mason by 11 — are all respectable.</p>
+      <p>The one cloud is personnel: ProBettors Academy's preview reports a guard out and a forward questionable for this game, unnamed in the material retrieved and unconfirmed by a second source on this run. On a roster this deep, one absence moves the rotation more than the result — but until the names are confirmed, every projection in this pack carries the flag printed in Section 1, and the refresh re-checks it before any price is trusted.</p>
+      <p>Projected starters (by minutes, College Hoops Lab season averages — not a confirmed lineup; see the availability note in Section 1): Sonny Wilson (G), Chris Davis Jr. (G), Mike James (G), Zayden High (F), Garrett Johnson (F).</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Jacksonville</b></td><td data-label="Line">3-7 SU; 69.3 points per game and 81.5 allowed (-12.2 margin) per NCAAB.co; College Hoops Lab net rating -11.3 (286th), schedule 35th-hardest</td><td data-label="Source">NCAAB.co / College Hoops Lab, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>South Florida</b></td><td data-label="Line">6-3 SU; 86.8 points per game and 72.8 allowed (+14.0 margin) per NCAAB.co; College Hoops Lab net rating +13.3 (79th)</td><td data-label="Source">NCAAB.co / College Hoops Lab, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>South Florida</b></td><td data-label="Line">Last five listed results: W vs Tennessee State, L at George Mason, W vs Stetson, W vs Saint Louis (neutral), W vs West Florida — 4-1</td><td data-label="Source">College Hoops Lab results, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>Both</b></td><td data-label="Line">NET rankings and ATS/O-U records not retrieved on this run — not printed rather than estimated</td><td data-label="Source">This run's searches, Dec 8</td></tr>
+      </table>
+      <p class="small muted">South Florida holds the rest edge and spends it at home: the Bulls last played Dec 2 (94-60 over West Florida), a full week before this game. Jacksonville last played Dec 5 (a 77-79 home loss to FIU) and travels the length of Florida, Jacksonville to Tampa, for the 6 PM CST tip on ESPN+. ProBettors Academy's preview lists five days since Jacksonville's last game and seven for USF on its counter. A week of rest plus home court plus a talent gap is a lot of edges pointing the same way — all of them are context for the refresh, none of them a substitute for a posted price.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Jacksonville at South Florida, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources for this pack, all read Tue Dec 8, 2026: College Hoops Lab (game page and both team pages — adjusted efficiency, tempo, four factors, records and season per-game player averages); GordStats (projection on South Florida's schedule page); JThom Analytics (composite ratings and win probability); ProBettors Academy (model projection and the availability report flagged in Section 1); NCAAB.co (model win chance, scoring averages and arena capacity). ProbableStats and Covers pages for this game were not retrieved on this run, and no US sportsbook line had posted at any checked book when read. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
