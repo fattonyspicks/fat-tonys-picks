@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Georgia Southern at Wofford</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">GEORGIA SOUTHERN EAGLES <span class="at">AT</span> WOFFORD TERRIERS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 5:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">GEORGIA SOUTHERN <span class="at">AT</span> WOFFORD</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 5:00 PM CST (6:00 PM ET) &middot; Jerry Richardson Indoor Stadium, Spartanburg, SC &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Wofford −4.5</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">169.5</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Wofford Win Probability</div><div class="val">66%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Wofford 87, Georgia Southern 83 — Wofford −4.5, total 169.5. Unusually tight panel: Wofford by 4.9 to 6 from College Hoops Lab, Hardwood Bricks, The Breakdown and Bandwagon, win chances 65-67%, and totals from 166 to 169 with one outlier — Bandwagon's 158.5. My Number (Wofford −4.5, total 169.5, Wofford 66%) sits right on the panel for the side and at the top of it for the total, driven by two defenses rated 112.8 and 115.3 per 100.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY: This is a shootout profile, not a defensive one — Georgia Southern defends at 112.8 per 100 and Wofford at 115.3, so the formula lands on Wofford 87, Georgia Southern 83, a 169.5 total that matches the top of the model panel. Wofford is a −4.5 favorite on My Number with a 66% home win chance, right where College Hoops Lab, Hardwood Bricks and Bandwagon all sit. Georgia Southern is also missing Dwayne Williams Jr., per The Breakdown, and that absence is already in its number. No US book had posted a spread, total or moneyline at any tracked book when this was read Tuesday. Nothing cleared the bar — when a total posts, measure it against 169.5 before anything else.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>Wofford comes in trying to halt a 3-game slide, per the Wofford team summary on Worm — a get-right home spot against a Sun Belt visitor, in a non-conference matchup of two Georgia/Carolinas mid-majors playing in Spartanburg.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: Georgia Southern 4-7 (Sun Belt) &middot; Wofford 5-6 (Southern Conference (SoCon)). Records: Georgia Southern 4-7 (Sun Belt), Wofford 5-6, 0-1 SoCon per Worm's summary of the matchup. Wofford is on a 3-game losing slide per the same summary. College Hoops Lab ranks: Georgia Southern No. 280, Wofford No. 249. NET rankings for either team were not retrieved this run. Series note not retrieved.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Georgia Southern:</b> Dwayne Williams Jr. listed as an expected out for Georgia Southern by The Breakdown (getthebreakdown.com Dec 9 schedule page, read Dec 8); its projection already counts it. No other Georgia Southern absence was reported in the sources read.</p>
+        <p><b>Wofford:</b> No Wofford absence was reported in the sources read Dec 8 (The Breakdown schedule page, College Hoops Lab, Hardwood Bricks). No Covers injury page for this game was retrieved.</p>
+        <p class="gn-market">Read Tuesday Dec 8, about 1 PM CST. Hardwood Bricks said plainly 'No line yet. Sun Belt lines usually post about a day ahead,' ProBettorsAcademy said 'No real live market line available yet,' and no spread, total or moneyline from DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle appeared in any source read — all six are recorded as not posted. The only moneyline evidence is WagerBird's vig-free consensus across a single tracked book (Georgia Southern +207 / Wofford −207 as of Dec 8, 1:02 PM ET) and prediction-market percentages on Bandwagon and Worm; those are listed as extra prices, not as sportsbook lines.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; JERRY RICHARDSON INDOOR STADIUM</h3>
+      <p style="margin:6px 0;">Jerry Richardson Indoor Stadium in Spartanburg, SC is Wofford's home building — a small, loud SoCon gym where the Terriers' home edge is real in the formula (+3.0). Georgia Southern has to play at Wofford's preferred control in that building while still trying to push its own 73.2 tempo, and that tug-of-war is the game.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: bring a calculator and leave the defense at home. Georgia Southern defends at 112.8 per 100, Wofford at 115.3 — those are two of the leakier marks you will see on a Wednesday slate, and both teams can score enough to punish it. Wofford is the steadier home team, Georgia Southern is the faster, looser visitor, and the panel and My Number all land in the same neighborhood: Wofford by about 5, with a total in the 160s.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; Spread: My Number is Wofford −4.5 (margin +4.6), and the panel agrees almost to the point — College Hoops Lab −6, Hardwood Bricks −4.9, Bandwagon's model −5.5, The Breakdown −5. When my number and five other numbers sit on top of each other, there is rarely an edge even when a market exists. Here no US book had posted a spread when read Dec 8. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; Total: My Number is 169.5, the highest number in the room — Hardwood Bricks 167.5, College Hoops Lab 166, The Breakdown 169, Bandwagon's model 158.5 the low outlier. Two defenses this leaky (112.8 and 115.3) at a blended 71 possessions explain the math. Totals need a 5-point gap against a posted market total for Strong, 2 for a Lean, and no book had posted one. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; Moneyline: My Number gives Wofford a 66% home win chance, identical to College Hoops Lab's 66% and close to WagerBird's vig-free consensus (Wofford 67.4%, from a single tracked book, timestamped Dec 8, 1:02 PM ET) and Bandwagon's Kalshi/Polymarket read of Wofford 67%. There is no posted sportsbook moneyline to bet at any tracked book, so no gap can clear a bar. Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle only: skid, pace and a missing Eagle.</b> Wofford is trying to halt a 3-game slide (per Worm / the Wofford team page summary) and Georgia Southern's expected out, Dwayne Williams Jr., is already counted in The Breakdown's 87-82 Wofford projection. A home team on a losing skid, laying a mid-single-digit number at home against a fast, leaky visitor, is a classic letdown-or-get-right spot — interesting context, labeled an angle only, because there is no posted price to measure.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Wofford Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Wofford 86, Georgia Southern 80</td><td class="num" data-label="Spread">Wofford −6</td><td class="num" data-label="Total">166</td><td class="num" data-label="Wofford Win %">Wofford 66%</td><td data-label="Note">Ratings as of Dec 7, 2026.</td></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks</b></td><td data-label="Projected Score">Wofford 86, Georgia Southern 81</td><td class="num" data-label="Spread">Wofford −4.9</td><td class="num" data-label="Total">167.5</td><td class="num" data-label="Wofford Win %">Wofford 66%</td><td data-label="Note">Model page dated Dec 8, 2026; explicitly 'No line yet.' Possessions: 74.</td></tr>
+        <tr><td data-label="Model"><b>The Breakdown (GetTheBreakdown)</b></td><td data-label="Projected Score">Wofford 87, Georgia Southern 82</td><td class="num" data-label="Spread">Wofford −5</td><td class="num" data-label="Total">169</td><td class="num" data-label="Wofford Win %">—</td><td data-label="Note">Dec 9 schedule projection; counts Dwayne Williams Jr. (Georgia Southern) as out.</td></tr>
+        <tr><td data-label="Model"><b>Bandwagon model</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">Wofford −5.5</td><td class="num" data-label="Total">158.5</td><td class="num" data-label="Wofford Win %">Wofford 65%</td><td data-label="Note">Bandwagon.fyi weekly CBB odds page; its Kalshi and Polymarket columns both read Wofford 67%.</td></tr>
+        <tr><td data-label="Model"><b>ProbableStats</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Wofford Win %">—</td><td data-label="Note">No ProbableStats page for this game was found in search this run; not used. Efficiency inputs are College Hoops Lab's.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Wofford 87, Georgia Southern 83</td><td class="num" data-label="Spread"><b>Wofford −4.5</b></td><td class="num" data-label="Total"><b>169.5</b></td><td class="num" data-label="Wofford Win %"><b>66%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">Unusually tight panel: Wofford by 4.9 to 6 from College Hoops Lab, Hardwood Bricks, The Breakdown and Bandwagon, win chances 65-67%, and totals from 166 to 169 with one outlier — Bandwagon's 158.5. My Number (Wofford −4.5, total 169.5, Wofford 66%) sits right on the panel for the side and at the top of it for the total, driven by two defenses rated 112.8 and 115.3 per 100. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Wofford −4.5</b></td><td data-label="Moneyline">Wofford win probability 66%</td><td class="num" data-label="Total"><b>169.5</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8.</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8.</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8.</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8.</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8.</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8; no Pinnacle reference line retrieved.</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>WagerBird moneyline page, read Dec 8</b></td><td data-label="What It Is">Moneyline vig-free consensus (1 book tracked, not a named sportsbook price)</td><td data-label="The Number">Georgia Southern +207 / Wofford −207 vig-free (32.6% / 67.4%) across 1 consensus book as of Tue Dec 8, 1:02 PM ET; moved from Wofford 85.5% implied at open (Sun Dec 6, 6:33 PM ET) to 68.8% — a 16.7% move toward Georgia Southern</td></tr>
+        <tr><td data-label="Source"><b>Bandwagon.fyi CBB odds week Dec 7-13, read Dec 8</b></td><td data-label="What It Is">Model vs prediction markets</td><td data-label="The Number">Wofford 65%, model spread Wofford −5.5, model total 158.5; Kalshi and Polymarket both 67% Wofford</td></tr>
+        <tr><td data-label="Source"><b>Worm.wtf Wofford team page, read Dec 8</b></td><td data-label="What It Is">Prediction-market win chance</td><td data-label="The Number">Wofford 68% to win</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Wofford &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Wofford player season lines were not reported in the sources read Dec 8; left blank rather than filled in.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Georgia Southern &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Dwayne Williams Jr.</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Listed as an expected out by The Breakdown — listed here for availability context, not as a prop candidate. No season line was reported in the sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Georgia Southern player season lines were not reported in the sources read Dec 8; left blank rather than filled in.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+      </table>
+      <p class="small muted">No ProbableStats player projections and no sportsbook player-prop prices were retrieved for this game on Dec 8, and the model pages read did not publish player season lines for either team. Player rows are therefore left as '—' apart from the one availability name reported by The Breakdown; inventing a five-man projection line for either team would be fabrication, so no prop verdict is made. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Wofford 87.05, Georgia Southern 82.45.</b> That is My Number (Wofford 87, Georgia Southern 83) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> Unusually tight panel: Wofford by 4.9 to 6 from College Hoops Lab, Hardwood Bricks, The Breakdown and Bandwagon, win chances 65-67%, and totals from 166 to 169 with one outlier — Bandwagon's 158.5. My Number (Wofford −4.5, total 169.5, Wofford 66%) sits right on the panel for the side and at the top of it for the total, driven by two defenses rated 112.8 and 115.3 per 100. When the US books post a total Wednesday, the refresh measures it against our 169.5 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Wofford team total points</b></td><td class="num" data-label="Line">87.05</td><td data-label="Source">Derived from My Number (Wofford −4.5, total 169.5) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Georgia Southern team total points</b></td><td class="num" data-label="Line">82.45</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Georgia Southern</th><th class="num">Wofford</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency</b></td><td class="num" data-label="Georgia Southern">101.9</td><td class="num" data-label="Wofford">106.7</td><td data-label="The Read">College Hoops Lab, per 100, opponent-adjusted. Wofford owns the better offense.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency</b></td><td class="num" data-label="Georgia Southern">112.8</td><td class="num" data-label="Wofford">115.3</td><td data-label="The Read">College Hoops Lab; lower is better. Both are bad — Georgia Southern is merely less bad. This is why every total in the panel is in the 160s.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="Georgia Southern">—</td><td class="num" data-label="Wofford">—</td><td data-label="The Read">Not published on the College Hoops Lab game page read Dec 8; not retrieved this run.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="Georgia Southern">—</td><td class="num" data-label="Wofford">—</td><td data-label="The Read">Not retrieved this run.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Georgia Southern">—</td><td class="num" data-label="Wofford">—</td><td data-label="The Read">Not retrieved this run as a rate.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Georgia Southern">—</td><td class="num" data-label="Wofford">—</td><td data-label="The Read">Not retrieved this run as a rate.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="Georgia Southern">73.2</td><td class="num" data-label="Wofford">70.6</td><td data-label="The Read">College Hoops Lab. Georgia Southern is the faster team; the formula blends to 71 possessions, which inflates both scores.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Georgia Southern&rsquo;s expected efficiency is its 101.9 offense against Wofford&rsquo;s 115.3 defense (116.2 per 100 after the league-average blend); Wofford&rsquo;s is 106.7 against 112.8 (118.5 per 100). At 71 possessions, plus 3 for home court, that lands on Wofford −4.5 and a 169.5 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Georgia Southern &mdash; Report Card</p>
+      <p>Georgia Southern (4-7, Sun Belt) brings the faster tempo (73.2 possessions, College Hoops Lab) and the worse record into Spartanburg, and it does it without Dwayne Williams Jr., listed as an expected out by The Breakdown, whose projection already counts the absence. The Eagles' adjusted offense is 101.9 — the weaker offense in this game — and their 112.8 adjusted defense is only 'better' because Wofford's is worse.</p>
+      <p>That defensive number is the whole story for the visitor: at 71 blended possessions, the formula expects Georgia Southern to score 82.5 and give up 87.1. If the Eagles cannot slow Wofford's half-court execution, their pace just creates more possessions for the home team to score on. Their path is chaos — push tempo, trade buckets, and hope a high-variance shootout breaks their way late.</p>
+      <p>Starters line: a confirmed starting five was not published in the sources read Dec 8. Only named availability item: Dwayne Williams Jr., expected out per The Breakdown.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Wofford &mdash; Report Card</p>
+      <p>Wofford (5-6, SoCon) is the home team, the better offensive team (106.7 adjusted, College Hoops Lab), and the team trying to halt a 3-game slide, per Worm's matchup summary. The Terriers project between 84 and 88 points in every model in the panel — GordStats had 84-80, College Hoops Lab 86-80, BetBetter 88-82 — because Georgia Southern's defense travels badly on paper.</p>
+      <p>The wart is Wofford's own defense: 115.3 per 100 is the worst defensive rating in this six-game Deep Dive set, which is why a team the panel favors by only about 5 is also projected to allow 80-plus. Wofford's control — 70.6 tempo, at home, in its own building — is what keeps this from becoming a pure track meet, and it is why the win chance holds at two-thirds despite the leak.</p>
+      <p>Starters line: a confirmed starting five was not published in the sources read Dec 8, and no Wofford player season line was reported in those sources.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Georgia Southern</b></td><td data-label="Line">4-7 SU. ATS and O-U records were not retrieved this run; College Hoops Lab rank No. 280, net −10.9</td><td data-label="Source">College Hoops Lab game page</td></tr>
+        <tr><td data-label="Team"><b>Wofford</b></td><td data-label="Line">5-6 SU, 0-1 SoCon; on a 3-game losing slide per Worm; College Hoops Lab rank No. 249, net −8.6</td><td data-label="Source">Worm.wtf Wofford summary; College Hoops Lab</td></tr>
+      </table>
+      <p class="small muted">Neither team's immediately preceding game date was reported in the sources read for this matchup, so a precise rest count is not claimed. Travel is a regional trip for Georgia Southern from Statesboro, GA to Spartanburg, SC — a bus-range trip by mid-major standards, not a cross-country flight — and Wofford is at home trying to stop a 3-game slide. The known availability item (Williams Jr. out for Georgia Southern) is already reflected in The Breakdown's projection.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Georgia Southern at Wofford, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Dec 8, 2026: College Hoops Lab game page (ratings, projection), Hardwood Bricks game page (model −4.9, total 167.5, ESPN+, no-line status), The Breakdown / GetTheBreakdown Dec 9 schedule page (projection, expected out), Bandwagon.fyi weekly odds page (model and Kalshi/Polymarket percentages), WagerBird moneyline page (vig-free consensus and movement, timestamped Dec 8, 1:02 PM ET), Worm.wtf Wofford page (record, 3-game slide, 68% market win chance), GordStats Wofford page (84-80 projection) and BetBetter preview (88-82 projection). No ProbableStats page and no Covers game page for this matchup were retrieved this run, and no US sportsbook line was posted in any source read. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
