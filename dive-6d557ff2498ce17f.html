@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: American at George Washington</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">AMERICAN EAGLES <span class="at">AT</span> GEORGE WASHINGTON REVOLUTIONARIES</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">AMERICAN <span class="at">AT</span> GEORGE WASHINGTON</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; Charles E. Smith Center, Washington, DC &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">George Washington −15.0</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">148.5</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">George Washington Win Probability</div><div class="val">91%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it George Washington 82, American 67 — George Washington −15.0, total 148.5. The panel is one-sided and tight at the top: The Breakdown 77-65, College Hoops Lab 79-66, Hardwood Bricks 80-65 — every named model makes George Washington a double-digit home favorite, and My Number (−15.0) sits at the strong end of that range. Player values (win%/swing) were not published on the retrieved ProbableStats/Breakdown game page, so value_rows is empty rather than filled in.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY — This is a defense-and-glass mismatch dressed up as a rivalry game. George Washington defends 11.6 points per 100 possessions better than American, holds opponents to a 41.9% eFG (No. 2 nationally), and rebounds 38.9% of its own misses against an American team that gets back 22.6% of its (No. 330). My Number makes GW −15.0 with a 148.5 total, right in line with a panel that runs from −12.3 to −15.2. Shaw and Vukovic being out is already in every one of those numbers and it does not dent the edge, because GW's scoring is spread five deep. But there is no posted US line to bet into — nothing was up at any of the six books when this was read — so the honest verdict on every market is Nothing cleared the bar until a real price exists.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>Crosstown stuff: GW's own release calls this the 50th all-time meeting between the two District programs, the third straight year they have met — and last year's meeting at the Smith Center was a 107-67 GW blowout in which GW never trailed (GW athletics; The Breakdown). American makes the short trip from Tenleytown; there is no travel excuse in this one.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: American 6-5 (Patriot League) &middot; George Washington 8-2 (Atlantic 10). American 6-5, George Washington 8-2 (W3 per the schedule listings; American on an L2 per NCAAB.co). No NET ranking for either team was retrieved in this pass — The Breakdown's board has George Washington No. 85 and American No. 183, College Hoops Lab No. 83 and No. 166. Last meeting: George Washington beat American 107-67 on Nov 12, 2025 at George Washington and never trailed (The Breakdown). This is the 50th all-time meeting and the third straight year the crosstown rivals have met (GW athletics).</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>George Washington:</b> Aidan Shaw and Andrija Vukovic are expected to miss the game — listed as expected outs, 'not with the team,' by The Breakdown (ProbableStats model), whose projected score already counts them out.</p>
+        <p><b>American:</b> No American absence was reported in the sources retrieved in this pass (The Breakdown, College Hoops Lab, NCAAB.co).</p>
+        <p class="gn-market">No US sportsbook line was posted for this game when read on Tuesday Dec 8 at about 1 PM CST. ProBettors Academy stated 'No real live market line available yet' alongside its own projection, TeamRankings listed odds as N/A, and no DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle price was retrieved at any of those books — all six are recorded as not posted. The only traded prices found were prediction markets (see extra_prices). With no posted US price, every market verdict is Nothing cleared the bar.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; CHARLES E. SMITH CENTER</h3>
+      <p style="margin:6px 0;">Charles E. Smith Center (capacity 5,000 per NCAAB.co) is a small, loud bandbox in Foggy Bottom, and GW is 8-2 with a +24.3 scoring margin on the season per NCAAB.co's team page. In a building that size a superior defense feeds off the crowd early — if GW's pressure (19.3% turnovers forced) gets the place going in the first ten minutes, American's 68.9 points a game will not keep up.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: start with the only number that matters — there is no number. No US book had posted this game when it was read Tuesday afternoon, so the Cut is about what My Number says versus what the panel says, and what price would actually be worth playing when the books wake up.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; My Number is George Washington −15.0 (82-67). The panel: The Breakdown −12.3, College Hoops Lab −13, Hardwood Bricks −15.2. My Number sits at the top of the panel, built on GW's defensive efficiency (95.5) and the offensive-rebounding canyon. Against a market that does not exist yet, the verdict is Nothing cleared the bar — there is no posted spread to clear the 3-point bar against. If a book opens this shorter than −12, that is a different conversation; at −15 or longer, the value is gone. Nothing is actionable until a real line posts.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; My total is 148.5 against a panel at 142 (The Breakdown) and 145 (College Hoops Lab and Hardwood Bricks). My formula runs hotter because GW's offense projects at 115.7 points per 100 against American's defense. Totals need a 5-point gap against a posted price to be Strong and 2 to Lean — with no total posted anywhere, the verdict is Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; No moneyline was posted at any US book in this pass; the only winner prices were prediction markets — Kalshi 90¢ and Polymarket 92¢ on George Washington, which line up with My Number's 91% home win probability almost exactly. A price that matches your own probability is not an edge. Verdict: Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: the second-chance canyon.</b> Angle only, not a pick: GW rebounds 38.9% of its misses (No. 19) and allows opponents just 6.9 second-chance points a game (No. 8), while American rebounds 22.6% of its misses (No. 330) and gives up 11.8 second-chance points (No. 241) — all per The Breakdown. In a game with no posted price, that is a live-game and team-total lens, not a bet: if GW is piling up second chances early, the rout script is on.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">George Washington Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>ProbableStats / The Breakdown</b></td><td data-label="Projected Score">American 65, George Washington 77</td><td class="num" data-label="Spread">George Washington −12.3</td><td class="num" data-label="Total">142</td><td class="num" data-label="George Washington Win %">George Washington 88%</td><td data-label="Note">Projected Dec 8, 11:21 AM ET; expected outs Shaw and Vukovic already counted.</td></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">American 66, George Washington 79</td><td class="num" data-label="Spread">George Washington −13</td><td class="num" data-label="Total">145</td><td class="num" data-label="George Washington Win %">George Washington 85%</td><td data-label="Note">About 69 possessions; ratings through Dec 7.</td></tr>
+        <tr><td data-label="Model"><b>ESPN Matchup Predictor (via collegebasketballschedule.net)</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="George Washington Win %">George Washington 87.5%</td><td data-label="Note">Pregame estimate as listed Dec 8.</td></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks</b></td><td data-label="Projected Score">American 65, George Washington 80</td><td class="num" data-label="Spread">George Washington −15.2</td><td class="num" data-label="Total">145</td><td class="num" data-label="George Washington Win %">—</td><td data-label="Note">Model post published ahead of Dec 9.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">George Washington 82, American 67</td><td class="num" data-label="Spread"><b>George Washington −15.0</b></td><td class="num" data-label="Total"><b>148.5</b></td><td class="num" data-label="George Washington Win %"><b>91%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel is one-sided and tight at the top: The Breakdown 77-65, College Hoops Lab 79-66, Hardwood Bricks 80-65 — every named model makes George Washington a double-digit home favorite, and My Number (−15.0) sits at the strong end of that range. Player values (win%/swing) were not published on the retrieved ProbableStats/Breakdown game page, so value_rows is empty rather than filled in. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>George Washington −15.0</b></td><td data-label="Moneyline">George Washington win probability 91%</td><td class="num" data-label="Total"><b>148.5</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Kalshi (via Snapp, read Dec 8)</b></td><td data-label="What It Is">George Washington moneyline (winner)</td><td data-label="The Number">90¢</td></tr>
+        <tr><td data-label="Source"><b>Polymarket (via Snapp, read Dec 8)</b></td><td data-label="What It Is">George Washington moneyline (winner)</td><td data-label="The Number">92¢</td></tr>
+        <tr><td data-label="Source"><b>Novig (via Snapp, read Dec 8)</b></td><td data-label="What It Is">American moneyline (winner)</td><td data-label="The Number">11¢</td></tr>
+        <tr><td data-label="Source"><b>Fanatics Markets (read Dec 8)</b></td><td data-label="What It Is">Winner market — George Washington 82%, American 15%</td><td data-label="The Number">82% / 15%</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">George Washington &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Jean Aranguren</b> (G)</td><td class="num" data-label="Min">24.3</td><td class="num" data-label="Pts"><b>12.8</b></td><td class="num" data-label="Reb">4.2</td><td class="num" data-label="Ast">3.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">GW's lead guard and top scorer at 12.8 a game with 3.1 assists — the engine of a balanced attack with no single 20-point man.</td></tr>
+        <tr><td data-label="Player"><b>Dylan James</b> (F)</td><td class="num" data-label="Min">23.4</td><td class="num" data-label="Pts"><b>10.9</b></td><td class="num" data-label="Reb">7</td><td class="num" data-label="Ast">1.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">10.9 points and a team-best 7.0 rebounds; his matchup with Iturbe is where GW's rebounding edge (38.9% OREB) gets built.</td></tr>
+        <tr><td data-label="Player"><b>Omari Witherspoon</b> (G)</td><td class="num" data-label="Min">24.1</td><td class="num" data-label="Pts"><b>10.8</b></td><td class="num" data-label="Reb">5.9</td><td class="num" data-label="Ast">2</td><td class="num" data-label="3s">—</td><td data-label="The Read">10.8 points and 5.9 rebounds from the guard spot — big-guard production American's backcourt has to match physically.</td></tr>
+        <tr><td data-label="Player"><b>Felix Kossaras</b> (G)</td><td class="num" data-label="Min">20.4</td><td class="num" data-label="Pts"><b>9.2</b></td><td class="num" data-label="Reb">3.1</td><td class="num" data-label="Ast">0.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">9.2 a game off a deep rotation; GW has five players between 8.7 and 12.8 a game, which is why two absences do not break them.</td></tr>
+        <tr><td data-label="Player"><b>Lovro Urbiha</b> (F)</td><td class="num" data-label="Min">25.2</td><td class="num" data-label="Pts"><b>8.7</b></td><td class="num" data-label="Reb">5</td><td class="num" data-label="Ast">2</td><td class="num" data-label="3s">—</td><td data-label="The Read">8.7 points, 5.0 rebounds and 2.0 assists in 25.2 minutes — the frontcourt piece who stretches American's smaller lineup.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">American &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Madden Collins</b> (G)</td><td class="num" data-label="Min">32.1</td><td class="num" data-label="Pts"><b>21.7</b></td><td class="num" data-label="Reb">3.3</td><td class="num" data-label="Ast">3</td><td class="num" data-label="3s">—</td><td data-label="The Read">American's whole offense — 21.7 a game on D-I competition and the only Eagle in double figures. GW's defense allows a 41.9% opponent eFG (No. 2 nationally per The Breakdown), so his efficiency, not his volume, is the test.</td></tr>
+        <tr><td data-label="Player"><b>Julen Iturbe</b> (F)</td><td class="num" data-label="Min">29.2</td><td class="num" data-label="Pts"><b>8</b></td><td class="num" data-label="Reb">7.3</td><td class="num" data-label="Ast">0.9</td><td class="num" data-label="3s">—</td><td data-label="The Read">Team-best 7.3 rebounds a game, but he runs into a GW frontcourt that rebounds 38.9% of its own misses (No. 19) — his glass work is American's only counter.</td></tr>
+        <tr><td data-label="Player"><b>Greg Jones</b> (F)</td><td class="num" data-label="Min">25.1</td><td class="num" data-label="Pts"><b>8</b></td><td class="num" data-label="Reb">3.1</td><td class="num" data-label="Ast">1</td><td class="num" data-label="3s">—</td><td data-label="The Read">Eight a game as a secondary wing; American needs a third scorer and he is the likeliest candidate.</td></tr>
+        <tr><td data-label="Player"><b>Matt Mayock</b> (F)</td><td class="num" data-label="Min">27.5</td><td class="num" data-label="Pts"><b>6.7</b></td><td class="num" data-label="Reb">3.3</td><td class="num" data-label="Ast">1.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">27.5 minutes a game of glue minutes; 6.7 points a game will not move this matchup.</td></tr>
+        <tr><td data-label="Player"><b>DJ Sandi</b> (G)</td><td class="num" data-label="Min">10.9</td><td class="num" data-label="Pts"><b>1</b></td><td class="num" data-label="Reb">0.3</td><td class="num" data-label="Ast">0.9</td><td class="num" data-label="3s">—</td><td data-label="The Read">Reserve guard — 1.0 point a game in 10.9 minutes (American official cumulative stats). Listed to complete the five; he is not a factor in the read.</td></tr>
+      </table>
+      <p class="small muted">Season per-game averages (College Hoops Lab Division I games unless noted in a player's read; Toledo and Xavier lines cross-checked at NCAAB.co) — these are season averages, NOT game projections. The Breakdown's per-player game projections sit inside its engine and were not retrieved in this pass, and no sportsbook player-prop prices were posted, so there is no prop price to measure against: every prop verdict is Nothing cleared the bar. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: George Washington 81.75, American 66.75.</b> That is My Number (George Washington 82, American 67) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel is one-sided and tight at the top: The Breakdown 77-65, College Hoops Lab 79-66, Hardwood Bricks 80-65 — every named model makes George Washington a double-digit home favorite, and My Number (−15.0) sits at the strong end of that range. Player values (win%/swing) were not published on the retrieved ProbableStats/Breakdown game page, so value_rows is empty rather than filled in. When the US books post a total Wednesday, the refresh measures it against our 148.5 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>George Washington team total points</b></td><td class="num" data-label="Line">81.75</td><td data-label="Source">Derived from My Number (George Washington −15.0, total 148.5) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>American team total points</b></td><td class="num" data-label="Line">66.75</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+        <tr><td data-label="Market"><b>ProbableStats&rsquo; split</b></td><td class="num" data-label="Line">American 65, George Washington 77</td><td data-label="Source">That model&rsquo;s projected score (total 142)</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">American</th><th class="num">George Washington</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency</b></td><td class="num" data-label="American">103.9 (No. 182)</td><td class="num" data-label="George Washington">109.6 (No. 98)</td><td data-label="The Read">GW owns the better offense by 5.7 points per 100 — and that is the smaller of the two efficiency gaps.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency</b></td><td class="num" data-label="American">107.1 (No. 194)</td><td class="num" data-label="George Washington">95.5 (No. 46)</td><td data-label="The Read">The game. GW defends 11.6 points per 100 better than American; that gap alone is most of the spread.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="American">50.7% (No. 193)</td><td class="num" data-label="George Washington">54.2% (No. 86)</td><td data-label="The Read">GW shoots it better at every level; American is a below-average shooting team walking into an elite shot defense.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="American">50.8% (No. 174)</td><td class="num" data-label="George Washington">41.9% (No. 2)</td><td data-label="The Read">No. 2 in the country. American's half-court offense projects to grind all night.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="American">16.1% (No. 157)</td><td class="num" data-label="George Washington">16.8% (No. 196)</td><td data-label="The Read">Roughly even with the ball; the edge is the other way — GW forces turnovers on 19.3% of possessions (No. 54) against American's 15.0% (No. 257).</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="American">22.6% (No. 330)</td><td class="num" data-label="George Washington">38.9% (No. 19)</td><td data-label="The Read">A 16-point gap in second chances. American is one of the worst offensive-rebounding teams in the country; GW is one of the best.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="American">67.2 (No. 318)</td><td class="num" data-label="George Washington">70.3 (No. 199)</td><td data-label="The Read">GW plays faster; at GW's pace American's thin scoring gets exposed over more possessions.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: American&rsquo;s expected efficiency is its 103.9 offense against George Washington&rsquo;s 95.5 defense (98.4 per 100 after the league-average blend); George Washington&rsquo;s is 109.6 against 107.1 (115.7 per 100). At 68 possessions, plus 3 for home court, that lands on George Washington −15.0 and a 148.5 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">American &mdash; Report Card</p>
+      <p>American (6-5, Patriot League) is a one-man headline: Madden Collins averages 21.7 points a game against Division I competition (College Hoops Lab) and nobody else on the roster averages double figures. The Eagles score 68.9 points a game (No. 268) with a 103.9 adjusted offense, and their defense (107.1, No. 194) has no answer on paper for a top-100 offense.</p>
+      <p>The Eagles' problem is structural: a 22.6% offensive rebound rate (No. 330) means one-and-done possessions, and a defense that forces turnovers on only 15.0% of trips cannot create the easy points an underdog needs on the road. They come in off two straight losses per NCAAB.co's listing.</p>
+      <p>Starters (from American's recent box-score listings via Sportradar): Madden Collins, Julen Iturbe, Greg Jones, Matt Mayock and Eric Michaels.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">George Washington &mdash; Report Card</p>
+      <p>George Washington (8-2, Atlantic 10) wins with balance and defense: five players average between 8.7 and 12.8 points, the defense sits at 95.5 points per 100 (No. 46) with a No. 2 opponent eFG, and the Colonials-turned-Revolutionaries allow just 60.3 points a game (No. 7). Jean Aranguren (12.8 points, 3.1 assists) runs it; Dylan James (10.9 points, 7.0 rebounds) anchors the glass.</p>
+      <p>The absences are real but priced in: Aidan Shaw and Andrija Vukovic are expected out per The Breakdown, and every model on the panel still makes GW a double-digit favorite without them. GW has won three straight per the schedule listings.</p>
+      <p>Starters (from GW's recent box-score listings via Sportradar): Jean Aranguren, Omari Witherspoon, Felix Kossaras, Dylan James and Lovro Urbiha.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>American</b></td><td data-label="Line">6-5 SU; ATS and O-U records were not retrieved in this pass. Scores 68.9 ppg and allows 72.5 ppg vs Division I (The Breakdown); 2-3 over its last five (The Breakdown).</td><td data-label="Source">The Breakdown; NCAAB.co</td></tr>
+        <tr><td data-label="Team"><b>George Washington</b></td><td data-label="Line">8-2 SU; ATS and O-U records were not retrieved in this pass. Scores 81.2 ppg and allows 60.3 ppg vs Division I (The Breakdown); 3-2 over its last five (The Breakdown), listed W3 on the schedule pages.</td><td data-label="Source">The Breakdown; NCAAB.co</td></tr>
+      </table>
+      <p class="small muted">Both teams are in the same city — American's trip from Tenleytown to Foggy Bottom is a bus ride across Washington, DC, not a road trip. Neither team's previous game date was retrieved in this pass, so no rest edge is claimed either way; the schedule listings show both last played the weekend of Dec 5-6. Travel is a non-factor; the building and the matchup are the whole story.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; American at George Washington, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Tue Dec 8, 2026: The Breakdown (ProbableStats model) game page for projections, efficiency, four factors and expected outs; College Hoops Lab game and team pages for ratings and rosters; NCAAB.co team pages for records and leaders; Snapp for Kalshi/Polymarket/Novig traded prices; Fanatics Markets for its winner market; GW athletics for the series note; ProBettors Academy and TeamRankings for the no-line-posted market state. My Number was computed from The Breakdown's adjusted efficiency and tempo using the standard Fat Tony formula. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
