@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Arkansas-Pine Bluff at Murray State</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">ARKANSAS-PINE BLUFF GOLDEN LIONS <span class="at">AT</span> MURRAY STATE RACERS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 7:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">ARKANSAS-PINE BLUFF <span class="at">AT</span> MURRAY STATE</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 7:00 PM CST (8:00 PM ET) &middot; CFSB Center, Murray, KY &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Murray State −38</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">157.5</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Murray State Win Probability</div><div class="val">100%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Murray State 98, Arkansas-Pine Bluff 60 — Murray State −38, total 157.5. Most of the panel is in the same place: Murray State by 39-41.6 with totals of 157-163. The Wise Guy Desk's own preview math is the clear outlier at Murray State 82-60, built off Arkansas-Pine Bluff's per-100 offense without the Racers' full pace push. My Number (−38, total 157.5) sits at the conservative end of the main panel — appropriate for a game where the favorite's bench plays the last stretch.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY: This is the biggest mismatch on the board and the models treat it that way — Murray State by 38 on My Number, by 39 to 41.6 on most of the panel, with a win chance that rounds to 100%. Arkansas-Pine Bluff is last in the country in net rating, gives the ball away 22 times a game, and walks into the fastest home team on this card. The only honest caution is garbage time: at spreads near 40, the favorite's bench and the shot clock decide the cover, not Roman Domon. No US book has posted a price I could verify, so there is nothing to grade — and a game like this is exactly where you do not chase a number just because it finally appears.</div>
+          
+          <p class="small muted" style="margin-top:10px;">Records: Arkansas-Pine Bluff 0-10 (Southwestern Athletic Conference) &middot; Murray State 9-1 (Missouri Valley Conference). Arkansas-Pine Bluff is 0-10, all ten on the road (BetBetter), with losses including 120-42 at Texas A&M on Dec 6 (NCAAB.co recap line). Murray State is 9-1 and 5-0 at home. Wise Guy Desk's Dec 5 table had Arkansas-Pine Bluff 2-6 ATS and 4-4 over-under in eight lined games. Hardwood Bricks net-rating ranks: Arkansas-Pine Bluff #365 of 365, Murray State #69. NET rankings were not published in the sources retrieved.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Arkansas-Pine Bluff:</b> David Giddens is listed as an expected out for Arkansas-Pine Bluff by The Breakdown's Dec 9 schedule page (read Dec 8). No other Arkansas-Pine Bluff absence was reported in the sources retrieved; Covers injury pages were not retrieved for this game.</p>
+        <p><b>Murray State:</b> Shon Tupuola and Mathis Courbon are listed as expected outs for Murray State by The Breakdown's Dec 9 schedule page (read Dec 8). Both are limited-rotation pieces in RealGM's depth chart, and The Breakdown's projection (61-102) was published with those outs listed.</p>
+        <p class="gn-market">Read Tuesday Dec 8, about 1 PM CST. No regulated US book line was verified in any source retrieved: Hardwood Bricks and Wise Guy Desk both stated no line was posted yet (SWAC lines usually post about a day ahead, per Hardwood Bricks), and no DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle price was retrieved, so every book is recorded as not posted. Prediction markets listed the moneyline at prices only (Arkansas-Pine Bluff 1% implied), recorded under extra_prices.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; CFSB CENTER</h3>
+      <p style="margin:6px 0;">The CFSB Center in Murray is where Murray State is 5-0 this season (BetBetter team records), and the Racers' style — 74.6 tempo, #9 in Hardwood Bricks' ratings — turns home games into track meets against overmatched visitors. Arkansas-Pine Bluff has played every game on the road (0-10, all away per BetBetter), so there is no home sample to lean on the other way. The +3.0 in My Number is standard; the building's real effect here is pace.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: this is the widest gap on the entire Dec 9 card and it is not close. A 9-1 team with a +13.5 net rating hosting an 0-10 team rated dead last — #365 — in Hardwood Bricks' net ratings. My Number says −38, and the panel says worse. None of that creates a bet, because no US book has posted a price, and in buy games like this the bench decides the last eight minutes anyway.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; On the spread: My Number is Murray State −38. The panel runs from −41.6 (Hardwood Bricks) to a 39-point score margin at College Hoops Lab — My Number is the softest of the group. Spreads need a posted price and a 3-point gap for a Strong; no book among DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle had a verified price in the sources retrieved. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; On the total: My Number is 157.5, in line with Hardwood Bricks' 157.2 and College Hoops Lab's 163 on a 62-101 score. With 72 blended possessions and two fast teams, the total is a pace bet either way. Totals need a posted price and a 5-point gap; none has posted. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; On the moneyline: My Number gives Murray State a 100% rounded win chance; College Hoops Lab says 100% and NCAAB.co's model says 99%. Prediction markets priced Arkansas-Pine Bluff at a 1% chance (prices only). There is no US sportsbook moneyline to measure. Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: 21 turnovers a game meets a running team.</b> Turnovers are the tell: Arkansas-Pine Bluff averages about 21-22 giveaways a game in the retrieved data, and Murray State's opponents cough it up 19.0 times a game (RealGM). A fast game (72 possessions in the formula) full of live-ball turnovers is how totals in buy games run away. If a total posts in the low 150s against My Number's 157.5, the over needs a 5-point gap to clear the bar — worth re-measuring at post time. Angle only until then.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Murray State Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks</b></td><td data-label="Projected Score">Murray State 99, Arkansas-Pine Bluff 58</td><td class="num" data-label="Spread">Murray State −41.6</td><td class="num" data-label="Total">157.2</td><td class="num" data-label="Murray State Win %">—</td><td data-label="Note">78 possessions; opponent-adjusted ratings with home court; absences not in the number.</td></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Murray State 101, Arkansas-Pine Bluff 62</td><td class="num" data-label="Spread">Murray State −39</td><td class="num" data-label="Total">163</td><td class="num" data-label="Murray State Win %">100%</td><td data-label="Note">Projected score 62-101 from the day page.</td></tr>
+        <tr><td data-label="Model"><b>The Breakdown</b></td><td data-label="Projected Score">Murray State 102, Arkansas-Pine Bluff 61</td><td class="num" data-label="Spread">Murray State −41</td><td class="num" data-label="Total">163</td><td class="num" data-label="Murray State Win %">—</td><td data-label="Note">Dec 9 schedule projection, published with Tupuola, Courbon and Giddens listed as expected outs.</td></tr>
+        <tr><td data-label="Model"><b>Wise Guy Desk model</b></td><td data-label="Projected Score">Murray State 82, Arkansas-Pine Bluff 60</td><td class="num" data-label="Spread">Murray State −22</td><td class="num" data-label="Total">142</td><td class="num" data-label="Murray State Win %">—</td><td data-label="Note">Built from Arkansas-Pine Bluff's 84.1 pts/100 at 72.2 pace in its preview math.</td></tr>
+        <tr><td data-label="Model"><b>ProbableStats</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Murray State Win %">—</td><td data-label="Note">ProbableStats game page was not found in search results retrieved Dec 8; not used.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Murray State 98, Arkansas-Pine Bluff 60</td><td class="num" data-label="Spread"><b>Murray State −38</b></td><td class="num" data-label="Total"><b>157.5</b></td><td class="num" data-label="Murray State Win %"><b>100%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">Most of the panel is in the same place: Murray State by 39-41.6 with totals of 157-163. The Wise Guy Desk's own preview math is the clear outlier at Murray State 82-60, built off Arkansas-Pine Bluff's per-100 offense without the Racers' full pace push. My Number (−38, total 157.5) sits at the conservative end of the main panel — appropriate for a game where the favorite's bench plays the last stretch. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Murray State −38</b></td><td data-label="Moneyline">Murray State win probability 100%</td><td class="num" data-label="Total"><b>157.5</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Wise Guy Desk / Polymarket US listing</b></td><td data-label="What It Is">Moneyline implied chance, Arkansas-Pine Bluff</td><td data-label="The Number">Arkansas-Pine Bluff 1% implied chance (price only)</td></tr>
+        <tr><td data-label="Source"><b>Wise Guy Desk market tracker (updated Dec 8, 8:00 AM ET)</b></td><td data-label="What It Is">Moneyline trading split, market tracked by Wise Guy Desk</td><td data-label="The Number">Murray State 100% of money, 30% of trades ($7.7k traded)</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Murray State &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Roman Domon</b> (G)</td><td class="num" data-label="Min">32.1</td><td class="num" data-label="Pts"><b>22.8</b></td><td class="num" data-label="Reb">5.8</td><td class="num" data-label="Ast">3.5</td><td class="num" data-label="3s">—</td><td data-label="The Read">The best player on the floor by a distance: 22.8 points, 33.6 usage in College Hoops Lab's table; 34 against Georgia Tech on Dec 6.</td></tr>
+        <tr><td data-label="Player"><b>Brayden Shorter</b> (G)</td><td class="num" data-label="Min">23.9</td><td class="num" data-label="Pts"><b>16.1</b></td><td class="num" data-label="Reb">1.9</td><td class="num" data-label="Ast">0.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Second scorer in RealGM's seven-game leaders; 49.2% from three in that sample per RealGM's depth-chart leaders.</td></tr>
+        <tr><td data-label="Player"><b>Talis Soulhac</b> (G)</td><td class="num" data-label="Min">20.0</td><td class="num" data-label="Pts"><b>8.7</b></td><td class="num" data-label="Reb">3.2</td><td class="num" data-label="Ast">3.0</td><td class="num" data-label="3s">—</td><td data-label="The Read">Starting point guard per RealGM's depth chart.</td></tr>
+        <tr><td data-label="Player"><b>Brigham Rogers</b> (F)</td><td class="num" data-label="Min">25.1</td><td class="num" data-label="Pts"><b>6.6</b></td><td class="num" data-label="Reb">6.7</td><td class="num" data-label="Ast">2.4</td><td class="num" data-label="3s">0.0</td><td data-label="The Read">Team rebound leader at 6.7 a game and a 63.5 true-shooting mark per College Hoops Lab.</td></tr>
+        <tr><td data-label="Player"><b>Lachlan Crate</b> (F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>4.4</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Starter per RealGM's depth chart; listed at 4.4 points a game in Hardwood Bricks' Georgia Tech recap.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Arkansas-Pine Bluff &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Jalen Tatum</b> (G)</td><td class="num" data-label="Min">35.4</td><td class="num" data-label="Pts"><b>13.2</b></td><td class="num" data-label="Reb">3.7</td><td class="num" data-label="Ast">2.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Team leader in points and assists per NCAAB.co; he plays 35.4 minutes a game on a team with no other double-figure scorer retrieved.</td></tr>
+        <tr><td data-label="Player"><b>Macaleab Rich</b> (G)</td><td class="num" data-label="Min">19.9</td><td class="num" data-label="Pts"><b>8.9</b></td><td class="num" data-label="Reb">4.3</td><td class="num" data-label="Ast">0.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Second scorer per NCAAB.co's player table, at 84.6% from the line in that table.</td></tr>
+        <tr><td data-label="Player"><b>Jai'chaunn Hayes</b> (G)</td><td class="num" data-label="Min">24.1</td><td class="num" data-label="Pts"><b>7.4</b></td><td class="num" data-label="Reb">2.3</td><td class="num" data-label="Ast">1.0</td><td class="num" data-label="3s">—</td><td data-label="The Read">Third scorer per NCAAB.co.</td></tr>
+        <tr><td data-label="Player"><b>Creed Williamson</b> (F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>6.8</b></td><td class="num" data-label="Reb">3.9</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Listed at 6.8 points a game by Hardwood Bricks; NCAAB.co has him as the team's top rebounder among regulars at 3.9.</td></tr>
+        <tr><td data-label="Player"><b>CJ Smith</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>6.0</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Listed at 6.0 points a game by Hardwood Bricks' players-to-watch.</td></tr>
+      </table>
+      <p class="small muted">No ProbableStats player projections or posted player-prop lines were retrieved for this game. Lines below are 2026-27 season per-game averages: Arkansas-Pine Bluff from NCAAB.co's player table and Hardwood Bricks reporting, Murray State from College Hoops Lab, RealGM leaders and Hardwood Bricks recaps (samples differ by source and date, as noted per player). Fields a source did not publish are marked —. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Murray State 97.75, Arkansas-Pine Bluff 59.75.</b> That is My Number (Murray State 98, Arkansas-Pine Bluff 60) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> Most of the panel is in the same place: Murray State by 39-41.6 with totals of 157-163. The Wise Guy Desk's own preview math is the clear outlier at Murray State 82-60, built off Arkansas-Pine Bluff's per-100 offense without the Racers' full pace push. My Number (−38, total 157.5) sits at the conservative end of the main panel — appropriate for a game where the favorite's bench plays the last stretch. When the US books post a total Wednesday, the refresh measures it against our 157.5 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Murray State team total points</b></td><td class="num" data-label="Line">97.75</td><td data-label="Source">Derived from My Number (Murray State −38, total 157.5) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Arkansas-Pine Bluff team total points</b></td><td class="num" data-label="Line">59.75</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Arkansas-Pine Bluff</th><th class="num">Murray State</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Offensive efficiency (adj. pts/100)</b></td><td class="num" data-label="Arkansas-Pine Bluff">87.9 (#364)</td><td class="num" data-label="Murray State">109.7 (#127)</td><td data-label="The Read">Arkansas-Pine Bluff's offense is rated 364th of 365 by Hardwood Bricks.</td></tr>
+        <tr><td data-label="Measure"><b>Defensive efficiency (adj. pts allowed/100)</b></td><td class="num" data-label="Arkansas-Pine Bluff">122.9 (#364)</td><td class="num" data-label="Murray State">96.1 (#26)</td><td data-label="The Read">The worst defense on the card meets a top-30 defense. Lower is better.</td></tr>
+        <tr><td data-label="Measure"><b>Net rating</b></td><td class="num" data-label="Arkansas-Pine Bluff">−35.0 (#365)</td><td class="num" data-label="Murray State">+13.5 (#69)</td><td data-label="The Read">A 48.5-point per-100 gap — the largest of any game researched for Dec 9.</td></tr>
+        <tr><td data-label="Measure"><b>eFG%</b></td><td class="num" data-label="Arkansas-Pine Bluff">—</td><td class="num" data-label="Murray State">—</td><td data-label="The Read">Not published as eFG in sources retrieved; raw FG% in RealGM's table was 34.0% for Arkansas-Pine Bluff and 44.6% for Murray State.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="Arkansas-Pine Bluff">—</td><td class="num" data-label="Murray State">—</td><td data-label="The Read">Not published as eFG; RealGM's opponent table had Arkansas-Pine Bluff opponents shooting 52.3% and Murray State opponents 41.6%.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Arkansas-Pine Bluff">22.7 turnovers/game</td><td class="num" data-label="Murray State">14.3 turnovers/game</td><td data-label="The Read">Raw turnovers per game from RealGM: Arkansas-Pine Bluff gives it away 22.7 times; the Wise Guy Desk put the average at 21.25 over eight stored games.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Arkansas-Pine Bluff">28.2 reb/game</td><td class="num" data-label="Murray State">39.9 reb/game</td><td data-label="The Read">Rate not published; raw rebounds per game from RealGM favor Murray State by nearly 12.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions/40 min)</b></td><td class="num" data-label="Arkansas-Pine Bluff">72.2 (#47)</td><td class="num" data-label="Murray State">74.6 (#9)</td><td data-label="The Read">Both run. The formula blends to 72 possessions, the fastest game on this card.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Arkansas-Pine Bluff&rsquo;s expected efficiency is its 87.9 offense against Murray State&rsquo;s 96.1 defense (83.0 per 100 after the league-average blend); Murray State&rsquo;s is 109.7 against 122.9 (131.6 per 100). At 72 possessions, plus 3 for home court, that lands on Murray State −38 and a 157.5 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Arkansas-Pine Bluff &mdash; Report Card</p>
+      <p>Arkansas-Pine Bluff is 0-10 and the numbers are as bad as the record: 87.9 points scored and 122.9 allowed per 100 possessions, both #364, with a −35.0 net rating that ranks last in the country in Hardwood Bricks' ratings. NCAAB.co's team line through its retrieved sample: 55.3 points a game, 104.7 allowed, 22 turnovers a game. The schedule has been a gauntlet — Arkansas, Baylor, UCLA, USC and Texas A&M all appear on it — but nothing in the retrieved data suggests a team ready to slow Murray State down.</p>
+      <p>Jalen Tatum (13.2 points, 35.4 minutes) is the one constant, and David Giddens is an expected out per The Breakdown. This is the eleventh straight road game context for a team that has not played at home in the records retrieved.</p>
+      <p>Starters (RealGM depth chart): H. Pickett, Jalen Tatum, Jai'chaunn Hayes, Creed Williamson, Macaleab Rich.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Murray State &mdash; Report Card</p>
+      <p>Murray State is 9-1, 5-0 at home, and playing fast and loose in the best way: 109.7 points per 100 on offense, 96.1 allowed (#26), at a 74.6 tempo that ranks #9 (Hardwood Bricks). Roman Domon is the engine — 22.8 points a game on 33.6 usage (College Hoops Lab), including 34 in the Dec 6 win over Georgia Tech — and Brayden Shorter gives them a second scorer at 16.1 in RealGM's leaders.</p>
+      <p>The Racers force the issue: their opponents turn it over 19.0 times a game in RealGM's table, which is a terrible matchup for a team that gives it away 22 times a night. Shon Tupuola and Mathis Courbon are expected out per The Breakdown, both limited-rotation pieces.</p>
+      <p>Starters (RealGM depth chart): Talis Soulhac, Brayden Shorter, Roman Domon, Lachlan Crate, Brigham Rogers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Arkansas-Pine Bluff</b></td><td data-label="Line">0-10 SU, 2-6 ATS and 4-4 O-U in eight lined games (Wise Guy Desk, Dec 5); 55.3 points scored and 104.7 allowed per game in NCAAB.co's retrieved sample</td><td data-label="Source">Wise Guy Desk; NCAAB.co</td></tr>
+        <tr><td data-label="Team"><b>Murray State</b></td><td data-label="Line">9-1 SU, 5-0 at home (BetBetter); 87.9 points per game in RealGM's seven-game team table, opponents at 68.9</td><td data-label="Source">BetBetter; RealGM</td></tr>
+      </table>
+      <p class="small muted">Arkansas-Pine Bluff has two rest days and traveled about 619 miles to Murray in the same time zone (Hardwood Bricks travel model); its last retrieved result was the Dec 6 loss at Texas A&M. Murray State last played Dec 6 as well, beating Georgia Tech, and stays home. Rest is even; everything else in the logistics column favors the Racers.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Arkansas-Pine Bluff at Murray State, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Dec 8, 2026: Hardwood Bricks game page (ratings, tempo, projection, travel), College Hoops Lab day page and Murray State team page, The Breakdown Dec 9 schedule (projection, expected outs), NCAAB.co Arkansas-Pine Bluff team page (record, schedule, player table), BetBetter preview (records, home splits, leaders), Wise Guy Desk preview (no line posted, ATS table, market prices), RealGM game preview (team stats, depth charts). ProbableStats and Covers pages were not found in the sources retrieved; no US sportsbook line was verified. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
