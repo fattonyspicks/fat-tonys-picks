@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<title>Put Fat Tony's on Your Home Screen — Fat Tony's Picks</title>
+<meta name="description" content="Save Fat Tony's Picks to your phone's home screen in about ten seconds — no app store, no download. The Tony logo becomes the icon, and the boards are one tap away." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Fat Tony's Picks" />
+<meta property="og:title" content="Put Fat Tony's on Your Home Screen" />
+<meta property="og:description" content="No app store. No download. Ten seconds in Safari or Chrome and the boards live on your home screen, under Tony's face." />
+<meta property="og:url" content="https://fattonyspicks.github.io/fat-tonys-picks/add.html" />
+<meta property="og:image" content="https://fattonyspicks.github.io/fat-tonys-picks/og-image-v3.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Put Fat Tony's on Your Home Screen" />
+<meta name="twitter:description" content="No app store. No download. Ten seconds in Safari or Chrome and the boards live on your home screen, under Tony's face." />
+<meta name="twitter:image" content="https://fattonyspicks.github.io/fat-tonys-picks/og-image-v3.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#101114; color:#f0efe9; font-family:'Barlow',Arial,sans-serif; }
+  .page { max-width:1080px; margin:0 auto; padding:0 20px 60px; }
+  .hero-date { display:flex; align-items:center; gap:9px; font-size:12px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#e8bc3a; margin-top:36px; }
+  .hero-date .rule { flex:1; height:1px; background:#2b2716; }
+  .hero-date .dot { width:7px; height:7px; border-radius:50%; background:#e8bc3a; }
+  .kicker { color:#e8bc3a; font-weight:700; letter-spacing:3px; font-size:14px; margin-top:20px; }
+  h1 { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:64px; line-height:.95; margin-top:8px; }
+  h1 span { color:#e8bc3a; }
+  .sub { color:#d8d5cb; font-size:19px; line-height:1.55; max-width:680px; margin-top:16px; }
+  .sub b { color:#f0efe9; }
+  h2 { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:36px; margin-top:48px; }
+  h2 span { color:#e8bc3a; }
+  .sec-sub { color:#a3a093; font-size:16.5px; line-height:1.5; margin-top:6px; max-width:640px; }
+  /* phone home-screen demo */
+  .demo { margin-top:34px; display:flex; justify-content:center; }
+  .demo-phone { width:300px; max-width:86vw; background:#0c0d0f; border:1px solid #2c2d33; border-radius:34px; padding:26px 20px 22px; box-shadow:0 14px 34px rgba(0,0,0,.5); }
+  .demo-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px 14px; }
+  .demo-app { display:flex; flex-direction:column; align-items:center; gap:5px; }
+  .demo-ic { width:52px; height:52px; border-radius:13px; background:#222329; }
+  .demo-app small { font-size:9.5px; color:#5d5a4f; letter-spacing:.02em; }
+  .demo-app.tony .demo-ic { background:none; padding:0; }
+  .demo-app.tony img { width:52px; height:52px; border-radius:13px; display:block; box-shadow:0 0 0 2px #c9a227, 0 6px 16px rgba(0,0,0,.55); }
+  .demo-app.tony small { color:#f0efe9; font-weight:600; font-size:10.5px; }
+  .demo-cap { text-align:center; color:#a3a093; font-size:14.5px; margin-top:18px; line-height:1.45; }
+  .demo-cap b { color:#e8bc3a; }
+  /* steps */
+  .steps { margin-top:20px; display:flex; flex-direction:column; gap:12px; max-width:680px; }
+  .step { display:flex; gap:16px; align-items:flex-start; background:#1a1b1f; border:1px solid #2c2d33; border-radius:14px; padding:18px 20px; }
+  .step .n { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:34px; color:#e8bc3a; line-height:1; flex:none; width:26px; text-align:center; }
+  .step p { font-size:17.5px; line-height:1.5; color:#d8d5cb; }
+  .step p b { color:#f0efe9; }
+  .share-ic { width:19px; height:19px; vertical-align:-3px; margin:0 2px; }
+  .dots { color:#e8bc3a; font-weight:800; letter-spacing:1px; }
+  .note { margin-top:30px; max-width:680px; border:1.5px solid #c9a227; border-radius:14px; padding:18px 20px; background:#17150c; font-size:16.5px; line-height:1.55; color:#d8d5cb; }
+  .note b { color:#e8bc3a; }
+  .close-line { margin-top:44px; font-size:19px; line-height:1.55; color:#d8d5cb; max-width:680px; }
+  .close-line a { color:#e8bc3a; font-weight:700; }
+  footer { margin-top:56px; background:#0c0d0f; color:#b9b5a6; }
+  .foot-in { max-width:1080px; margin:0 auto; padding:34px 20px 40px; }
+  .foot-brand { font-family:"Barlow Condensed",sans-serif; font-size:26px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:#f0efe9; }
+  .foot-brand em { font-style:normal; color:#e8bc3a; }
+  .foot-logo { width:38px; height:38px; border-radius:9px; vertical-align:-10px; margin-right:11px; }
+  footer p { font-size:13.5px; line-height:1.6; margin:10px 0 0; }
+  footer .fine { color:#7e7a6c; font-size:12.5px; margin-top:16px; }
+  @media (max-width:700px) {
+    h1 { font-size:46px; }
+    h2 { font-size:31px; }
+    .step p { font-size:16.5px; }
+  }
+</style>
+<style>
+.ftp-topbar{position:sticky;top:0;z-index:999;background:rgba(12,13,15,.97);border-bottom:2px solid #c9a227;font-family:Arial,Helvetica,sans-serif}
+.ftp-topbar-in{max-width:1100px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:20px;min-height:52px;flex-wrap:wrap}
+.ftp-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#f5f2ea;flex-shrink:0}
+.ftp-mark{width:32px;height:32px;border-radius:8px;background:#c9a227;color:#1a1405;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;letter-spacing:.03em}
+img.ftp-mark{object-fit:cover;background:none}
+.ftp-name{font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;line-height:1;white-space:nowrap}
+.ftp-name em{font-style:normal;color:#e8bc3a}
+.ftp-nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
+.ftp-nav a{color:#f5f2ea;text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.02em}
+.ftp-nav a:hover{color:#e8bc3a}
+.ftp-drop{position:relative;display:inline-block}.ftp-caret{font-size:10px;color:#e8bc3a}.ftp-menu{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:6px;min-width:220px;z-index:1001;box-shadow:0 10px 28px rgba(0,0,0,.55)}.ftp-menu a{display:block;padding:8px 12px;border-radius:6px;white-space:nowrap}.ftp-menu a:hover{background:#1a1b1f}.ftp-drop:hover .ftp-menu,.ftp-drop:focus-within .ftp-menu,.ftp-drop.open .ftp-menu{display:block}
+</style>
+</head>
+<body>
+<header class="ftp-topbar">
+  <div class="ftp-topbar-in">
+    <a class="ftp-brand" href="index.html" aria-label="Fat Tony's Picks — home">
+      <span class="ftp-name">Fat Tony's <em>Picks</em></span>
+    </a>
+    <nav class="ftp-nav" aria-label="Site">
+      <a href="index.html#strong">Strong Picks</a>
+      <span class="ftp-drop"><a class="ftp-drop-link" href="index.html#boards" aria-haspopup="true">Boards <span class="ftp-caret">▾</span></a><span class="ftp-menu"><a href="index.html#boards">All Boards</a><a href="nfl-sunday.html">NFL Sunday</a><a href="nfl-thursday-night.html">NFL Thursday Night</a><a href="nfl-sunday-night.html">NFL Sunday Night</a><a href="nfl-monday-night.html">NFL Monday Night</a><a href="college-football.html">College Football</a><a href="nba.html">NBA</a><a href="college-basketball.html">College Basketball</a></span></span>
+      <a href="index.html#method">The Method</a>
+      <a href="index.html#terms">The Lingo</a>
+      <a href="index.html#follow">Follow</a>
+    </nav>
+  </div>
+</header>
+<div class="page">
+  <!-- DATELINE: any future edit or refresh run of this page must bump the date in the hero-date line below to that run's date (same rule as the board headers). -->
+  <div class="hero-date"><span class="dot" aria-hidden="true"></span> Updated: Monday, December 7, 2026 <span class="rule" aria-hidden="true"></span></div>
+
+  <div class="kicker">SAVE THE SITE</div>
+  <h1>FAT TONY'S, RIGHT ON <span>YOUR HOME SCREEN.</span></h1>
+  <p class="sub">No app store. No download. Ten seconds in your browser and the boards live on your phone like an app — <b>with Tony's face as the icon.</b> One tap and you're looking at today's picks.</p>
+
+  <div class="demo" aria-hidden="true">
+    <div class="demo-phone">
+      <div class="demo-grid">
+        <div class="demo-app"><div class="demo-ic"></div><small>Mail</small></div>
+        <div class="demo-app"><div class="demo-ic"></div><small>Photos</small></div>
+        <div class="demo-app"><div class="demo-ic"></div><small>Maps</small></div>
+        <div class="demo-app"><div class="demo-ic"></div><small>Music</small></div>
+        <div class="demo-app"><div class="demo-ic"></div><small>Bank</small></div>
+        <div class="demo-app tony"><div class="demo-ic"><img src="logo.png" alt=""></div><small>Fat Tony's</small></div>
+        <div class="demo-app"><div class="demo-ic"></div><small>News</small></div>
+        <div class="demo-app"><div class="demo-ic"></div><small>Weather</small></div>
+        <div class="demo-app"><div class="demo-ic"></div><small>Notes</small></div>
+        <div class="demo-app"><div class="demo-ic"></div><small>Camera</small></div>
+        <div class="demo-app"><div class="demo-ic"></div><small>Clock</small></div>
+        <div class="demo-app"><div class="demo-ic"></div><small>Files</small></div>
+      </div>
+      <p class="demo-cap">That's the finished job — <b>Tony on your home screen</b>, one tap from the boards.</p>
+    </div>
+  </div>
+
+  <h2>ON IPHONE <span>(SAFARI)</span></h2>
+  <p class="sec-sub">Four taps. Do it in Safari — Chrome on iPhone can't do this part.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><p>Open <b>fattonyspicks.com</b> in <b>Safari</b>. (If you're reading this in another app's browser, tap the menu and choose "Open in Safari" first.)</p></div>
+    <div class="step"><div class="n">2</div><p>Tap the <b>Share button</b> <svg class="share-ic" viewBox="0 0 24 24" fill="none" stroke="#e8bc3a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V5"/><path d="M7 10l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg> — the square with the arrow pointing up, at the bottom of the screen.</p></div>
+    <div class="step"><div class="n">3</div><p>Scroll down the list and tap <b>"Add to Home Screen"</b>.</p></div>
+    <div class="step"><div class="n">4</div><p>Tap <b>"Add"</b> in the top corner. Done — the logo is on your home screen.</p></div>
+  </div>
+
+  <h2>ON ANDROID <span>(CHROME)</span></h2>
+  <p class="sec-sub">Even shorter.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><p>Open <b>fattonyspicks.com</b> in <b>Chrome</b>.</p></div>
+    <div class="step"><div class="n">2</div><p>Tap the <span class="dots">⋮</span> menu in the top corner.</p></div>
+    <div class="step"><div class="n">3</div><p>Tap <b>"Add to Home screen"</b> (some phones call it <b>"Install app"</b>), then <b>Add</b>. Done.</p></div>
+  </div>
+
+  <div class="note"><b>You don't pick a picture.</b> The icon is automatic — the site hands your phone the Tony logo itself, so what lands on your home screen is exactly the icon in the picture above. Nothing to download, nothing to crop.</div>
+
+  <p class="close-line">That's it. From here on out, the daily boards — every Strong pick, every Lean, every number — are <a href="index.html#boards">one tap away</a>. Bet the data, not your heart.</p>
+</div>
+<footer>
+  <div class="foot-in">
+    <div class="foot-brand"><img class="foot-logo" src="logo.png" alt="">Fat Tony's <em>Picks</em></div>
+    <p>Fat Tony's Picks publishes sports analysis and opinions for entertainment. Picks are not a guarantee of any outcome, and no pick here is financial advice. Prices shown on the boards are verified at the time of each refresh and move fast — check your book before you play.</p>
+    <p class="fine">21+ only. If gambling stops being fun, help is available at 1-800-GAMBLER. © 2026 Fat Tony's Picks.</p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.ftp-drop-link,.nav-drop-link').forEach(function(l){l.addEventListener('click',function(e){var d=l.parentElement;if(!d.classList.contains('open')){e.preventDefault();document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')});d.classList.add('open');}})});document.addEventListener('click',function(e){if(!e.target.closest('.ftp-drop,.nav-drop')){document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')})}});</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
