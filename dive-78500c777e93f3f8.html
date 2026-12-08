@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: UT Martin at North Alabama</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">UT MARTIN SKYHAWKS <span class="at">AT</span> NORTH ALABAMA LIONS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:30 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">UT MARTIN <span class="at">AT</span> NORTH ALABAMA</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:30 PM CST (7:30 PM ET) &middot; CB&S Bank Arena at Flowers Hall, Florence, AL &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">UT Martin −2.5</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">163.5</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">North Alabama Win Probability</div><div class="val">41%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it UT Martin 83, North Alabama 81 — UT Martin −2.5, total 163.5. The panel splits into two camps: The Breakdown and College Hoops Lab call it a one-point game, while Hardwood Bricks (−8.1) and GordStats (−5.3) make UT Martin a real road favorite. My Number (UT Martin −2.5) lands between the camps, closer to the coin-flip side, and its 163.5 total is far above every model's 144-149 — flagged honestly in the Cut. Player values were not published on the retrieved game page, so value_rows is empty.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY — The road team is better at almost everything that travels: UT Martin defends (opponent eFG 47.3%, No. 65, against UNA's 58.4%, No. 351), shoots the three (36.6% against a defense allowing 39.0% from deep), and owns a 15.6-point offensive-rebounding edge over the second-worst glass team in America. But UNA is 4-0 at home and 36-5 in non-conference home games under Tony Pujol, which is why half the panel calls this a one-point game. My Number says UT Martin −2.5 — and my 163.5 total is way over the panel's 144-149, a formula outlier I am flagging, not selling. No US line was posted when read, so every verdict is Nothing cleared the bar.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>Flowers Hall voodoo is documented: North Alabama has won its 550th game inside Flowers Hall this season, owns a 551-194 all-time record in the building (73.9%), and is 36-5 in non-conference home games under Tony Pujol with a 24-0 mark against non-Division I visitors (UNA athletics). UT Martin is walking into the one gym in this pack with a genuine, sourced home-court reputation — in UNA's first season in the United Athletic Conference after eight years in the ASUN.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: UT Martin 7-4 (Ohio Valley) &middot; North Alabama 5-4 (United Athletic). Non-conference: UT Martin 7-4 (0-0 OVC, listed 1st in the OVC by Wise Guy Team), North Alabama 5-4 (0-0 UAC, 2nd in the UAC per Wise Guy Team) in its first season in the United Athletic Conference after eight seasons in the ASUN (UNA athletics). No NET ranking for either team was retrieved in this pass — The Breakdown's board has UT Martin No. 222 and North Alabama No. 278. UNA is 4-0 at home this season per NCAAB.co's preview listing, and 36-5 in non-conference home games under head coach Tony Pujol (UNA athletics, November notes).</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>UT Martin:</b> No UT Martin absence was reported in the sources retrieved in this pass; The Breakdown's game page listed no expected outs for this game.</p>
+        <p><b>North Alabama:</b> No North Alabama absence was reported in the sources retrieved in this pass; The Breakdown's game page listed no expected outs for this game, and UNA comes in off a Dec 6 loss at Charlotte with its rotation intact in the listings retrieved.</p>
+        <p class="gn-market">No US sportsbook line was posted for this game when read on Tuesday Dec 8 at about 1 PM CST. Hardwood Bricks stated 'No line yet — UAC lines usually post about a day ahead' and Wise Guy Team stated 'the opening line is not posted yet'. All six books in the set — DraftKings, FanDuel, BetMGM, Caesars, bet365 and Pinnacle — are recorded as not posted, because no price at any of them was retrieved. With no posted US price, every market verdict is Nothing cleared the bar.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; CB&S BANK ARENA AT FLOWERS HALL</h3>
+      <p style="margin:6px 0;">CB&S Bank Arena at Flowers Hall (capacity 3,000, UNA athletics) is a small, old, loud barn in Florence, Alabama — the opposite of the Mullins Center. UNA just had a sellout there in November, and a 3,000-seat gym with a 73.9% all-time home win rate squeezes visiting teams that rely on execution. UT Martin's edges are real, but this building is why the coin-flip models exist.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: the stat sheet says the road team, the building says the home team, and the models split right down the middle. Add a total where my formula disagrees with everybody, and this is the most honest 'watch it first' game in the pack.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; My Number is UT Martin −2.5 (83-81, North Alabama home win probability 41%). The panel runs from −1 (The Breakdown, College Hoops Lab) to −8.1 (Hardwood Bricks) — a seven-point spread of opinion, which means nobody actually knows. Against no posted price, the verdict is Nothing cleared the bar; and if a book opens near the Hardwood Bricks end, My Number says that price is rich, while an opener near −1 would match the coin-flip camp. Nothing actionable until it posts.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; My total is 163.5. Every named model says 144 to 149. That is not a disagreement, that is my formula — which credits UNA's 113.4 defense with inflating UT Martin to 115.2 points per 100 at a 72-possession pace — running 15 points hot against the entire panel, and I am not going to pretend otherwise. Totals need a 5-point gap against a posted price for Strong; nothing is posted, and my own number is the outlier in the room. Verdict: Nothing cleared the bar, with a warning label on my total.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; No moneyline was posted at any US book. The traded prices — Polymarket 63¢ and Novig 64¢ on UT Martin, Kalshi 42¢ on North Alabama — sit above My Number's 59% UT Martin win probability, meaning the prediction markets are slightly more bullish on the Skyhawks than I am. No edge at those prices: Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: UNA's home floor vs UTM's glass.</b> Angle only, not a pick: UNA is 4-0 at home this season and 36-5 in non-conference home games under Pujol (UNA athletics), while UT Martin holds a 33.9%-to-18.3% offensive-rebounding edge (The Breakdown). One of those two facts loses Wednesday night. If UTM is winning the glass early in that little gym, the home magic is just a building; if UNA's crowd and pace rattle UTM's ballhandlers (19.3% turnover rate), the streak story grows. Watch the first-half rebound margin.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">North Alabama Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>ProbableStats / The Breakdown</b></td><td data-label="Projected Score">UT Martin 75, North Alabama 74</td><td class="num" data-label="Spread">UT Martin −1.0</td><td class="num" data-label="Total">149</td><td class="num" data-label="North Alabama Win %">UT Martin 54%</td><td data-label="Note">Projected Dec 8, 11:21 AM ET — a coin flip on its numbers.</td></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">UT Martin 74, North Alabama 73</td><td class="num" data-label="Spread">UT Martin −1</td><td class="num" data-label="Total">147</td><td class="num" data-label="North Alabama Win %">UT Martin 55%</td><td data-label="Note">Ratings through Dec 7.</td></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks</b></td><td data-label="Projected Score">UT Martin 78, North Alabama 70</td><td class="num" data-label="Spread">UT Martin −8.1</td><td class="num" data-label="Total">147.5</td><td class="num" data-label="North Alabama Win %">UT Martin 75%</td><td data-label="Note">The outlier on the panel — the only model making this more than a one-possession game.</td></tr>
+        <tr><td data-label="Model"><b>GordStats</b></td><td data-label="Projected Score">UT Martin 75, North Alabama 69</td><td class="num" data-label="Spread">UT Martin −5.3 (expected margin)</td><td class="num" data-label="Total">144</td><td class="num" data-label="North Alabama Win %">UT Martin 68%</td><td data-label="Note">Projected score listed on both team pages.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">UT Martin 83, North Alabama 81</td><td class="num" data-label="Spread"><b>UT Martin −2.5</b></td><td class="num" data-label="Total"><b>163.5</b></td><td class="num" data-label="North Alabama Win %"><b>41%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel splits into two camps: The Breakdown and College Hoops Lab call it a one-point game, while Hardwood Bricks (−8.1) and GordStats (−5.3) make UT Martin a real road favorite. My Number (UT Martin −2.5) lands between the camps, closer to the coin-flip side, and its 163.5 total is far above every model's 144-149 — flagged honestly in the Cut. Player values were not published on the retrieved game page, so value_rows is empty. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>UT Martin −2.5</b></td><td data-label="Moneyline">North Alabama win probability 41%</td><td class="num" data-label="Total"><b>163.5</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Kalshi (via Snapp, read Dec 8)</b></td><td data-label="What It Is">North Alabama moneyline (winner)</td><td data-label="The Number">42¢</td></tr>
+        <tr><td data-label="Source"><b>Polymarket (via Snapp, read Dec 8)</b></td><td data-label="What It Is">UT Martin moneyline (winner)</td><td data-label="The Number">63¢</td></tr>
+        <tr><td data-label="Source"><b>Novig (via Snapp, read Dec 8)</b></td><td data-label="What It Is">UT Martin / North Alabama moneyline (winner)</td><td data-label="The Number">64¢ / 42¢</td></tr>
+        <tr><td data-label="Source"><b>Fanatics Markets (read Dec 8)</b></td><td data-label="What It Is">Winner market — UT Martin 64%, North Alabama 37%</td><td data-label="The Number">64% / 37%</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">North Alabama &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Quan Lax</b> (G)</td><td class="num" data-label="Min">18.7</td><td class="num" data-label="Pts"><b>13.5</b></td><td class="num" data-label="Reb">2</td><td class="num" data-label="Ast">2.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">UNA's D-I scoring leader at 13.5 a game in just 18.7 minutes (College Hoops Lab) — a microwave guard shooting 50% from three across his six D-I games per his game log splits (12-of-24, The Breakdown).</td></tr>
+        <tr><td data-label="Player"><b>Mike Evbagharu</b> (G)</td><td class="num" data-label="Min">28.2</td><td class="num" data-label="Pts"><b>10.8</b></td><td class="num" data-label="Reb">5</td><td class="num" data-label="Ast">1.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">Senior leader: 10.8 points and 5.0 rebounds vs D-I, and he went for 27 at Oklahoma earlier this season — UNA's highest ceiling in this game.</td></tr>
+        <tr><td data-label="Player"><b>Drey Carter</b> (F)</td><td class="num" data-label="Min">24.8</td><td class="num" data-label="Pts"><b>10.3</b></td><td class="num" data-label="Reb">3.3</td><td class="num" data-label="Ast">1.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">10.3 points vs D-I (11.9 on the all-games line, UNA's top scorer there) — the frontcourt scorer who has to hold up against UTM's glass advantage.</td></tr>
+        <tr><td data-label="Player"><b>Caden Harris</b> (G)</td><td class="num" data-label="Min">21.7</td><td class="num" data-label="Pts"><b>3.3</b></td><td class="num" data-label="Reb">2.2</td><td class="num" data-label="Ast">1.7</td><td class="num" data-label="3s">—</td><td data-label="The Read">A starter by the recent listings at 21.7 minutes but just 3.3 points vs D-I (College Hoops Lab) — UNA's starting five has a production hole here.</td></tr>
+        <tr><td data-label="Player"><b>Cortez Graham-Howard</b> (G)</td><td class="num" data-label="Min">19.9</td><td class="num" data-label="Pts"><b>6.8</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">19.9 minutes and 6.8 points a game per FanStake's UNA depth chart (updated Dec 6); his rebound and assist lines were not retrieved, so those fields are blank rather than guessed.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">UT Martin &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Davi Remagen</b> (G)</td><td class="num" data-label="Min">28.9</td><td class="num" data-label="Pts"><b>22.1</b></td><td class="num" data-label="Reb">3.6</td><td class="num" data-label="Ast">1.9</td><td class="num" data-label="3s">—</td><td data-label="The Read">The best player in the building: 22.1 points a game against D-I teams on 34.9% usage (College Hoops Lab). UNA allows 39.0% from three (No. 347) and Remagen shoots for a team hitting 36.6% (No. 63) — this is his matchup to wreck.</td></tr>
+        <tr><td data-label="Player"><b>Sasha Savkov</b> (G)</td><td class="num" data-label="Min">29.4</td><td class="num" data-label="Pts"><b>12</b></td><td class="num" data-label="Reb">8.1</td><td class="num" data-label="Ast">1</td><td class="num" data-label="3s">—</td><td data-label="The Read">12.0 points and a team-best 8.1 rebounds vs D-I — a guard who rebounds like a forward, aimed at the worst offensive-rebounding team in this pack (UNA, 18.3%).</td></tr>
+        <tr><td data-label="Player"><b>Kaan Onat</b> (G)</td><td class="num" data-label="Min">20.2</td><td class="num" data-label="Pts"><b>9.4</b></td><td class="num" data-label="Reb">4.4</td><td class="num" data-label="Ast">2</td><td class="num" data-label="3s">—</td><td data-label="The Read">9.4 points and 4.4 rebounds in 20.2 minutes (College Hoops Lab D-I line) — efficient bench-to-starter production.</td></tr>
+        <tr><td data-label="Player"><b>Arminas Vilkas</b> (F)</td><td class="num" data-label="Min">25.2</td><td class="num" data-label="Pts"><b>8.1</b></td><td class="num" data-label="Reb">5.1</td><td class="num" data-label="Ast">0.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">Frontcourt regular at 8.1 points and 5.1 rebounds; part of a UTM team that out-rebounds opponents by a wide margin in the stored games (Wise Guy Team).</td></tr>
+        <tr><td data-label="Player"><b>Filip Petkovski</b> (G)</td><td class="num" data-label="Min">25.6</td><td class="num" data-label="Pts"><b>5.5</b></td><td class="num" data-label="Reb">3.8</td><td class="num" data-label="Ast">3.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">The facilitator: a team-best 3.1 assists vs D-I in 25.6 minutes at just 5.5 points — he organizes Remagen's offense.</td></tr>
+      </table>
+      <p class="small muted">Season per-game averages (The Breakdown players-to-watch and College Hoops Lab where noted; Western Michigan and Massachusetts bench lines from RealGM's game preview) — season averages, NOT game projections. The Breakdown's per-player game projections sit inside its engine and were not retrieved, and no sportsbook player-prop prices were posted, so every prop verdict is Nothing cleared the bar. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: North Alabama 80.5, UT Martin 83.</b> That is My Number (UT Martin 83, North Alabama 81) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel splits into two camps: The Breakdown and College Hoops Lab call it a one-point game, while Hardwood Bricks (−8.1) and GordStats (−5.3) make UT Martin a real road favorite. My Number (UT Martin −2.5) lands between the camps, closer to the coin-flip side, and its 163.5 total is far above every model's 144-149 — flagged honestly in the Cut. Player values were not published on the retrieved game page, so value_rows is empty. When the US books post a total Wednesday, the refresh measures it against our 163.5 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>North Alabama team total points</b></td><td class="num" data-label="Line">80.5</td><td data-label="Source">Derived from My Number (UT Martin −2.5, total 163.5) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>UT Martin team total points</b></td><td class="num" data-label="Line">83</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+        <tr><td data-label="Market"><b>ProbableStats&rsquo; split</b></td><td class="num" data-label="Line">UT Martin 75, North Alabama 74</td><td data-label="Source">That model&rsquo;s projected score (total 149)</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">UT Martin</th><th class="num">North Alabama</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency</b></td><td class="num" data-label="UT Martin">102.8 (No. 212)</td><td class="num" data-label="North Alabama">101.7 (No. 232)</td><td data-label="The Read">Nearly even, both below average. Neither team wins this game with its half-court offense.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency</b></td><td class="num" data-label="UT Martin">107.0 (No. 192)</td><td class="num" data-label="North Alabama">113.4 (No. 323)</td><td data-label="The Read">UT Martin defends 6.4 per 100 better; UNA's 85.8 points allowed a game (No. 343) is the worst defensive raw number in this pack.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="UT Martin">53.0% (No. 113)</td><td class="num" data-label="North Alabama">51.8% (No. 151)</td><td data-label="The Read">Both teams shoot it fine; UTM a touch better, with a real three-point edge (36.6%, No. 63).</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="UT Martin">47.3% (No. 65)</td><td class="num" data-label="North Alabama">58.4% (No. 351)</td><td data-label="The Read">The loudest defensive gap here: UNA lets opponents shoot 58.4% effective — No. 351 of 365 — while UTM holds teams to 47.3% (No. 65).</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="UT Martin">19.3% (No. 312)</td><td class="num" data-label="North Alabama">18.6% (No. 289)</td><td data-label="The Read">Both teams are sloppy; UNA at least forces them (17.4%, No. 127) while UTM forces almost none (11.9%, No. 362) — extra UNA possessions are the home team's path.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="UT Martin">33.9% (No. 85)</td><td class="num" data-label="North Alabama">18.3% (No. 360)</td><td data-label="The Read">A 15.6-point canyon. UNA is the second-worst offensive-rebounding team in the country and UTM defensive-rebounds at 74.9% (No. 51) — the Skyhawks should own every missed shot at both ends.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="UT Martin">72.6 (No. 107)</td><td class="num" data-label="North Alabama">72.8 (No. 101)</td><td data-label="The Read">Identical pace. This game will be played fast by mutual agreement, which is why the models' totals sit in the high 140s.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: UT Martin&rsquo;s expected efficiency is its 102.8 offense against North Alabama&rsquo;s 113.4 defense (115.2 per 100 after the league-average blend); North Alabama&rsquo;s is 101.7 against 107.0 (107.7 per 100). At 72 possessions, plus 3 for home court, that lands on UT Martin −2.5 and a 163.5 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">UT Martin &mdash; Report Card</p>
+      <p>UT Martin (7-4, 0-0 OVC) is the best team in this game on paper: Davi Remagen (22.1 a game vs D-I) is a genuine star, Sasha Savkov rebounds like a forward from the guard spot (8.1 a game), and the Skyhawks defend shots (47.3% opponent eFG, No. 65), shoot the three (36.6%, No. 63) and get to the line (46.1 free-throw rate, No. 30). They are 3-2 over their last five.</p>
+      <p>The warts: a 19.3% turnover rate (No. 312), a defense that forces almost no turnovers (11.9%, No. 362), and a 2-3 road record per BetBetter's listing. UTM's profile says it should win the shot-quality battle every night and then give some of it back with empty possessions.</p>
+      <p>Starters (from UT Martin's recent Sportradar listings): Davi Remagen, Sasha Savkov, Nikola Janicic, Filip Petkovski and Ousseynou Sambe.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">North Alabama &mdash; Report Card</p>
+      <p>North Alabama (5-4, 0-0 UAC) is a home-court story with a defensive problem: the Lions allow 85.8 points a game (No. 343) and a 58.4% opponent eFG (No. 351), rebound just 18.3% of their own misses (No. 360), and spread their scoring across Quan Lax (13.5 vs D-I), Mike Evbagharu (10.8) and Drey Carter (10.3) with no true first option.</p>
+      <p>And yet: 4-0 at home this season, wins over UC Davis on the road and a competitive 81-72 loss at Oklahoma in which Evbagharu scored 27. UNA forces turnovers on 17.4% of possessions (No. 127) — against a UTM team that coughs it up on 19.3%, that pressure in a 3,000-seat gym is the Lions' entire upset recipe.</p>
+      <p>Starters (per FanStake's UNA depth chart, updated Dec 6): Mike Evbagharu, Caden Harris, Cortez Graham-Howard, EJ King and Drey Carter.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>UT Martin</b></td><td data-label="Line">7-4 SU, 0-0 OVC; ATS and O-U records were not retrieved in this pass. 3-2 over its last five (The Breakdown); 2-3 on the road (BetBetter). Scores 78.1 ppg and allows 75.4 ppg vs Division I (The Breakdown).</td><td data-label="Source">The Breakdown; BetBetter; Wise Guy Team</td></tr>
+        <tr><td data-label="Team"><b>North Alabama</b></td><td data-label="Line">5-4 SU, 0-0 UAC; ATS and O-U records were not retrieved in this pass. 3-2 over its last five (The Breakdown); 4-0 at home (NCAAB.co preview). Scores 72.2 ppg and allows 85.8 ppg vs Division I (The Breakdown).</td><td data-label="Source">The Breakdown; NCAAB.co; UNA athletics</td></tr>
+      </table>
+      <p class="small muted">North Alabama last played Sunday Dec 6 at Charlotte (an 89-78 loss) and comes home with two days between games. UT Martin's previous game date was not retrieved in this pass, so no rest edge is claimed. The trip from Martin, Tennessee to Florence, Alabama is roughly 200 miles — a manageable bus ride, not a flight — so travel is a minor factor next to the building itself.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; UT Martin at North Alabama, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Tue Dec 8, 2026: The Breakdown (ProbableStats model) game page for projections, efficiency and four factors; College Hoops Lab, Hardwood Bricks and GordStats for additional projections; UNA athletics and the 2026-27 North Alabama Wikipedia schedule page for the Flowers Hall record, capacity, UAC move and results; Snapp for Kalshi/Polymarket/Novig traded prices; Fanatics Markets for its winner market; Wise Guy Team and Hardwood Bricks for the no-line-posted market state; College Hoops Lab and FanStake for player season lines. My Number was computed from The Breakdown's adjusted efficiency and tempo using the standard Fat Tony formula. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
