@@ -110,6 +110,12 @@
   .pb-btn { display:inline-block; background:#26272c; color:#f0efe9; font-weight:700; font-size:15px; padding:12px 18px; border-radius:10px; text-decoration:none; letter-spacing:.4px; white-space:nowrap; }
   .pb-btn.ready, .pb-btn.gold { background:#c9a227; color:#101114; }
   .pb-note { max-width:1080px; margin:0 auto; padding:2px 20px 12px; color:#e8bc3a; font-size:14.5px; font-weight:600; }
+  .pb-btn[hidden] { display:none; }
+  @media (max-width:700px) {
+    .pickbar.three .pb-btns { gap:8px; }
+    .pickbar.three .pb-btn { font-size:13.5px; padding:11px 8px; letter-spacing:0; }
+    body:has(.pickbar.three) { padding-bottom:228px; }
+  }
   @media (max-width:700px) {
     .filterbar { top:89px; }
     #games { scroll-margin-top:97px; }
@@ -455,8 +461,9 @@ img.ftp-mark{object-fit:cover;background:none}
   <div class="pickbar-in">
     <div class="pb-status" id="pbStatus">Tap <b>PICK</b> on any game below to build a Pick 6.</div>
     <div class="pb-btns">
+      <a class="pb-btn gold" id="pbSingle" href="#" hidden>JUST THIS ONE &mdash; $10</a>
       <a class="pb-btn p6-checkout" id="pbPick6" href="https://buy.stripe.com/aFa14o2fsbXf8OE65l8og01">PICK 6 &mdash; $30</a>
-      <a class="pb-btn gold wk-checkout" href="https://buy.stripe.com/aFafZicU67GZ2qgbpF8og02">THE WHOLE WEEKEND &mdash; $50</a>
+      <a class="pb-btn gold wk-checkout" id="pbWeekend" href="https://buy.stripe.com/aFafZicU67GZ2qgbpF8og02">THE WHOLE WEEKEND &mdash; $50</a>
     </div>
   </div>
   <div class="pb-note" id="pbNote" hidden>That&rsquo;s 6 &mdash; unpick one to swap.</div>
@@ -473,6 +480,9 @@ img.ftp-mark{object-fit:cover;background:none}
   var games = Array.prototype.slice.call(document.querySelectorAll('.game[data-code]'));
   var status = document.getElementById('pbStatus');
   var note = document.getElementById('pbNote');
+  var bar = document.getElementById('pickbar');
+  var singleBtn = document.getElementById('pbSingle');
+  var wkBtn = document.getElementById('pbWeekend');
   var noteTimer = null;
 
   function codesInOrder() {
@@ -503,6 +513,19 @@ img.ftp-mark{object-fit:cover;background:none}
                                     : 'PICK 6 \u2014 $30 \u00b7 ' + n + ' OF 6';
       }
     });
+    // THREE DOORS (2026-12-07): at exactly one pick, the bar also offers that game
+    // on its own (JUST THIS ONE) and the Whole Weekend, next to the Pick 6 prompt.
+    if (n === 1) {
+      singleBtn.setAttribute('href', BASE_SINGLE + '?client_reference_id=S:' + codesInOrder()[0]);
+      singleBtn.hidden = false;
+      if (wkBtn) wkBtn.textContent = 'WHOLE WEEKEND \u2014 $50';
+      bar.classList.add('three');
+    } else {
+      singleBtn.hidden = true;
+      singleBtn.setAttribute('href', '#');
+      if (wkBtn) wkBtn.textContent = 'THE WHOLE WEEKEND \u2014 $50';
+      bar.classList.remove('three');
+    }
     if (n === 0) {
       status.innerHTML = 'Tap <b>PICK</b> on any game below to build a Pick 6 \u2014 or grab a single dive from any row.';
     } else if (n < 6) {
