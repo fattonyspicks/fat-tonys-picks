@@ -69,6 +69,7 @@ img.ftp-mark{object-fit:cover;background:none}
 .ftp-nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
 .ftp-nav a{color:#f5f2ea;text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.02em}
 .ftp-nav a:hover{color:#e8bc3a}
+.ftp-drop{position:relative;display:inline-block}.ftp-caret{font-size:10px;color:#e8bc3a}.ftp-menu{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:6px;min-width:220px;z-index:1001;box-shadow:0 10px 28px rgba(0,0,0,.55)}.ftp-menu a{display:block;padding:8px 12px;border-radius:6px;white-space:nowrap}.ftp-menu a:hover{background:#1a1b1f}.ftp-drop:hover .ftp-menu,.ftp-drop:focus-within .ftp-menu,.ftp-drop.open .ftp-menu{display:block}
 </style>
 
     <meta property="og:type" content="website" />
@@ -91,7 +92,7 @@ img.ftp-mark{object-fit:cover;background:none}
     </a>
     <nav class="ftp-nav" aria-label="Site">
       <a href="index.html#strong">Strong Picks</a>
-      <a href="index.html#boards">Boards</a>
+      <span class="ftp-drop"><a class="ftp-drop-link" href="index.html#boards" aria-haspopup="true">Boards <span class="ftp-caret">▾</span></a><span class="ftp-menu"><a href="index.html#boards">All Boards</a><a href="nfl-sunday.html">NFL Sunday</a><a href="nfl-thursday-night.html">NFL Thursday Night</a><a href="nfl-sunday-night.html">NFL Sunday Night</a><a href="nfl-monday-night.html">NFL Monday Night</a><a href="college-football.html">College Football</a><a href="nba.html">NBA</a><a href="college-basketball.html">College Basketball</a></span></span>
       <a href="index.html#method">The Method</a>
       <a href="index.html#terms">The Lingo</a>
       <a href="index.html#follow">Follow</a>
@@ -165,5 +166,6 @@ img.ftp-mark{object-fit:cover;background:none}
 
 </div>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script><!-- End Cloudflare Web Analytics -->
+<script>document.querySelectorAll('.ftp-drop-link,.nav-drop-link').forEach(function(l){l.addEventListener('click',function(e){var d=l.parentElement;if(!d.classList.contains('open')){e.preventDefault();document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')});d.classList.add('open');}})});document.addEventListener('click',function(e){if(!e.target.closest('.ftp-drop,.nav-drop')){document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')})}});</script>
 </body>
 </html>
