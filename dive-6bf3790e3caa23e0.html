@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Utah State at BYU</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <!-- ============ NAV — WHERE EVERYTHING LIVES ============ -->
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">UTAH STATE AGGIES <span class="at">AT</span> BYU COUGARS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 9:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">NO. 25 UTAH STATE <span class="at">AT</span> NO. 19 BYU</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 9:00 PM CST (10:00 PM ET / 8:00 PM MT) &middot; Marriott Center, Provo, UT &middot; FS1</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">BYU &minus;3.5</div><div class="mkt">Market: BYU &minus;3 where a US line was reported (Dec 7) &mdash; most books have not posted yet</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">165</div><div class="mkt">No US total posted yet &mdash; the published models run 157 to 169</div></div>
+            <div class="box"><div class="lbl">BYU Win Probability</div><div class="val">62%</div><div class="mkt">Kalshi's traded price Tuesday: BYU 62&cent;</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes BYU a 3.5-point home favorite. The market's only reported US number made them 3. Half a point of daylight, on a game the models themselves score anywhere from Utah State by 1 to BYU by 4.5 &mdash; that is not an edge, that is a coin the whole building is flipping.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            This is the 238th meeting between these two schools, and the first one in the history of the rivalry with both teams ranked in the AP Top 25 &mdash; two 8&ndash;1 teams, Utah State at No. 6 in the NCAA's first NET rankings, BYU at No. 26, and a Quad 1 win sitting there for whoever takes it. The matchup underneath the history is one clean fight: Utah State shoots 41.9% from three, fifth in the country, and takes care of the ball better than anybody (a 2.3 assist-to-turnover ratio, No. 1 in America). BYU's defense allows 35.3% from three &mdash; 305th. If the Aggies' shooters get clean looks in the Marriott Center, the streak dies. If BYU's length closes out and the crowd does what it does, the home team grinds out its eleventh straight win in this series. Everything in this pack &mdash; the efficiency numbers, the projections, the availability &mdash; is built around that one fight.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>The Aggies' point guard used to wear the home jersey in this building. Dallin Hall spent his first three college seasons at BYU before a year at Virginia and the move to Logan, and he runs Utah State's offense now &mdash; 13.0 points and 6.1 assists a game this season, back in front of the crowd that used to cheer him. Means nothing for My Number &mdash; a homecoming doesn't move a spread. But when the starting lineups get announced Wednesday night, listen to the building. It'll have something to say.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: Utah State 8&ndash;1 (Pac-12) &middot; BYU 8&ndash;1 (Big 12). First ranked-vs-ranked meeting in series history (ClutchPoints / Utah State Athletics). Utah State debuted No. 6 in the NCAA's initial NET rankings Monday; BYU No. 26 (Covers). My Number built Tuesday from the adjusted efficiency and tempo figures in Section 6, plus a standard 3-point home-court allowance for the Marriott Center.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>BYU:</b> no injuries to report (Covers' report for this game). The one name that mattered is back: point guard Robert Wright III missed the Maui Invitational with a quad strain, returned Saturday against Northwestern, and went 14 points and 8 assists in 30 minutes (Field Level Media / BYU Athletics). He is the engine &mdash; Section 4 shows what this team is with and without him.</p>
+        <p><b>Utah State:</b> forward Connor Turnbull is listed Out with a foot injury (Covers; hurt Nov 2). He's a reserve, roughly ten minutes a night in the projection sets, but the Aggies' frontcourt bench is thin behind him. Guard James Allen is redshirting and out for the season &mdash; not a rotation piece. Nobody else is listed for either team.</p>
+        <p class="gn-market">The market this week: most US books had not posted a line for this game as of Tuesday afternoon &mdash; Covers' odds page shows no spread or total at the books it tracks, and the odds feeds show no US price captured. The one US number reported: BYU &minus;3, the price in the market on Monday (Sports Gambling Podcast's Monday taping, where all three of their pickers took Utah State +3). The traded markets that are live: Kalshi priced BYU at 62&cent; on Tuesday morning, Polymarket at 63&ndash;67&cent;. One international book outside our set hung BYU &minus;5.5 with a 163.5 total &mdash; it's printed in Section 3, labeled for exactly what it is. Wednesday's refresh re-verifies every price the moment the US books post.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; MARRIOTT CENTER</h3>
+      <p style="margin:6px 0;">No weather in this sport's winter chapter &mdash; it's indoors. The building is the variable instead. The Marriott Center holds 17,978, BYU is 4&ndash;0 in it this season, and this series has a memory: <b>BYU has won ten straight meetings</b> with Utah State dating back to the 2012&ndash;13 season, and <b>the Aggies have not won a game in Provo since 2004</b> (Covers). The last meeting was five years ago, Dec 8, 2021 &mdash; BYU 82, Utah State 71, in this building. Both teams come in rested: each played Saturday, Dec 5, four days ago. Utah State's one true road game this season is its one loss, 77&ndash;71 at New Mexico. BYU hasn't played a true road game yet &mdash; 4&ndash;0 at home, the rest neutral-site wins.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p><b class="gold">Let's get one thing straight:</b> this is the best game on Wednesday's board &mdash; the only one with two ranked teams &mdash; and being the best game doesn't make it a betting game. Our number says BYU by 3.5. The one US price reported this week says BYU by 3. The published models say everything from Utah State outright to BYU by 4.5. When our number, the market's number, and the model panel all land inside the same possession, there is nothing to sell you, and we're not going to dress up half a point as a conviction because the game is on FS1. The side, the total and the moneyline are all a pass &mdash; and the full data pack underneath, which is most of what you paid for, is all here.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; BYU &minus;3.5 (ours) against BYU &minus;3 (the market's reported number): nothing cleared the bar.</b> Half a point of daylight. The bar in this house is three points for a Strong and two for a Lean, and half a point isn't a rounding error away from either &mdash; it's a different sport. Look at the company: ProbableStats makes it BYU by 4.2, the Pascal ratings make it a literal coin flip (Utah State 50.1%, BYU 49.9%), Bandwagon's model makes Utah State the favorite, and one ratings model scores it 85&ndash;84 for the <i>Aggies</i>. Utah State is also 8&ndash;1 against the spread this season with an average cover margin of +11.7 points &mdash; the market has underrated this team for two straight months, and it's still only half a point off our number. Pass.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; My Total 165, no US total posted: nothing cleared the bar.</b> Basketball totals need five points in this house, and there isn't even a US number to measure against yet. The models straddle everything: 157 (Bandwagon), 162.7 (ProbableStats), 164.6, 167, 169. The one posted total anywhere, an international book's 163.5, sits a point and a half under ours. The season's shape argues lower &mdash; the under has hit in six of BYU's nine games and six of Utah State's nine &mdash; but both teams also hung 97 and 91 on Saturday. A range that wide is a shrug, not a pick. When the US books post a total Wednesday, the refresh measures it against 165 with the same five-point bar. Pass for now.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> Our model gives BYU a 62% win probability at home. Kalshi's traded price on Tuesday: BYU 62&cent;. Polymarket: 63&ndash;67&cent;. When the market's price and your own number agree to the penny, the book has done its job and there's nothing left on the table. The dog's case is real &mdash; two published models make Utah State the more likely winner &mdash; but "the models are arguing" is a reason to watch a game, not a price to buy. Pass.</p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>The three-point fight.</b> The one place the data keeps pointing the same direction, so it's printed here labeled for what it is. Utah State shoots 41.9% from three (fifth in the country, Covers) on an offense that posts a 58.1% effective field-goal rate, second in America (ProbableStats) &mdash; and BYU's defense allows opponents to shoot 52.0% effectively (253rd) and 35.3% from deep (305th, Covers). The Aggies also protect the ball better than any team in the country (15.0% turnover rate, ninth; a 2.3 assist-to-turnover ratio, first). If those looks come clean, Utah State's offense travels. Why is it an angle and not a pick? Because the spread bar is the spread bar &mdash; our number is half a point off the market &mdash; and no book has posted a player-prop menu for this game yet to price the fight directly. Angle only. It never made the board, and it isn't graded as one.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number, Ranked by the Gap Against the Market's &minus;3</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and how far its spread sits from the market's reported BYU &minus;3. This is the evidence the Cut is standing on &mdash; a panel that runs from Utah State by 1 to BYU by 4.5 is a panel that hasn't decided anything, and neither have we.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">BYU Win %</th><th>Gap vs Market &minus;3</th></tr>
+        <tr><td data-label="Model"><b>BetBetter ratings</b></td><td data-label="Projected Score">Utah State 85, BYU 84</td><td class="num" data-label="Spread">USU &minus;1</td><td class="num" data-label="Total">169</td><td class="num" data-label="BYU Win %">47%</td><td data-label="Gap vs Market −3">4.0 pts toward Utah State</td></tr>
+        <tr><td data-label="Model"><b>Bandwagon Axle 2.0</b></td><td data-label="Projected Score">&mdash;</td><td class="num" data-label="Spread">BYU &minus;0.5</td><td class="num" data-label="Total">157</td><td class="num" data-label="BYU Win %">47%</td><td data-label="Gap vs Market −3">2.5 pts toward Utah State</td></tr>
+        <tr><td data-label="Model"><b>Pascal Institute ratings</b></td><td data-label="Projected Score">Even game</td><td class="num" data-label="Spread">Pick'em</td><td class="num" data-label="Total">&mdash;</td><td class="num" data-label="BYU Win %">49.9%</td><td data-label="Gap vs Market −3">3.0 pts toward Utah State &mdash; rates Utah State No. 7 in the country, BYU No. 22</td></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">BYU 84, Utah State 83</td><td class="num" data-label="Spread">BYU &minus;1</td><td class="num" data-label="Total">167</td><td class="num" data-label="BYU Win %">53%</td><td data-label="Gap vs Market −3">2.0 pts toward Utah State</td></tr>
+        <tr><td data-label="Model"><b>PredictedSports</b></td><td data-label="Projected Score">BYU 83, Utah State 82</td><td class="num" data-label="Spread">BYU &minus;1</td><td class="num" data-label="Total">165</td><td class="num" data-label="BYU Win %">55%</td><td data-label="Gap vs Market −3">2.0 pts toward Utah State</td></tr>
+        <tr><td data-label="Model"><b>SportsAnalysis model</b></td><td data-label="Projected Score">BYU 84, Utah State 81</td><td class="num" data-label="Spread">BYU &minus;2.9</td><td class="num" data-label="Total">164.6</td><td class="num" data-label="BYU Win %">60%</td><td data-label="Gap vs Market −3">On the market's number</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">BYU 84, Utah State 81</td><td class="num" data-label="Spread"><b>BYU &minus;3.5</b></td><td class="num" data-label="Total"><b>165</b></td><td class="num" data-label="BYU Win %"><b>62%</b></td><td data-label="Gap vs Market −3">0.5 pts &mdash; under every bar in the building</td></tr>
+        <tr><td data-label="Model"><b>ProbableStats</b></td><td data-label="Projected Score">BYU 83, Utah State 79</td><td class="num" data-label="Spread">BYU &minus;4.2</td><td class="num" data-label="Total">162.7</td><td class="num" data-label="BYU Win %">66%</td><td data-label="Gap vs Market −3">1.2 pts toward BYU</td></tr>
+        <tr><td data-label="Model"><b>ProBettors power rating</b></td><td data-label="Projected Score">&mdash;</td><td class="num" data-label="Spread">BYU &minus;4.5</td><td class="num" data-label="Total">162</td><td class="num" data-label="BYU Win %">&mdash;</td><td data-label="Gap vs Market −3">1.5 pts toward BYU</td></tr>
+        <tr><td data-label="Model"><b>ESPN Matchup Predictor</b></td><td data-label="Projected Score">&mdash;</td><td class="num" data-label="Spread">&mdash;</td><td class="num" data-label="Total">&mdash;</td><td class="num" data-label="BYU Win %">66.9%</td><td data-label="Gap vs Market −3">Win probability only</td></tr>
+      </table>
+      <p class="small muted">Models pulled Tue Dec 8, each named on its row. The panel's spread range is five and a half points wide &mdash; Utah State &minus;1 to BYU &minus;4.5 &mdash; and the totals range is twelve points wide, 157 to 169. That width is the finding.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>BYU &minus;3.5</b></td><td data-label="Moneyline">BYU win probability 62%</td><td class="num" data-label="Total"><b>165</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for the Marriott Center</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">No US price captured for this game in the odds feeds as of Tuesday afternoon</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Same &mdash; Wednesday's refresh checks first</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">&mdash;</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">&mdash;</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">&mdash;</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">The reference line posts late on this one too</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8: Covers' odds page for this game shows no spread or total at the US books it tracks, and two independent odds feeds show no US sportsbook price captured for the game. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>US market, reported Monday</b></td><td data-label="What It Is">The spread in the market on Dec 7, reported by the Sports Gambling Podcast's Monday taping</td><td data-label="The Number">BYU &minus;3 (Utah State +3 was the price their three pickers played)</td></tr>
+        <tr><td data-label="Source"><b>Kalshi</b></td><td data-label="What It Is">Traded prediction-market price, read Tue Dec 8, 10:21 AM ET</td><td data-label="The Number">BYU 62&cent; / Utah State 38&cent;</td></tr>
+        <tr><td data-label="Source"><b>Polymarket</b></td><td data-label="What It Is">Traded prediction-market price, read Tue Dec 8</td><td data-label="The Number">BYU 63&ndash;67&cent; / Utah State 37&ndash;42&cent;</td></tr>
+        <tr><td data-label="Source"><b>International book (outside our five)</b></td><td data-label="What It Is">A posted offshore-style line, printed because it's a real price &mdash; it is NOT one of the books this house verifies against</td><td data-label="The Number">BYU &minus;5.5 &middot; Total 163.5 &middot; ML BYU &minus;182 / Utah State +136</td></tr>
+      </table>
+      <p class="small muted">Read the four rows together and you get the honest picture: the traded markets price BYU like a 62&ndash;65% favorite, the one reported US spread was &minus;3, and the one aggressive book hung &minus;5.5. Our number, &minus;3.5, sits inside all of it. There is no stale or borrowed price anywhere in this section &mdash; every row names where it came from and when it was read.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That's the rule: a splits row we can't source doesn't get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game they don't exist yet: no US book has posted a player-prop line for Utah State at BYU as of Tuesday (the odds feeds confirm none captured). So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model (ProbableStats, pulled Tue Dec 8) &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">BYU &mdash; Projected Lines (ProbableStats) &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Robert Wright III</b> (G)</td><td class="num" data-label="Min">31</td><td class="num" data-label="Pts"><b>19.9</b></td><td class="num" data-label="Reb">2.7</td><td class="num" data-label="Ast">4.7</td><td class="num" data-label="3s">1.5</td><td data-label="The Read">Back from the quad strain and straight back to being the whole offense: 49% to score 20+. ProbableStats' value model says BYU's win chance falls from 66% to 46% without him &mdash; the single biggest player swing in this game</td></tr>
+        <tr><td data-label="Player"><b>Collin Chandler</b> (G)</td><td class="num" data-label="Min">28</td><td class="num" data-label="Pts"><b>17.9</b></td><td class="num" data-label="Reb">3.6</td><td class="num" data-label="Ast">2.5</td><td class="num" data-label="3s">2.4</td><td data-label="The Read">The hot hand: 21 points on 6-of-12 against Northwestern Saturday, three steals, and the man who carried the offense while Wright was out. Projects as the second scorer with real three-point volume (2.4 makes)</td></tr>
+        <tr><td data-label="Player"><b>Bruce Branch III</b> (F)</td><td class="num" data-label="Min">28</td><td class="num" data-label="Pts"><b>13.0</b></td><td class="num" data-label="Reb">5.9</td><td class="num" data-label="Ast">2.4</td><td class="num" data-label="3s">1.5</td><td data-label="The Read">The freshman just posted his first career double-double &mdash; 13 points, 11 rebounds, 4 assists against Northwestern. The projection set hasn't caught up to the role yet; his minutes are climbing</td></tr>
+        <tr><td data-label="Player"><b>Jaxon Kohler</b> (F)</td><td class="num" data-label="Min">23</td><td class="num" data-label="Pts"><b>12.5</b></td><td class="num" data-label="Reb">6.5</td><td class="num" data-label="Ast">1.3</td><td class="num" data-label="3s">1.3</td><td data-label="The Read">Season-high 18 points Saturday on 6-of-10 in just 22 minutes. The most likely Cougar to clear his points projection (65% to reach 10+) and BYU's best rebounder per minute</td></tr>
+        <tr><td data-label="Player"><b>Tyler Betsey</b> (F)</td><td class="num" data-label="Min">27</td><td class="num" data-label="Pts"><b>11.2</b></td><td class="num" data-label="Reb">4.4</td><td class="num" data-label="Ast">0.9</td><td class="num" data-label="3s">2.5</td><td data-label="The Read">The floor-spacer: 2.5 projected threes, the most on the team. Against a defense that defends the arc at a top-70 rate, his looks are the ones Utah State will concede last</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Utah State &mdash; Projected Lines (ProbableStats) &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Mason Falslev</b> (G)</td><td class="num" data-label="Min">32</td><td class="num" data-label="Pts"><b>19.0</b></td><td class="num" data-label="Reb">5.4</td><td class="num" data-label="Ast">3.6</td><td class="num" data-label="3s">1.1</td><td data-label="The Read">The Aggies' best player and it's not close: 24 points on 11-of-14 against Montana Saturday. ProbableStats' value model moves BYU's win chance from 66% to 81% if he sits &mdash; he is the whole ballgame for the road team</td></tr>
+        <tr><td data-label="Player"><b>Karson Templin</b> (F)</td><td class="num" data-label="Min">26</td><td class="num" data-label="Pts"><b>13.0</b></td><td class="num" data-label="Reb">5.1</td><td class="num" data-label="Ast">1.1</td><td class="num" data-label="3s">1.0</td><td data-label="The Read">The frontcourt's first option with Turnbull out. Ten points in 18 minutes Saturday; the projection asks for more because the minutes have nowhere else to go</td></tr>
+        <tr><td data-label="Player"><b>Solomon Callaghan</b> (G)</td><td class="num" data-label="Min">29</td><td class="num" data-label="Pts"><b>11.3</b></td><td class="num" data-label="Reb">2.3</td><td class="num" data-label="Ast">1.3</td><td class="num" data-label="3s">2.4</td><td data-label="The Read">The shooter the Cut's angle runs through: 2.4 projected made threes, the most of any Aggie, aimed at the 305th-ranked three-point defense in the country</td></tr>
+        <tr><td data-label="Player"><b>Dallin Hall</b> (G)</td><td class="num" data-label="Min">32</td><td class="num" data-label="Pts"><b>11.2</b></td><td class="num" data-label="Reb">3.8</td><td class="num" data-label="Ast">5.1</td><td class="num" data-label="3s">1.8</td><td data-label="The Read">The conductor: a season average of 13.0 points and 6.1 assists (Covers), 8 points and 6 assists Saturday in 30 minutes. His assist projection (5.1) against his old team, in his old building, is the prop the whole section will be priced around if the books post one</td></tr>
+        <tr><td data-label="Player"><b>Will Hornseth</b> (F)</td><td class="num" data-label="Min">25</td><td class="num" data-label="Pts"><b>10.5</b></td><td class="num" data-label="Reb">5.3</td><td class="num" data-label="Ast">1.7</td><td class="num" data-label="3s">0.2</td><td data-label="The Read">Eight points and nine rebounds in 23 minutes Saturday. The interior counterweight: if BYU's closeouts chase the shooters, his second-chance work is where Utah State steals possessions</td></tr>
+      </table>
+      <p class="small muted">Projections: ProbableStats, as of Tue Dec 8, 11:23 AM ET update. Milestone probabilities quoted in the Read column are the same model's. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    <div class="card">
+      <p class="rankline">What One Player Is Worth &mdash; The Value Table (ProbableStats)</p>
+      <table>
+        <tr class="hrow"><th>If He Sits</th><th class="num">BYU Win %</th><th class="num">Swing</th><th>The Read</th></tr>
+        <tr><td data-label="If He Sits"><b>Robert Wright III</b> (BYU)</td><td class="num" data-label="BYU Win %">46%</td><td class="num" data-label="Swing">&minus;20 pts</td><td data-label="The Read">He just came back from a quad strain. If Wednesday brings any setback news, this game reprices on the spot &mdash; the refresh checks his status first</td></tr>
+        <tr><td data-label="If He Sits"><b>Collin Chandler</b> (BYU)</td><td class="num" data-label="BYU Win %">50%</td><td class="num" data-label="Swing">&minus;16 pts</td><td data-label="The Read">The second engine. BYU went 3&ndash;1 in Maui without Wright largely because Chandler carried the scoring</td></tr>
+        <tr><td data-label="If He Sits"><b>Mason Falslev</b> (USU)</td><td class="num" data-label="BYU Win %">81%</td><td class="num" data-label="Swing">+15 pts</td><td data-label="The Read">Utah State's season in one row: everything runs through him, and there's no second version of him on the roster</td></tr>
+        <tr><td data-label="If He Sits"><b>Dallin Hall</b> (USU)</td><td class="num" data-label="BYU Win %">77%</td><td class="num" data-label="Swing">+11 pts</td><td data-label="The Read">The ball security (that No. 1 assist-to-turnover offense) starts with his hands. Without him the Aggies' whole shot diet changes</td></tr>
+      </table>
+      <p class="small muted">Baseline: BYU 66% with everybody playing (ProbableStats). Nobody on either report is expected to sit &mdash; this table exists so that if Wednesday brings news, you already know what it's worth before the market finishes reacting.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Utah State's team total is the game.</b> Our number splits to 80.5 points for the Aggies (Section 3's math). They've scored 88.0 a game over their last five (ProbableStats' form table) &mdash; but the road version of this team scored 71 in its only true road game, at New Mexico. Which Utah State offense shows up in Provo is the whole handicap.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>Both teams keep cashing unders, and the models can't decide if that matters.</b> The under is 6&ndash;3 in BYU's games and 6&ndash;3 in Utah State's (Covers). The model totals run 157 to 169 &mdash; a twelve-point argument. Our 165 sits high in that range because the efficiency numbers (both offenses top-10 per 100 possessions) say the shots are real. The season's results say the games keep landing lower. That tension is printed, not resolved.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>BYU team total points</b></td><td class="num" data-label="Line">84.5</td><td data-label="Source">Derived from My Number (BYU &minus;3.5, total 165) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Utah State team total points</b></td><td class="num" data-label="Line">80.5</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+        <tr><td data-label="Market"><b>ProbableStats' split</b></td><td class="num" data-label="Line">BYU 83 / USU 79</td><td data-label="Source">That model's projected score (total 162.7)</td></tr>
+        <tr><td data-label="Market"><b>First half, projected</b></td><td class="num" data-label="Line">BYU 39, USU 37 (76 pts)</td><td data-label="Source">ProbableStats' first-half projection &mdash; a model's number, not a book's first-half line. Note the shape: Utah State has led at the half in 8 of its 9 games</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected (ProbableStats, Dec 8)</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Utah State</th><th class="num">BYU</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Offense, pts per 100 possessions</b></td><td class="num" data-label="Utah State">122.2 (6th)</td><td class="num" data-label="BYU">121.8 (9th)</td><td data-label="The Read">Two top-ten offenses. The raw material for a shootout is all here</td></tr>
+        <tr><td data-label="Measure"><b>Defense, pts allowed per 100</b></td><td class="num" data-label="Utah State">99.2 (47th)</td><td class="num" data-label="BYU">98.0 (38th)</td><td data-label="The Read">BYU's defense grades a touch better overall &mdash; the split lives in <i>how</i> each one gives it up, below</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="Utah State">58.1% (2nd)</td><td class="num" data-label="BYU">56.6% (8th)</td><td data-label="The Read">Utah State is the second-best shooting team in America by this measure (Covers has their raw FG% at 54.2%, No. 1)</td></tr>
+        <tr><td data-label="Measure"><b>Opponent effective FG%</b></td><td class="num" data-label="Utah State">48.7% (65th)</td><td class="num" data-label="BYU">52.0% (253rd)</td><td data-label="The Read">The widest gap on the page. BYU's defense lets teams shoot; Utah State's doesn't. This is the Cut's angle, in table form</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate (offense)</b></td><td class="num" data-label="Utah State">15.0% (9th)</td><td class="num" data-label="BYU">17.3% (136th)</td><td data-label="The Read">The Aggies simply do not give the ball away &mdash; 9.0 turnovers a game (Covers, 5th fewest). BYU forced 16 turnovers out of Northwestern Saturday; this offense is a different animal</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Utah State">33.1% (127th)</td><td class="num" data-label="BYU">34.1% (95th)</td><td data-label="The Read">Nearly even, and BYU's defensive glass is elite &mdash; opponents grab just 5.7 offensive rebounds a game against them (Covers, No. 1). Second chances are scarce in this building</td></tr>
+        <tr><td data-label="Measure"><b>Tempo, possessions a game</b></td><td class="num" data-label="Utah State">70.2 (93rd)</td><td class="num" data-label="BYU">70.9 (62nd)</td><td data-label="The Read">Both want to run a little. My Number blends them at 69 possessions &mdash; big games between good teams tend to shave a possession or two off the raw average</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Utah State's expected efficiency is its 122.2 offense against BYU's 98.0 defense (119.2 per 100 after the league-average blend); BYU's is 121.8 against 99.2 (120.0 per 100). At 69 possessions that's 82&ndash;83 apiece before home court &mdash; plus 3 for the Marriott Center lands on BYU &minus;3.5 and a 165 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Utah State &mdash; Report Card</p>
+      <p><b>The résumé is real, and the market keeps missing it:</b> 8&ndash;1 straight up, 8&ndash;1 against the spread, with an average cover margin of +11.7 points (SportsAnalysis) &mdash; the Aggies haven't just been winning, they've been beating the number by double digits. The wins that matter: USC by 4 on a neutral floor, SMU by 34, Montana by 50 on Saturday. The one loss is the one true road game, 77&ndash;71 at New Mexico, in The Pit &mdash; which is also the closest thing in America to a rehearsal for the Marriott Center.</p>
+      <p><b>The offense is a machine with two hands on it:</b> Falslev scores (24 Saturday), Hall distributes (6.1 assists a game, and the nation's best assist-to-turnover team mark starts with him), and the shooters &mdash; Callaghan first among them &mdash; space it. Utah State has led at halftime in eight of nine games. They start fast, they don't turn it over, and they shoot 41.9% from three. The weakness is depth: Turnbull's foot injury leaves the frontcourt rotation short, and the Pascal ratings aside, this team's one road test ended in its one loss.</p>
+      <p><b>Starters, last game (vs Montana, Dec 5):</b> Falslev (24 pts), Hall (8 pts, 6 ast), Templin (10 pts), Callaghan (8 pts), Hornseth (8 pts, 9 reb) &mdash; box score via Covers.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">BYU &mdash; Report Card</p>
+      <p><b>The Cougars are whole again, and Saturday showed the ceiling:</b> Wright III's return (14 points, 8 assists, 2 turnovers in 30 minutes) restored the two-guard engine, Chandler stayed hot (21), Kohler posted a season high (18), and the freshman Branch III put up a double-double &mdash; 91 points, 23 off Northwestern turnovers, 38&ndash;14 in the paint (Covers / BYU Athletics). The neutral-site résumé is legit: Ohio State, Washington, Providence, Northwestern. The one loss: Ole Miss, 73&ndash;63 in Maui, the game Wright missed.</p>
+      <p><b>The flaw is printed in Section 6's table:</b> for all the length and pressure, BYU's defense allows a 52.0% effective field-goal rate (253rd) and 35.3% from three (305th). Against ordinary offenses it hasn't mattered. Utah State's offense &mdash; No. 2 in effective shooting, No. 5 in three-point percentage, No. 1 in ball security &mdash; is built to punish exactly that. BYU is 5&ndash;4 against the spread and 4&ndash;0 at home; the building has covered for the flaw so far.</p>
+      <p><b>Starters, last game (vs Northwestern, Dec 5):</b> Wright III (14 pts, 8 ast), Chandler (21 pts), Kohler (18 pts), Branch III (13 pts, 11 reb), Betsey (9 pts) &mdash; box score via Covers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Utah State</b></td><td data-label="Line">8&ndash;1 SU &middot; 8&ndash;1 ATS &middot; 3&ndash;6 over/under &middot; last five: 88.0 scored, 65.6 allowed &middot; NET No. 6</td><td data-label="Source">Covers (records) &middot; ProbableStats (form) &middot; NCAA NET via Covers</td></tr>
+        <tr><td data-label="Team"><b>BYU</b></td><td data-label="Line">8&ndash;1 SU &middot; 5&ndash;4 ATS &middot; 3&ndash;6 over/under &middot; last five: 84.0 scored, 68.6 allowed &middot; NET No. 26</td><td data-label="Source">Covers (records) &middot; ProbableStats (form)</td></tr>
+        <tr><td data-label="Team"><b>The series</b></td><td data-label="Line">238th meeting &middot; BYU has won the last 10 &middot; Utah State's last win in Provo: 2004 &middot; last meeting Dec 8, 2021: BYU 82&ndash;71</td><td data-label="Source">Covers &middot; ClutchPoints</td></tr>
+      </table>
+      <p class="small muted">Rest: even &mdash; both teams played Saturday, Dec 5, four days before tip. Travel: Logan to Provo is a bus ride, not a flight; the road factor in this one is the building and the crowd, not the miles. Conference openers come later for both &mdash; this is the last big non-conference swing for each before league play, and both coaches are treating it like one.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Utah State at BYU, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources: adjusted efficiency, tempo, four factors, player projections, player values and form from ProbableStats (Dec 8); team records, season stats, starters and the injury report from Covers; the model panel from ProbableStats, the Pascal Institute, Bandwagon, College Hoops Lab, PredictedSports, SportsAnalysis, ProBettors and ESPN's Matchup Predictor; traded prices from Kalshi and Polymarket (Dec 8); series history from Covers and ClutchPoints. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
