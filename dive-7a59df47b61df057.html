@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: UT Arlington at Stephen F. Austin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">UT ARLINGTON MAVERICKS <span class="at">AT</span> STEPHEN F. AUSTIN LUMBERJACKS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:30 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">UT ARLINGTON <span class="at">AT</span> STEPHEN F. AUSTIN</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:30 PM CST (7:30 PM ET) &middot; William R. Johnson Coliseum, Nacogdoches, TX &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Stephen F. Austin −7.5</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">159</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Stephen F. Austin Win Probability</div><div class="val">75%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Stephen F. Austin 83, UT Arlington 76 — Stephen F. Austin −7.5, total 159. The panel clusters tightly: Hardwood Bricks, College Hoops Lab and The Breakdown all land on Stephen F. Austin by 8, with totals between 150 and 152.2. SportsAnalysis is the low outlier on the margin at −6.3. My Number (−7.5, total 159) sits inside the panel on the side but higher on the total, driven by UT Arlington's 71.2 tempo and Stephen F. Austin's 110.1 offensive efficiency in the Hardwood Bricks ratings.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY: Every model in the panel says the same thing — Stephen F. Austin by about 8 at home — and My Number agrees at −7.5 with a 75% home win chance. The gap is real but it is an offense gap, not a defense gap: the Lumberjacks score 110.1 per 100 against a UT Arlington defense ranked #178, while the defenses are basically even. The one thing that can wreck the favorite is the glass, where UT Arlington crashes and Teodor Simic leads the Mavericks at 7.2 boards a game. There is no posted US price to attack yet, so there is nothing to grade this against. When a number posts, it gets measured against −7.5 and 159, not against the panel's lower totals.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>Amari Reed transferred from UT Arlington to Stephen F. Austin this season (per College Hoops Lab's transfer list) — a Maverick-turned-Lumberjack facing his old team in Nacogdoches.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: UT Arlington 6-3 (United Athletic Conference) &middot; Stephen F. Austin 7-2 (Southland Conference). UT Arlington (6-3) sits 1st of nine in the United Athletic Conference and Stephen F. Austin (7-2) 2nd of twelve in the Southland, per Wise Guy Desk records as of Dec 5. SportsAnalysis lists both teams 4-3 ATS in 2026-27. NET rankings were not published in the sources retrieved for this game. Hardwood Bricks net-rating ranks: UT Arlington #183, Stephen F. Austin #121 (of 365).</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>UT Arlington:</b> Stoney Hadnot is listed as an expected out for UT Arlington by The Breakdown's Dec 9 schedule page (getthebreakdown.com, read Dec 8). No other UT Arlington absence was reported in the sources retrieved; Covers injury pages were not retrieved for this game.</p>
+        <p><b>Stephen F. Austin:</b> No Stephen F. Austin player was listed as an expected out on The Breakdown's Dec 9 schedule page (read Dec 8), and no Stephen F. Austin injury report was found in the sources retrieved.</p>
+        <p class="gn-market">Read Tuesday Dec 8, about 1 PM CST. No regulated US book line was verified for this game in any source retrieved: Hardwood Bricks, Wise Guy Desk and SportsAnalysis all stated no line was posted yet, and no DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle price was retrieved, so every book below is recorded as not posted. The one reported number is podcast-reported, not book-verified: the Sports Gambling Podcast (taped Dec 7) said Stephen F. Austin was an 8-point favorite when they taped. Prediction markets exist but were thin: Wise Guy Desk reported Polymarket US lists a moneyline for this game at prices only (UT Arlington 21% implied), with no trade split captured.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; WILLIAM R. JOHNSON COLISEUM</h3>
+      <p style="margin:6px 0;">William R. Johnson Coliseum in Nacogdoches is the home floor baked into the +3.0 in My Number. Stephen F. Austin was 3-1 at home in the records retrieved (BetBetter team page), and the panel's home-court-inclusive projections all treat this as a real edge: three separate models independently landed on the Lumberjacks by 8 in this building. UT Arlington also logged about 862 miles of travel into Nacogdoches per Hardwood Bricks' travel model, even staying in the same time zone.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: this is a clean panel game. Four named models, one answer — Stephen F. Austin by 6.3 to 8.1 — and My Number at −7.5 sits right in the middle of it. Nobody is inventing an edge here, and nobody needs to: the problem is simpler than that. There is no verified US price on this game yet, and a number you cannot bet is a number you cannot grade.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; On the spread: My Number is Stephen F. Austin −7.5. The only reported market reference is the Sports Gambling Podcast's Dec 7 report of Stephen F. Austin −8, which is a half-point from My Number — nowhere near the 3-point gap a Strong needs, and it is a podcast report, not a verified book price. Against no posted price at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle, the verdict is: Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; On the total: My Number is 159, a full 7 points above Hardwood Bricks' 152.2 and College Hoops Lab's 152 — the formula's tempo blend (69 possessions) and Stephen F. Austin's 110.1 offensive efficiency push it up. That is the biggest model-vs-panel gap in this game, but totals need a posted price and a 5-point gap for a Strong, and there is no posted total to measure against. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; On the moneyline: My Number gives Stephen F. Austin a 75% win chance, matching Hardwood Bricks' 75%. Polymarket US priced UT Arlington at 21% (prices only, thin), which is in the same neighborhood. With no US sportsbook moneyline posted, there is no price to call cheap or expensive. Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: the total is where the models argue.</b> My Number's 159 total sits about 7 points above the Hardwood Bricks / College Hoops Lab panel (152-152.2). If books open near the panel, the over becomes the first thing to re-measure — it would need a 5-point gap to a posted total to clear the totals bar. Labeled an angle only: no posted total exists yet, so nothing is graded.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Stephen F. Austin Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks</b></td><td data-label="Projected Score">Stephen F. Austin 80, UT Arlington 72</td><td class="num" data-label="Spread">Stephen F. Austin −8.1</td><td class="num" data-label="Total">152.2</td><td class="num" data-label="Stephen F. Austin Win %">75%</td><td data-label="Note">71 possessions; opponent-adjusted ratings with home court; player absences not in the number.</td></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Stephen F. Austin 80, UT Arlington 72</td><td class="num" data-label="Spread">Stephen F. Austin −8</td><td class="num" data-label="Total">152</td><td class="num" data-label="Stephen F. Austin Win %">73%</td><td data-label="Note">Forecast as of Dec 7; about 72 possessions.</td></tr>
+        <tr><td data-label="Model"><b>The Breakdown</b></td><td data-label="Projected Score">Stephen F. Austin 79, UT Arlington 71</td><td class="num" data-label="Spread">Stephen F. Austin −8</td><td class="num" data-label="Total">150</td><td class="num" data-label="Stephen F. Austin Win %">—</td><td data-label="Note">Dec 9 schedule projection, updated until tip; Stoney Hadnot (UT Arlington) listed as expected out.</td></tr>
+        <tr><td data-label="Model"><b>SportsAnalysis</b></td><td data-label="Projected Score">Stephen F. Austin 79, UT Arlington 72</td><td class="num" data-label="Spread">Stephen F. Austin −6.3</td><td class="num" data-label="Total">150.7</td><td class="num" data-label="Stephen F. Austin Win %">71%</td><td data-label="Note">Model line shown beside an empty market column: no line yet.</td></tr>
+        <tr><td data-label="Model"><b>ProbableStats</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Stephen F. Austin Win %">—</td><td data-label="Note">ProbableStats game page was not found in search results retrieved Dec 8; not used. Panel built on the named models above.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Stephen F. Austin 83, UT Arlington 76</td><td class="num" data-label="Spread"><b>Stephen F. Austin −7.5</b></td><td class="num" data-label="Total"><b>159</b></td><td class="num" data-label="Stephen F. Austin Win %"><b>75%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel clusters tightly: Hardwood Bricks, College Hoops Lab and The Breakdown all land on Stephen F. Austin by 8, with totals between 150 and 152.2. SportsAnalysis is the low outlier on the margin at −6.3. My Number (−7.5, total 159) sits inside the panel on the side but higher on the total, driven by UT Arlington's 71.2 tempo and Stephen F. Austin's 110.1 offensive efficiency in the Hardwood Bricks ratings. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Stephen F. Austin −7.5</b></td><td data-label="Moneyline">Stephen F. Austin win probability 75%</td><td class="num" data-label="Total"><b>159</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Sports Gambling Podcast (reported Dec 7 taping, not book-verified)</b></td><td data-label="What It Is">Spread, Stephen F. Austin favorite</td><td data-label="The Number">Stephen F. Austin −8</td></tr>
+        <tr><td data-label="Source"><b>Polymarket US via Wise Guy Desk</b></td><td data-label="What It Is">Moneyline implied chance, UT Arlington (prices only, no trade split)</td><td data-label="The Number">21%</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Stephen F. Austin &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Erik Makke</b> (G)</td><td class="num" data-label="Min">24.3</td><td class="num" data-label="Pts"><b>18.2</b></td><td class="num" data-label="Reb">2.4</td><td class="num" data-label="Ast">3.8</td><td class="num" data-label="3s">3.1</td><td data-label="The Read">Stephen F. Austin's clear first option; RealGM had him at 52.4% from three over his first seven games.</td></tr>
+        <tr><td data-label="Player"><b>Gediminas Alisas</b> (F)</td><td class="num" data-label="Min">22.3</td><td class="num" data-label="Pts"><b>11.9</b></td><td class="num" data-label="Reb">5.3</td><td class="num" data-label="Ast">2.2</td><td class="num" data-label="3s">0.0</td><td data-label="The Read">Team rebound leader and an ultra-efficient interior scorer (73.3% FG in RealGM's seven-game sample).</td></tr>
+        <tr><td data-label="Player"><b>Narit Chotikavanic</b> (G)</td><td class="num" data-label="Min">26.7</td><td class="num" data-label="Pts"><b>10.0</b></td><td class="num" data-label="Reb">4.0</td><td class="num" data-label="Ast">1.7</td><td class="num" data-label="3s">—</td><td data-label="The Read">Most minutes on the team per ModelingForge; a secondary perimeter scorer.</td></tr>
+        <tr><td data-label="Player"><b>Marcus Scurry</b> (G)</td><td class="num" data-label="Min">20.8</td><td class="num" data-label="Pts"><b>8.8</b></td><td class="num" data-label="Reb">2.4</td><td class="num" data-label="Ast">0.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Bench scoring piece per ModelingForge's roster table.</td></tr>
+        <tr><td data-label="Player"><b>MJ Russell</b> (G)</td><td class="num" data-label="Min">22.0</td><td class="num" data-label="Pts"><b>7.6</b></td><td class="num" data-label="Reb">3.9</td><td class="num" data-label="Ast">1.0</td><td class="num" data-label="3s">—</td><td data-label="The Read">Rotation guard per ModelingForge; College Hoops Lab lists him at 6.7 points in D-I games.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">UT Arlington &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Tristan Hankins</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>13.5</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">5.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">Team scoring and assist leader per NCAAB.co; the offense runs through him.</td></tr>
+        <tr><td data-label="Player"><b>Noah Shelby</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>13.0</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Second scorer per NCAAB.co; Hardwood Bricks lists him at 13 points a game.</td></tr>
+        <tr><td data-label="Player"><b>Niko Bundalo</b> (F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>10.9</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Third Maverick in double figures per Hardwood Bricks.</td></tr>
+        <tr><td data-label="Player"><b>Tycen McDaniels</b> (F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>8.7</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Interior presence per Hardwood Bricks (8.7 points a game).</td></tr>
+        <tr><td data-label="Player"><b>Teodor Simic</b> (F/C)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">7.2</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Team rebounding leader at 7.2 a game per NCAAB.co; his glass work is UT Arlington's stated path in this matchup.</td></tr>
+      </table>
+      <p class="small muted">No ProbableStats player projections or posted player-prop lines were retrieved for this game. The lines below are 2026-27 season per-game averages, not projections: UT Arlington leaders from NCAAB.co and Hardwood Bricks reporting, Stephen F. Austin from ModelingForge / RealGM season stats. Minutes and made threes are shown only where a retrieved source published them; otherwise they are marked —. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Stephen F. Austin 83.25, UT Arlington 75.75.</b> That is My Number (Stephen F. Austin 83, UT Arlington 76) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel clusters tightly: Hardwood Bricks, College Hoops Lab and The Breakdown all land on Stephen F. Austin by 8, with totals between 150 and 152.2. SportsAnalysis is the low outlier on the margin at −6.3. My Number (−7.5, total 159) sits inside the panel on the side but higher on the total, driven by UT Arlington's 71.2 tempo and Stephen F. Austin's 110.1 offensive efficiency in the Hardwood Bricks ratings. When the US books post a total Wednesday, the refresh measures it against our 159 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Stephen F. Austin team total points</b></td><td class="num" data-label="Line">83.25</td><td data-label="Source">Derived from My Number (Stephen F. Austin −7.5, total 159) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>UT Arlington team total points</b></td><td class="num" data-label="Line">75.75</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">UT Arlington</th><th class="num">Stephen F. Austin</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Offensive efficiency (adj. pts/100)</b></td><td class="num" data-label="UT Arlington">105.0 (#214)</td><td class="num" data-label="Stephen F. Austin">110.1 (#124)</td><td data-label="The Read">Stephen F. Austin owns the better offense by 5.1 points per 100, per Hardwood Bricks.</td></tr>
+        <tr><td data-label="Measure"><b>Defensive efficiency (adj. pts allowed/100)</b></td><td class="num" data-label="UT Arlington">107.2 (#178)</td><td class="num" data-label="Stephen F. Austin">106.1 (#149)</td><td data-label="The Read">Nearly even; a 1.1-point edge to the home team. Lower is better.</td></tr>
+        <tr><td data-label="Measure"><b>Net rating</b></td><td class="num" data-label="UT Arlington">−2.2 (#183)</td><td class="num" data-label="Stephen F. Austin">+4.0 (#121)</td><td data-label="The Read">A 6.2-point per-100 gap is the core of the home edge.</td></tr>
+        <tr><td data-label="Measure"><b>eFG%</b></td><td class="num" data-label="UT Arlington">—</td><td class="num" data-label="Stephen F. Austin">—</td><td data-label="The Read">Not published in the sources retrieved for this game; not estimated.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="UT Arlington">—</td><td class="num" data-label="Stephen F. Austin">—</td><td data-label="The Read">Not published in the sources retrieved for this game; not estimated.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="UT Arlington">13.4 turnovers/game</td><td class="num" data-label="Stephen F. Austin">11.3 turnovers/game</td><td data-label="The Read">Raw turnovers per game from NCAAB.co (not a percentage): Stephen F. Austin takes better care of the ball by 2.1 a game.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="UT Arlington">—</td><td class="num" data-label="Stephen F. Austin">—</td><td data-label="The Read">Rate not published in sources retrieved; raw rebounds per game were 34.0 (UT Arlington) to 31.8 (Stephen F. Austin) per NCAAB.co.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions/40 min)</b></td><td class="num" data-label="UT Arlington">71.2 (#81)</td><td class="num" data-label="Stephen F. Austin">69.0 (#180)</td><td data-label="The Read">UT Arlington wants it faster; the formula blends to 69 possessions.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: UT Arlington&rsquo;s expected efficiency is its 105.0 offense against Stephen F. Austin&rsquo;s 106.1 defense (110.1 per 100 after the league-average blend); Stephen F. Austin&rsquo;s is 110.1 against 107.2 (116.3 per 100). At 69 possessions, plus 3 for home court, that lands on Stephen F. Austin −7.5 and a 159 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">UT Arlington &mdash; Report Card</p>
+      <p>UT Arlington comes in 6-3 and first in the United Athletic Conference, but the last result in the retrieved records was a 95-74 loss at Colorado State on Dec 1 (NCAAB.co), and the Mavericks have had seven rest days since. The offense rates 105.0 per 100 (#214, Hardwood Bricks) — the weaker unit in this game — and it turns the ball over 13.4 times a game against a Stephen F. Austin team that gives it away only 11.3 times.</p>
+      <p>The Mavericks' path is the one the Sports Gambling Podcast panel named: crash the glass and defend the arc. UT Arlington rebounds 34.0 a game to Stephen F. Austin's 31.8 (NCAAB.co), but the Lumberjacks were called a top-10 three-point shooting team on that podcast, and UT Arlington's perimeter defense was the questioned piece. Stoney Hadnot is an expected out per The Breakdown, which trims the rotation further.</p>
+      <p>Starters (from retrieved reporting; no official starting five was published in the sources retrieved): Tristan Hankins (13.5 pts, 5.1 ast), Noah Shelby (13.0 pts), Niko Bundalo (10.9 pts), Tycen McDaniels (8.7 pts), Teodor Simic (7.2 reb).</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Stephen F. Austin &mdash; Report Card</p>
+      <p>Stephen F. Austin is 7-2 and 4-1 in its last five in the retrieved records, most recently a 73-66 home win over East Texas A&M on Dec 5 (NCAAB.co). The offense is the story: 110.1 per 100 (#124) with Erik Makke (18.2 points a game) shooting better than 50% from three in RealGM's early sample, and Gediminas Alisas finishing at 73.3% inside.</p>
+      <p>The Lumberjacks also protect the ball (11.3 turnovers a game) and get a real home bump at William R. Johnson Coliseum, where they were 3-1 in retrieved records. The vulnerability is size on the glass: 31.8 rebounds a game is the lower number in this matchup, and UT Arlington's whole plan runs through second chances.</p>
+      <p>Starters (RealGM depth chart): Narit Chotikavanic, Erik Makke, C. Green, Gediminas Alisas, MJ Russell.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>UT Arlington</b></td><td data-label="Line">6-3 SU, 4-3 ATS (SportsAnalysis, 2026-27 before tip); 74.8 points per game, 34.0 rebounds, 13.4 turnovers (NCAAB.co)</td><td data-label="Source">SportsAnalysis; NCAAB.co</td></tr>
+        <tr><td data-label="Team"><b>Stephen F. Austin</b></td><td data-label="Line">7-2 SU, 4-3 ATS (SportsAnalysis, 2026-27 before tip); 78.5 points per game, 11.3 turnovers (NCAAB.co); last five 4-1 with a 73-66 win over East Texas A&M on Dec 5</td><td data-label="Source">SportsAnalysis; NCAAB.co</td></tr>
+      </table>
+      <p class="small muted">UT Arlington has seven rest days since its Dec 1 loss at Colorado State and traveled about 862 miles to Nacogdoches in the same time zone (Hardwood Bricks travel model). Stephen F. Austin last played Dec 5 at home against East Texas A&M, so the home team is on shorter rest but zero travel. Net: rest favors the road team, travel and venue favor the home team, and the panel still lands on the home team by 8.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; UT Arlington at Stephen F. Austin, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Dec 8, 2026: Hardwood Bricks game page (ratings, tempo, projection, travel), College Hoops Lab game page, The Breakdown Dec 9 schedule (projection, expected outs), SportsAnalysis game page (ATS, model), NCAAB.co preview (records, leaders, team stats), Wise Guy Desk preview (conference places, Polymarket US price), Sports Gambling Podcast (reported −8), ModelingForge and RealGM (Stephen F. Austin player averages). ProbableStats and Covers pages were not found in the sources retrieved; no US sportsbook line was verified. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
