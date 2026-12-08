@@ -1,0 +1,2306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks \u2014 The Testers' Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  .muted { color: #9b978a; }
+  .hub-head { margin: 22px 0 4px; }
+  .hub-head h1 { margin: 0; font-size: 48px; font-weight: 700; letter-spacing: 1.5px; color: #e8bc3a; text-transform: uppercase; line-height: 1; }
+  .pkg { font-family: 'Barlow Condensed', sans-serif; font-size: 25px; letter-spacing: 1px; color: #fff; margin-top: 8px; }
+  .pkg b { color: #e8bc3a; }
+  .deliv { color: #c9c6ba; font-size: 16.5px; margin: 10px 0 0; max-width: 780px; }
+  .deliv b { color: #e8bc3a; }
+  .prep { color: #9b978a; font-size: 14px; font-weight: 700; letter-spacing: 1.2px; margin-top: 10px; text-transform: uppercase; }
+  .controls { position: sticky; top: 0; z-index: 900; background: rgba(16,17,20,.97); padding: 14px 0 12px; margin-top: 16px; border-bottom: 1px solid #2c2d33; }
+  .crow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .crow + .crow { margin-top: 10px; }
+  .clabel { font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #9b978a; margin-right: 2px; }
+  .fbtn { background: #26272c; color: #f0efe9; border: 1px solid #3a3b42; font-family: inherit; font-weight: 700; font-size: 15px; padding: 10px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+  .fbtn.active { background: #c9a227; color: #101114; border-color: #c9a227; }
+  #hublist { margin-top: 18px; }
+  .sport-div { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 25px; letter-spacing: .08em; text-transform: uppercase; margin: 26px 0 10px; padding-top: 12px; border-top: 2px solid #c9a227; }
+  .hrow { display: flex; align-items: center; gap: 18px; background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+  .hrow.ready { border-color: rgba(201,162,39,.6); }
+  .hinfo { flex: 1; min-width: 0; }
+  .match { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; letter-spacing: .6px; line-height: 1.1; color: #fff; }
+  .when { color: #c9c6ba; font-size: 16px; font-weight: 600; margin-top: 3px; }
+  .tags { margin-top: 8px; display: flex; gap: 9px; flex-wrap: wrap; align-items: center; }
+  .sporttag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1.2px; font-size: 13.5px; color: #e8bc3a; border: 1px solid #c9a227; border-radius: 999px; padding: 2px 11px; text-transform: uppercase; }
+  .evtag { color: #9b978a; font-size: 14px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; }
+  .hstatus { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 9px; min-width: 178px; }
+  .st-ready { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1.5px; font-size: 15px; background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; border-radius: 20px; padding: 3px 13px; }
+  .openbtn { display: inline-block; background: #c9a227; color: #101114; font-weight: 700; font-size: 16px; letter-spacing: .6px; padding: 11px 28px; border-radius: 9px; text-decoration: none; }
+  .st-posts-lbl { font-family: 'Barlow Condensed', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 2.5px; color: #9b978a; }
+  .st-posts-time { font-size: 17px; font-weight: 700; color: #e8e6df; white-space: nowrap; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  footer.foot { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  footer.foot .fb { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1.5px; }
+  footer.foot .tagline { font-family: 'Barlow Condensed', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: 1.5px; color: #e8bc3a; margin: 10px 0 4px; }
+  @media (max-width: 640px) {
+    .page { padding: 20px 16px 32px; }
+    header.brand { gap: 14px; }
+    header.brand img { width: 84px; height: 84px; }
+    .wordmark .wm-name { font-size: 32px; }
+    .wordmark .wm-sub { font-size: 18px; letter-spacing: 3px; }
+    .hub-head h1 { font-size: 38px; }
+    .pkg { font-size: 21px; }
+    .hrow { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .hstatus { align-items: flex-start; min-width: 0; }
+    .match { font-size: 25px; }
+    .st-posts-time { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <div class="hub-head">
+    <h1>The Testers' Board</h1>
+    <div class="pkg">Full access: <b>EVERY DEEP DIVE</b> &middot; 175 games</div>
+    <p class="deliv">Every game on the Deep Dive list is here, all four sports. Each dive posts <b>30 minutes before its kickoff</b>, after the final inactives are in. When a game reads <b>READY</b>, tap OPEN and read the whole dive. A game that has not posted yet shows the exact time it lands.</p>
+    <div class="prep">Access: Fat Tony's D-gens (tester crew) &middot; Live through December 21</div>
+  </div>
+
+  <div class="controls" aria-label="Sort and filter the board">
+    <div class="crow">
+      <span class="clabel">SORT</span>
+      <button class="fbtn sbtn active" type="button" data-sort="kickoff">By Kickoff</button>
+      <button class="fbtn sbtn" type="button" data-sort="sport">By Sport</button>
+    </div>
+    <div class="crow">
+      <span class="clabel">SHOW</span>
+      <button class="fbtn active" type="button" data-filter="all">All</button>
+      <button class="fbtn" type="button" data-filter="nfl">NFL</button>
+      <button class="fbtn" type="button" data-filter="cfb">College Football</button>
+      <button class="fbtn" type="button" data-filter="nba">NBA</button>
+      <button class="fbtn" type="button" data-filter="cbb">College Basketball</button>
+    </div>
+  </div>
+
+  <div id="hublist">
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-07T19:15:00-06:00">
+      <div class="hinfo">
+        <div class="match">Dallas Cowboys at Seattle Seahawks</div>
+        <div class="when">Mon, Dec 7 · 7:15 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">Monday Night Football</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="deep-dive-sample.html">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T17:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Bucknell at UMBC</div>
+        <div class="when">Tue, Dec 8 · 5:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 4:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T17:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Alabama vs. Houston</div>
+        <div class="when">Tue, Dec 8 · 5:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">Jimmy V Classic</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T17:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Wagner at St. John&#x27;s</div>
+        <div class="when">Tue, Dec 8 · 5:30 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T17:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Denver at Kansas City</div>
+        <div class="when">Tue, Dec 8 · 5:30 PM CST · Summit League Network / Midco Sports Plus</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Boston Celtics at Atlanta Hawks</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · Prime Video</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Cup Semifinal</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Illinois at Minnesota</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · Peacock</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Bethune-Cookman at Virginia</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ACC Network</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Mississippi Valley State at UConn</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · truTV</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Long Island at Notre Dame</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ACCNX</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Hampton at Wake Forest</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ACCNX</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Colgate at Syracuse</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ACCNX</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Evansville at Ball State</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Presbyterian at East Tennessee State</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">La Salle at Monmouth</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · FloSports</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Hofstra at Columbia</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Albany at Cornell</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Loyola Maryland at Manhattan</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Boston University at Saint Joseph&#x27;s</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Morgan State at George Mason</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Belmont at UAB</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ESPNU</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Fairfield at Providence</div>
+        <div class="when">Tue, Dec 8 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Omaha at Texas Tech</div>
+        <div class="when">Tue, Dec 8 · 6:30 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Bryant at Kentucky</div>
+        <div class="when">Tue, Dec 8 · 6:30 PM CST · ESPN2</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Binghamton at Delaware State</div>
+        <div class="when">Tue, Dec 8 · 6:30 PM CST · MEAC Network</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Jackson State at Texas</div>
+        <div class="when">Tue, Dec 8 · 7:00 PM CST · SECN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Nebraska at Penn State</div>
+        <div class="when">Tue, Dec 8 · 7:00 PM CST · BTN</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">UTSA at SMU</div>
+        <div class="when">Tue, Dec 8 · 7:00 PM CST · ACCNX</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Green Bay at Bradley</div>
+        <div class="when">Tue, Dec 8 · 7:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Milwaukee at South Dakota State</div>
+        <div class="when">Tue, Dec 8 · 7:00 PM CST · Summit League Network / Midco Sports Plus</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">UT Rio Grande Valley at Texas State</div>
+        <div class="when">Tue, Dec 8 · 7:00 PM CST · YouTube</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Alabama State at TCU</div>
+        <div class="when">Tue, Dec 8 · 7:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Georgia vs. Duke</div>
+        <div class="when">Tue, Dec 8 · 8:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">Jimmy V Classic</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Oakland at Arkansas</div>
+        <div class="when">Tue, Dec 8 · 8:00 PM CST · SEC Network</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">North Dakota State at Idaho</div>
+        <div class="when">Tue, Dec 8 · 8:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Queens at Colorado State</div>
+        <div class="when">Tue, Dec 8 · 8:00 PM CST · YouTube</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">South Dakota at Montana</div>
+        <div class="when">Tue, Dec 8 · 8:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Purdue at Wisconsin</div>
+        <div class="when">Tue, Dec 8 · 8:00 PM CST · Peacock</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Northwestern State at Grand Canyon</div>
+        <div class="when">Tue, Dec 8 · 8:00 PM CST · MW+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">IU Indianapolis at Kansas State</div>
+        <div class="when">Tue, Dec 8 · 8:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Maine at DePaul</div>
+        <div class="when">Tue, Dec 8 · 8:00 PM CST · truTV</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-08T20:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">San Antonio Spurs at Memphis Grizzlies</div>
+        <div class="when">Tue, Dec 8 · 8:30 PM CST · Prime Video</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Cup Semifinal</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 8:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T20:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">USC at San Diego</div>
+        <div class="when">Tue, Dec 8 · 8:30 PM CST · ESPN2</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 8:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T21:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Southern Utah at Washington</div>
+        <div class="when">Tue, Dec 8 · 9:00 PM CST · BTN</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 8:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T21:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Mercer at Arizona State</div>
+        <div class="when">Tue, Dec 8 · 9:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 8:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-08T21:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Long Beach State at San Jose State</div>
+        <div class="when">Tue, Dec 8 · 9:00 PM CST · MW+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 8 · 8:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T10:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">UMass Lowell at Sacred Heart</div>
+        <div class="when">Wed, Dec 9 · 10:00 AM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 9:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T13:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Washington State at Weber State</div>
+        <div class="when">Wed, Dec 9 · 1:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 12:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T15:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Sam Houston at Denver</div>
+        <div class="when">Wed, Dec 9 · 3:00 PM CST</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 2:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T17:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">West Virginia at Pittsburgh</div>
+        <div class="when">Wed, Dec 9 · 5:00 PM CST · ESPN2</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">Backyard Basketball Classic</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 4:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T17:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Georgia Southern at Wofford</div>
+        <div class="when">Wed, Dec 9 · 5:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 4:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T17:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Michigan at Rutgers</div>
+        <div class="when">Wed, Dec 9 · 5:30 PM CST · BTN</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T17:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Eastern Illinois at Kansas City</div>
+        <div class="when">Wed, Dec 9 · 5:30 PM CST · Summit League Network / Midco Sports Plus</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T17:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Rider at Georgetown</div>
+        <div class="when">Wed, Dec 9 · 5:30 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">The Citadel at Georgia Tech</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ACC Network</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Kennesaw State at Georgia State</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">North Dakota at SIU Edwardsville</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">James Madison at North Carolina A&amp;T</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · FloSports</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">NJIT at New Haven</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Jacksonville at South Florida</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Coastal Carolina at East Carolina</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ESPNU</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">St. Bonaventure at Siena</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">American at George Washington</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Kent State at Central Michigan</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Eastern Michigan at Toledo</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Western Michigan at Massachusetts</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Purdue Fort Wayne at Xavier</div>
+        <div class="when">Wed, Dec 9 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">UT Martin at North Alabama</div>
+        <div class="when">Wed, Dec 9 · 6:30 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">UT Arlington at Stephen F. Austin</div>
+        <div class="when">Wed, Dec 9 · 6:30 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Campbell at Davidson</div>
+        <div class="when">Wed, Dec 9 · 6:30 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">New Hampshire at Marquette</div>
+        <div class="when">Wed, Dec 9 · 6:30 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Arkansas-Pine Bluff at Murray State</div>
+        <div class="when">Wed, Dec 9 · 7:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Southeast Missouri State at Southern Illinois</div>
+        <div class="when">Wed, Dec 9 · 7:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Queens at Baylor</div>
+        <div class="when">Wed, Dec 9 · 7:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T19:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Michigan State at Maryland</div>
+        <div class="when">Wed, Dec 9 · 7:30 PM CST · BTN</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 7:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T19:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Duquesne at Robert Morris</div>
+        <div class="when">Wed, Dec 9 · 7:30 PM CST</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 7:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Northeastern at Boston College</div>
+        <div class="when">Wed, Dec 9 · 8:00 PM CST · ACC Network</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Incarnate Word at Gonzaga</div>
+        <div class="when">Wed, Dec 9 · 8:00 PM CST · The CW</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">California Baptist at Utah</div>
+        <div class="when">Wed, Dec 9 · 8:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Cal State Northridge at Fresno State</div>
+        <div class="when">Wed, Dec 9 · 8:00 PM CST · YouTube</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T20:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Prairie View A&amp;M at Pepperdine</div>
+        <div class="when">Wed, Dec 9 · 8:30 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 8:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T21:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Utah State at BYU</div>
+        <div class="when">Wed, Dec 9 · 9:00 PM CST · FS1</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 8:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T21:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">New Mexico State at Saint Mary&#x27;s</div>
+        <div class="when">Wed, Dec 9 · 9:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 8:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-09T21:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Loyola Marymount at Nevada</div>
+        <div class="when">Wed, Dec 9 · 9:00 PM CST · MW+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 9 · 8:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T13:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Lamar at Portland</div>
+        <div class="when">Thu, Dec 10 · 1:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 12:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">New York Knicks at Charlotte Hornets</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Chicago Bulls at Orlando Magic</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Indiana Pacers at Washington Wizards</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Detroit Pistons at Philadelphia 76ers</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Maryland Eastern Shore at Virginia Tech</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST · ACC Network</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Long Beach State at Illinois State</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Mount St. Mary&#x27;s at Coppin State</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST · MEAC Network</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Vermont at Merrimack</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">William &amp; Mary at Delaware</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Bryant at Fordham</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Iowa State at Iowa</div>
+        <div class="when">Thu, Dec 10 · 6:00 PM CST · FS1</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">New Orleans Pelicans at Brooklyn Nets</div>
+        <div class="when">Thu, Dec 10 · 6:30 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Cleveland Cavaliers at Miami Heat</div>
+        <div class="when">Thu, Dec 10 · 6:30 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Southern Miss at McNeese</div>
+        <div class="when">Thu, Dec 10 · 6:30 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Toronto Raptors at Milwaukee Bucks</div>
+        <div class="when">Thu, Dec 10 · 7:00 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Portland Trail Blazers at Dallas Mavericks</div>
+        <div class="when">Thu, Dec 10 · 7:00 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Loyola Chicago at Howard</div>
+        <div class="when">Thu, Dec 10 · 7:00 PM CST · BET</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Nicholls at Rice</div>
+        <div class="when">Thu, Dec 10 · 7:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">UNC Asheville at St. Thomas</div>
+        <div class="when">Thu, Dec 10 · 7:00 PM CST · Summit League Network / Midco Sports Plus</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Air Force at Austin Peay</div>
+        <div class="when">Thu, Dec 10 · 7:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-10T19:15:00-06:00">
+      <div class="hinfo">
+        <div class="match">Minnesota Vikings at New England Patriots</div>
+        <div class="when">Thu, Dec 10 · 7:15 PM CST · Prime Video</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">Thursday Night Football</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 6:45 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Oklahoma City Thunder at Phoenix Suns</div>
+        <div class="when">Thu, Dec 10 · 8:00 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Cal State Fullerton at Idaho State</div>
+        <div class="when">Thu, Dec 10 · 8:00 PM CST · ESPN+</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T21:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Denver Nuggets at Golden State Warriors</div>
+        <div class="when">Thu, Dec 10 · 9:00 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 8:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T21:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Utah Jazz at Los Angeles Lakers</div>
+        <div class="when">Thu, Dec 10 · 9:00 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 8:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T21:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Minnesota Timberwolves at Sacramento Kings</div>
+        <div class="when">Thu, Dec 10 · 9:00 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 8:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cbb" data-kickoff="2026-12-10T21:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Southeastern Louisiana at California</div>
+        <div class="when">Thu, Dec 10 · 9:00 PM CST · ACCNX</div>
+        <div class="tags"><span class="sporttag">College Basketball</span><span class="evtag">College Basketball</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 8:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nba" data-kickoff="2026-12-10T21:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Houston Rockets at LA Clippers</div>
+        <div class="when">Thu, Dec 10 · 9:30 PM CST</div>
+        <div class="tags"><span class="sporttag">NBA</span><span class="evtag">NBA Regular Season</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 10 · 9:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-12T11:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">South Carolina State vs. Prairie View A&amp;M</div>
+        <div class="when">Sat, Dec 12 · 11:00 AM CST · ABC</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Celebration Bowl (FCS)</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Dec 12 · 10:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Atlanta Falcons at Cleveland Browns</div>
+        <div class="when">Sun, Dec 13 · 12:00 PM CST · CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 11:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Denver Broncos at New York Jets</div>
+        <div class="when">Sun, Dec 13 · 12:00 PM CST · CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 11:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Indianapolis Colts at Philadelphia Eagles</div>
+        <div class="when">Sun, Dec 13 · 12:00 PM CST · FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 11:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">New Orleans Saints at Carolina Panthers</div>
+        <div class="when">Sun, Dec 13 · 12:00 PM CST · CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 11:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Chicago Bears at Miami Dolphins</div>
+        <div class="when">Sun, Dec 13 · 12:00 PM CST · CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 11:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Tampa Bay Buccaneers at Baltimore Ravens</div>
+        <div class="when">Sun, Dec 13 · 12:00 PM CST · FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 11:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Kansas City Chiefs at Cincinnati Bengals</div>
+        <div class="when">Sun, Dec 13 · 12:00 PM CST · FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 11:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Tennessee Titans at Detroit Lions</div>
+        <div class="when">Sun, Dec 13 · 12:00 PM CST · FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 11:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Houston Texans at Washington Commanders</div>
+        <div class="when">Sun, Dec 13 · 12:00 PM CST · CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 11:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T15:05:00-06:00">
+      <div class="hinfo">
+        <div class="match">Los Angeles Chargers at Las Vegas Raiders</div>
+        <div class="when">Sun, Dec 13 · 3:05 PM CST · CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 2:35 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T15:25:00-06:00">
+      <div class="hinfo">
+        <div class="match">Los Angeles Rams at San Francisco 49ers</div>
+        <div class="when">Sun, Dec 13 · 3:25 PM CST · FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 2:55 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T15:25:00-06:00">
+      <div class="hinfo">
+        <div class="match">New York Giants at Seattle Seahawks</div>
+        <div class="when">Sun, Dec 13 · 3:25 PM CST · FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 2:55 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T19:20:00-06:00">
+      <div class="hinfo">
+        <div class="match">Buffalo Bills at Green Bay Packers</div>
+        <div class="when">Sun, Dec 13 · 7:20 PM CST · NBC</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">Sunday Night Football</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 · 6:50 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-14T19:15:00-06:00">
+      <div class="hinfo">
+        <div class="match">Pittsburgh Steelers at Jacksonville Jaguars</div>
+        <div class="when">Mon, Dec 14 · 7:15 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">Monday Night Football</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Mon, Dec 14 · 6:45 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-15T16:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Tulsa vs. Kennesaw State</div>
+        <div class="when">Tue, Dec 15 · 4:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Salute to Veterans Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 15 · 4:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-15T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">North Texas vs. Buffalo</div>
+        <div class="when">Tue, Dec 15 · 8:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Frisco Football Classic</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 15 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-16T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">South Alabama vs. Fresno State</div>
+        <div class="when">Wed, Dec 16 · 6:30 PM CST · CBSSN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">San Juan Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 16 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-18T10:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">UConn vs. Florida Atlantic</div>
+        <div class="when">Fri, Dec 18 · 10:00 AM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Boca Raton Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Fri, Dec 18 · 9:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-18T13:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Cincinnati vs. Alabama</div>
+        <div class="when">Fri, Dec 18 · 1:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Gasparilla Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Fri, Dec 18 · 1:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-18T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Indiana at BYU</div>
+        <div class="when">Fri, Dec 18 · 7:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">College Football Playoff</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Fri, Dec 18 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-19T11:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Iowa at Tennessee</div>
+        <div class="when">Sat, Dec 19 · 11:00 AM CST · ABC/ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">College Football Playoff</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Dec 19 · 10:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-19T14:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Boise State at Texas</div>
+        <div class="when">Sat, Dec 19 · 2:30 PM CST · TNT/HBO Max</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">College Football Playoff</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Dec 19 · 2:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-19T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Texas Tech at Miami</div>
+        <div class="when">Sat, Dec 19 · 6:30 PM CST · TNT/HBO Max</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">College Football Playoff</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Dec 19 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-21T10:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Appalachian State vs. Middle Tennessee</div>
+        <div class="when">Mon, Dec 21 · 10:00 AM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Myrtle Beach Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Mon, Dec 21 · 9:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-21T13:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Western Michigan vs. Texas State</div>
+        <div class="when">Mon, Dec 21 · 1:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Famous Idaho Potato Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Mon, Dec 21 · 1:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-22T12:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Delaware vs. Miami (Ohio)</div>
+        <div class="when">Tue, Dec 22 · 12:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Puerto Rico Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 22 · 12:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-22T16:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Toledo vs. Georgia Southern</div>
+        <div class="when">Tue, Dec 22 · 4:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Cure Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 22 · 3:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-22T19:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Arizona State vs. Washington</div>
+        <div class="when">Tue, Dec 22 · 7:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Independence Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 22 · 7:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-23T13:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Louisiana vs. Jacksonville State</div>
+        <div class="when">Wed, Dec 23 · 1:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">New Orleans Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 23 · 12:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-23T16:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">UTSA vs. Air Force</div>
+        <div class="when">Wed, Dec 23 · 4:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Armed Forces Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 23 · 4:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-23T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Stanford vs. Oregon State</div>
+        <div class="when">Wed, Dec 23 · 6:30 PM CST · The CW</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Poinsettia Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 23 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-23T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Liberty vs. New Mexico</div>
+        <div class="when">Wed, Dec 23 · 8:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Frisco Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 23 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-24T13:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Wyoming vs. Tulane</div>
+        <div class="when">Thu, Dec 24 · 1:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">New Mexico Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 24 · 1:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-24T18:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">San Diego State vs. UNLV</div>
+        <div class="when">Thu, Dec 24 · 6:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Hawai'i Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 24 · 5:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-26T11:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Virginia vs. Northwestern</div>
+        <div class="when">Sat, Dec 26 · 11:00 AM CST · ABC</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Pinstripe Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Dec 26 · 10:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-26T13:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">James Madison vs. Pittsburgh</div>
+        <div class="when">Sat, Dec 26 · 1:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Fenway Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Dec 26 · 12:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-26T14:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Illinois vs. North Carolina</div>
+        <div class="when">Sat, Dec 26 · 2:30 PM CST · ABC</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Duke's Mayo Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Dec 26 · 2:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-26T16:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Marshall vs. Central Michigan</div>
+        <div class="when">Sat, Dec 26 · 4:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">68 Ventures Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Dec 26 · 4:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-26T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Minnesota vs. UCF</div>
+        <div class="when">Sat, Dec 26 · 6:30 PM CST · ABC</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Cactus Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Dec 26 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-28T13:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Army vs. Virginia Tech</div>
+        <div class="when">Mon, Dec 28 · 1:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Military Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Mon, Dec 28 · 12:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-28T16:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Duke vs. Arizona</div>
+        <div class="when">Mon, Dec 28 · 4:00 PM CST · The CW</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Holiday Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Mon, Dec 28 · 3:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-29T13:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">East Carolina vs. South Carolina</div>
+        <div class="when">Tue, Dec 29 · 1:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Birmingham Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 29 · 12:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-29T16:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Oklahoma State vs. Clemson</div>
+        <div class="when">Tue, Dec 29 · 4:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Pop-Tarts Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 29 · 4:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-29T20:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Houston vs. Oregon</div>
+        <div class="when">Tue, Dec 29 · 8:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Alamo Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Tue, Dec 29 · 7:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-30T10:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Louisville vs. Auburn</div>
+        <div class="when">Wed, Dec 30 · 10:30 AM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Gator Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 30 · 10:00 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-30T14:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Penn State vs. Kentucky</div>
+        <div class="when">Wed, Dec 30 · 2:00 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Music City Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 30 · 1:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-30T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">No. 2 Utah vs. Texas Tech/Miami winner</div>
+        <div class="when">Wed, Dec 30 · 6:30 PM CST · TNT/HBO Max</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Fiesta Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Wed, Dec 30 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-31T11:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Florida vs. Nebraska</div>
+        <div class="when">Thu, Dec 31 · 11:00 AM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">ReliaQuest Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 31 · 10:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-31T13:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">SMU vs. UCLA</div>
+        <div class="when">Thu, Dec 31 · 1:00 PM CST · CBS</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Sun Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 31 · 12:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-31T14:45:00-06:00">
+      <div class="hinfo">
+        <div class="match">USC vs. Ole Miss</div>
+        <div class="when">Thu, Dec 31 · 2:45 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Las Vegas Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 31 · 2:15 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2026-12-31T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Baylor vs. Missouri</div>
+        <div class="when">Thu, Dec 31 · 6:30 PM CST · ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Texas Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Dec 31 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2027-01-01T11:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">No. 3 Notre Dame vs. Iowa/Tennessee winner</div>
+        <div class="when">Fri, Jan 1 · 11:00 AM CST · TNT/HBO Max</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Cotton Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Fri, Jan 1 · 10:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2027-01-01T15:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">No. 1 Georgia vs. Indiana/BYU winner</div>
+        <div class="when">Fri, Jan 1 · 3:00 PM CST · ABC/ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Peach Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Fri, Jan 1 · 2:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2027-01-01T19:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">No. 4 Wake Forest vs. Boise State/Texas winner</div>
+        <div class="when">Fri, Jan 1 · 7:00 PM CST · ABC/ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Rose Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Fri, Jan 1 · 6:30 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2027-01-02T11:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Oklahoma vs. Wisconsin</div>
+        <div class="when">Sat, Jan 2 · 11:00 AM CST · ABC</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Citrus Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Jan 2 · 10:30 AM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2027-01-02T14:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Memphis vs. Louisiana Tech</div>
+        <div class="when">Sat, Jan 2 · 2:30 PM CST · ABC</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">First Responder Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Jan 2 · 2:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2027-01-02T15:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Ohio vs. North Dakota State</div>
+        <div class="when">Sat, Jan 2 · 3:30 PM CST · The CW</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Arizona Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Jan 2 · 3:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2027-01-02T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Iowa State vs. LSU</div>
+        <div class="when">Sat, Jan 2 · 6:30 PM CST · ABC</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Liberty Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sat, Jan 2 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2027-01-14T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Matchup TBD — set after the quarterfinals</div>
+        <div class="when">Thu, Jan 14 · 6:30 PM CST · TNT/HBO Max</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Orange Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Thu, Jan 14 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2027-01-15T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Matchup TBD — set after the quarterfinals</div>
+        <div class="when">Fri, Jan 15 · 6:30 PM CST · ABC/ESPN</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Sugar Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Fri, Jan 15 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="cfb" data-kickoff="2027-01-25T18:30:00-06:00">
+      <div class="hinfo">
+        <div class="match">Matchup TBD — set after the semifinals</div>
+        <div class="when">Mon, Jan 25 · 6:30 PM CST · ABC</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">CFP National Championship</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Mon, Jan 25 · 6:00 PM CST</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ LEAK NOTICE ============ -->
+  <div class="leak">
+    <div class="stamp">ACCESS: FAT TONY'S D-GENS (TESTER CREW)</div>
+    <p>This board is for the crew and nobody else. Every dive on it is the real product, comped for your feedback. Pass this link outside the crew and the board comes down and tester access ends for everybody. Read everything, then tell Fat Tony what you think. Don't steal from Fat Tony. He finds out. He always finds out.</p>
+  </div>
+
+  <footer class="foot">
+    <div class="fb">FAT TONY'S PICKS &middot; THE DEEP DIVE &middot; FAT TONYSPICKS.COM</div>
+    <div class="tagline">Bet the data, not your heart.</div>
+    <p>21+ only. If you or someone you know has a gambling problem, help is available at 1-800-GAMBLER. Picks are model output and research, not a guarantee of any outcome.</p>
+  </footer>
+
+</div>
+<script>
+(function () {
+  var list = document.getElementById('hublist');
+  var rows = Array.prototype.slice.call(list.querySelectorAll('.hrow'));
+  var SPORTS = [
+    { key: 'nfl', label: 'NFL' },
+    { key: 'cfb', label: 'College Football' },
+    { key: 'nba', label: 'NBA' },
+    { key: 'cbb', label: 'College Basketball' }
+  ];
+  var mode = 'kickoff';
+  var filter = 'all';
+  var dividers = {};
+
+  function dividerFor(s) {
+    if (!dividers[s.key]) {
+      var d = document.createElement('div');
+      d.className = 'sport-div';
+      d.textContent = s.label;
+      dividers[s.key] = d;
+    }
+    return dividers[s.key];
+  }
+  function byKickoff(a, b) {
+    return new Date(a.getAttribute('data-kickoff')) - new Date(b.getAttribute('data-kickoff'));
+  }
+  function render() {
+    Object.keys(dividers).forEach(function (k) {
+      var d = dividers[k];
+      if (d.parentNode) d.parentNode.removeChild(d);
+    });
+    if (mode === 'sport') {
+      SPORTS.forEach(function (s) {
+        var sr = rows.filter(function (r) { return r.getAttribute('data-sport') === s.key; }).sort(byKickoff);
+        if (sr.length) {
+          list.appendChild(dividerFor(s));
+          sr.forEach(function (r) { list.appendChild(r); });
+        }
+      });
+    } else {
+      rows.slice().sort(byKickoff).forEach(function (r) { list.appendChild(r); });
+    }
+    rows.forEach(function (r) {
+      r.style.display = (filter === 'all' || r.getAttribute('data-sport') === filter) ? '' : 'none';
+    });
+    if (mode === 'sport') {
+      SPORTS.forEach(function (s) {
+        var d = dividers[s.key];
+        if (!d || !d.parentNode) return;
+        var any = rows.some(function (r) {
+          return r.getAttribute('data-sport') === s.key && r.style.display !== 'none';
+        });
+        d.style.display = any ? '' : 'none';
+      });
+    }
+  }
+  Array.prototype.slice.call(document.querySelectorAll('.sbtn')).forEach(function (b) {
+    b.addEventListener('click', function () {
+      Array.prototype.slice.call(document.querySelectorAll('.sbtn')).forEach(function (x) { x.classList.remove('active'); });
+      b.classList.add('active');
+      mode = b.getAttribute('data-sort');
+      render();
+    });
+  });
+  Array.prototype.slice.call(document.querySelectorAll('[data-filter]')).forEach(function (b) {
+    b.addEventListener('click', function () {
+      Array.prototype.slice.call(document.querySelectorAll('[data-filter]')).forEach(function (x) { x.classList.remove('active'); });
+      b.classList.add('active');
+      filter = b.getAttribute('data-filter');
+      render();
+    });
+  });
+  render();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
