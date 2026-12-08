@@ -88,6 +88,19 @@
   footer.foot { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
   footer.foot .fb { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1.5px; }
   .gapfig { color: #7dd87d; font-weight: 700; white-space: nowrap; }
+  /* Round 16 — desktop prop-table grid. Auto layout let one nowrap prose gap (the JSN row)
+     blow out the whole table and crush the player column to its longest word. Fixed shares
+     on the three Section 4 prop tables; merged source-note cells read left-aligned. */
+  @media (min-width: 641px) {
+    table.props { table-layout: fixed; }
+    table.props th:nth-child(1) { width: 22%; }
+    table.props th:nth-child(2) { width: 7%; }
+    table.props th:nth-child(3) { width: 14%; }
+    table.props th:nth-child(4) { width: 14%; }
+    table.props th:nth-child(5) { width: 19%; }
+    table.props th:nth-child(6) { width: 24%; }
+    table.props td[colspan] { text-align: left; }
+  }
   .gapfig .gappct { color: #e8bc3a; }
   .gapfig.big { background: rgba(201,162,39,.11); border: 1px solid rgba(201,162,39,.30); border-radius: 5px; padding: 1px 7px; }
   .tp-mag { flex: none; width: 112px; text-align: center; }
@@ -325,7 +338,7 @@
 
     <div class="card">
       <p class="rankline">Passing Yards &mdash; Ranked by the Gap</p>
-      <table>
+      <table class="props">
         <tr class="hrow"><th>Player &mdash; Market</th><th class="num">Line</th><th class="num">Best Over</th><th class="num">Best Under</th><th>Model Projection</th><th>Gap</th></tr>
         <tr><td data-label="Player — Market"><b>Dak Prescott</b> (DAL) &mdash; Pass Yards</td><td class="num" data-label="Line">252.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;113 FanDuel</span></td><td class="num" data-label="Best Under">&minus;113 Caesars</td><td data-label="Model Projection"><b>265</b> (Dimers, updated today) &middot; Covers: 258.7</td><td data-label="Gap"><span class="gapfig">+12.5 GAP &middot; ~5% OVER</span></td></tr>
         <tr><td data-label="Player — Market"><b>Sam Darnold</b> (SEA) &mdash; Pass Yards</td><td class="num" data-label="Line">245.5</td><td class="num" data-label="Best Over">&minus;110 Circa</td><td class="num" data-label="Best Under"><span class="best">&#9733; &minus;110 Circa</span></td><td data-label="Model Projection"><b>239</b> (Dimers)</td><td data-label="Gap"><span class="gapfig">&minus;6.5 GAP &middot; ~3% UNDER</span></td></tr>
@@ -335,7 +348,7 @@
 
     <div class="card">
       <p class="rankline">Rushing Yards &mdash; Ranked by the Gap</p>
-      <table>
+      <table class="props">
         <tr class="hrow"><th>Player &mdash; Market</th><th class="num">Line</th><th class="num">Best Over</th><th class="num">Best Under</th><th>Model Projection</th><th>Gap</th></tr>
         <tr><td data-label="Player — Market"><b>Sam Darnold</b> (SEA) &mdash; Rush Yards</td><td class="num" data-label="Line">7.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;105 Circa</span></td><td class="num" data-label="Best Under">&minus;111 Caesars</td><td data-label="Model Projection"><b>16.1</b> (Covers)</td><td data-label="Gap"><span class="gapfig big">+8.6 GAP &middot; ~114% OVER</span></td></tr>
         <tr><td data-label="Player — Market"><b>Javonte Williams</b> (DAL) &mdash; Rush Yards</td><td class="num" data-label="Line">57.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;108 Caesars</span></td><td class="num" data-label="Best Under">&minus;110 Circa</td><td data-label="Model Projection"><b>63</b> (Dimers)</td><td data-label="Gap"><span class="gapfig">+5.5 GAP &middot; ~10% OVER</span></td></tr>
@@ -348,14 +361,14 @@
 
     <div class="card">
       <p class="rankline">Receiving Yards &mdash; Ranked by the Gap</p>
-      <table>
+      <table class="props">
         <tr class="hrow"><th>Player &mdash; Market</th><th class="num">Line</th><th class="num">Best Over</th><th class="num">Best Under</th><th>Model Projection</th><th>Gap</th></tr>
         <tr><td data-label="Player — Market"><b>Brevyn Spann-Ford</b> (DAL) &mdash; Rec Yards</td><td class="num" data-label="Line">9.5</td><td class="num" colspan="2" data-label="Best Over / Best Under"><span class="muted">Line via Kalshi (Covers)</span></td><td data-label="Model Projection"><b>22.7</b> (Covers)</td><td data-label="Gap"><span class="gapfig big">+13.2 GAP &middot; ~139% OVER</span></td></tr>
         <tr><td data-label="Player — Market"><b>Cooper Kupp</b> (SEA) &mdash; Rec Yards</td><td class="num" data-label="Line">24.5</td><td class="num" colspan="2" data-label="Best Over / Best Under"><span class="muted">Line per FantasyDailies</span></td><td data-label="Model Projection"><b>37.8</b> (FantasyDailies)</td><td data-label="Gap"><span class="gapfig big">+13.3 GAP &middot; ~54% OVER</span></td></tr>
         <tr><td data-label="Player — Market"><b>CeeDee Lamb</b> (DAL) &mdash; Rec Yards</td><td class="num" data-label="Line">79.5</td><td class="num" colspan="2" data-label="Best Over / Best Under"><span class="muted">Line via Kalshi (Covers)</span></td><td data-label="Model Projection"><b>89</b> (Dimers) &middot; Covers: 91.1</td><td data-label="Gap"><span class="gapfig big">+9.5 GAP &middot; ~12% OVER</span></td></tr>
         <tr><td data-label="Player — Market"><b>AJ Barner</b> (SEA) &mdash; Rec Yards</td><td class="num" data-label="Line">24.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;110 Circa</span></td><td class="num" data-label="Best Under">&minus;110 Circa</td><td data-label="Model Projection"><b>32.5</b> (FantasyDailies)</td><td data-label="Gap"><span class="gapfig big">+8.0 GAP &middot; ~33% OVER</span></td></tr>
         <tr><td data-label="Player — Market"><b>George Pickens</b> (DAL) &mdash; Rec Yards</td><td class="num" data-label="Line">64.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;113 Caesars</span></td><td class="num" data-label="Best Under">&minus;113 FanDuel</td><td data-label="Model Projection"><b>65.6</b> (FantasyDailies)</td><td data-label="Gap"><span class="gapfig">+1.1 GAP &middot; ~2% OVER</span></td></tr>
-        <tr><td data-label="Player — Market"><b>Jaxon Smith-Njigba</b> (SEA) &mdash; Rec Yards</td><td class="num" data-label="Line">115.5</td><td class="num" data-label="Best Over">&minus;110 Fanatics</td><td class="num" data-label="Best Under"><span class="best">&#9733; &minus;111 DraftKings</span></td><td data-label="Model Projection"><b>115</b> (Dimers)</td><td data-label="Gap"><span class="gapfig">&minus;0.5 GAP &middot; ~0% &mdash; the line prices the season, the model prices the matchup, and for once they agree</span></td></tr>
+        <tr><td data-label="Player — Market"><b>Jaxon Smith-Njigba</b> (SEA) &mdash; Rec Yards</td><td class="num" data-label="Line">115.5</td><td class="num" data-label="Best Over">&minus;110 Fanatics</td><td class="num" data-label="Best Under"><span class="best">&#9733; &minus;111 DraftKings</span></td><td data-label="Model Projection"><b>115</b> (Dimers)</td><td data-label="Gap"><span class="gapfig">&minus;0.5 GAP &middot; ~0%</span> &mdash; the line prices the season, the model prices the matchup, and for once they agree</td></tr>
         <tr><td data-label="Player — Market"><b>Javonte Williams</b> (DAL) &mdash; Rec Yards</td><td class="num" data-label="Line">11.5</td><td class="num" data-label="Best Over">&minus;113 Bally Bet</td><td class="num" data-label="Best Under">&minus;105 Circa</td><td class="muted" data-label="Model Projection">No published projection pulled</td><td class="muted" data-label="Gap">&mdash;</td></tr>
         <tr><td data-label="Player — Market"><b>Ryan Flournoy</b> (DAL) &mdash; Rec Yards</td><td class="num" colspan="3" data-label="Line / Best Over / Best Under"><span class="muted">No verified line pulled</span></td><td data-label="Model Projection"><b>40.3</b> (FantasyDailies)</td><td class="muted" data-label="Gap">Projection only &mdash; WR3 snaps jump with Mingo and Turpin out (Section 10)</td></tr>
         <tr><td data-label="Player — Market"><b>Rashid Shaheed</b> (SEA) &mdash; Rec Yards</td><td class="num" colspan="3" data-label="Line / Best Over / Best Under"><span class="muted">No verified line pulled</span></td><td data-label="Model Projection"><b>28.9</b> (FantasyDailies)</td><td class="muted" data-label="Gap">Projection only</td></tr>
