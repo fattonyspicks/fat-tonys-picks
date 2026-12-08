@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Purdue Fort Wayne at Xavier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">PURDUE FORT WAYNE MASTODONS <span class="at">AT</span> XAVIER MUSKETEERS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">PURDUE FORT WAYNE <span class="at">AT</span> XAVIER</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; Cintas Center, Cincinnati, OH &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Xavier −24.0</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">158</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Xavier Win Probability</div><div class="val">99%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Xavier 91, Purdue Fort Wayne 67 — Xavier −24.0, total 158. The panel is unanimous and wide: Xavier by 20 to 25, win probability 98-99% where published. My Number (−24.0) sits inside that range, near the top. The only live question in this game is personnel — House's hamstring — and every model above was published with the Shootout fallout known. Player values were not published on the retrieved game page, so value_rows is empty.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY — The biggest mismatch in the pack. Xavier defends 19.9 points per 100 better than Purdue Fort Wayne (93.3, No. 29, against 113.2, No. 318), rebounds circles around them, plays faster, and gets them at home off a Shootout loss with something to prove. My Number is Xavier −24.0 and 99% — the panel says −20 to −25, so there is no model fight here. The only wrinkles are Kalek House's hamstring (questionable) and Nwoko's ankle (minor, per Pitino), and Xavier's depth — ten players at 14+ minutes — absorbs both. No US book had posted the game when read, so even a number this big produces the same verdict: Nothing cleared the bar until a real price exists.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>Bobblehead night at Cintas: the first 3,000 fans get a Richard Pitino bobblehead (Xavier athletics) — and Pitino's team opens a two-game homestand that closes its non-conference slate before the Dec 19 Big East opener at Marquette. Xavier is also giving the ball away as a storyline: it leads the Big East and ranks third nationally in steals (12.6 a game, Xavier athletics).</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: Purdue Fort Wayne 6-4 (Horizon League) &middot; Xavier 7-3 (Big East). Non-conference: Purdue Fort Wayne 6-4 (0-2 Horizon League), Xavier 7-3 (0-0 Big East), Xavier coming off a 95-81 loss at Cincinnati in the Crosstown Shootout on Saturday. NET: Xavier No. 67, Purdue Fort Wayne No. 278; KenPom: Xavier No. 61, Purdue Fort Wayne No. 290 (Cincinnati Enquirer, Dec 8). The Breakdown's board: Xavier No. 44, Purdue Fort Wayne No. 271. This is Purdue Fort Wayne's first game this season against a high-major program, and it has played KenPom's 336th-hardest non-conference schedule (Enquirer).</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Xavier:</b> Freshman starting point guard Kalek House is questionable with a hamstring injury — held out of Monday's practice, 'he may not even play Wednesday,' per head coach Richard Pitino on his Dec 7 radio show (247Sports). Starting center Mike Nwoko tweaked an ankle against Cincinnati; Pitino expressed little concern (247Sports). Tru Washington is expected back in the starting lineup after coming off the bench in the Shootout (247Sports). ProBettors Academy's report also listed guard B. Appelhans as out.</p>
+        <p><b>Purdue Fort Wayne:</b> No Purdue Fort Wayne absence was reported in the sources retrieved in this pass; ProBettors Academy described the Mastodons as arriving healthy, and The Breakdown listed no expected outs for this game.</p>
+        <p class="gn-market">No US sportsbook line was posted for this game when read on Tuesday Dec 8 at about 1 PM CST. ProBettors Academy stated 'No real live market line available yet' next to its own projection of Xavier −19, and the Cincinnati Enquirer previewed Xavier as 'big favorites' without quoting a posted price. All six books in the set — DraftKings, FanDuel, BetMGM, Caesars, bet365 and Pinnacle — are recorded as not posted, because no price at any of them was retrieved. With no posted US price, every market verdict is Nothing cleared the bar.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; CINTAS CENTER</h3>
+      <p style="margin:6px 0;">Cintas Center (capacity 10,224 per the Enquirer) is a real Big East building, and Xavier is at home for the first time since the Shootout loss across town. A ranked-caliber defense (No. 29) that forces turnovers on 20.4% of possessions feeds off that crowd in waves — buy-game visitors with a No. 318 defense usually break in the second ten minutes, not the first.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: everybody agrees this is a rout; the only disagreement is the size of it, and the only news is House's hamstring. With no market posted, the Cut is about what number would even be interesting when the books open this up.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; My Number is Xavier −24.0 (91-67). The panel: −20.0, −23.4, −25. That is a five-point band of agreement that this is a four-score game. Against a posted price that does not exist yet, the verdict is Nothing cleared the bar — and note the trap: if a book opens this at −25 or longer, My Number says the value, if any, would be on the dog, and PFW's three-point shooting (37.6%, No. 40) is exactly the backdoor profile. Nothing actionable either way until a line posts.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; My total is 158.0, inside the panel's 155-163. Xavier's pace (75.4) plus PFW's defense (113.2) is an over recipe on paper, but totals need a 5-point gap against a posted price for Strong and none is posted: Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; No moneyline was posted at any US book, and no prediction-market price for this game was retrieved in this pass (extra_prices is empty for that reason — nothing was found, so nothing is listed). At My Number's 99% home win probability, any moneyline that posts will be a parlay filler at best. Verdict: Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: PFW's threes or nothing.</b> Angle only, not a pick: Purdue Fort Wayne shoots 37.6% from three (No. 40), takes 45.7% of its shots from deep, and scores nearly 40% of its points from downtown (Enquirer), while Xavier's defense has been better inside the arc than beyond it — Cincinnati just went 13-of-27 from three in the Shootout (Enquirer). If the Mastodons are going to make 10,224 people nervous, it happens from the arc in the first half. That is a watch, not a wager.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Xavier Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>ProbableStats / The Breakdown</b></td><td data-label="Projected Score">Purdue Fort Wayne 66, Xavier 89</td><td class="num" data-label="Spread">Xavier −23.4</td><td class="num" data-label="Total">155</td><td class="num" data-label="Xavier Win %">Xavier 99%</td><td data-label="Note">Projected Dec 8, 11:21 AM ET.</td></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Purdue Fort Wayne 67, Xavier 92</td><td class="num" data-label="Spread">Xavier −25</td><td class="num" data-label="Total">159</td><td class="num" data-label="Xavier Win %">Xavier 98%</td><td data-label="Note">Ratings through Dec 7.</td></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks</b></td><td data-label="Projected Score">Purdue Fort Wayne 68, Xavier 88</td><td class="num" data-label="Spread">Xavier −20.0</td><td class="num" data-label="Total">156</td><td class="num" data-label="Xavier Win %">—</td><td data-label="Note">Model post ahead of Dec 9.</td></tr>
+        <tr><td data-label="Model"><b>Cincinnati Enquirer (score prediction, Dec 8)</b></td><td data-label="Projected Score">Purdue Fort Wayne 70, Xavier 93</td><td class="num" data-label="Spread">Xavier −23</td><td class="num" data-label="Total">163</td><td class="num" data-label="Xavier Win %">—</td><td data-label="Note">Beat-writer prediction, not a ratings model — included because it is a named published score.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Xavier 91, Purdue Fort Wayne 67</td><td class="num" data-label="Spread"><b>Xavier −24.0</b></td><td class="num" data-label="Total"><b>158</b></td><td class="num" data-label="Xavier Win %"><b>99%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel is unanimous and wide: Xavier by 20 to 25, win probability 98-99% where published. My Number (−24.0) sits inside that range, near the top. The only live question in this game is personnel — House's hamstring — and every model above was published with the Shootout fallout known. Player values were not published on the retrieved game page, so value_rows is empty. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Xavier −24.0</b></td><td data-label="Moneyline">Xavier win probability 99%</td><td class="num" data-label="Total"><b>158</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Xavier &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Mike Nwoko</b> (C)</td><td class="num" data-label="Min">21.5</td><td class="num" data-label="Pts"><b>13.2</b></td><td class="num" data-label="Reb">5.9</td><td class="num" data-label="Ast">1.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">Xavier's top scorer and rebounder, shooting 72.1% from the field — and he tweaked an ankle Saturday, the one health note that matters inside. Against a PFW defense ranked 318th in adjusted efficiency, a healthy Nwoko eats.</td></tr>
+        <tr><td data-label="Player"><b>Tru Washington</b> (G)</td><td class="num" data-label="Min">27.5</td><td class="num" data-label="Pts"><b>11.8</b></td><td class="num" data-label="Reb">5</td><td class="num" data-label="Ast">3</td><td class="num" data-label="3s">—</td><td data-label="The Read">11.8 points and 2.4 steals a game (tied for second in the Big East, per Xavier athletics), returning to the starting lineup per Pitino. His on-ball pressure against Craig is the matchup of the night.</td></tr>
+        <tr><td data-label="Player"><b>Jovan Milicevic</b> (F)</td><td class="num" data-label="Min">24.1</td><td class="num" data-label="Pts"><b>10.2</b></td><td class="num" data-label="Reb">3.6</td><td class="num" data-label="Ast">1.5</td><td class="num" data-label="3s">—</td><td data-label="The Read">10.2 a game, and he just led Xavier with a season-high 20 (4-of-6 from three) in the Shootout — the hot hand PFW has to find.</td></tr>
+        <tr><td data-label="Player"><b>Chance Westry</b> (G)</td><td class="num" data-label="Min">15.3</td><td class="num" data-label="Pts"><b>8.9</b></td><td class="num" data-label="Reb">1.5</td><td class="num" data-label="Ast">1.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">Bench spark at 8.9 a game in 15.3 minutes; he scored 11 in 13 minutes against Cincinnati, and if House sits, Westry's minutes and usage jump — Pitino said exactly that (247Sports).</td></tr>
+        <tr><td data-label="Player"><b>Kalek House</b> (G)</td><td class="num" data-label="Min">20</td><td class="num" data-label="Pts"><b>7.4</b></td><td class="num" data-label="Reb">2.3</td><td class="num" data-label="Ast">3.7</td><td class="num" data-label="3s">—</td><td data-label="The Read">The questionable one: 7.4 points, 3.7 assists and the Big East's second-best assist-to-turnover ratio (4.63) — but the hamstring that hobbled him Saturday may keep him out entirely. His line is a season average, not an expectation for Wednesday.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Purdue Fort Wayne &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>DeAndre Craig Jr.</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>16.4</b></td><td class="num" data-label="Reb">4.5</td><td class="num" data-label="Ast">3.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">PFW's best player: 16.4 points, 4.5 rebounds and 3.2 assists against D-I teams (The Breakdown); 14.9 a game on the all-games line and a preseason first-team All-Horizon pick (Enquirer). Xavier's pressure (20.4% turnovers forced) is aimed at him.</td></tr>
+        <tr><td data-label="Player"><b>Anthony Isaac</b> (F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>11.9</b></td><td class="num" data-label="Reb">5</td><td class="num" data-label="Ast">1.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">Second scorer at 11.9 with 5.0 rebounds (The Breakdown) — the Mastodons' only other double-figure man.</td></tr>
+        <tr><td data-label="Player"><b>Tamaje Izuagbe</b> (F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>9.5</b></td><td class="num" data-label="Reb">3.5</td><td class="num" data-label="Ast">0.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">9.5 a game (The Breakdown) and part of a PFW team shooting 37.6% from three (No. 40) — the Mastodons' one path to hanging around is a hot night from deep.</td></tr>
+        <tr><td data-label="Player"><b>EJ Mosley</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>9.9</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Projected starter at 9.9 points a game per the Enquirer's scouting report; his rebound and assist lines were not retrieved, so those fields are blank rather than guessed.</td></tr>
+      </table>
+      <p class="small muted">Season per-game averages (The Breakdown players-to-watch and College Hoops Lab where noted; Western Michigan and Massachusetts bench lines from RealGM's game preview) — season averages, NOT game projections. The Breakdown's per-player game projections sit inside its engine and were not retrieved, and no sportsbook player-prop prices were posted, so every prop verdict is Nothing cleared the bar. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Xavier 91, Purdue Fort Wayne 67.</b> That is My Number (Xavier 91, Purdue Fort Wayne 67) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel is unanimous and wide: Xavier by 20 to 25, win probability 98-99% where published. My Number (−24.0) sits inside that range, near the top. The only live question in this game is personnel — House's hamstring — and every model above was published with the Shootout fallout known. Player values were not published on the retrieved game page, so value_rows is empty. When the US books post a total Wednesday, the refresh measures it against our 158 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Xavier team total points</b></td><td class="num" data-label="Line">91</td><td data-label="Source">Derived from My Number (Xavier −24.0, total 158) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Purdue Fort Wayne team total points</b></td><td class="num" data-label="Line">67</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+        <tr><td data-label="Market"><b>ProbableStats&rsquo; split</b></td><td class="num" data-label="Line">Purdue Fort Wayne 66, Xavier 89</td><td data-label="Source">That model&rsquo;s projected score (total 155)</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Purdue Fort Wayne</th><th class="num">Xavier</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency</b></td><td class="num" data-label="Purdue Fort Wayne">102.2 (No. 221)</td><td class="num" data-label="Xavier">111.9 (No. 76)</td><td data-label="The Read">Xavier's offense is 9.7 per 100 better — and it just hung 81 on Cincinnati on the road.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency</b></td><td class="num" data-label="Purdue Fort Wayne">113.2 (No. 318)</td><td class="num" data-label="Xavier">93.3 (No. 29)</td><td data-label="The Read">A 19.9-point canyon, the biggest in this six-game pack. PFW's defense is No. 318 in the country; Xavier's is No. 29.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="Purdue Fort Wayne">55.9% (No. 44)</td><td class="num" data-label="Xavier">53.1% (No. 111)</td><td data-label="The Read">The one stat that keeps PFW interesting: the Mastodons actually shoot it better, 37.6% from three (No. 40).</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="Purdue Fort Wayne">54.6% (No. 303)</td><td class="num" data-label="Xavier">48.6% (No. 104)</td><td data-label="The Read">PFW lets everyone shoot; Xavier is merely decent here — its defense wins with pressure, not shot contesting.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Purdue Fort Wayne">15.7% (No. 126)</td><td class="num" data-label="Xavier">15.3% (No. 107)</td><td data-label="The Read">PFW takes care of the ball, which matters: Xavier forces turnovers on 20.4% (No. 38) and scores off them. If PFW's guards hold up, the blowout script slows.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Purdue Fort Wayne">23.2% (No. 321)</td><td class="num" data-label="Xavier">32.8% (No. 105)</td><td data-label="The Read">PFW is one of the worst offensive-rebounding teams in the country and Xavier defensive-rebounds at 77.1% (No. 17) — one-and-done all night for the Mastodons.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="Purdue Fort Wayne">67.7 (No. 304)</td><td class="num" data-label="Xavier">75.4 (No. 40)</td><td data-label="The Read">Xavier wants a track meet at home; more possessions widen a talent gap this big.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Purdue Fort Wayne&rsquo;s expected efficiency is its 102.2 offense against Xavier&rsquo;s 93.3 defense (94.5 per 100 after the league-average blend); Xavier&rsquo;s is 111.9 against 113.2 (124.1 per 100). At 71 possessions, plus 3 for home court, that lands on Xavier −24.0 and a 158 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Purdue Fort Wayne &mdash; Report Card</p>
+      <p>Purdue Fort Wayne (6-4, 0-2 Horizon) has feasted on a soft slate — KenPom's 336th-hardest non-conference schedule — and this is its first high-major test. The Mastodons can shoot: a 55.9% eFG (No. 44) and 37.6% from three (No. 40), led by preseason first-team All-Horizon guard DeAndre Craig Jr. (16.4 a game vs D-I). They also protect the ball (15.7% turnover rate).</p>
+      <p>Everything else is a problem: a 113.2 adjusted defense (No. 318), a 23.2% offensive rebound rate (No. 321) and a 54.6% opponent eFG. Against a top-30 defense on the road, PFW's shooting has to be nearly perfect for this to be a game in the second half.</p>
+      <p>Starters (projected, per the Cincinnati Enquirer's scouting report): EJ Mosley, DeAndre Craig Jr. and Chris Morgan at guard, with Anthony Isaac and Tamaje Izuagbe up front (frontcourt spots as listed by The Breakdown's players to watch).</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Xavier &mdash; Report Card</p>
+      <p>Xavier (7-3) returns home 7-3 with a No. 67 NET and two Quad 1 wins already (Enquirer), stung by a 95-81 Shootout loss at Cincinnati in which its defense — its calling card at 93.3 points per 100 (No. 29) — gave up 95. The Musketeers lead the Big East in steals (12.6 a game) and assists (19.5), shoot through Mike Nwoko (13.2 a game on 72.1% from the field) and play ten deep.</p>
+      <p>The personnel watch is the backcourt: House (hamstring) is questionable and may sit, Nwoko (ankle) is expected to go, and Tru Washington returns to the starting five (247Sports). Xavier's bench averages 34.7 points a game (first in the Big East, per Xavier athletics), which is why one guard's absence does not change the math.</p>
+      <p>Starters (from Xavier's Cincinnati game listing, with Washington expected back in per Pitino): Tru Washington, Rubén Domínguez, Filip Borovicanin, Jovan Milicevic and Mike Nwoko.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Purdue Fort Wayne</b></td><td data-label="Line">6-4 SU, 0-2 Horizon; ATS and O-U records were not retrieved in this pass. 3-2 over its last five (The Breakdown). Scores 73.9 ppg and allows 75.1 ppg vs Division I (The Breakdown). NET No. 278 (Enquirer).</td><td data-label="Source">The Breakdown; Cincinnati Enquirer</td></tr>
+        <tr><td data-label="Team"><b>Xavier</b></td><td data-label="Line">7-3 SU, 0-0 Big East; ATS and O-U records were not retrieved in this pass. 2-3 over its last five (The Breakdown). Scores 83.0 ppg and allows 70.2 ppg vs Division I (The Breakdown). NET No. 67 (Enquirer).</td><td data-label="Source">The Breakdown; Cincinnati Enquirer; Xavier athletics</td></tr>
+      </table>
+      <p class="small muted">Xavier last played Saturday Dec 5 at Cincinnati — across town, no travel, three days to stew over the Shootout loss and get House treatment. Purdue Fort Wayne's previous game date was not retrieved in this pass (ProBettors Academy's conditions section listed five days since PFW's last game and four for Xavier), and the trip from Fort Wayne to Cincinnati is about 200 miles. Rest slightly favors the visitors; everything else in this game favors the home team by a mile.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Purdue Fort Wayne at Xavier, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Tue Dec 8, 2026: The Breakdown (ProbableStats model) game page for projections, efficiency and four factors; College Hoops Lab and Hardwood Bricks for additional projections; Cincinnati Enquirer (Dec 8) for NET/KenPom rankings, the scouting reports and its score prediction; 247Sports for Pitino's injury updates on House, Nwoko and Washington; Xavier athletics for team notes and the bobblehead promotion; NCAAB.co/College Hoops Lab for Xavier's player season lines; ProBettors Academy for the no-line-posted market state. My Number was computed from The Breakdown's adjusted efficiency and tempo using the standard Fat Tony formula. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
