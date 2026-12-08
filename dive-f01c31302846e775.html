@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: The Citadel at Georgia Tech</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">THE CITADEL BULLDOGS <span class="at">AT</span> GEORGIA TECH YELLOW JACKETS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">THE CITADEL <span class="at">AT</span> GEORGIA TECH</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; McCamish Pavilion, Atlanta, GA &middot; ACC Network</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Georgia Tech −13.5</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">159.5</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Georgia Tech Win Probability</div><div class="val">89%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Georgia Tech 86, The Citadel 73 — Georgia Tech −13.5, total 159.5. Every named model has Georgia Tech winning; they split on the margin — College Hoops Lab −14, Hardwood Bricks −8.6, ProBettors −10, BetBetter −6. My Number (−13.5) sits at the top of that range with College Hoops Lab, driven by tempo: at a blended 69 possessions, Citadel's 113.9 defense leaks for 86 points in the formula build.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY: Lay the logo down and look at the ratings — Georgia Tech is 138th in the country at +0.2 net, and The Citadel is 319th at −15.0. That gap, at Tech's 74-possession tempo, is why My Number makes it Georgia Tech 86, The Citadel 73, Tech −13.5, total 159.5, Tech 89% to win. The rest of the panel is less sure about the margin (Hardwood Bricks −8.6, ProBettors −10) even while agreeing on the winner, and the prediction markets retrieved had Tech at 91-93 cents. No verified US book line was retrieved for any market, so there is no price to bet into. This is a mismatch on paper between two teams that are both, by the numbers, not very good — Tech just less so, at home, playing fast.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>The Citadel comes in trying to end a 3-game skid (NCAAB.co preview) in a buy game at an ACC building — the Bulldogs' December also includes a trip to North Carolina on Dec 21 per their published schedule, so this is the first of two ACC road swings this month.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: The Citadel 5-5 (SoCon) &middot; Georgia Tech 6-4 (ACC). Georgia Tech is 6-4 (ACC schedule page) and The Citadel is 5-5, 0-1 in the SoCon per Hardwood Bricks, on a 3-game losing skid per NCAAB.co. College Hoops Lab rates Tech No. 138 (+0.2 net) and The Citadel No. 319 (−15.0 net). NET rankings for either team were not retrieved in this pass and are not claimed.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>The Citadel:</b> No injuries reported for The Citadel in the ProBettors Academy team-conditions panel read Dec 8.</p>
+        <p><b>Georgia Tech:</b> C. Garland (G) listed questionable in the ProBettors Academy team-conditions panel read Dec 8; status not confirmed as an absence.</p>
+        <p class="gn-market">Read Tuesday Dec 8, 2026 at about 1 PM CST. No verified spread, moneyline or total from DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle was retrieved, so every book is recorded as not posted / not verified. Hardwood Bricks stated plainly on its game page: 'No line yet. SoCon lines usually post about a day ahead.' Prediction-market prices were retrieved via Snapp (Kalshi 91c and Polymarket 93c on Georgia Tech) and are carried in extra_prices as traded prices, not sportsbook lines. ProbableStats had not published a Dec 9 page for this game when read on Dec 8.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; MCCAMISH PAVILION</h3>
+      <p style="margin:6px 0;">McCamish Pavilion in Atlanta is Georgia Tech's on-campus home — listed as Hank McCamish Pavilion in the Sportradar fixture and McCamish Pavilion across the ACC schedule — a true home game, unlike the neutral-site opener in this set. Tech is at home, rested since Dec 5, and The Citadel traveled roughly 128 miles in per Hardwood Bricks' rest-and-travel panel, same time zone.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: do not let the ACC logo do the handicapping. College Hoops Lab rates Georgia Tech 138th and The Citadel 319th, and the efficiency gap is real — but Tech's own profile (+0.2 net, 107.9 defense) is a .500 team's profile. The question is never whether Tech wins; it is whether a mediocre team covers a bully's number.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; My Number is Georgia Tech −13.5. The model panel is tighter: College Hoops Lab projects 84-70 (Tech −14, in the same neighborhood), Hardwood Bricks has Tech −8.6, and the ProBettors projection is Tech −10. My Number is the high outlier because the formula's efficiency build punishes Citadel's 113.9 defense at Tech's 74-possession tempo. With no verified book spread retrieved, the spread verdict is: Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; My Number total is 159.5. Hardwood Bricks projects 157.8 and the ProBettors projection is 156 — the panel and My Number agree this is the highest-total game shape in the set because of Tech's tempo and Citadel's defense. Agreement is not a price: no verified book total was retrieved, so the total verdict is: Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; My Number puts Georgia Tech at an 89% home win, in line with the prediction markets retrieved (Kalshi 91c, Polymarket 93c on Tech) and College Hoops Lab's 87%. No verified US sportsbook moneyline was retrieved, so there is no price to lay. Moneyline verdict: Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle, not a pick: a .500 team priced like a bully.</b> Georgia Tech is only +0.2 net on the season — a .500-caliber profile — yet it is laying a big number here only because The Citadel rates 319th. The pattern to watch is pace: Tech plays at 74.0 possessions, the fastest tempo in this six-game set, against a Citadel defense ranked 314th in the Hardwood Bricks ratings. That is an angle on game shape, not a cleared pick.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Georgia Tech Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Georgia Tech 84, The Citadel 70</td><td class="num" data-label="Spread">Georgia Tech −14</td><td class="num" data-label="Total">154</td><td class="num" data-label="Georgia Tech Win %">Georgia Tech 87%</td><td data-label="Note">Ratings through Dec 7, 2026.</td></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks model</b></td><td data-label="Projected Score">Georgia Tech 83, The Citadel 75</td><td class="num" data-label="Spread">Georgia Tech −8.6</td><td class="num" data-label="Total">157.8</td><td class="num" data-label="Georgia Tech Win %">Georgia Tech 76%</td><td data-label="Note">72 projected possessions; page states no market line yet.</td></tr>
+        <tr><td data-label="Model"><b>ProBettors Academy power-rating model</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">Georgia Tech −10 (projection)</td><td class="num" data-label="Total">156</td><td class="num" data-label="Georgia Tech Win %">—</td><td data-label="Note">Projection only; page states no real live market line available yet.</td></tr>
+        <tr><td data-label="Model"><b>BetBetter model</b></td><td data-label="Projected Score">Georgia Tech 81, The Citadel 75</td><td class="num" data-label="Spread">Georgia Tech −6</td><td class="num" data-label="Total">156</td><td class="num" data-label="Georgia Tech Win %">Georgia Tech ~70%</td><td data-label="Note">Team-ratings model, not a bookmaker price.</td></tr>
+        <tr><td data-label="Model"><b>ProbableStats</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Georgia Tech Win %">—</td><td data-label="Note">Dec 9 game page not published / not retrieved Dec 8; not invented.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Georgia Tech 86, The Citadel 73</td><td class="num" data-label="Spread"><b>Georgia Tech −13.5</b></td><td class="num" data-label="Total"><b>159.5</b></td><td class="num" data-label="Georgia Tech Win %"><b>89%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">Every named model has Georgia Tech winning; they split on the margin — College Hoops Lab −14, Hardwood Bricks −8.6, ProBettors −10, BetBetter −6. My Number (−13.5) sits at the top of that range with College Hoops Lab, driven by tempo: at a blended 69 possessions, Citadel's 113.9 defense leaks for 86 points in the formula build. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Georgia Tech −13.5</b></td><td data-label="Moneyline">Georgia Tech win probability 89%</td><td class="num" data-label="Total"><b>159.5</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Snapp prediction-market panel, read Dec 8</b></td><td data-label="What It Is">Prediction-market moneyline prices</td><td data-label="The Number">Georgia Tech 91c / The Citadel 11c (Kalshi); Georgia Tech 93c (Polymarket, Novig)</td></tr>
+        <tr><td data-label="Source"><b>NCAAB.co team page</b></td><td data-label="What It Is">Model win probability</td><td data-label="The Number">Georgia Tech 76% win (NCAAB.co model)</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Georgia Tech &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Tylis Jordan</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>15.6</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Team scoring leader per BetBetter key-player stats.</td></tr>
+        <tr><td data-label="Player"><b>Jackson Fields</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">6.8</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Team rebounding leader at 6.8 per game per BetBetter key-player stats.</td></tr>
+        <tr><td data-label="Player"><b>Victor Valdes</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">3.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">Team assists leader at 3.6 per game per BetBetter key-player stats.</td></tr>
+        <tr><td data-label="Player"><b>Nasir Whitlock</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">ProBettors' scorer panel used his 2025-26 line (21.0 ppg last season); no current-season Georgia Tech average was retrieved, so no current number is shown.</td></tr>
+        <tr><td data-label="Player"><b>C. Garland</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Availability watch only: listed questionable in ProBettors' team-conditions panel; no projection offered.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">The Citadel &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Tyler Mrus</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>14.3</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season scoring average per Hardwood Bricks players-to-watch (14.3; BetBetter lists 14.6 — the two retrieved sources differ slightly and both are shown in sources). Citadel's first option.</td></tr>
+        <tr><td data-label="Player"><b>Aaron Ekwere</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>12.6</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season average per Hardwood Bricks players-to-watch.</td></tr>
+        <tr><td data-label="Player"><b>Joe Hurlburt</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>9.6</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season average per Hardwood Bricks players-to-watch.</td></tr>
+        <tr><td data-label="Player"><b>Eddrin Bronson</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Named as a Citadel guard in ProBettors' scorer panel using 2025-26 numbers (5.6 ppg last season); no current-season line retrieved, so no current number is shown.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Fifth Citadel rotation line not verified in sources retrieved; left blank rather than invented.</td></tr>
+      </table>
+      <p class="small muted">ProbableStats Dec 9 player projections were not published / not retrieved on Dec 8 and no US book prop prices were retrieved. Lines below are verified season averages from Hardwood Bricks and BetBetter player panels, labeled as season averages, not projections or book prices; fields not published in those sources are marked —. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Georgia Tech 86.45, The Citadel 73.05.</b> That is My Number (Georgia Tech 86, The Citadel 73) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> Every named model has Georgia Tech winning; they split on the margin — College Hoops Lab −14, Hardwood Bricks −8.6, ProBettors −10, BetBetter −6. My Number (−13.5) sits at the top of that range with College Hoops Lab, driven by tempo: at a blended 69 possessions, Citadel's 113.9 defense leaks for 86 points in the formula build. When the US books post a total Wednesday, the refresh measures it against our 159.5 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Georgia Tech team total points</b></td><td class="num" data-label="Line">86.45</td><td data-label="Source">Derived from My Number (Georgia Tech −13.5, total 159.5) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>The Citadel team total points</b></td><td class="num" data-label="Line">73.05</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">The Citadel</th><th class="num">Georgia Tech</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency</b></td><td class="num" data-label="The Citadel">99.0</td><td class="num" data-label="Georgia Tech">108.1</td><td data-label="The Read">College Hoops Lab: Citadel's 99.0 offense is the weakest in this six-game set.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency</b></td><td class="num" data-label="The Citadel">113.9</td><td class="num" data-label="Georgia Tech">107.9</td><td data-label="The Read">Neither defense travels well on paper; Citadel's is 314th in the Hardwood Bricks ratings.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="The Citadel">—</td><td class="num" data-label="Georgia Tech">—</td><td data-label="The Read">Team four-factor shooting lines not retrieved for either team; marked — rather than invented.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="The Citadel">—</td><td class="num" data-label="Georgia Tech">—</td><td data-label="The Read">Not retrieved.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="The Citadel">—</td><td class="num" data-label="Georgia Tech">—</td><td data-label="The Read">Not retrieved; Hardwood Bricks notes Citadel ball security was a relative bright spot last season, which is prior-year context only.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="The Citadel">—</td><td class="num" data-label="Georgia Tech">—</td><td data-label="The Read">Not retrieved; ProBettors' matchup read flags Tech's defensive rebounding vs Citadel's glass protection as the matchup edge, qualitative only.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (poss per 40)</b></td><td class="num" data-label="The Citadel">66.7</td><td class="num" data-label="Georgia Tech">74.0</td><td data-label="The Read">The widest tempo split in the set: Tech will drag a 66.7-possession team into a 74-possession game.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: The Citadel&rsquo;s expected efficiency is its 99.0 offense against Georgia Tech&rsquo;s 107.9 defense (105.9 per 100 after the league-average blend); Georgia Tech&rsquo;s is 108.1 against 113.9 (121.0 per 100). At 69 possessions, plus 3 for home court, that lands on Georgia Tech −13.5 and a 159.5 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">The Citadel &mdash; Report Card</p>
+      <p>The Citadel is 5-5 and 0-1 in the SoCon, trying to end a 3-game skid (NCAAB.co preview; Hardwood Bricks game page). The profile is the problem: a 99.0 adjusted offense and a 113.9 adjusted defense per College Hoops Lab — bottom-tier on both ends — with a slow 66.7 tempo that Georgia Tech's 74.0 pace will try to break.</p>
+      <p>Tyler Mrus (14.3 a game), Aaron Ekwere (12.6) and Joe Hurlburt (9.6) are the retrieved scoring core per Hardwood Bricks. No injuries were reported for the Bulldogs in the ProBettors team-conditions panel, and Hardwood Bricks credits three rest days and a short 128-mile trip.</p>
+      <p>Starters (from retrieved player panels; official starters not published in sources read): Tyler Mrus, Aaron Ekwere and Joe Hurlburt are the verified core; remaining spots not confirmed and not guessed.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Georgia Tech &mdash; Report Card</p>
+      <p>Georgia Tech is 6-4 in Damon Stoudamire's program build, with a +0.2 net rating, a 108.1 offense and a 107.9 defense per College Hoops Lab — the definition of a .500 team that happens to wear an ACC jersey. The retrieved form log on BetBetter shows losses to Mississippi State (90-80) and Samford (92-81) in its last-five panel, so this is a get-right spot, not a coronation.</p>
+      <p>Tylis Jordan leads the retrieved scoring at 15.6 a game, Jackson Fields the glass at 6.8 rebounds and Victor Valdes the assists at 3.6, per BetBetter's key-player stats. Guard C. Garland is listed questionable per ProBettors — the only availability flag on either side.</p>
+      <p>Starters (from retrieved player panels; official starters not published in sources read): Tylis Jordan, Jackson Fields and Victor Valdes are the verified core; remaining spots not confirmed and not guessed.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>The Citadel</b></td><td data-label="Line">5-5 SU, 0-1 SoCon; on a 3-game skid per NCAAB.co; ATS/O-U not retrieved and not claimed.</td><td data-label="Source">Hardwood Bricks game page; NCAAB.co preview</td></tr>
+        <tr><td data-label="Team"><b>Georgia Tech</b></td><td data-label="Line">6-4 SU; retrieved last-five panel on BetBetter shows losses to Mississippi State and Samford; ATS/O-U not retrieved and not claimed.</td><td data-label="Source">ACC schedule page; BetBetter preview</td></tr>
+      </table>
+      <p class="small muted">Hardwood Bricks' rest-and-travel panel gives The Citadel three rest days and 128 miles in, same time zone; ProBettors' conditions panel gives Citadel five days since its last game and Georgia Tech four — the two sources differ on the count, and both are reported here rather than reconciled by invention. Either way, neither side is on a back-to-back and travel is a short regional trip.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; The Citadel at Georgia Tech, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Tue Dec 8, 2026 (~1 PM CST): College Hoops Lab ratings and game page, Hardwood Bricks game page (model, ratings, rest/travel), ProBettors Academy matchup page, BetBetter preview, NCAAB.co team/preview pages, Snapp prediction-market panel, ACC schedule page and ESPN Press Room TV listings. ProbableStats Dec 9 page and verified US book lines were not published / not retrieved and are noted as such. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
