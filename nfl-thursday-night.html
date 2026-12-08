@@ -127,7 +127,7 @@ body{padding-bottom:78px}
 function clampPop(w){var p=w.querySelector('.dd-pop');if(!p)return;p.style.transform='translateX(-50%)';var r=p.getBoundingClientRect();var shift=0;if(r.left<8){shift=8-r.left;}else if(r.right>window.innerWidth-8){shift=(window.innerWidth-8)-r.right;}if(shift){p.style.transform='translateX(calc(-50% + '+shift+'px))';}}
 function closePops(){document.querySelectorAll('.dd-wrap.open').forEach(function(o){o.classList.remove('open');});}
 document.querySelectorAll('.dd-link').forEach(function(l){var w=l.parentElement;
-l.addEventListener('click',function(e){if(!w.classList.contains('open')){e.preventDefault();document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')});closePops();w.classList.add('open');clampPop(w);}});
+if(!window.matchMedia('(hover: hover) and (pointer: fine)').matches){l.addEventListener('click',function(e){if(!w.classList.contains('open')){e.preventDefault();document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')});closePops();w.classList.add('open');clampPop(w);}});}
 if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){w.addEventListener('mouseenter',function(){document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')});requestAnimationFrame(function(){clampPop(w);});});w.addEventListener('mouseleave',function(){w.classList.remove('open');});}
 });
 if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){document.querySelectorAll('.ftp-drop,.nav-drop').forEach(function(w){w.addEventListener('mouseenter',function(){closePops();});});}
@@ -149,8 +149,8 @@ document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mo
 </script>
 <div class="dive-bar">
   <div class="dive-bar-in">
-    <div class="db-text"><span class="db-t">THE DEEP DIVE</span><span class="db-d">One game, everything we have on it.</span></div>
-    <a class="db-btn" href="https://fattonyspicks.com/deep-dive.html">GET THE DIVE — $10</a>
+    <div class="db-text"><span class="db-t">THE DEEP DIVE</span><span class="db-d">Everything we have on every game.</span></div>
+    <a class="db-btn" href="https://fattonyspicks.com/deep-dive.html">GET THE DIVE</a>
   </div>
 </div>
 </body>
