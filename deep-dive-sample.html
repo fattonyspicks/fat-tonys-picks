@@ -131,6 +131,32 @@
      the lesson itself moved down to Section 4, at the moment of first use. */
   .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
   .navbar .toc-lbl { margin-top: 0; }
+  /* Round 17 — the "you are here" game strip: a slim sticky bar that pins to the top of the
+     viewport once the reader scrolls past the brand header and nav, so a buyer deep in a long
+     dive always sees which game they are looking at. Full-bleed across the page container,
+     near-black with a gold bottom border, in the page's Barlow Condensed voice. The kickoff
+     segment drops on narrow screens so the strip stays a single line. Sections carry a
+     scroll-margin so the nav-pill jumps land clear of the pinned strip. The strip's left end
+     carries a BACK control: it runs history.back() so each buyer returns to the page they
+     came from (their own index page — dive pages are shared per game, so the strip must
+     never hard-link one buyer's index); with no history to go back to, the control's href
+     takes them to the Deep Dive board (deep-dive.html), every buyer's common home base. */
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
   /* Round 9 — game-night strips at the foot of the cover card: inactives + line movement.
      Quiet information strips at records-line volume; gold stays reserved for the flagships. */
   .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
@@ -145,6 +171,10 @@
   .betweenus p { margin: 0; }
   @media (max-width: 640px) {
     .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
     .matchup .teams { font-size: 34px; }
     .cover-flex { flex-direction: column; text-align: center; }
     table { font-size: 15px; }
@@ -212,6 +242,22 @@
       </div>
     </div>
   </section>
+
+  <!-- Round 17 — sticky "you are here" game strip: pins to the top of the viewport once the
+       brand header and nav scroll away, so the reader never loses the game they are in.
+       BACK runs history.back() (each buyer returns to their own index page — dive pages are
+       shared per game, so it never hard-links an index); with no history, the href falls
+       back to the Deep Dive board. -->
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">DALLAS COWBOYS <span class="at">AT</span> SEATTLE SEAHAWKS</span><span class="gs-when"> &middot; MON DEC 7 &middot; 7:15 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
 
   <!-- ============ 1. COVER CARD ============ -->
   <section id="sec-cover">
