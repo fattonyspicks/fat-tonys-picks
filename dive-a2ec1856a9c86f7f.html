@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: James Madison at North Carolina A&T</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">JAMES MADISON DUKES <span class="at">AT</span> NORTH CAROLINA A&T AGGIES</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">JAMES MADISON <span class="at">AT</span> NORTH CAROLINA A&T</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; Ellis Corbett Sports Center, Greensboro, NC &middot; FloSports (FloCollege)</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">James Madison −1.0</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">155</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">North Carolina A&T Win Probability</div><div class="val">47%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it North Carolina A&T 77, James Madison 78 — James Madison −1.0, total 155. The panel genuinely splits: College Hoops Lab (73-72), GordStats (74-69) and BetBetter (75-73) all shade James Madison on the road, while NCAAB.co's win chance (58%) favors North Carolina A&T at home. My Number lands with the James Madison group at -1.0 but with a much higher total (155.0 vs the panel's 143-148) — the efficiency blend credits A&T's extreme free-throw rate with points the other models do not. Nobody in the panel makes either team a real favorite, which is what a coin-flip game looks like before a market exists.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            This is a coin flip wearing a favorite's clothes. James Madison has the best player (Brandon Lee, 19.0 a night on 61.7 true shooting) and the better offense, but it walks into a building where A&T is 5-0, against a defense that guards the shot (44.4% opponent eFG%), forces turnovers (20.4%) and shoots free throws at a 57.9 rate. My Number shades the Dukes by 1.0 even after home court — and the models split both ways, which tells you nobody actually knows. No US book had posted a price as of Tuesday, so nothing clears the bar in any market. If a line posts Wednesday, the foul-line gap is the first thing to check it against.</div>
+          
+          <p class="small muted" style="margin-top:10px;">Records: James Madison 6-4 (Sun Belt Conference, 0-0) &middot; North Carolina A&T 6-2 (Coastal Athletic Association, 0-0). College Hoops Lab ratings: James Madison No. 153, North Carolina A&T No. 227 of 365. James Madison has lost two straight (at Elon in overtime, then Longwood 79-81 on Dec 6); A&T has won its last five on the school's cumulative sheet, including 72-41 at Maryland Eastern Shore on Dec 5. A&T is 5-0 at home per BetBetter; James Madison is 2-2 on the road. Strength of schedule is the asterisk on A&T's record: 365th — the softest in the country — per College Hoops Lab. NET rankings were not retrieved for either team on this run, so none are printed.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>James Madison:</b> No injury or absence report for James Madison was retrieved from Covers, team news or the previews checked on this run (Dec 8). No absence is confirmed; the rotation in Section 4 is the full one College Hoops Lab tracks.</p>
+        <p><b>North Carolina A&T:</b> No injury or absence report for North Carolina A&T was retrieved from Covers, team news or the previews checked on this run (Dec 8). No absence is confirmed. Note College Hoops Lab's A&T averages cover 5 Division I games while the school's cumulative stats cover 9 games — a sample note, not an availability flag.</p>
+        <p class="gn-market">Read Tuesday, Dec 8, 2026 at about 1 PM CST: no US sportsbook line for this game was verified at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle, and no prediction-market price for this game was retrieved either. Every number in the model panel is a published model projection (College Hoops Lab 73-72 James Madison, GordStats 74-69 James Madison, BetBetter 75-73 James Madison, NCAAB.co win chance 58% A&T) — projections, not prices. A note on records: College Hoops Lab lists A&T at 6-2 in Division I games, while BetBetter's form page and the school's cumulative statistics cover 9 games and show 7-2 overall; both are reported in this pack with their sources named rather than blended. With no posted price, no market in this game can be measured against the bar on this run.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; ELLIS CORBETT SPORTS CENTER</h3>
+      <p style="margin:6px 0;">The Ellis Corbett Sports Center (Corbett Sports Center) in Greensboro, North Carolina is North Carolina A&T's on-campus home, and the Aggies have defended it: 5-0 at home per BetBetter's form split, part of a 6-2 start (7-2 counting all games on the school's cumulative sheet). It is an HBCU gym with a real home crowd, and a James Madison team that is 2-2 on the road walks into the loudest version of it on a Wednesday night. The 3 points in My Number for home court is the standard allowance — A&T's unbeaten home mark is the argument it could be worth more here, and the formula notes it rather than bending for it.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>This is the closest game in the batch on paper and the books have not touched it: no spread, total or moneyline posted at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle when checked Tuesday. The models cannot agree on a favorite — College Hoops Lab and My Number shade James Madison, NCAAB.co's win chance shades A&T — and that disagreement is exactly why a posted price matters. Without one, every market verdict on this page is the same honest sentence.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; Nothing cleared the bar. My Number actually favors the road team — James Madison −1.0 after the home-court adjustment — while College Hoops Lab makes it James Madison by 1 and GordStats by about 5 (74-69). A spread pick needs a 3-point gap against a posted market number, and no book has posted one. If Wednesday hangs A&T as a multi-point home favorite, James Madison becomes the side the math points at; until a price exists, that is a note for the refresh, not a pick.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; Nothing cleared the bar. My Number totals 155.0 against College Hoops Lab's 145 (73-72 in 68 possessions) — a 10-point model-versus-model spread, the widest kind of disagreement, driven by A&T's 57.9 free-throw rate inflating expected scoring in the efficiency blend. Totals here need a 5-point gap against a posted total. No book has posted a total, so the disagreement gets documented and left alone.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; Nothing cleared the bar. The win chances are a coin flip with a thumb on the scale: College Hoops Lab 52% James Madison, GordStats 66% James Madison, NCAAB.co 58% North Carolina A&T, and My Number 47% for the home team — which is 53% for James Madison. Models splitting both ways around 50% is the definition of no moneyline edge, and there is no US book moneyline posted to price one against anyway.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>A&T lives at the foul line.</b> Labeled an angle, not a pick: North Carolina A&T's free-throw rate is 57.9 per College Hoops Lab — an enormous number — against a James Madison defense that allows a 30.6 rate. The Aggies live at the line at home, and that is the kind of quiet edge that keeps a home underdog (or short favorite, depending on Wednesday's post) in a one-possession game. No US price exists yet, so it stays research.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">North Carolina A&T Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">James Madison 73, North Carolina A&T 72</td><td class="num" data-label="Spread">James Madison -1</td><td class="num" data-label="Total">145</td><td class="num" data-label="North Carolina A&T Win %">48%</td><td data-label="Note">Opponent-adjusted ratings; 68 possessions; ratings as of Dec 7</td></tr>
+        <tr><td data-label="Model"><b>GordStats</b></td><td data-label="Projected Score">James Madison 74, North Carolina A&T 69</td><td class="num" data-label="Spread">James Madison -5</td><td class="num" data-label="Total">143</td><td class="num" data-label="North Carolina A&T Win %">34%</td><td data-label="Note">Projection listed on James Madison's schedule page; win chance from the visiting side</td></tr>
+        <tr><td data-label="Model"><b>BetBetter model</b></td><td data-label="Projected Score">James Madison 75, North Carolina A&T 73</td><td class="num" data-label="Spread">James Madison -2</td><td class="num" data-label="Total">148</td><td class="num" data-label="North Carolina A&T Win %">40%</td><td data-label="Note">Site model projection, not a book price</td></tr>
+        <tr><td data-label="Model"><b>NCAAB.co model</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="North Carolina A&T Win %">58%</td><td data-label="Note">Win chance only; the one model in the panel that favors the home team</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">North Carolina A&T 77, James Madison 78</td><td class="num" data-label="Spread"><b>James Madison −1.0</b></td><td class="num" data-label="Total"><b>155</b></td><td class="num" data-label="North Carolina A&T Win %"><b>47%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel genuinely splits: College Hoops Lab (73-72), GordStats (74-69) and BetBetter (75-73) all shade James Madison on the road, while NCAAB.co's win chance (58%) favors North Carolina A&T at home. My Number lands with the James Madison group at -1.0 but with a much higher total (155.0 vs the panel's 143-148) — the efficiency blend credits A&T's extreme free-throw rate with points the other models do not. Nobody in the panel makes either team a real favorite, which is what a coin-flip game looks like before a market exists. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>James Madison −1.0</b></td><td data-label="Moneyline">North Carolina A&T win probability 47%</td><td class="num" data-label="Total"><b>155</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8 (~1 PM CST)</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8; no reference line retrieved</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">North Carolina A&T &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Ponce James</b> (G)</td><td class="num" data-label="Min">30</td><td class="num" data-label="Pts"><b>13</b></td><td class="num" data-label="Reb">2.2</td><td class="num" data-label="Ast">4.9</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (school cumulative statistics via NCATaggies.com, 9 games; College Hoops Lab's 5-game D1 line is 14.2 points, 4.6 assists). Scores, distributes (team-best assists) and defends — 23 steals in 9 games on the school sheet.</td></tr>
+        <tr><td data-label="Player"><b>Danny Delgardo III</b> (G)</td><td class="num" data-label="Min">26.1</td><td class="num" data-label="Pts"><b>11.1</b></td><td class="num" data-label="Reb">3.7</td><td class="num" data-label="Ast">2.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (school cumulative statistics, 9 games). Second scorer; 16 made threes on the school sheet, the Aggies' main perimeter threat in this five.</td></tr>
+        <tr><td data-label="Player"><b>Will Felton</b> (C)</td><td class="num" data-label="Min">23.4</td><td class="num" data-label="Pts"><b>10.8</b></td><td class="num" data-label="Reb">7.8</td><td class="num" data-label="Ast">0.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (school cumulative statistics, 9 games). The interior: 7.8 rebounds, 10 blocks, and a free-throw magnet (60 attempts in 9 games) on a team that lives at the line — though he converts only 51.7% of them.</td></tr>
+        <tr><td data-label="Player"><b>Vasileios Pourlidas</b> (G)</td><td class="num" data-label="Min">21.2</td><td class="num" data-label="Pts"><b>7.6</b></td><td class="num" data-label="Reb">1</td><td class="num" data-label="Ast">1.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab, D1 games). The efficiency outlier — 71.6 true shooting — in a 21-minute role.</td></tr>
+        <tr><td data-label="Player"><b>Saxton Simley</b> (F)</td><td class="num" data-label="Min">18.6</td><td class="num" data-label="Pts"><b>6.6</b></td><td class="num" data-label="Reb">4</td><td class="num" data-label="Ast">0.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab, D1 games). Frontcourt depth scoring behind Felton.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">James Madison &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Brandon Lee</b> (G)</td><td class="num" data-label="Min">26.9</td><td class="num" data-label="Pts"><b>19</b></td><td class="num" data-label="Reb">2.7</td><td class="num" data-label="Ast">1.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). The best player in this game: 19.0 points on 61.7 true shooting at 32.0 usage. Everything James Madison does runs through him.</td></tr>
+        <tr><td data-label="Player"><b>Adrian Myers</b> (G)</td><td class="num" data-label="Min">26.8</td><td class="num" data-label="Pts"><b>11.4</b></td><td class="num" data-label="Reb">5.9</td><td class="num" data-label="Ast">1.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Second scorer and a real rebounder for a guard (5.9 a game).</td></tr>
+        <tr><td data-label="Player"><b>K.J. Windham</b> (G)</td><td class="num" data-label="Min">29.3</td><td class="num" data-label="Pts"><b>11.3</b></td><td class="num" data-label="Reb">3.6</td><td class="num" data-label="Ast">3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). The lead guard — team-best 3.0 assists — whose ball security (team 16.1% turnover rate) matters against an A&T team that forces 20.4%.</td></tr>
+        <tr><td data-label="Player"><b>Garrett Sundra</b> (F)</td><td class="num" data-label="Min">25.9</td><td class="num" data-label="Pts"><b>9</b></td><td class="num" data-label="Reb">6</td><td class="num" data-label="Ast">1.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). The efficiency piece: 67.2 true shooting on low usage (14.7).</td></tr>
+        <tr><td data-label="Player"><b>Preston Fowler</b> (F)</td><td class="num" data-label="Min">30.8</td><td class="num" data-label="Pts"><b>7.2</b></td><td class="num" data-label="Reb">8</td><td class="num" data-label="Ast">1.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Most minutes on the team and the glass leader (8.0 rebounds) — a low-usage big whose value is possessions, not points.</td></tr>
+      </table>
+      <p class="small muted">ProbableStats player projections and player values were not retrieved for this game on this run, so no ProbableStats projection is printed. The player lines below are verified 2026-27 season per-game averages from College Hoops Lab team pages (Division I games) and, for North Carolina A&T's top three, the school's cumulative statistics via NCATaggies.com (9 games) — season averages, not game projections, with the source named on each read. Made threes per game were not published for both sources on a like-for-like basis, so that column is marked with a dash rather than filled in. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: North Carolina A&T 77, James Madison 78.</b> That is My Number (North Carolina A&T 77, James Madison 78) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel genuinely splits: College Hoops Lab (73-72), GordStats (74-69) and BetBetter (75-73) all shade James Madison on the road, while NCAAB.co's win chance (58%) favors North Carolina A&T at home. My Number lands with the James Madison group at -1.0 but with a much higher total (155.0 vs the panel's 143-148) — the efficiency blend credits A&T's extreme free-throw rate with points the other models do not. Nobody in the panel makes either team a real favorite, which is what a coin-flip game looks like before a market exists. When the US books post a total Wednesday, the refresh measures it against our 155 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>North Carolina A&T team total points</b></td><td class="num" data-label="Line">77</td><td data-label="Source">Derived from My Number (James Madison −1.0, total 155) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>James Madison team total points</b></td><td class="num" data-label="Line">78</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">James Madison</th><th class="num">North Carolina A&T</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency (per 100)</b></td><td class="num" data-label="James Madison">107.9 (147th)</td><td class="num" data-label="North Carolina A&T">102.4 (252nd)</td><td data-label="The Read">James Madison's offense is the best unit in the game, carried by Brandon Lee's 19.0 points a night. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency (per 100, lower is better)</b></td><td class="num" data-label="James Madison">109.0 (196th)</td><td class="num" data-label="North Carolina A&T">109.2 (203rd)</td><td data-label="The Read">Statistically identical defenses — neither stops anybody, neither is a disaster. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="James Madison">50.1% (allows 48.9%)</td><td class="num" data-label="North Carolina A&T">46.7% (allows 44.4%)</td><td data-label="The Read">A&T shoots it worse and guards the shot far better: opponents shoot just 44.4% effective against the Aggies. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent effective FG%</b></td><td class="num" data-label="James Madison">48.9%</td><td class="num" data-label="North Carolina A&T">44.4%</td><td data-label="The Read">The Aggies' shot defense is the best single number in this matchup and the reason a 6-2 team with the nation's softest schedule (365th, per College Hoops Lab) still rates a live home team.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="James Madison">16.1% (forces 14.9%)</td><td class="num" data-label="North Carolina A&T">17.5% (forces 20.4%)</td><td data-label="The Read">A&T forces turnovers on a fifth of trips (20.4%) while James Madison barely forces any (14.9%). Possession theft is the Aggies' second path. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="James Madison">34.3% (allows 31.5%)</td><td class="num" data-label="North Carolina A&T">35.1% (allows 36.3%)</td><td data-label="The Read">Both teams crash, both teams leak. Second chances should be plentiful on both ends. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="James Madison">68.6 (210th)</td><td class="num" data-label="North Carolina A&T">68.2 (238th)</td><td data-label="The Read">Nearly identical, mid-pack pace. My Number uses 67 possessions. Source: College Hoops Lab.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: James Madison&rsquo;s expected efficiency is its 107.9 offense against North Carolina A&T&rsquo;s 109.2 defense (116.1 per 100 after the league-average blend); North Carolina A&T&rsquo;s is 102.4 against 109 (110.4 per 100). At 67 possessions, plus 3 for home court, that lands on James Madison −1.0 and a 155 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">James Madison &mdash; Report Card</p>
+      <p>James Madison is 6-4 out of the Sun Belt with the best player in this game and a wobble in its step: the Dukes have dropped two straight, 70-78 in overtime at Elon and 79-81 to Longwood at home on Dec 6, after a six-game run that included a 70-52 win at Towson and an 80-89 loss at Kentucky that was competitive deep into the night. The offense (107.9 adjusted, 147th) is the identity — Brandon Lee (19.0 points, 61.7 TS%) at 32.0 usage, with Adrian Myers and K.J. Windham as the second wave — and the glass work (34.3% offensive rebounding) creates the extra chances the shooting (50.1 eFG%) does not always cash.</p>
+      <p>The Dukes' problem on the road is the other end: a 109.0 adjusted defense that forces turnovers on only 14.9% of possessions does not travel well into a building where the home team forces 20.4% and shoots a mountain of free throws. James Madison protects the ball (16.1%) — that, more than Lee's scoring, is the matchup stat that decides whether the favorite-on-paper wins this.</p>
+      <p>Projected starters (by minutes, College Hoops Lab season averages — not a confirmed lineup): Preston Fowler (F), K.J. Windham (G), Brandon Lee (G), Adrian Myers (G), Garrett Sundra (F).</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">North Carolina A&T &mdash; Report Card</p>
+      <p>North Carolina A&T is 6-2 in Division I games (7-2 across all nine games on the school's cumulative sheet) and unbeaten at home, and the honest read requires the asterisk up front: College Hoops Lab rates the Aggies' schedule 365th, the softest in Division I, with wins over Warren Wilson, Cheyney and Washington Adventist padding the mark. What is real underneath it: a shot defense that holds opponents to 44.4% effective, a turnover-forcing defense (20.4%), and a free-throw rate (57.9) that manufactures points when the half-court offense (102.4, 252nd) stalls.</p>
+      <p>Ponce James (13.0 points, 4.9 assists on the school sheet) runs everything, Will Felton (10.8 points, 7.8 rebounds) is the interior and the foul magnet, and Danny Delgardo III (11.1 points) is the second scorer. The step up in class is the question — the two real tests so far, at Ohio (70-80) and at East Carolina (67-72), were both losses, albeit respectable ones. James Madison is the best team to walk into Corbett this season.</p>
+      <p>Projected starters (RealGM depth chart, last-five basis): Ponce James (G), Danny Delgardo III (G), Shane Lancaster (G/F), Matthew Webster (F), Will Felton (C).</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>James Madison</b></td><td data-label="Line">6-4 SU; 79.7 points per game and 79.7 allowed per NCAAB.co (rating No. 113 on that site); College Hoops Lab net rating -1.1 (153rd)</td><td data-label="Source">NCAAB.co / College Hoops Lab, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>James Madison</b></td><td data-label="Line">Last five: W at Towson, W vs Virginia Lynchburg, W vs Charleston Southern, W vs William & Mary, then L at Elon (OT) and L vs Longwood to close — 4-2 across the six most recent results listed</td><td data-label="Source">College Hoops Lab results, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>North Carolina A&T</b></td><td data-label="Line">6-2 SU in Division I games (7-2 in 9 games on the school sheet); 5-0 at home; College Hoops Lab net rating -6.8 (227th), strength of schedule 365th</td><td data-label="Source">College Hoops Lab / NCATaggies.com / BetBetter, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>North Carolina A&T</b></td><td data-label="Line">79.0 points per game on the school cumulative sheet, with a 57.9 free-throw rate and 44.4% opponent eFG% per College Hoops Lab</td><td data-label="Source">NCATaggies.com / College Hoops Lab, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>Both</b></td><td data-label="Line">NET rankings and ATS/O-U records not retrieved on this run — not printed rather than estimated</td><td data-label="Source">This run's searches, Dec 8</td></tr>
+      </table>
+      <p class="small muted">Both teams last played over the weekend — James Madison lost to Longwood on Sunday, Dec 6, and North Carolina A&T won at Maryland Eastern Shore on Saturday, Dec 5 — so the Aggies hold one extra day of rest, and they spend it at home. James Madison travels from Harrisonburg, Virginia to Greensboro, North Carolina, a manageable trip by this slate's standards, for a 6 PM CST (7 PM ET) tip on FloSports/FloCollege. No back-to-back is involved for either side; the rest edge is small, real, and already inside the standard home-court allowance rather than added to it.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; James Madison at North Carolina A&T, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources for this pack, all read Tue Dec 8, 2026: College Hoops Lab (game page and both team pages — adjusted efficiency, tempo, four factors, records and season per-game player averages); North Carolina A&T's cumulative statistics via NCATaggies.com (9-game player averages); GordStats (projection on James Madison's schedule page); BetBetter and NCAAB.co (model projections, win chances and form splits); RealGM (A&T depth chart). ProbableStats and Covers pages for this game were not retrieved on this run, and no US sportsbook line had posted at any checked book when read. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
