@@ -143,6 +143,23 @@
     .cols .tp-mag { width: 66px; }
     .cols .tp-mag .pct { font-size: 18px; }
     #sec-props .sec-head h2, #sec-defense .sec-head h2, #sec-totals .sec-head h2, #sec-kickers .sec-head h2, #sec-specials .sec-head h2, #sec-combos .sec-head h2, #sec-personnel .sec-head h2 { font-size: 23px; }
+
+    /* Round 15 — phone table reflow: at phone width every data table restacks.
+       Each row becomes a mini-card and each cell prints its column label above
+       its value, so the full row reads top-to-bottom with zero sideways
+       scrolling and nothing dropped. Desktop rendering is untouched. */
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+    table .gapfig { white-space: normal; }
   }
 </style>
 </head>
@@ -282,13 +299,13 @@
     <div class="sec-head"><h2>3 &middot; Game Lines &mdash; Verified Board Numbers</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
     <div class="card">
       <table>
-        <tr><th>Book</th><th>Spread</th><th class="num">Price</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
-        <tr style="background:rgba(201,162,39,.14);"><td><b style="color:#e8bc3a;">MY NUMBER</b></td><td><b>SEA &minus;5.0</b></td><td class="num">&mdash;</td><td>Win probability 63%</td><td class="num"><b>50.5</b></td><td>Our number against the market's &mdash; the gap is the whole game</td></tr>
-        <tr><td><b>DraftKings</b></td><td>SEA &minus;6</td><td class="num">&minus;112</td><td>SEA &minus;274</td><td class="num">51.5</td><td>Was &minus;7 on Sunday &mdash; the weekend money backed Dallas</td></tr>
-        <tr><td><b>FanDuel</b></td><td>SEA &minus;6.5</td><td class="num">&minus;105</td><td>SEA &minus;275</td><td class="num">51.5</td><td>Best Dallas number on the board: +6.5</td></tr>
-        <tr><td><b>BetMGM</b></td><td>SEA &minus;6</td><td class="num">&minus;112</td><td>&mdash;</td><td class="num">52</td><td>The only 52 on the board</td></tr>
-        <tr><td><b>Caesars</b></td><td>SEA &minus;6.5</td><td class="num">&minus;109</td><td>&mdash;</td><td class="num">51.5</td><td>&mdash;</td></tr>
-        <tr><td><b>bet365</b></td><td>SEA &minus;6.5</td><td class="num">&minus;111</td><td>DAL +250</td><td class="num">51.5</td><td>The only Dallas moneyline price on the board</td></tr>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th class="num">Price</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>SEA &minus;5.0</b></td><td class="num" data-label="Price">&mdash;</td><td data-label="Moneyline">Win probability 63%</td><td class="num" data-label="Total"><b>50.5</b></td><td data-label="Note">Our number against the market's &mdash; the gap is the whole game</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread">SEA &minus;6</td><td class="num" data-label="Price">&minus;112</td><td data-label="Moneyline">SEA &minus;274</td><td class="num" data-label="Total">51.5</td><td data-label="Note">Was &minus;7 on Sunday &mdash; the weekend money backed Dallas</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread">SEA &minus;6.5</td><td class="num" data-label="Price">&minus;105</td><td data-label="Moneyline">SEA &minus;275</td><td class="num" data-label="Total">51.5</td><td data-label="Note">Best Dallas number on the board: +6.5</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread">SEA &minus;6</td><td class="num" data-label="Price">&minus;112</td><td data-label="Moneyline">&mdash;</td><td class="num" data-label="Total">52</td><td data-label="Note">The only 52 on the board</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread">SEA &minus;6.5</td><td class="num" data-label="Price">&minus;109</td><td data-label="Moneyline">&mdash;</td><td class="num" data-label="Total">51.5</td><td data-label="Note">&mdash;</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread">SEA &minus;6.5</td><td class="num" data-label="Price">&minus;111</td><td data-label="Moneyline">DAL +250</td><td class="num" data-label="Total">51.5</td><td data-label="Note">The only Dallas moneyline price on the board</td></tr>
       </table>
       <p class="small muted">Lines from the official Fat Tony's Picks Monday Night board &mdash; verified Mon Dec 7, 11:42 AM CST. My Number: Seattle &minus;5.0 &middot; My Total: 50.5 &middot; Seattle win probability 63%.</p>
     </div>
@@ -309,9 +326,9 @@
     <div class="card">
       <p class="rankline">Passing Yards &mdash; Ranked by the Gap</p>
       <table>
-        <tr><th>Player &mdash; Market</th><th class="num">Line</th><th class="num">Best Over</th><th class="num">Best Under</th><th>Model Projection</th><th>Gap</th></tr>
-        <tr><td><b>Dak Prescott</b> (DAL) &mdash; Pass Yards</td><td class="num">252.5</td><td class="num"><span class="best">&#9733; &minus;113 FanDuel</span></td><td class="num">&minus;113 Caesars</td><td><b>265</b> (Dimers, updated today) &middot; Covers: 258.7</td><td><span class="gapfig">+12.5 GAP &middot; ~5% OVER</span></td></tr>
-        <tr><td><b>Sam Darnold</b> (SEA) &mdash; Pass Yards</td><td class="num">245.5</td><td class="num">&minus;110 Circa</td><td class="num"><span class="best">&#9733; &minus;110 Circa</span></td><td><b>239</b> (Dimers)</td><td><span class="gapfig">&minus;6.5 GAP &middot; ~3% UNDER</span></td></tr>
+        <tr class="hrow"><th>Player &mdash; Market</th><th class="num">Line</th><th class="num">Best Over</th><th class="num">Best Under</th><th>Model Projection</th><th>Gap</th></tr>
+        <tr><td data-label="Player — Market"><b>Dak Prescott</b> (DAL) &mdash; Pass Yards</td><td class="num" data-label="Line">252.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;113 FanDuel</span></td><td class="num" data-label="Best Under">&minus;113 Caesars</td><td data-label="Model Projection"><b>265</b> (Dimers, updated today) &middot; Covers: 258.7</td><td data-label="Gap"><span class="gapfig">+12.5 GAP &middot; ~5% OVER</span></td></tr>
+        <tr><td data-label="Player — Market"><b>Sam Darnold</b> (SEA) &mdash; Pass Yards</td><td class="num" data-label="Line">245.5</td><td class="num" data-label="Best Over">&minus;110 Circa</td><td class="num" data-label="Best Under"><span class="best">&#9733; &minus;110 Circa</span></td><td data-label="Model Projection"><b>239</b> (Dimers)</td><td data-label="Gap"><span class="gapfig">&minus;6.5 GAP &middot; ~3% UNDER</span></td></tr>
       </table>
       <p class="small muted">The board's morning pairing had these lines at 257.5 and 242.5 &mdash; by the afternoon pull both had slid toward the models. Lines move; that's why every price in this pack carries its pull time. The Cut's angle lives on the first row, with its warning label attached.</p>
     </div>
@@ -319,29 +336,29 @@
     <div class="card">
       <p class="rankline">Rushing Yards &mdash; Ranked by the Gap</p>
       <table>
-        <tr><th>Player &mdash; Market</th><th class="num">Line</th><th class="num">Best Over</th><th class="num">Best Under</th><th>Model Projection</th><th>Gap</th></tr>
-        <tr><td><b>Sam Darnold</b> (SEA) &mdash; Rush Yards</td><td class="num">7.5</td><td class="num"><span class="best">&#9733; &minus;105 Circa</span></td><td class="num">&minus;111 Caesars</td><td><b>16.1</b> (Covers)</td><td><span class="gapfig big">+8.6 GAP &middot; ~114% OVER</span></td></tr>
-        <tr><td><b>Javonte Williams</b> (DAL) &mdash; Rush Yards</td><td class="num">57.5</td><td class="num"><span class="best">&#9733; &minus;108 Caesars</span></td><td class="num">&minus;110 Circa</td><td><b>63</b> (Dimers)</td><td><span class="gapfig">+5.5 GAP &middot; ~10% OVER</span></td></tr>
-        <tr><td><b>Zach Charbonnet</b> (SEA) &mdash; Rush Yards</td><td class="num">79.5</td><td class="num"><span class="best">&#9733; &minus;110 Circa</span></td><td class="num">&minus;110 Circa</td><td><b>84</b> (Dimers) &middot; Covers: 89.4</td><td><span class="gapfig">+4.5 GAP &middot; ~6% OVER</span></td></tr>
-        <tr><td><b>Dak Prescott</b> (DAL) &mdash; Rush Yards</td><td class="num">9.5</td><td class="num">&minus;105 Circa</td><td class="num">&minus;112 Caesars</td><td class="muted">No published projection pulled</td><td class="muted">&mdash;</td></tr>
-        <tr><td><b>Emanuel Wilson</b> (SEA) &mdash; Rush Yards</td><td class="num">20.5</td><td class="num">&minus;110 Fanatics</td><td class="num">&minus;109 DraftKings</td><td class="muted">No published projection pulled &mdash; he's the No. 2 back (Section 10)</td><td class="muted">&mdash;</td></tr>
-        <tr><td><b>Jashaun Corbin</b> (DAL) &mdash; Rush Yards</td><td class="num">5.5</td><td class="num">&minus;115 ESPN BET</td><td class="num">+105 Fanatics</td><td class="muted">No published projection pulled</td><td class="muted">&mdash;</td></tr>
+        <tr class="hrow"><th>Player &mdash; Market</th><th class="num">Line</th><th class="num">Best Over</th><th class="num">Best Under</th><th>Model Projection</th><th>Gap</th></tr>
+        <tr><td data-label="Player — Market"><b>Sam Darnold</b> (SEA) &mdash; Rush Yards</td><td class="num" data-label="Line">7.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;105 Circa</span></td><td class="num" data-label="Best Under">&minus;111 Caesars</td><td data-label="Model Projection"><b>16.1</b> (Covers)</td><td data-label="Gap"><span class="gapfig big">+8.6 GAP &middot; ~114% OVER</span></td></tr>
+        <tr><td data-label="Player — Market"><b>Javonte Williams</b> (DAL) &mdash; Rush Yards</td><td class="num" data-label="Line">57.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;108 Caesars</span></td><td class="num" data-label="Best Under">&minus;110 Circa</td><td data-label="Model Projection"><b>63</b> (Dimers)</td><td data-label="Gap"><span class="gapfig">+5.5 GAP &middot; ~10% OVER</span></td></tr>
+        <tr><td data-label="Player — Market"><b>Zach Charbonnet</b> (SEA) &mdash; Rush Yards</td><td class="num" data-label="Line">79.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;110 Circa</span></td><td class="num" data-label="Best Under">&minus;110 Circa</td><td data-label="Model Projection"><b>84</b> (Dimers) &middot; Covers: 89.4</td><td data-label="Gap"><span class="gapfig">+4.5 GAP &middot; ~6% OVER</span></td></tr>
+        <tr><td data-label="Player — Market"><b>Dak Prescott</b> (DAL) &mdash; Rush Yards</td><td class="num" data-label="Line">9.5</td><td class="num" data-label="Best Over">&minus;105 Circa</td><td class="num" data-label="Best Under">&minus;112 Caesars</td><td class="muted" data-label="Model Projection">No published projection pulled</td><td class="muted" data-label="Gap">&mdash;</td></tr>
+        <tr><td data-label="Player — Market"><b>Emanuel Wilson</b> (SEA) &mdash; Rush Yards</td><td class="num" data-label="Line">20.5</td><td class="num" data-label="Best Over">&minus;110 Fanatics</td><td class="num" data-label="Best Under">&minus;109 DraftKings</td><td class="muted" data-label="Model Projection">No published projection pulled &mdash; he's the No. 2 back (Section 10)</td><td class="muted" data-label="Gap">&mdash;</td></tr>
+        <tr><td data-label="Player — Market"><b>Jashaun Corbin</b> (DAL) &mdash; Rush Yards</td><td class="num" data-label="Line">5.5</td><td class="num" data-label="Best Over">&minus;115 ESPN BET</td><td class="num" data-label="Best Under">+105 Fanatics</td><td class="muted" data-label="Model Projection">No published projection pulled</td><td class="muted" data-label="Gap">&mdash;</td></tr>
       </table>
     </div>
 
     <div class="card">
       <p class="rankline">Receiving Yards &mdash; Ranked by the Gap</p>
       <table>
-        <tr><th>Player &mdash; Market</th><th class="num">Line</th><th class="num">Best Over</th><th class="num">Best Under</th><th>Model Projection</th><th>Gap</th></tr>
-        <tr><td><b>Brevyn Spann-Ford</b> (DAL) &mdash; Rec Yards</td><td class="num">9.5</td><td class="num" colspan="2"><span class="muted">Line via Kalshi (Covers)</span></td><td><b>22.7</b> (Covers)</td><td><span class="gapfig big">+13.2 GAP &middot; ~139% OVER</span></td></tr>
-        <tr><td><b>Cooper Kupp</b> (SEA) &mdash; Rec Yards</td><td class="num">24.5</td><td class="num" colspan="2"><span class="muted">Line per FantasyDailies</span></td><td><b>37.8</b> (FantasyDailies)</td><td><span class="gapfig big">+13.3 GAP &middot; ~54% OVER</span></td></tr>
-        <tr><td><b>CeeDee Lamb</b> (DAL) &mdash; Rec Yards</td><td class="num">79.5</td><td class="num" colspan="2"><span class="muted">Line via Kalshi (Covers)</span></td><td><b>89</b> (Dimers) &middot; Covers: 91.1</td><td><span class="gapfig big">+9.5 GAP &middot; ~12% OVER</span></td></tr>
-        <tr><td><b>AJ Barner</b> (SEA) &mdash; Rec Yards</td><td class="num">24.5</td><td class="num"><span class="best">&#9733; &minus;110 Circa</span></td><td class="num">&minus;110 Circa</td><td><b>32.5</b> (FantasyDailies)</td><td><span class="gapfig big">+8.0 GAP &middot; ~33% OVER</span></td></tr>
-        <tr><td><b>George Pickens</b> (DAL) &mdash; Rec Yards</td><td class="num">64.5</td><td class="num"><span class="best">&#9733; &minus;113 Caesars</span></td><td class="num">&minus;113 FanDuel</td><td><b>65.6</b> (FantasyDailies)</td><td><span class="gapfig">+1.1 GAP &middot; ~2% OVER</span></td></tr>
-        <tr><td><b>Jaxon Smith-Njigba</b> (SEA) &mdash; Rec Yards</td><td class="num">115.5</td><td class="num">&minus;110 Fanatics</td><td class="num"><span class="best">&#9733; &minus;111 DraftKings</span></td><td><b>115</b> (Dimers)</td><td><span class="gapfig">&minus;0.5 GAP &middot; ~0% &mdash; the line prices the season, the model prices the matchup, and for once they agree</span></td></tr>
-        <tr><td><b>Javonte Williams</b> (DAL) &mdash; Rec Yards</td><td class="num">11.5</td><td class="num">&minus;113 Bally Bet</td><td class="num">&minus;105 Circa</td><td class="muted">No published projection pulled</td><td class="muted">&mdash;</td></tr>
-        <tr><td><b>Ryan Flournoy</b> (DAL) &mdash; Rec Yards</td><td class="num" colspan="3"><span class="muted">No verified line pulled</span></td><td><b>40.3</b> (FantasyDailies)</td><td class="muted">Projection only &mdash; WR3 snaps jump with Mingo and Turpin out (Section 10)</td></tr>
-        <tr><td><b>Rashid Shaheed</b> (SEA) &mdash; Rec Yards</td><td class="num" colspan="3"><span class="muted">No verified line pulled</span></td><td><b>28.9</b> (FantasyDailies)</td><td class="muted">Projection only</td></tr>
+        <tr class="hrow"><th>Player &mdash; Market</th><th class="num">Line</th><th class="num">Best Over</th><th class="num">Best Under</th><th>Model Projection</th><th>Gap</th></tr>
+        <tr><td data-label="Player — Market"><b>Brevyn Spann-Ford</b> (DAL) &mdash; Rec Yards</td><td class="num" data-label="Line">9.5</td><td class="num" colspan="2" data-label="Best Over / Best Under"><span class="muted">Line via Kalshi (Covers)</span></td><td data-label="Model Projection"><b>22.7</b> (Covers)</td><td data-label="Gap"><span class="gapfig big">+13.2 GAP &middot; ~139% OVER</span></td></tr>
+        <tr><td data-label="Player — Market"><b>Cooper Kupp</b> (SEA) &mdash; Rec Yards</td><td class="num" data-label="Line">24.5</td><td class="num" colspan="2" data-label="Best Over / Best Under"><span class="muted">Line per FantasyDailies</span></td><td data-label="Model Projection"><b>37.8</b> (FantasyDailies)</td><td data-label="Gap"><span class="gapfig big">+13.3 GAP &middot; ~54% OVER</span></td></tr>
+        <tr><td data-label="Player — Market"><b>CeeDee Lamb</b> (DAL) &mdash; Rec Yards</td><td class="num" data-label="Line">79.5</td><td class="num" colspan="2" data-label="Best Over / Best Under"><span class="muted">Line via Kalshi (Covers)</span></td><td data-label="Model Projection"><b>89</b> (Dimers) &middot; Covers: 91.1</td><td data-label="Gap"><span class="gapfig big">+9.5 GAP &middot; ~12% OVER</span></td></tr>
+        <tr><td data-label="Player — Market"><b>AJ Barner</b> (SEA) &mdash; Rec Yards</td><td class="num" data-label="Line">24.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;110 Circa</span></td><td class="num" data-label="Best Under">&minus;110 Circa</td><td data-label="Model Projection"><b>32.5</b> (FantasyDailies)</td><td data-label="Gap"><span class="gapfig big">+8.0 GAP &middot; ~33% OVER</span></td></tr>
+        <tr><td data-label="Player — Market"><b>George Pickens</b> (DAL) &mdash; Rec Yards</td><td class="num" data-label="Line">64.5</td><td class="num" data-label="Best Over"><span class="best">&#9733; &minus;113 Caesars</span></td><td class="num" data-label="Best Under">&minus;113 FanDuel</td><td data-label="Model Projection"><b>65.6</b> (FantasyDailies)</td><td data-label="Gap"><span class="gapfig">+1.1 GAP &middot; ~2% OVER</span></td></tr>
+        <tr><td data-label="Player — Market"><b>Jaxon Smith-Njigba</b> (SEA) &mdash; Rec Yards</td><td class="num" data-label="Line">115.5</td><td class="num" data-label="Best Over">&minus;110 Fanatics</td><td class="num" data-label="Best Under"><span class="best">&#9733; &minus;111 DraftKings</span></td><td data-label="Model Projection"><b>115</b> (Dimers)</td><td data-label="Gap"><span class="gapfig">&minus;0.5 GAP &middot; ~0% &mdash; the line prices the season, the model prices the matchup, and for once they agree</span></td></tr>
+        <tr><td data-label="Player — Market"><b>Javonte Williams</b> (DAL) &mdash; Rec Yards</td><td class="num" data-label="Line">11.5</td><td class="num" data-label="Best Over">&minus;113 Bally Bet</td><td class="num" data-label="Best Under">&minus;105 Circa</td><td class="muted" data-label="Model Projection">No published projection pulled</td><td class="muted" data-label="Gap">&mdash;</td></tr>
+        <tr><td data-label="Player — Market"><b>Ryan Flournoy</b> (DAL) &mdash; Rec Yards</td><td class="num" colspan="3" data-label="Line / Best Over / Best Under"><span class="muted">No verified line pulled</span></td><td data-label="Model Projection"><b>40.3</b> (FantasyDailies)</td><td class="muted" data-label="Gap">Projection only &mdash; WR3 snaps jump with Mingo and Turpin out (Section 10)</td></tr>
+        <tr><td data-label="Player — Market"><b>Rashid Shaheed</b> (SEA) &mdash; Rec Yards</td><td class="num" colspan="3" data-label="Line / Best Over / Best Under"><span class="muted">No verified line pulled</span></td><td data-label="Model Projection"><b>28.9</b> (FantasyDailies)</td><td class="muted" data-label="Gap">Projection only</td></tr>
       </table>
       <p class="small muted">Prices shown are the best over/under prices in KarmaEdge's feed at the pull. Model projections are the named source's, printed next to the line so you can see the gap yourself. A line's source is part of the number &mdash; Kalshi and Circa prices are labeled, not dressed up as the board's five books.</p>
     </div>
@@ -350,14 +367,14 @@
       <p class="rankline">Touchdown Scorers &mdash; Ranked by the Model</p>
       <p class="ftread">Anytime touchdown, the way the board prints it: <b>Dimers' anytime probability</b> against the four verified book prices, with the gap between the model and the best price in the row. Ferguson is not priced &mdash; he is out.</p>
       <table>
-        <tr><th>Player</th><th class="num">Model Prob (Dimers)</th><th class="num">FanDuel</th><th class="num">DraftKings</th><th class="num">Caesars</th><th class="num">BetMGM</th><th class="num">Gap vs Best Price</th></tr>
-        <tr><td><b>Jaxon Smith-Njigba</b> (SEA)</td><td class="num">61.8%</td><td class="num"><span class="best">&#9733; &minus;170</span></td><td class="num">&minus;180</td><td class="num">&minus;180</td><td class="num">&minus;185</td><td class="num">&minus;1.2 pts</td></tr>
-        <tr><td><b>Javonte Williams</b> (DAL)</td><td class="num">54.5%</td><td class="num">&minus;135</td><td class="num">&minus;140</td><td class="num"><span class="best">&#9733; &minus;134</span></td><td class="num">&minus;145</td><td class="num">&minus;2.8 pts</td></tr>
-        <tr><td><b>Zach Charbonnet</b> (SEA)</td><td class="num">53.1%</td><td class="num"><span class="best">&#9733; &minus;185</span></td><td class="num">&minus;195</td><td class="num">&minus;195</td><td class="num"><span class="best">&#9733; &minus;185</span></td><td class="num">&minus;11.8 pts</td></tr>
-        <tr><td><b>CeeDee Lamb</b> (DAL)</td><td class="num">41.2%</td><td class="num"><span class="best">&#9733; +110</span></td><td class="num">+105</td><td class="num">+106</td><td class="num"><span class="best">&#9733; +110</span></td><td class="num">&minus;6.4 pts</td></tr>
-        <tr><td><b>George Pickens</b> (DAL)</td><td class="num">31.3%</td><td class="num">+165</td><td class="num">+160</td><td class="num">+160</td><td class="num"><span class="best">&#9733; +170</span></td><td class="num">&minus;5.7 pts</td></tr>
-        <tr><td><b>AJ Barner</b> (SEA)</td><td class="num muted">not published</td><td class="num">+200</td><td class="num"><span class="best">&#9733; +205</span></td><td class="num">+200</td><td class="num">+200</td><td class="num">&mdash;</td></tr>
-        <tr><td><b>Rashid Shaheed</b> (SEA)</td><td class="num muted">not published</td><td class="num">+280</td><td class="num"><span class="best">&#9733; +295</span></td><td class="num">+270</td><td class="num">+270</td><td class="num">&mdash;</td></tr>
+        <tr class="hrow"><th>Player</th><th class="num">Model Prob (Dimers)</th><th class="num">FanDuel</th><th class="num">DraftKings</th><th class="num">Caesars</th><th class="num">BetMGM</th><th class="num">Gap vs Best Price</th></tr>
+        <tr><td data-label="Player"><b>Jaxon Smith-Njigba</b> (SEA)</td><td class="num" data-label="Model Prob (Dimers)">61.8%</td><td class="num" data-label="FanDuel"><span class="best">&#9733; &minus;170</span></td><td class="num" data-label="DraftKings">&minus;180</td><td class="num" data-label="Caesars">&minus;180</td><td class="num" data-label="BetMGM">&minus;185</td><td class="num" data-label="Gap vs Best Price">&minus;1.2 pts</td></tr>
+        <tr><td data-label="Player"><b>Javonte Williams</b> (DAL)</td><td class="num" data-label="Model Prob (Dimers)">54.5%</td><td class="num" data-label="FanDuel">&minus;135</td><td class="num" data-label="DraftKings">&minus;140</td><td class="num" data-label="Caesars"><span class="best">&#9733; &minus;134</span></td><td class="num" data-label="BetMGM">&minus;145</td><td class="num" data-label="Gap vs Best Price">&minus;2.8 pts</td></tr>
+        <tr><td data-label="Player"><b>Zach Charbonnet</b> (SEA)</td><td class="num" data-label="Model Prob (Dimers)">53.1%</td><td class="num" data-label="FanDuel"><span class="best">&#9733; &minus;185</span></td><td class="num" data-label="DraftKings">&minus;195</td><td class="num" data-label="Caesars">&minus;195</td><td class="num" data-label="BetMGM"><span class="best">&#9733; &minus;185</span></td><td class="num" data-label="Gap vs Best Price">&minus;11.8 pts</td></tr>
+        <tr><td data-label="Player"><b>CeeDee Lamb</b> (DAL)</td><td class="num" data-label="Model Prob (Dimers)">41.2%</td><td class="num" data-label="FanDuel"><span class="best">&#9733; +110</span></td><td class="num" data-label="DraftKings">+105</td><td class="num" data-label="Caesars">+106</td><td class="num" data-label="BetMGM"><span class="best">&#9733; +110</span></td><td class="num" data-label="Gap vs Best Price">&minus;6.4 pts</td></tr>
+        <tr><td data-label="Player"><b>George Pickens</b> (DAL)</td><td class="num" data-label="Model Prob (Dimers)">31.3%</td><td class="num" data-label="FanDuel">+165</td><td class="num" data-label="DraftKings">+160</td><td class="num" data-label="Caesars">+160</td><td class="num" data-label="BetMGM"><span class="best">&#9733; +170</span></td><td class="num" data-label="Gap vs Best Price">&minus;5.7 pts</td></tr>
+        <tr><td data-label="Player"><b>AJ Barner</b> (SEA)</td><td class="num muted" data-label="Model Prob (Dimers)">not published</td><td class="num" data-label="FanDuel">+200</td><td class="num" data-label="DraftKings"><span class="best">&#9733; +205</span></td><td class="num" data-label="Caesars">+200</td><td class="num" data-label="BetMGM">+200</td><td class="num" data-label="Gap vs Best Price">&mdash;</td></tr>
+        <tr><td data-label="Player"><b>Rashid Shaheed</b> (SEA)</td><td class="num muted" data-label="Model Prob (Dimers)">not published</td><td class="num" data-label="FanDuel">+280</td><td class="num" data-label="DraftKings"><span class="best">&#9733; +295</span></td><td class="num" data-label="Caesars">+270</td><td class="num" data-label="BetMGM">+270</td><td class="num" data-label="Gap vs Best Price">&mdash;</td></tr>
       </table>
       <p class="small muted">Prices: the official Monday Night board's touchdown table, pulled Mon ~11:56 AM CST. Read the gap column flat: every gap on this table is negative &mdash; at the best price in each row, the book's implied probability still sits above Dimers' number. That's the board's read, printed the way it is: no edge anywhere, no pick. Charbonnet is the extreme &mdash; the books are charging for the matchup, not the man. Dimers' first-touchdown probabilities for the five names it publishes: Smith-Njigba 14.8%, Williams 13.5%, Charbonnet 11.7%, Lamb 9.2%, Pickens 6.5% &mdash; probabilities only; no first-TD price was verified this run, so none is printed.</p>
     </div>
@@ -369,9 +386,9 @@
     <div class="card">
       <p class="rankline">The Two Defenses &mdash; What's Sourced</p>
       <table>
-        <tr><th>Unit</th><th class="num">Points Allowed / Game</th><th>The Read</th></tr>
-        <tr><td><b>Seattle defense</b></td><td class="num">17.7 (#4)</td><td>The league's best pass defense by yards allowed (Action Network) &mdash; the wall Dak's volume runs into all night.</td></tr>
-        <tr><td><b>Dallas defense</b></td><td class="num">29.3 (#31)</td><td>Dallas scores 31.3 a game (#1 in football) and gives it right back &mdash; by the same yardage measures, the league's weakest pass defense. Both things are true; that's why the total is 51.5.</td></tr>
+        <tr class="hrow"><th>Unit</th><th class="num">Points Allowed / Game</th><th>The Read</th></tr>
+        <tr><td data-label="Unit"><b>Seattle defense</b></td><td class="num" data-label="Points Allowed / Game">17.7 (#4)</td><td data-label="The Read">The league's best pass defense by yards allowed (Action Network) &mdash; the wall Dak's volume runs into all night.</td></tr>
+        <tr><td data-label="Unit"><b>Dallas defense</b></td><td class="num" data-label="Points Allowed / Game">29.3 (#31)</td><td data-label="The Read">Dallas scores 31.3 a game (#1 in football) and gives it right back &mdash; by the same yardage measures, the league's weakest pass defense. Both things are true; that's why the total is 51.5.</td></tr>
       </table>
       <p class="small muted">Points per game: The Betting Insider's matchup data for this game. Category yardage splits (pass/rush yards allowed by unit) could not be re-verified for this run, so they're not printed &mdash; the points numbers above are what's sourced, so they're what's here.</p>
     </div>
@@ -398,10 +415,10 @@
     </div>
     <div class="card">
       <table>
-        <tr><th>Market</th><th class="num">Implied Line</th><th>Source</th></tr>
-        <tr><td><b>Seattle team total points</b></td><td class="num">28.75</td><td>Derived from DraftKings' verified &minus;6 / 51.5 &mdash; arithmetic on a verified line, not a posted team-total price</td></tr>
-        <tr><td><b>Dallas team total points</b></td><td class="num">22.75</td><td>Derived from the same verified line</td></tr>
-        <tr><td><b>My Number split</b></td><td class="num">SEA 27.75 / DAL 22.75</td><td>Derived from My Number (&minus;5.0, total 50.5)</td></tr>
+        <tr class="hrow"><th>Market</th><th class="num">Implied Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Seattle team total points</b></td><td class="num" data-label="Implied Line">28.75</td><td data-label="Source">Derived from DraftKings' verified &minus;6 / 51.5 &mdash; arithmetic on a verified line, not a posted team-total price</td></tr>
+        <tr><td data-label="Market"><b>Dallas team total points</b></td><td class="num" data-label="Implied Line">22.75</td><td data-label="Source">Derived from the same verified line</td></tr>
+        <tr><td data-label="Market"><b>My Number split</b></td><td class="num" data-label="Implied Line">SEA 27.75 / DAL 22.75</td><td data-label="Source">Derived from My Number (&minus;5.0, total 50.5)</td></tr>
       </table>
       <p class="small muted">Posted team-total and team-yardage lines for this game could not be verified at a named book this afternoon, so this section prints only what can be derived from the verified game line &mdash; and labels it derived, in the table, where you can see it. The full-depth version of this section (posted totals by category, halves) comes back the first run those lines verify. A smaller true section beats a bigger invented one &mdash; that's the rule the whole pack is built on.</p>
     </div>
@@ -433,10 +450,10 @@
     </div>
     <div class="card">
       <table>
-        <tr><th>Combo Market</th><th class="num">Sum of the Lines</th><th class="num">Sum of the Projections</th><th>The Read</th></tr>
-        <tr><td><b>Charbonnet + Javonte Williams</b> &mdash; combined rushing yards</td><td class="num">137.0</td><td class="num">147.0</td><td>Projection math: 84 + 63 (both Dimers). Both lead backs project over their own lines &mdash; the sum clears by 10. No combo price verified, so none is printed.</td></tr>
-        <tr><td><b>Smith-Njigba + Lamb</b> &mdash; combined receiving yards</td><td class="num">195.0</td><td class="num">204.0</td><td>Projection math: 115 + 89 (both Dimers). The two biggest receiving lines in the game, and the models clear them by 9 combined. This is exactly the shape &mdash; printed as math, because no book price verified.</td></tr>
-        <tr><td><b>Prescott + Darnold</b> &mdash; combined passing yards</td><td class="num">498.0</td><td class="num">504.0</td><td>Projection math: 265 + 239 (both Dimers). The projections clear the combined line by 6 &mdash; but note what that opinion is: both quarterbacks over their numbers is the Cut's angle, twice. An angle squared is still an angle.</td></tr>
+        <tr class="hrow"><th>Combo Market</th><th class="num">Sum of the Lines</th><th class="num">Sum of the Projections</th><th>The Read</th></tr>
+        <tr><td data-label="Combo Market"><b>Charbonnet + Javonte Williams</b> &mdash; combined rushing yards</td><td class="num" data-label="Sum of the Lines">137.0</td><td class="num" data-label="Sum of the Projections">147.0</td><td data-label="The Read">Projection math: 84 + 63 (both Dimers). Both lead backs project over their own lines &mdash; the sum clears by 10. No combo price verified, so none is printed.</td></tr>
+        <tr><td data-label="Combo Market"><b>Smith-Njigba + Lamb</b> &mdash; combined receiving yards</td><td class="num" data-label="Sum of the Lines">195.0</td><td class="num" data-label="Sum of the Projections">204.0</td><td data-label="The Read">Projection math: 115 + 89 (both Dimers). The two biggest receiving lines in the game, and the models clear them by 9 combined. This is exactly the shape &mdash; printed as math, because no book price verified.</td></tr>
+        <tr><td data-label="Combo Market"><b>Prescott + Darnold</b> &mdash; combined passing yards</td><td class="num" data-label="Sum of the Lines">498.0</td><td class="num" data-label="Sum of the Projections">504.0</td><td data-label="The Read">Projection math: 265 + 239 (both Dimers). The projections clear the combined line by 6 &mdash; but note what that opinion is: both quarterbacks over their numbers is the Cut's angle, twice. An angle squared is still an angle.</td></tr>
       </table>
       <p class="small muted"><b>The rule, printed where you can hold us to it:</b> combos live in specials tabs the aggregators don't carry, so their prices are often single-book or unverifiable. An unverified combo price never prints in this pack as a price &mdash; the math prints, labeled as math, and the price joins it the first run it verifies.</p>
     </div>
