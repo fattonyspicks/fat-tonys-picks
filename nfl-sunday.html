@@ -47,7 +47,7 @@ img.ftp-mark{object-fit:cover;background:none}
 .ftp-drop{position:relative;display:inline-block}.ftp-caret{font-size:10px;color:#e8bc3a}.ftp-menu{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:6px;min-width:220px;z-index:1001;box-shadow:0 10px 28px rgba(0,0,0,.55)}.ftp-drop::after{content:'';position:absolute;left:0;right:0;top:100%;height:10px}.ftp-menu{max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain}.ftp-drop.hover-open .ftp-menu{display:block}.ftp-menu a{display:block;padding:8px 12px;border-radius:6px;white-space:nowrap}.ftp-menu a:hover{background:#1a1b1f}.ftp-drop:hover .ftp-menu,.ftp-drop:focus-within .ftp-menu,.ftp-drop.open .ftp-menu{display:block}
 .badges{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;margin-left:auto;align-items:flex-start}
 .head-right{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:4px}.hr-top{display:flex;gap:6px 10px;align-items:center;justify-content:flex-end;flex-wrap:wrap}.head-right .badges{margin-left:0}.dive-btn{display:inline-block;background:#c9a227;color:#101114;font-weight:700;font-size:11px;letter-spacing:.3px;line-height:1.25;padding:4px 11px;border-radius:999px;text-decoration:none;white-space:nowrap}.dive-btn:hover{background:#e8bc3a}
-.badges .badge{display:inline-flex;align-items:center;justify-content:center;line-height:1;text-align:center;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--warn-bg);color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 35%, transparent)}
+.badges .badge{display:inline-flex;align-items:center;justify-content:center;line-height:1;text-align:center;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--warn-bg);color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 35%, transparent)}.badges .badge.none,.badge.none{background:var(--surface);color:var(--muted);border:1px solid var(--line);white-space:nowrap}
 .badges .badge.green{background:var(--good-bg);color:var(--good);border-color:color-mix(in srgb,var(--good) 35%, transparent)}
 </style>
 
@@ -126,7 +126,7 @@ body{padding-bottom:78px}
 
       <!-- Game card header template (badge slot — one badge per card, game's best tier):
            <div class="game"><div class="game-head"><h3>Away at Home</h3><span class="badges"><span class="badge green">Strong pick</span></span><span class="venue">...</span></div><div class="game-body">...</div></div>
-           Tiers: Strong pick = class "badge green"; Lean pick / No Bet = class "badge". -->
+           Tiers: Strong pick = class "badge green"; Lean pick = class "badge"; Nothing cleared the bar = class "badge none". -->
 
 
 <div class="top">
@@ -209,7 +209,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-los-angeles-chargers-at-tampa-bay-buccaneers">
-          <div class="game-head"><h3>Los Angeles Chargers at Tampa Bay Buccaneers</h3><span class="badges"><span class="badge">No Bet</span></span><span class="when">FINAL — Buccaneers 20, Chargers 12</span><span class="venue">Raymond James Stadium, Tampa, FL · 82°F, sunny, light wind · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
+          <div class="game-head"><h3>Los Angeles Chargers at Tampa Bay Buccaneers</h3><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">FINAL — Buccaneers 20, Chargers 12</span><span class="venue">Raymond James Stadium, Tampa, FL · 82°F, sunny, light wind · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>TB −6 −107 · ML TB −304 · Total 41.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>TB −6 −107 · Total 41.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>TB −6 −108 · Total 41.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>TB −5.5 −120 · ML TB −300 · Total 41.5</span></div></div>
@@ -224,7 +224,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-detroit-lions-at-atlanta-falcons">
-          <div class="game-head"><h3>Detroit Lions at Atlanta Falcons</h3><span class="badges"><span class="badge">No Bet</span></span><span class="when">FINAL — Lions 20, Falcons 12</span><span class="venue">Mercedes-Benz Stadium, Atlanta, GA · Roof — no weather factor · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
+          <div class="game-head"><h3>Detroit Lions at Atlanta Falcons</h3><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">FINAL — Lions 20, Falcons 12</span><span class="venue">Mercedes-Benz Stadium, Atlanta, GA · Roof — no weather factor · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>DET −6.5 −112 · ML DET −317 · Total 53.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>DET −6.5 −115 · ML DET −330 · Total 53.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>DET −7 −102 · ML DET −300</span></div><div class="bookrow"><span class="bk">Caesars</span><span>DET −6.5 −113 · Total 53.5</span></div></div>
@@ -239,7 +239,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-buffalo-bills-at-new-england-patriots">
-          <div class="game-head"><h3>Buffalo Bills at New England Patriots</h3><span class="badges"><span class="badge">No Bet</span></span><span class="when">FINAL — Patriots 26, Bills 24</span><span class="venue">Gillette Stadium, Foxborough, MA · 44°F, light wind, dry · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
+          <div class="game-head"><h3>Buffalo Bills at New England Patriots</h3><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">FINAL — Patriots 26, Bills 24</span><span class="venue">Gillette Stadium, Foxborough, MA · 44°F, light wind, dry · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>BUF −8.5 −113 · ML BUF −522 · Total 44.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>BUF −9.5 −105 · ML BUF −480 · Total 44.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>BUF −8.5 −108 · Total 44.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>BUF −8.5 −113 · Total 44.5</span></div></div>
@@ -254,7 +254,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-green-bay-packers-at-new-orleans-saints">
-          <div class="game-head"><h3>Green Bay Packers at New Orleans Saints</h3><span class="badges"><span class="badge">No Bet</span></span><span class="when">FINAL — Packers 33, Saints 20</span><span class="venue">Caesars Superdome, New Orleans, LA · Dome — no weather factor · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
+          <div class="game-head"><h3>Green Bay Packers at New Orleans Saints</h3><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">FINAL — Packers 33, Saints 20</span><span class="venue">Caesars Superdome, New Orleans, LA · Dome — no weather factor · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>GB −6 −109 · ML GB −274 · Total 43.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>GB −6.5 −104 · ML GB −270 · Total 43.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>GB −6 −105 · Total 43.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>GB −6 −107 · Total 43.5</span></div></div>
@@ -269,7 +269,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-cincinnati-bengals-at-cleveland-browns">
-          <div class="game-head"><h3>Cincinnati Bengals at Cleveland Browns</h3><span class="badges"><span class="badge">No Bet</span></span><span class="when">FINAL — Browns 27, Bengals 10</span><span class="venue">Huntington Bank Field, Cleveland, OH · Rain near-certain (96%), wind SE 12–14 mph, gusts to 31+ · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
+          <div class="game-head"><h3>Cincinnati Bengals at Cleveland Browns</h3><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">FINAL — Browns 27, Bengals 10</span><span class="venue">Huntington Bank Field, Cleveland, OH · Rain near-certain (96%), wind SE 12–14 mph, gusts to 31+ · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>CIN −7 −111 · ML CIN −355 · Total 39.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>CIN −7 −114 · ML CIN −350 · Total 40.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>CIN −7 −112 · Total 40</span></div><div class="bookrow"><span class="bk">Caesars</span><span>CIN −7 −112 · Total 40</span></div></div>
@@ -284,7 +284,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-washington-commanders-at-tennessee-titans">
-          <div class="game-head"><h3>Washington Commanders at Tennessee Titans</h3><span class="badges"><span class="badge">No Bet</span></span><span class="when">FINAL — Titans 27, Commanders 20</span><span class="venue">Nissan Stadium, Nashville, TN · Thunderstorms (100%), Flood Watch, wind S 20 mph · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
+          <div class="game-head"><h3>Washington Commanders at Tennessee Titans</h3><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">FINAL — Titans 27, Commanders 20</span><span class="venue">Nissan Stadium, Nashville, TN · Thunderstorms (100%), Flood Watch, wind S 20 mph · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>WAS −3.5 −112 · ML WAS −202 · Total 42.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>WAS −3.5 −114 · ML WAS −205 · Total 42.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>WAS −3.5 −110 · Total 42</span></div><div class="bookrow"><span class="bk">Caesars</span><span>WAS −3.5 −110 · Total 41.5</span></div></div>
@@ -299,7 +299,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-carolina-panthers-at-minnesota-vikings">
-          <div class="game-head"><h3>Carolina Panthers at Minnesota Vikings</h3><span class="badges"><span class="badge">No Bet</span></span><span class="when">FINAL — Vikings 30, Panthers 17</span><span class="venue">U.S. Bank Stadium, Minneapolis, MN · Indoor — no weather factor · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
+          <div class="game-head"><h3>Carolina Panthers at Minnesota Vikings</h3><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">FINAL — Vikings 30, Panthers 17</span><span class="venue">U.S. Bank Stadium, Minneapolis, MN · Indoor — no weather factor · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>MIN −6.5 · ML MIN −329 · Total 44.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>MIN −7 −115 · ML MIN −330 · Total 44.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>MIN −6.5 −108 · Total 44.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>MIN −6.5 −108 · Total 44.5</span></div></div>
@@ -314,7 +314,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-philadelphia-eagles-at-arizona-cardinals">
-          <div class="game-head"><h3>Philadelphia Eagles at Arizona Cardinals</h3><span class="badges"><span class="badge">No Bet</span></span><span class="when">FINAL — Cardinals 39, Eagles 38</span><span class="venue">State Farm Stadium, Glendale, AZ · Retractable roof — no weather factor · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
+          <div class="game-head"><h3>Philadelphia Eagles at Arizona Cardinals</h3><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">FINAL — Cardinals 39, Eagles 38</span><span class="venue">State Farm Stadium, Glendale, AZ · Retractable roof — no weather factor · Sun Dec 6 · Lines as of 5:30 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>PHI −3.5 −112 · ML PHI −186 · Total 38.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>PHI −3.5 −115 · ML PHI −200 · Total 38</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>PHI −4 −108 · Total 38</span></div><div class="bookrow"><span class="bk">Caesars</span><span>PHI −4 −106 · Total 38</span></div></div>
