@@ -65,6 +65,18 @@ img.ftp-mark{object-fit:cover;background:none}
 .dd-pop .dd-row .dd-handle{margin-left:auto;font-size:12.5px;font-weight:400;color:#a3a093}
 @media (max-width:640px){.topnav .dd-wrap{flex:1}.topnav .dd-wrap>a{width:100%;justify-content:center}}
 </style>
+
+<style>
+.dive-bar{position:fixed;left:0;right:0;bottom:0;z-index:900;background:rgba(12,13,15,.98);border-top:2px solid #c9a227;box-shadow:0 -6px 24px rgba(0,0,0,.45);font-family:"Barlow",Arial,Helvetica,sans-serif}
+.dive-bar-in{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px}
+.db-text{flex:1 1 auto;min-width:0;display:flex;align-items:baseline;gap:10px;white-space:nowrap;overflow:hidden}
+.db-t{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:19px;letter-spacing:.06em;color:#e8bc3a;flex:0 0 auto}
+.db-d{font-size:14.5px;color:#f0efe9;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.db-btn{flex:0 0 auto;display:inline-block;background:#c9a227;color:#101114;font-weight:700;font-size:14.5px;letter-spacing:.3px;line-height:1.3;padding:10px 16px;border-radius:10px;text-decoration:none;white-space:nowrap}
+.db-btn:hover{background:#e8bc3a}
+body{padding-bottom:78px}
+@media (max-width:640px){.dive-bar-in{padding:8px 12px;gap:10px}.db-t{font-size:15.5px}.db-d{font-size:12.5px}.db-btn{font-size:13px;padding:9px 12px}body{padding-bottom:66px}}
+</style>
 </head>
 <body>
 <header class="ftp-topbar">
@@ -115,4 +127,10 @@ w.addEventListener('mouseleave',function(){if(w._ht){clearTimeout(w._ht);}w._ht=
 document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mouseenter',clearDrops);});
 })();
 </script>
+<div class="dive-bar">
+  <div class="dive-bar-in">
+    <div class="db-text"><span class="db-t">THE DEEP DIVE</span><span class="db-d">One game, everything we have on it.</span></div>
+    <a class="db-btn" href="https://fattonyspicks.com/deep-dive.html">GET THE DIVE — $10</a>
+  </div>
+</div>
 </body></html>
