@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: NJIT at New Haven</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">NJIT HIGHLANDERS <span class="at">AT</span> NEW HAVEN CHARGERS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">NJIT <span class="at">AT</span> NEW HAVEN</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; Jeffery P. Hazell Athletics Center, West Haven, CT &middot; TV TBA (per CollegeBasketballSchedule.net listing checked Dec 8)</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">New Haven −7.5</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">141</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">New Haven Win Probability</div><div class="val">75%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it New Haven 74, NJIT 67 — New Haven −7.5, total 141. The panel agrees on the winner and argues about the margin: College Hoops Lab makes it New Haven by 8, BetBetter by 15, with win chances from 73% to about 90%. My Number (-7.5, 75%) sits with College Hoops Lab on both the side and the win chance, but its total (141.0) runs 13 points above both models' totals (127-128) — the efficiency blend credits NJIT's 70.0 tempo with possessions New Haven's 65.7 crawl may not allow. A panel this split on margin is a panel telling you the favorite is real and the number is guesswork until a book posts one.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            On paper this is the batch's clearest home game: New Haven defends (46.5% opponent eFG%), plays at a crawl, and is 5-1 in its own gym, while NJIT is 2-10, owns the 361st-ranked offense, scored 33 points at Seton Hall on Monday, and has not won a road game all season (0-9). My Number makes it New Haven −7.5 at 75% — and the model panel cannot agree whether the margin is 8 or 15, which is exactly the kind of game where a posted price does the deciding. No US book had posted one as of Tuesday, so nothing clears the bar in any market. Wednesday's number, wherever it lands in that 8-to-15 range, is the whole story.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>Second meeting ever, and NJIT owns the first: the Highlanders beat New Haven 70-64 in Newark on Dec 10, 2025, in the first game between the schools (NJIT athletics). New Haven, a second-year Division I program, gets the return game at home — and brings a 6-5 record into it against NJIT's 2-10.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: NJIT 2-10 (America East Conference, 0-0) &middot; New Haven 6-5 (Northeast Conference, 0-0). College Hoops Lab ratings: NJIT No. 358, New Haven No. 317 of 365 — the two lowest-rated teams in this batch. NJIT arrives off a 33-70 loss at Seton Hall on Dec 7 (33 points) and is 0-9 on the road; New Haven is 5-1 at home and beat Medgar Evers 88-45 on Dec 6. Series: NJIT leads 1-0 all-time, winning the first meeting 70-64 on Dec 10, 2025. NET rankings were not retrieved for either team on this run, so none are printed.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>NJIT:</b> No injury or absence report for NJIT was retrieved from Covers or the previews checked on this run (Dec 8). NJIT's own Dec 8 game preview (NJITHighlanders.com) discusses the Seton Hall loss and this matchup with no absence noted. No absence is confirmed.</p>
+        <p><b>New Haven:</b> No injury or absence report for New Haven was retrieved from Covers, team news or the previews checked on this run (Dec 8). No absence is confirmed; Teshaun Steele's workload (36.4 minutes per D1 game per College Hoops Lab) is a usage note, not an availability flag.</p>
+        <p class="gn-market">Read Tuesday, Dec 8, 2026 at about 1 PM CST: no US sportsbook line for this game was verified at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle, and no prediction-market price was retrieved. TV for this game was still listed as TBA on the schedule page checked (CollegeBasketballSchedule.net, details last checked Dec 8) — no broadcast is printed in this pack beyond that listing. The panel numbers are published model projections only: College Hoops Lab 68-60 New Haven, BetBetter 71-56 New Haven, and ESPN's matchup predictor at 75.3% New Haven (via the schedule page). With no posted price, no market can be measured against the bar on this run.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; JEFFERY P. HAZELL ATHLETICS CENTER</h3>
+      <p style="margin:6px 0;">The Jeffery P. Hazell Athletics Center (the Hazell Center) in West Haven, Connecticut is a small campus gym, and New Haven has made it a genuine home edge in its second Division I season: 5-1 at home against 0-4 on the road. Small building, student crowd close to the floor, and a visiting team that has not won a road game all season (0-9) — the 3 points in My Number is the standard allowance, and this is one of the buildings on the slate where the case for more than standard writes itself. The formula notes it and holds at 3.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>The records say mismatch — 6-5 at home against 2-10 and winless on the road — and every model in the panel makes New Haven a solid favorite. So does My Number at −7.5. None of that creates a pick, because a pick is a number against a price, and as of Tuesday no US book has posted a price on NJIT at New Haven at any of the six books this house checks. What follows is the same verdict in all three markets, for the same documented reason.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; Nothing cleared the bar. My Number is New Haven −7.5, between College Hoops Lab's −8 (68-60) and BetBetter's −15 (71-56) — a panel so wide it is really two different games. A spread pick needs a 3-point gap against a posted market number; DraftKings, FanDuel, BetMGM, Caesars, bet365 and Pinnacle had all posted nothing when checked Tuesday. When a number posts Wednesday, where it lands relative to the panel's −8 to −15 range decides everything — that is the refresh's call to make, with a real price in hand.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; Nothing cleared the bar. My Number totals 141.0; College Hoops Lab projects 128 (68-60 in 66 possessions) and BetBetter 127 (71-56). That is a 13-point model-versus-model gap on two bad offenses (91.6 and 93.9 adjusted) — interesting, and unusable: totals at this house need a 5-point gap against a posted total, and no book has posted one. Two offenses this poor can also produce a rock fight that makes every model's total look generous.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; Nothing cleared the bar. My Number gives New Haven a 75% win chance, close to College Hoops Lab's 73% and ESPN's 75.3% matchup prediction (via CollegeBasketballSchedule.net) — and well below BetBetter's roughly 90%. There is no US book moneyline posted to measure any of those against, and the spread of model win chances (73-90%) is itself a warning against treating any one of them as a price.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>0-9 on the road meets 5-1 at home.</b> Labeled an angle, not a pick: NJIT is 0-9 on the road this season (BetBetter form split) and New Haven is 5-1 at home. Home/road splits that extreme usually mean the standard 3-point home-court allowance is light — My Number already makes it New Haven −7.5 without any extra credit for the split. If Wednesday posts a short home number, the split is the story; with no price posted, it stays an angle.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">New Haven Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">New Haven 68, NJIT 60</td><td class="num" data-label="Spread">New Haven -8</td><td class="num" data-label="Total">128</td><td class="num" data-label="New Haven Win %">73%</td><td data-label="Note">Opponent-adjusted ratings; about 66 possessions; ratings as of Dec 7</td></tr>
+        <tr><td data-label="Model"><b>ESPN Matchup Predictor</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="New Haven Win %">75.3%</td><td data-label="Note">Win probability as carried on the game's schedule page; no projected score published there</td></tr>
+        <tr><td data-label="Model"><b>BetBetter model</b></td><td data-label="Projected Score">New Haven 71, NJIT 56</td><td class="num" data-label="Spread">New Haven -15</td><td class="num" data-label="Total">127</td><td class="num" data-label="New Haven Win %">90%</td><td data-label="Note">Site model projection, not a book price; the most bullish home number in the panel</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">New Haven 74, NJIT 67</td><td class="num" data-label="Spread"><b>New Haven −7.5</b></td><td class="num" data-label="Total"><b>141</b></td><td class="num" data-label="New Haven Win %"><b>75%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel agrees on the winner and argues about the margin: College Hoops Lab makes it New Haven by 8, BetBetter by 15, with win chances from 73% to about 90%. My Number (-7.5, 75%) sits with College Hoops Lab on both the side and the win chance, but its total (141.0) runs 13 points above both models' totals (127-128) — the efficiency blend credits NJIT's 70.0 tempo with possessions New Haven's 65.7 crawl may not allow. A panel this split on margin is a panel telling you the favorite is real and the number is guesswork until a book posts one. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>New Haven −7.5</b></td><td data-label="Moneyline">New Haven win probability 75%</td><td class="num" data-label="Total"><b>141</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8 (~1 PM CST)</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8; no reference line retrieved</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>ESPN Matchup Predictor (via CollegeBasketballSchedule.net, read Dec 8)</b></td><td data-label="What It Is">Win probability, not a traded price — listed so the panel is complete; no prediction-market price for this game was retrieved</td><td data-label="The Number">New Haven 75.3%, NJIT 24.7%</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">New Haven &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Teshaun Steele</b> (F)</td><td class="num" data-label="Min">36.4</td><td class="num" data-label="Pts"><b>13.4</b></td><td class="num" data-label="Reb">6.4</td><td class="num" data-label="Ast">1.5</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab, D1 games; 11.9 across all 11 games per the school sheet). New Haven's best player and its most used — 36.4 minutes a night in D1 games is a heavy load.</td></tr>
+        <tr><td data-label="Player"><b>Zoumana Traore</b> (F)</td><td class="num" data-label="Min">30.9</td><td class="num" data-label="Pts"><b>9.5</b></td><td class="num" data-label="Reb">5.9</td><td class="num" data-label="Ast">0.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Second scorer, second rebounder (5.9), 43.1 TS% — the frontcourt partner in a two-man interior.</td></tr>
+        <tr><td data-label="Player"><b>Tim Walker</b> (G)</td><td class="num" data-label="Min">24.8</td><td class="num" data-label="Pts"><b>9.4</b></td><td class="num" data-label="Reb">2</td><td class="num" data-label="Ast">1.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Backcourt scoring at 54.0 TS%, the most efficient of New Haven's guards.</td></tr>
+        <tr><td data-label="Player"><b>Danny Young Jr.</b> (G)</td><td class="num" data-label="Min">24.1</td><td class="num" data-label="Pts"><b>6.4</b></td><td class="num" data-label="Reb">3.9</td><td class="num" data-label="Ast">3.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). The distributor — team-best 3.2 assists — on an offense that does not produce many worth distributing.</td></tr>
+        <tr><td data-label="Player"><b>Tristan Burth</b> (C)</td><td class="num" data-label="Min">28.9</td><td class="num" data-label="Pts"><b>3.7</b></td><td class="num" data-label="Reb">5.6</td><td class="num" data-label="Ast">1</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab, D1 games; 5.8 rebounds across all games per NCAAB.co). Starts, rebounds (5.6), and barely shoots — 11.6 usage is a screener's number.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">NJIT &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>David Bolden</b> (G)</td><td class="num" data-label="Min">32.8</td><td class="num" data-label="Pts"><b>10.8</b></td><td class="num" data-label="Reb">3.1</td><td class="num" data-label="Ast">4.9</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). NJIT's leader in points and assists (4.9) — and a 31.1% shooter per the schedule page's leader line, which is the Highlanders' season in one stat.</td></tr>
+        <tr><td data-label="Player"><b>Matheo Coffi</b> (F)</td><td class="num" data-label="Min">27.6</td><td class="num" data-label="Pts"><b>9.4</b></td><td class="num" data-label="Reb">5.2</td><td class="num" data-label="Ast">1.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). NJIT's most efficient regular (55.2 TS%) in a modest role.</td></tr>
+        <tr><td data-label="Player"><b>Victor Vanderstraeten</b> (F)</td><td class="num" data-label="Min">29.9</td><td class="num" data-label="Pts"><b>9</b></td><td class="num" data-label="Reb">8</td><td class="num" data-label="Ast">0.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). The glass: a team-best 8.0 rebounds a night for the worst-shooting team in the pack.</td></tr>
+        <tr><td data-label="Player"><b>Mario Tatum Jr.</b> (G)</td><td class="num" data-label="Min">26.8</td><td class="num" data-label="Pts"><b>8.8</b></td><td class="num" data-label="Reb">2.2</td><td class="num" data-label="Ast">0.5</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Third guard scoring option on a team that needs all of them.</td></tr>
+        <tr><td data-label="Player"><b>Brandon Stores Jr.</b> (G)</td><td class="num" data-label="Min">20.8</td><td class="num" data-label="Pts"><b>7.8</b></td><td class="num" data-label="Reb">2.5</td><td class="num" data-label="Ast">1.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Highest usage on the team (26.8) in 20.8 minutes — instant offense, 40.7 TS%, which tells you how the offense is going.</td></tr>
+      </table>
+      <p class="small muted">ProbableStats player projections and player values were not retrieved for this game on this run, so no ProbableStats projection is printed. The player lines below are verified 2026-27 season per-game averages (Division I games) from College Hoops Lab team pages, read Dec 8, cross-checked against NCAAB.co and school cumulative statistics where noted — season averages, not game projections. Made threes per game were not published in that source, so that column is marked with a dash rather than filled in. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: New Haven 74.25, NJIT 66.75.</b> That is My Number (New Haven 74, NJIT 67) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel agrees on the winner and argues about the margin: College Hoops Lab makes it New Haven by 8, BetBetter by 15, with win chances from 73% to about 90%. My Number (-7.5, 75%) sits with College Hoops Lab on both the side and the win chance, but its total (141.0) runs 13 points above both models' totals (127-128) — the efficiency blend credits NJIT's 70.0 tempo with possessions New Haven's 65.7 crawl may not allow. A panel this split on margin is a panel telling you the favorite is real and the number is guesswork until a book posts one. When the US books post a total Wednesday, the refresh measures it against our 141 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>New Haven team total points</b></td><td class="num" data-label="Line">74.25</td><td data-label="Source">Derived from My Number (New Haven −7.5, total 141) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>NJIT team total points</b></td><td class="num" data-label="Line">66.75</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">NJIT</th><th class="num">New Haven</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency (per 100)</b></td><td class="num" data-label="NJIT">91.6 (361st)</td><td class="num" data-label="New Haven">93.9 (347th)</td><td data-label="The Read">The two worst offenses in this batch, bottom-five and bottom-20 in the country. Points are earned the hard way in this game, by both teams. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency (per 100, lower is better)</b></td><td class="num" data-label="NJIT">113.3 (304th)</td><td class="num" data-label="New Haven">108.8 (189th)</td><td data-label="The Read">New Haven's defense is merely below average; NJIT's is bottom-60. That gap, plus home court, is the whole handicap. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="NJIT">40.4% (allows 53.3%)</td><td class="num" data-label="New Haven">43.8% (allows 46.5%)</td><td data-label="The Read">NJIT shoots 40.4% effective — the worst mark in this pack — and allows 53.3%. New Haven's 46.5% opponent mark is a real defensive number. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent effective FG%</b></td><td class="num" data-label="NJIT">53.3%</td><td class="num" data-label="New Haven">46.5%</td><td data-label="The Read">Nearly seven points of eFG% separate what these defenses allow. Over 67 possessions, that is the ballgame on one line.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="NJIT">17.9% (forces 18.0%)</td><td class="num" data-label="New Haven">20.4% (forces 14.6%)</td><td data-label="The Read">New Haven's offense is the sloppy one (20.4%), but NJIT's defense does not take the ball away (forces 18.0%, and New Haven forces just 14.6% itself). Sloppiness may go unpunished both ways. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="NJIT">28.4% (allows 35.3%)</td><td class="num" data-label="New Haven">26.0% (allows 31.2%)</td><td data-label="The Read">NJIT rebounds its misses better and defends the glass worse. Second chances are NJIT's most plausible route to staying in it. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="NJIT">70.0 (123rd)</td><td class="num" data-label="New Haven">65.7 (344th)</td><td data-label="The Read">NJIT wants pace it cannot finish at; New Haven wants a crawl. My Number uses 67 possessions. Source: College Hoops Lab.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: NJIT&rsquo;s expected efficiency is its 91.6 offense against New Haven&rsquo;s 108.8 defense (99.4 per 100 after the league-average blend); New Haven&rsquo;s is 93.9 against 113.3 (106.2 per 100). At 67 possessions, plus 3 for home court, that lands on New Haven −7.5 and a 141 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">NJIT &mdash; Report Card</p>
+      <p>NJIT is 2-10, owns the 361st-ranked adjusted offense in the country (91.6 per College Hoops Lab), and just scored 33 points at Seton Hall on Monday night — David Bolden led the Highlanders with seven. The season shape is a team that shoots 40.4% effective, allows 53.3%, rebounds its own misses decently (28.4%) and gives them back on the other glass (allows 35.3%). The two wins, Saint Peter's (54-52) and Navy (74-58), are the only times the defense has held a Division I opponent under 60.</p>
+      <p>The road record is the headline: 0-9 away from Newark, with the losses including 49-87 at VCU, 64-101 at Rutgers and 59-79 at Boston College. Bolden (10.8 points, 4.9 assists) is the one creator, Victor Vanderstraeten (8.0 rebounds) the one rebounder, and after that the rotation is freshmen and transfers searching for a role. NJIT was picked fourth in the America East preseason poll, its highest since joining the league — the gap between that poll and this record is the story of its December.</p>
+      <p>Projected starters (by minutes, College Hoops Lab season averages — not a confirmed lineup): David Bolden (G), Victor Vanderstraeten (F), Matheo Coffi (F), Mario Tatum Jr. (G), Brandon Stores Jr. (G).</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">New Haven &mdash; Report Card</p>
+      <p>New Haven is 6-5 in its second Division I season, and the profile is defense and home court: a 108.8 adjusted defense (189th) that holds opponents to 46.5% effective shooting, a deliberate 65.7 tempo (344th), and a 5-1 record at the Hazell Center. The offense (93.9, 347th) is nearly as bad as NJIT's — 43.8 eFG%, a 20.4% turnover rate — which is why the Chargers' wins look like 50-47 (New Hampshire), 63-55 (Army) and 63-60 (Lindenwood).</p>
+      <p>Teshaun Steele (13.4 points, 6.4 rebounds in D1 games) plays 36.4 minutes a night and is the closest thing to a star this game has; Zoumana Traore (9.5 points, 5.9 rebounds) is the second frontcourt piece, and Danny Young Jr. (3.2 assists) runs a very slow show. The losses are instructive too: 52-86 at Penn State and 54-81 at Rutgers show the ceiling, and a 64-79 home loss to Columbia on Dec 4 shows the floor is not automatic, even in this building.</p>
+      <p>Projected starters (RealGM depth chart, last-five basis): Danny Young Jr. (G), Tim Walker (G), Teshaun Steele (F), Zoumana Traore (F), Tristan Burth (C).</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>NJIT</b></td><td data-label="Line">2-10 SU; 0-9 on the road; 61.6 points per game and 78.2 allowed per the schedule page's team comparison; College Hoops Lab net rating -21.7 (358th)</td><td data-label="Source">CollegeBasketballSchedule.net / College Hoops Lab, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>NJIT</b></td><td data-label="Line">Last five results: L at FDU, L at Boston College, L vs Manhattan, L at Sacred Heart (OT), W vs Navy, L at Seton Hall — one win in the last six listed</td><td data-label="Source">College Hoops Lab results, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>New Haven</b></td><td data-label="Line">6-5 SU; 5-1 at home, 0-4 on the road; 67.3 points per game and 63.5 allowed per the schedule page; College Hoops Lab net rating -14.9 (317th)</td><td data-label="Source">CollegeBasketballSchedule.net / College Hoops Lab, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>New Haven</b></td><td data-label="Line">40.6 rebounds per game and 14.1 assists per game per NCAAB.co season line</td><td data-label="Source">NCAAB.co via schedule page leaders, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>Both</b></td><td data-label="Line">NET rankings and ATS/O-U records not retrieved on this run — not printed rather than estimated</td><td data-label="Source">This run's searches, Dec 8</td></tr>
+      </table>
+      <p class="small muted">The rest edge belongs to New Haven, and it is not small: the Chargers last played Sunday, Dec 6 (88-45 over Medgar Evers) at home, while NJIT played Monday night, Dec 7, at Seton Hall — a 33-70 loss — and now travels again, from Newark to West Haven, Connecticut, on one full day of rest for a Wednesday 6 PM CST tip. NJIT's season has been one long road trip (0-9 away), and this is the second road game in three nights. Travel distance is short; the turnaround is the issue, and it is noted here rather than added to the number — the formula's home-court allowance stays at the standard 3.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; NJIT at New Haven, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources for this pack, all read Tue Dec 8, 2026: College Hoops Lab (game page and both team pages — adjusted efficiency, tempo, four factors, records and season per-game player averages); NJIT athletics (Dec 8 game preview — series history, Seton Hall recap, preseason poll); CollegeBasketballSchedule.net (game listing, team comparison, ESPN Matchup Predictor win probability, season leaders); BetBetter and NCAAB.co (model projection, form splits and season averages); RealGM (New Haven depth chart). ProbableStats and Covers pages for this game were not retrieved on this run, TV was still listed as TBA on the schedule page checked, and no US sportsbook line had posted at any checked book when read. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
