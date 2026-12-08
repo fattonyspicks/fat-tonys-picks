@@ -461,6 +461,7 @@ img.ftp-mark{object-fit:cover;background:none}
   </div>
   <div class="pb-note" id="pbNote" hidden>That&rsquo;s 6 &mdash; unpick one to swap.</div>
 </div>
+<!-- AUTO-PICK (2026-12-07): arriving via a game-card button (#<code>) pre-picks that game in the Pick 6 selection -->
 <script>
 (function () {
   var BASE_SINGLE = 'https://buy.stripe.com/7sYcN67zM3qJ3uk51h8og00';
@@ -533,6 +534,20 @@ img.ftp-mark{object-fit:cover;background:none}
     updateBar();
   }
 
+  function setPick(g, on) {
+    var code = g.getAttribute('data-code');
+    var pb = g.querySelector('.pickbtn');
+    if (on) {
+      picked[code] = true; pickedCount++;
+      g.classList.add('picked');
+      if (pb) { pb.setAttribute('aria-pressed', 'true'); pb.textContent = '\u2713 PICKED'; }
+    } else {
+      delete picked[code]; pickedCount--;
+      g.classList.remove('picked');
+      if (pb) { pb.setAttribute('aria-pressed', 'false'); pb.textContent = '+ PICK'; }
+    }
+  }
+
   games.forEach(function (g) {
     var code = g.getAttribute('data-code');
     var db = g.querySelector('.dive-btn');
@@ -540,16 +555,10 @@ img.ftp-mark{object-fit:cover;background:none}
     var pb = g.querySelector('.pickbtn');
     if (pb) pb.addEventListener('click', function () {
       if (picked[code]) {
-        delete picked[code]; pickedCount--;
-        g.classList.remove('picked');
-        pb.setAttribute('aria-pressed', 'false');
-        pb.textContent = '+ PICK';
+        setPick(g, false);
       } else {
         if (pickedCount >= 6) { flashNote(); return; }
-        picked[code] = true; pickedCount++;
-        g.classList.add('picked');
-        pb.setAttribute('aria-pressed', 'true');
-        pb.textContent = '\u2713 PICKED';
+        setPick(g, true);
       }
       updateBar();
     });
@@ -558,6 +567,19 @@ img.ftp-mark{object-fit:cover;background:none}
   Array.prototype.forEach.call(document.querySelectorAll('.wk-checkout'), function (btn) {
     btn.setAttribute('href', BASE_WK + '?client_reference_id=W:ALL');
   });
+
+  // AUTO-PICK (2026-12-07): arriving via a game-card button (#<code>) pre-picks that game in the Pick 6 selection
+  (function () {
+    var hash = (window.location.hash || '').replace(/^#/, '');
+    if (!hash) return;
+    var target = null;
+    games.forEach(function (g) { if (g.getAttribute('data-code') === hash) target = g; });
+    if (!target || picked[hash]) return;
+    var ko = Date.parse(target.getAttribute('data-kickoff'));
+    if (!isNaN(ko) && (ko - Date.now()) <= CUTOFF_MS) return; // orders closed: land on the row only
+    setPick(target, true);
+    updateBar();
+  })();
 
   applyCutoffs();
   setInterval(applyCutoffs, 60000);
