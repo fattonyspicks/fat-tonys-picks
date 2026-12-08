@@ -87,6 +87,12 @@ img.ftp-mark{object-fit:cover;background:none}
 body{padding-bottom:78px}
 @media (max-width:640px){.dive-bar-in{padding:8px 8px;gap:7px}.db-t{font-size:12px;letter-spacing:0}.db-d{font-size:10.5px}.db-btn{font-size:11px;padding:8px 8px}body{padding-bottom:66px}}
 </style>
+
+<style>
+.ftp-backbar{margin:2px 0 6px}
+.ftp-back{display:inline-flex;align-items:center;min-height:40px;padding:6px 16px 6px 4px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:17px;letter-spacing:.08em;color:#e8bc3a;text-decoration:none}
+.ftp-back:hover{color:#c9a227;text-decoration:underline}
+</style>
 </head>
   <body>
 <header class="ftp-topbar">
@@ -107,6 +113,8 @@ body{padding-bottom:78px}
 </header>
 
     <div class="wrap">
+<div class="ftp-backbar"><a class="ftp-back" href="https://fattonyspicks.com/#boards">&larr; BOARDS</a></div>
+
 
       <header class="header-wrap">
 <span class="logo-badge" style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border:1.5px solid #c9a227;color:#c9a227;font-weight:800;letter-spacing:.08em;border-radius:6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1;background:rgba(201,162,39,.08);white-space:nowrap">NFL</span>
@@ -356,5 +364,8 @@ document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mo
     <a class="db-btn" href="https://fattonyspicks.com/deep-dive.html">GET THE DIVE</a>
   </div>
 </div>
+<script>
+(function(){var a=document.querySelector('.ftp-back');if(!a)return;a.addEventListener('click',function(e){try{if(document.referrer&&new URL(document.referrer).origin===window.location.origin&&window.history.length>1){e.preventDefault();window.history.back();}}catch(err){}});})();
+</script>
 </body>
 </html>
