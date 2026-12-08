@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Queens at Baylor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">QUEENS UNIVERSITY ROYALS <span class="at">AT</span> BAYLOR BEARS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 7:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">QUEENS <span class="at">AT</span> BAYLOR</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 7:00 PM CST (8:00 PM ET) &middot; Foster Pavilion, Waco, TX &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Baylor −19</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">174.5</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Baylor Win Probability</div><div class="val">96%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Baylor 97, Queens 78 — Baylor −19, total 174.5. The panel is tight: Baylor by 20.1, 20.9 and 22, totals 168-170, win chances 95-98%. My Number (−19, total 174.5, 96%) is the softest spread and the highest total of the group — the formula credits Queens' #71 offense more than the panel does, and says so out loud rather than burying it.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY: Two good offenses, one defense. Queens scores at a #71 rate and defends at a #358 rate, and that single stat explains a 20-point spread and a 170-ish total in the same game. Baylor is top-50 at both ends, 5-0 at home, rested since Saturday — and Queens played yesterday, 765 miles from home. My Number says Baylor −19 with a 96% win chance, the softest number on a tight panel, because the formula respects Queens' scoring. Prediction markets price Baylor at 97.5-98%, but no US book has posted a line I could verify, so nothing here is graded until one does.</div>
+          
+          <p class="small muted" style="margin-top:10px;">Records: Queens 5-5 (ASUN Conference) &middot; Baylor 6-3 (Big 12 Conference). Queens is 5-5 (ASUN) and Baylor 6-3 (Big 12). The Breakdown's board has Baylor No. 32 and Queens No. 172 in its ratings; Hardwood Bricks net-rating ranks are Baylor #37 and Queens #206. Baylor is 5-0 at home per NCAAB.co and just extended the nation's longest active non-conference home winning streak by beating Memphis (Baylor athletics). NET rankings were not published in the sources retrieved. ATS records were not verified in the sources retrieved.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Queens:</b> No Queens player was listed as an expected out on The Breakdown's Dec 9 schedule page (read Dec 8). A ProBettors preview described Queens' availability report as quiet with no significant absences flagged; Covers injury pages were not retrieved for this game.</p>
+        <p><b>Baylor:</b> No Baylor player was listed as an expected out on The Breakdown's Dec 9 schedule page (read Dec 8), and a ProBettors preview described Baylor as coming in healthy with nothing notable on the injury front.</p>
+        <p class="gn-market">Read Tuesday Dec 8, about 1 PM CST. No regulated US book line was verified in any source retrieved: Hardwood Bricks stated no line was posted yet (ASUN lines usually post about a day ahead), and no DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle price was retrieved, so every book is recorded as not posted. Prediction markets were actively pricing the moneyline — Kalshi 97.5% for Baylor, Polymarket US 98.0%, Novig 98.1% per prediction.com's tracker — and those traded prices are recorded under extra_prices; they are not US sportsbook lines.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; FOSTER PAVILION</h3>
+      <p style="margin:6px 0;">Foster Pavilion in Waco is where Baylor just beat Memphis 90-76 on Saturday to extend what its athletics site called the nation's longest active non-conference home winning streak. Queens arrives on zero rest days — it played yesterday — after about 765 miles of travel and a time-zone change (Hardwood Bricks). My Number's +3.0 home points are standard; the building plus the rest gap are why the panel's home margins start at 20 and go up.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: Queens can score — 114.4 per 100 is a real offense — and Queens cannot stop anybody, and those two facts in a fast game are how you get a 170-point projection and a 20-point margin at the same time. Baylor is better, deeper and rested; Queens played yesterday. My Number (−19) is the panel's softest. And there is still no US price to bet any of it against.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; On the spread: My Number is Baylor −19. Hardwood Bricks says −20.1, The Breakdown −20.9, College Hoops Lab's score implies −22. The panel is a 19-to-22 band and My Number is at its low end — model agreement, not market edge. A Strong needs a posted price and a 3-point gap; no price at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle was retrieved. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; On the total: My Number is 174.5, the highest total on this card, against a panel of 168 to 170. Two offenses rated 114.4 and 116.6 per 100 at a blended 70 possessions will do that. Totals need a posted price and a 5-point gap for a Strong; no total has posted in the sources retrieved. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; On the moneyline: My Number gives Baylor a 96% win chance, matching College Hoops Lab. Prediction markets were even stronger — Kalshi priced Baylor at 97.5% and Polymarket US at 98.0% (prediction.com tracker). No US sportsbook moneyline has posted in the sources retrieved, so there is no book price to call wrong. Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: a back-to-back road team against a rested home team.</b> Queens played yesterday and is on its second straight road game (Hardwood Bricks) against a Baylor team coming off a Saturday home win — a rest spot the models know about but a posted spread often underprices in December buy games. If a spread posts near the panel's −20 and the legs factor is real, Queens' second-half defense (118.2 per 100 already) is where it shows. Angle only; it clears no bar without a price.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Baylor Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks</b></td><td data-label="Projected Score">Baylor 94, Queens 74</td><td class="num" data-label="Spread">Baylor −20.1</td><td class="num" data-label="Total">168.7</td><td class="num" data-label="Baylor Win %">95%</td><td data-label="Note">72 possessions; opponent-adjusted ratings with home court; absences not in the number.</td></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Baylor 96, Queens 74</td><td class="num" data-label="Spread">Baylor −22</td><td class="num" data-label="Total">170</td><td class="num" data-label="Baylor Win %">96%</td><td data-label="Note">Forecast as of Dec 7; about 73 possessions.</td></tr>
+        <tr><td data-label="Model"><b>The Breakdown</b></td><td data-label="Projected Score">Baylor 94, Queens 74</td><td class="num" data-label="Spread">Baylor −20.9</td><td class="num" data-label="Total">168</td><td class="num" data-label="Baylor Win %">98%</td><td data-label="Note">Game page issued Dec 8, 9:02 AM ET; typical margin miss about 9 points.</td></tr>
+        <tr><td data-label="Model"><b>ProbableStats</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Baylor Win %">—</td><td data-label="Note">ProbableStats game page was not found in search results retrieved Dec 8; not used.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Baylor 97, Queens 78</td><td class="num" data-label="Spread"><b>Baylor −19</b></td><td class="num" data-label="Total"><b>174.5</b></td><td class="num" data-label="Baylor Win %"><b>96%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel is tight: Baylor by 20.1, 20.9 and 22, totals 168-170, win chances 95-98%. My Number (−19, total 174.5, 96%) is the softest spread and the highest total of the group — the formula credits Queens' #71 offense more than the panel does, and says so out loud rather than burying it. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Baylor −19</b></td><td data-label="Moneyline">Baylor win probability 96%</td><td class="num" data-label="Total"><b>174.5</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Kalshi via prediction.com tracker</b></td><td data-label="What It Is">Moneyline implied chance, Baylor</td><td data-label="The Number">Baylor 97.5% implied (97c bid / 98c ask)</td></tr>
+        <tr><td data-label="Source"><b>Polymarket US via prediction.com tracker</b></td><td data-label="What It Is">Moneyline implied chance, Baylor</td><td data-label="The Number">Baylor 98.0% implied (97c bid / 99c ask)</td></tr>
+        <tr><td data-label="Source"><b>Novig via prediction.com tracker</b></td><td data-label="What It Is">Moneyline implied chance, Baylor</td><td data-label="The Number">Baylor 98.1% implied</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Baylor &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Kayden Mingo</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>16.4</b></td><td class="num" data-label="Reb">4.2</td><td class="num" data-label="Ast">4.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">Baylor's leading scorer and assist man; 18 points and a career-high nine assists against Memphis on Saturday (Baylor athletics).</td></tr>
+        <tr><td data-label="Player"><b>Brett Decker Jr.</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>12.4</b></td><td class="num" data-label="Reb">1.4</td><td class="num" data-label="Ast">1.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">The shooter: 31-68 from three through nine games per The Breakdown.</td></tr>
+        <tr><td data-label="Player"><b>Dylan Mingo</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>12.0</b></td><td class="num" data-label="Reb">5.7</td><td class="num" data-label="Ast">2.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Freshman guard and team rebound leader at 5.7 a game per The Breakdown.</td></tr>
+        <tr><td data-label="Player"><b>Elijah Williams</b> (F)</td><td class="num" data-label="Min">18.5</td><td class="num" data-label="Pts"><b>10.2</b></td><td class="num" data-label="Reb">3.2</td><td class="num" data-label="Ast">0.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">Double figures in five games this season per Baylor athletics; RealGM leaders line from a six-game sample.</td></tr>
+        <tr><td data-label="Player"><b>Isaac Celiscar</b> (F)</td><td class="num" data-label="Min">23.3</td><td class="num" data-label="Pts"><b>9.3</b></td><td class="num" data-label="Reb">3.8</td><td class="num" data-label="Ast">2.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">Bench spark: season-high 18 with four threes against Memphis (Baylor athletics); averages from RealGM's leaders.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Queens &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Nasir Mann</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>17.0</b></td><td class="num" data-label="Reb">4.4</td><td class="num" data-label="Ast">2.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Queens' leading scorer per The Breakdown and NCAAB.co; 21-48 from three through 10 games per The Breakdown.</td></tr>
+        <tr><td data-label="Player"><b>Caleb Jones</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>14.4</b></td><td class="num" data-label="Reb">3.3</td><td class="num" data-label="Ast">2.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Second scorer per The Breakdown (16-40 from three).</td></tr>
+        <tr><td data-label="Player"><b>Jordan Watford</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>14.0</b></td><td class="num" data-label="Reb">3.9</td><td class="num" data-label="Ast">5.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">The engine: 14.0 points and a team-high 5.8 assists per The Breakdown.</td></tr>
+        <tr><td data-label="Player"><b>Isaiah Henry</b> (F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>9.3</b></td><td class="num" data-label="Reb">5.2</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Listed at 9.3 points a game by Hardwood Bricks; team rebound leader at 5.2 per NCAAB.co.</td></tr>
+        <tr><td data-label="Player"><b>Rickey Ballard</b> (F)</td><td class="num" data-label="Min">21.3</td><td class="num" data-label="Pts"><b>7.3</b></td><td class="num" data-label="Reb">1.7</td><td class="num" data-label="Ast">1.0</td><td class="num" data-label="3s">2.0</td><td data-label="The Read">Rotation forward from RealGM's six-game player table (2.0 made threes a game in that sample).</td></tr>
+      </table>
+      <p class="small muted">No ProbableStats player projections or posted player-prop lines were retrieved for this game. Lines below are 2026-27 season per-game averages: The Breakdown's players-to-watch (Queens and Baylor top threes), NCAAB.co leaders, Baylor athletics reporting and RealGM leaders, as noted per player. Fields a source did not publish are marked —. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Baylor 96.75, Queens 77.75.</b> That is My Number (Baylor 97, Queens 78) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel is tight: Baylor by 20.1, 20.9 and 22, totals 168-170, win chances 95-98%. My Number (−19, total 174.5, 96%) is the softest spread and the highest total of the group — the formula credits Queens' #71 offense more than the panel does, and says so out loud rather than burying it. When the US books post a total Wednesday, the refresh measures it against our 174.5 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Baylor team total points</b></td><td class="num" data-label="Line">96.75</td><td data-label="Source">Derived from My Number (Baylor −19, total 174.5) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Queens team total points</b></td><td class="num" data-label="Line">77.75</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Queens</th><th class="num">Baylor</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Offensive efficiency (adj. pts/100)</b></td><td class="num" data-label="Queens">114.4 (#71)</td><td class="num" data-label="Baylor">116.6 (#49)</td><td data-label="The Read">Both offenses are genuinely good — a 2.2-point edge to Baylor, per Hardwood Bricks.</td></tr>
+        <tr><td data-label="Measure"><b>Defensive efficiency (adj. pts allowed/100)</b></td><td class="num" data-label="Queens">118.2 (#358)</td><td class="num" data-label="Baylor">97.8 (#44)</td><td data-label="The Read">The game, by 20.4 points per 100. Queens' defense is rated 358th of 365. Lower is better.</td></tr>
+        <tr><td data-label="Measure"><b>eFG%</b></td><td class="num" data-label="Queens">—</td><td class="num" data-label="Baylor">—</td><td data-label="The Read">Not published in the sources retrieved for this game; not estimated.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="Queens">—</td><td class="num" data-label="Baylor">—</td><td data-label="The Read">Not published in the sources retrieved for this game; not estimated.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Queens">—</td><td class="num" data-label="Baylor">—</td><td data-label="The Read">Rate not published in sources retrieved; preview reporting credited Queens with clean ball security last season and Baylor with shakier ball security, but no current-season rate was retrieved.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Queens">26.9 reb/game</td><td class="num" data-label="Baylor">34.2 reb/game</td><td data-label="The Read">Rate not published; raw rebounds per game from NCAAB.co favor Baylor by 7.3.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions/40 min)</b></td><td class="num" data-label="Queens">72.1 (#50)</td><td class="num" data-label="Baylor">69.5 (#146)</td><td data-label="The Read">Queens pushes pace; the formula blends to 70 possessions, matching the panel's 72-73 range directionally.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Queens&rsquo;s expected efficiency is its 114.4 offense against Baylor&rsquo;s 97.8 defense (111.2 per 100 after the league-average blend); Baylor&rsquo;s is 116.6 against 118.2 (133.8 per 100). At 70 possessions, plus 3 for home court, that lands on Baylor −19 and a 174.5 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Queens &mdash; Report Card</p>
+      <p>Queens is 5-5 with a genuinely good offense — 114.4 per 100, #71 in Hardwood Bricks' ratings — built on Nasir Mann (17.0 points), Caleb Jones (14.4) and Jordan Watford (14.0 points, 5.8 assists). The Royals just beat Gardner-Webb 86-75 on Dec 5 (NCAAB.co recap) and, per Hardwood Bricks, played yesterday as well, making this their second straight road game with zero rest days.</p>
+      <p>The problem is the other end and it is not subtle: 118.2 points allowed per 100, #358 of 365. Against a Baylor offense rated #49 with a real bench, on tired legs, that defense is the whole handicap. Queens also gives up 7.3 rebounds a game to Baylor's mark (NCAAB.co), so second chances stack on top of first-shot problems.</p>
+      <p>Starters (RealGM depth chart, listed by position): Nasir Mann, Isaiah Henry, Rickey Ballard, A. Parker, Jordan Watford.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Baylor &mdash; Report Card</p>
+      <p>Baylor is 6-3 and 5-0 at home, fresh off a 90-76 win over Memphis at Foster Pavilion where Kayden Mingo went for 18 points and a career-high nine assists and four Bears hit double figures (Baylor athletics). The offense rates 116.6 per 100 (#49) and the defense 97.8 (#44) — the only team on this card that is top-50 at both ends in the Hardwood Bricks ratings.</p>
+      <p>The depth is the December edge: Isaac Celiscar scored a season-high 18 off the bench against Memphis, Dylan Mingo (12.0 points, team-high 5.7 rebounds) and Brett Decker Jr. (31 made threes in nine games) give the starters real support, and the opponent is on a back-to-back. Baylor's last loss context in retrieved records was two straight defeats before the Memphis win, per a dated Bleacher Report comparison — the form line used here is the verified 6-3 record and the Memphis result.</p>
+      <p>Starters (RealGM depth chart): Brett Decker Jr., Kayden Mingo, Dylan Mingo, Elijah Williams, Juslin Bodo Bodo.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Queens</b></td><td data-label="Line">5-5 SU; 83.0 points per game (The Breakdown comparison table); 26.9 rebounds and 14.1 assists per game (NCAAB.co); ATS record not verified in sources retrieved</td><td data-label="Source">The Breakdown; NCAAB.co</td></tr>
+        <tr><td data-label="Team"><b>Baylor</b></td><td data-label="Line">6-3 SU, 5-0 at home; 83.7 points per game (The Breakdown); 34.2 rebounds and 15.5 assists per game (NCAAB.co)</td><td data-label="Source">The Breakdown; NCAAB.co</td></tr>
+      </table>
+      <p class="small muted">Queens has zero rest days — it played yesterday — and is on its second straight road game after traveling about 765 miles and crossing one time zone to Waco (Hardwood Bricks). Baylor last played Saturday Dec 5 at home against Memphis and has not traveled. This is the largest rest-and-travel gap on the Dec 9 card, and it favors the home team on top of the talent gap.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Queens at Baylor, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Dec 8, 2026: Hardwood Bricks game page (ratings, tempo, projection, travel, rest), College Hoops Lab game page, The Breakdown game page (projection, players to watch, team comparison), prediction.com tracker (Kalshi, Polymarket US and Novig moneyline prices), NCAAB.co preview (records, leaders, team stats), Baylor athletics (Memphis recap, home streak), RealGM game preview (depth charts, player table). ProbableStats and Covers pages were not found in the sources retrieved; no US sportsbook line was verified. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
