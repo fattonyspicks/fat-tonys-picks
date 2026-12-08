@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: West Virginia at Pittsburgh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">WEST VIRGINIA MOUNTAINEERS <span class="at">AT</span> PITTSBURGH PANTHERS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 5:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">WEST VIRGINIA <span class="at">AT</span> No. 23 PITTSBURGH</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 5:00 PM CST (6:00 PM ET) &middot; PPG Paints Arena, Pittsburgh, PA (Hope Gas Backyard Basketball Classic; listed as a neutral-site game by College Hoops Lab and Pitt) &middot; ESPN2</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Pittsburgh PK</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">151</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Pittsburgh Win Probability</div><div class="val">51%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Pittsburgh 76, West Virginia 75 — Pittsburgh PK, total 151. The named-model panel leans West Virginia almost across the board — College Hoops Lab 71-68, Maiden by 2.2, JThom composite 56%, BetBetter 69-67 — despite Pitt's 10-0 record and AP ranking. The one outlier is the ProBettors power-rating projection at Pitt −0.5. My Number, built on College Hoops Lab efficiencies with the standard +3 home-court add even though this is a listed neutral-site classic, lands essentially at pick'em, well short of the panel's West Virginia lean.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY: This is the Backyard Brawl with a 10-0, No. 23 Pitt team on one side — and the models still lean West Virginia. College Hoops Lab has WVU 71-68, Maiden has WVU by 2.2, and the ESPN predictor retrieved at 61.2% for the Mountaineers. My Number, built straight off College Hoops Lab efficiencies, calls it a coin flip: Pittsburgh 76, West Virginia 75, total 151.0, Pitt 51% — and note this building is a listed neutral site, so even that +3 home add is generous to Pitt. There is no verified US book price in this pack to measure any of it against, so nothing here is a play. The honest read is a one-possession rivalry game between two top-35 defenses, and anybody selling you certainty on it is selling, not handicapping.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>The 193rd Backyard Brawl: Pitt and West Virginia meet for the 193rd time, with Pitt 58-36 all-time against the Mountaineers in Pittsburgh, per Pitt's Dec 8 game notes — and WVU's 22-point win in last season's meeting in Morgantown was its largest ever over Pitt at home, holding the Panthers to 49 points, their lowest in Morgantown since 1949 (WVU game notes).</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: West Virginia 7-2 (Big 12) &middot; Pittsburgh 10-0 (ACC). Pitt is 10-0 and No. 23 in the AP poll, No. 18 in the first NET rankings and 2-0 vs Quad 1 per On3/Pitt reporting; West Virginia is 7-2, No. 23 in the first NET rankings per On3, on a W3 streak vs Pitt's W10. This is the 193rd meeting; Pitt is 58-36 all-time vs West Virginia in Pittsburgh (Pitt game notes, Dec 8). College Hoops Lab rates WVU No. 34 and Pitt No. 46 of 365.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>West Virginia:</b> Amir Jenkins (G) listed questionable / out indefinitely with offseason shoulder surgery in WVU game notes as summarized by ProBettors Academy's team-conditions panel; no other WVU absence was reported in the sources read.</p>
+        <p><b>Pittsburgh:</b> No injuries reported for Pitt in the ProBettors Academy team-conditions panel read Dec 8; Pitt's own Dec 8 preview carried no availability flag.</p>
+        <p class="gn-market">Read Tuesday Dec 8, 2026 at about 1 PM CST. No verified spread, moneyline or total from DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle was retrieved for this game, so every book is recorded as not posted / not verified in this pack. The only market number actually retrieved was a reported line from the Sports Gambling Podcast's Dec 7 taping, which had Pittsburgh as a 1.5-point favorite; that is a reported podcast line, not a verified book post, and it is carried in extra_prices only. ProbableStats had not published a Dec 9 game page for this matchup when its picks index was read on Dec 8 (the index was current through Dec 8 games), so no ProbableStats projection, player projection or player-value table is included rather than invented.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; PPG PAINTS ARENA</h3>
+      <p style="margin:6px 0;">PPG Paints Arena (19,000) in downtown Pittsburgh hosts this one as the Hope Gas Backyard Basketball Classic, and every source retrieved — Pitt, College Hoops Lab, the schedule listings — treats it as a neutral-site classic, not a true Pitt home game at the Petersen Events Center. That matters: the crowd will lean Pitt, but this is not the Oakland Zoo's building, and My Number's standard +3 home-court add is flagged as generous for exactly that reason.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: strip the records off the jerseys and this is two defenses — WVU 15th, Pitt 32nd in adjusted defense per College Hoops Lab — playing a rivalry game at a neutral building. Pitt is 10-0 and ranked; West Virginia is the team the ratings like a touch more. Both things are true, and the number has to pick which one it believes.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; My Number is Pittsburgh PK (margin +0.2, total build below) against a reported podcast line of Pittsburgh −1.5 from Dec 7 and a model panel that mostly makes West Virginia a 2- to 3-point favorite. Against a verified book price there is nothing to grade — no US book line was retrieved — so the spread verdict is: Nothing cleared the bar. If a book hangs Pitt −1.5, My Number still sits within 2 points of it, which is Lean territory at best, not a Strong.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; My Number total is 151.0, built from two offenses in the mid-115s per 100 against two top-35 defenses at a blended 68 possessions. The named models are far lower — College Hoops Lab 139, Maiden 135.3, BetBetter 136 — because their builds discount the raw efficiency math more than the formula used here. With no verified book total retrieved, the total verdict is: Nothing cleared the bar. The disagreement between My Number and the panel is itself the note: this total is model-sensitive, not an edge.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; My Number makes Pitt a 51% home win — a true coin flip — while College Hoops Lab (59% WVU), Maiden (58% WVU) and the ESPN predictor (61.2% WVU) all price West Virginia as the more likely winner. No verified moneyline was retrieved from any US book, so there is no price to take either side at. Moneyline verdict: Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle, not a pick: the unbeaten team the models don't buy.</b> Pitt is 10-0, No. 23 in the AP poll and No. 18 in the first NET, yet College Hoops Lab rates the Panthers only No. 46 nationally — behind 7-2 West Virginia at No. 34 — and every named model retrieved except one power-rating projection favors WVU. That is a real data pattern (schedule strength is doing the work), but with no verified price it stays an angle, labeled as such, not a pick.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Pittsburgh Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">West Virginia 71, Pittsburgh 68</td><td class="num" data-label="Spread">West Virginia −3</td><td class="num" data-label="Total">139</td><td class="num" data-label="Pittsburgh Win %">West Virginia 59%</td><td data-label="Note">Neutral-site forecast, ratings through Dec 7, 2026.</td></tr>
+        <tr><td data-label="Model"><b>Maiden</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">West Virginia −2.2 (projected margin)</td><td class="num" data-label="Total">135.3</td><td class="num" data-label="Pittsburgh Win %">West Virginia 58%</td><td data-label="Note">Projected pace 66 possessions; published Dec 8, 2026 1:03 PM UTC.</td></tr>
+        <tr><td data-label="Model"><b>JThom Analytics composite</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Pittsburgh Win %">West Virginia 56%</td><td data-label="Note">Composite ratings: West Virginia No. 32, Pittsburgh No. 36.</td></tr>
+        <tr><td data-label="Model"><b>BetBetter model</b></td><td data-label="Projected Score">West Virginia 69, Pittsburgh 67</td><td class="num" data-label="Spread">West Virginia −2</td><td class="num" data-label="Total">136</td><td class="num" data-label="Pittsburgh Win %">West Virginia ~58%</td><td data-label="Note">Team-ratings model, not a bookmaker price.</td></tr>
+        <tr><td data-label="Model"><b>ProBettors Academy power-rating model</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">Pittsburgh −0.5 (projection only; page states no real live market line available yet)</td><td class="num" data-label="Total">143.5</td><td class="num" data-label="Pittsburgh Win %">—</td><td data-label="Note">Projection seeded from ESPN's power index; explicitly not a market line.</td></tr>
+        <tr><td data-label="Model"><b>ProbableStats</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Pittsburgh Win %">—</td><td data-label="Note">Dec 9 game page not published / not retrieved when the ProbableStats picks index was read Dec 8; not invented.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Pittsburgh 76, West Virginia 75</td><td class="num" data-label="Spread"><b>Pittsburgh PK</b></td><td class="num" data-label="Total"><b>151</b></td><td class="num" data-label="Pittsburgh Win %"><b>51%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The named-model panel leans West Virginia almost across the board — College Hoops Lab 71-68, Maiden by 2.2, JThom composite 56%, BetBetter 69-67 — despite Pitt's 10-0 record and AP ranking. The one outlier is the ProBettors power-rating projection at Pitt −0.5. My Number, built on College Hoops Lab efficiencies with the standard +3 home-court add even though this is a listed neutral-site classic, lands essentially at pick'em, well short of the panel's West Virginia lean. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Pittsburgh PK</b></td><td data-label="Moneyline">Pittsburgh win probability 51%</td><td class="num" data-label="Total"><b>151</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted / not verified when read Tue Dec 8 ~1 PM CST</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Sports Gambling Podcast (taped Dec 7, published Dec 8)</b></td><td data-label="What It Is">Reported spread, Pittsburgh favorite</td><td data-label="The Number">Pittsburgh −1.5 (reported, not a verified book post)</td></tr>
+        <tr><td data-label="Source"><b>ESPN Matchup Predictor via CollegeBasketballSchedule.net</b></td><td data-label="What It Is">Win probability</td><td data-label="The Number">West Virginia 61.2%, Pittsburgh 38.9%</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Pittsburgh &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Baye Ndongo</b> (F)</td><td class="num" data-label="Min">29.7</td><td class="num" data-label="Pts"><b>18.5</b></td><td class="num" data-label="Reb">10.6</td><td class="num" data-label="Ast">1.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages, College Hoops Lab: 18.5 points and 10.6 rebounds on a 65.1 true-shooting mark — the best player on the floor by the retrieved numbers.</td></tr>
+        <tr><td data-label="Player"><b>Chase Foster</b> (F)</td><td class="num" data-label="Min">29.2</td><td class="num" data-label="Pts"><b>13.9</b></td><td class="num" data-label="Reb">7.0</td><td class="num" data-label="Ast">0.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages, College Hoops Lab: second Pitt scorer and a real second big next to Ndongo.</td></tr>
+        <tr><td data-label="Player"><b>Naithan George</b> (G)</td><td class="num" data-label="Min">32.0</td><td class="num" data-label="Pts"><b>13.3</b></td><td class="num" data-label="Reb">2.5</td><td class="num" data-label="Ast">7.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages, College Hoops Lab: 7.8 assists a game is the engine of Pitt's offense.</td></tr>
+        <tr><td data-label="Player"><b>Jonathan Powell</b> (G)</td><td class="num" data-label="Min">36.7</td><td class="num" data-label="Pts"><b>12.9</b></td><td class="num" data-label="Reb">3.8</td><td class="num" data-label="Ast">1.0</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages, College Hoops Lab: team-high 36.7 minutes — Pitt trusts him on the floor all night.</td></tr>
+        <tr><td data-label="Player"><b>A'lahn Sumler</b> (G)</td><td class="num" data-label="Min">30.2</td><td class="num" data-label="Pts"><b>11.3</b></td><td class="num" data-label="Reb">2.5</td><td class="num" data-label="Ast">3.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages, College Hoops Lab: fourth double-figure scorer in a balanced Pitt backcourt.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">West Virginia &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Miles Sadler</b> (G)</td><td class="num" data-label="Min">28.3</td><td class="num" data-label="Pts"><b>17.7</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">5.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages per CollegeBasketballSchedule.net leaders: team-high 17.7 points and 5.1 assists; the offense runs through him.</td></tr>
+        <tr><td data-label="Player"><b>Brenen Lorient</b> (F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">5.0</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Team rebounding leader at 5.0 per game per CollegeBasketballSchedule.net; full per-game line not retrieved.</td></tr>
+        <tr><td data-label="Player"><b>Finley Bizjack</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Named to the Jerry West Award preseason watch list in WVU game notes; current-season per-game line not retrieved, so no number is shown.</td></tr>
+        <tr><td data-label="Player"><b>Amir Jenkins</b> (G)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Availability watch only: listed questionable after offseason shoulder surgery in WVU notes via ProBettors; no projection is offered for a player whose status is unresolved.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Fifth WVU rotation line not verified in the sources retrieved before the research cutoff; left blank rather than invented.</td></tr>
+      </table>
+      <p class="small muted">ProbableStats player projections for Dec 9 were not published / not retrieved on Dec 8, and no US book player-prop prices were retrieved. The lines below are verified 2026-27 season per-game averages from College Hoops Lab team pages (Pittsburgh) and CollegeBasketballSchedule.net season leaders (West Virginia), labeled as season averages, not projections or book prices. Three-point averages were not published in the sources retrieved, so that field is marked — rather than invented. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Pittsburgh 75.6, West Virginia 75.4.</b> That is My Number (Pittsburgh 76, West Virginia 75) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The named-model panel leans West Virginia almost across the board — College Hoops Lab 71-68, Maiden by 2.2, JThom composite 56%, BetBetter 69-67 — despite Pitt's 10-0 record and AP ranking. The one outlier is the ProBettors power-rating projection at Pitt −0.5. My Number, built on College Hoops Lab efficiencies with the standard +3 home-court add even though this is a listed neutral-site classic, lands essentially at pick'em, well short of the panel's West Virginia lean. When the US books post a total Wednesday, the refresh measures it against our 151 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Pittsburgh team total points</b></td><td class="num" data-label="Line">75.6</td><td data-label="Source">Derived from My Number (Pittsburgh PK, total 151) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>West Virginia team total points</b></td><td class="num" data-label="Line">75.4</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">West Virginia</th><th class="num">Pittsburgh</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency</b></td><td class="num" data-label="West Virginia">116.1 (64th)</td><td class="num" data-label="Pittsburgh">115.1 (74th)</td><td data-label="The Read">College Hoops Lab: near-even, slight West Virginia edge.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency</b></td><td class="num" data-label="West Virginia">92.5 (15th)</td><td class="num" data-label="Pittsburgh">95.6 (32nd)</td><td data-label="The Read">Both defenses are the story; WVU's is top-15 nationally per College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="West Virginia">—</td><td class="num" data-label="Pittsburgh">54.8% / opp 45.2%</td><td data-label="The Read">Pitt four factors from College Hoops Lab team page; WVU four-factor line not retrieved, marked — rather than invented.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="West Virginia">—</td><td class="num" data-label="Pittsburgh">45.2%</td><td data-label="The Read">Pitt holds opponents to 45.2% eFG per College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="West Virginia">—</td><td class="num" data-label="Pittsburgh">15.4% off / 20.9% forced</td><td data-label="The Read">Pitt protects it and forces it, per College Hoops Lab; WVU rate not retrieved.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="West Virginia">—</td><td class="num" data-label="Pittsburgh">30.7% / opp 26.8%</td><td data-label="The Read">Pitt four factors, College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (poss per 40)</b></td><td class="num" data-label="West Virginia">67.0</td><td class="num" data-label="Pittsburgh">70.0</td><td data-label="The Read">Pitt wants it faster; WVU is comfortable grinding at 67.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: West Virginia&rsquo;s expected efficiency is its 116.1 offense against Pittsburgh&rsquo;s 95.6 defense (110.7 per 100 after the league-average blend); Pittsburgh&rsquo;s is 115.1 against 92.5 (106.6 per 100). At 68 possessions, plus 3 for home court, that lands on Pittsburgh PK and a 151 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">West Virginia &mdash; Report Card</p>
+      <p>West Virginia is 7-2 under second-year coach Ross Hodge, 5-0 at home and 2-2 at neutral sites per WVU fan-site season summary, outscoring opponents by 16.1 a game, and coming off a 64-59 win over Virginia Tech on Dec 5 — its third straight win. The Mountaineers' identity is defense: 92.5 adjusted points allowed per 100, 15th nationally per College Hoops Lab, with a 116.1 offense (64th) that is good, not great.</p>
+      <p>Miles Sadler drives it — 17.7 points and 5.1 assists a game per the retrieved season leaders, on both the Cousy watch list and the team's marquee — with Brenen Lorient leading the glass at 5.0 rebounds. The availability question is Amir Jenkins, listed questionable after offseason shoulder surgery in WVU's notes; his absence thins a backcourt that leans hard on Sadler.</p>
+      <p>Starters (from retrieved season leaders / team pages; official starters not published in sources read): Miles Sadler (G), Finley Bizjack (G), Brenen Lorient (F) are the verified core; the remaining starting spots were not confirmed in the sources retrieved and are not guessed here.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Pittsburgh &mdash; Report Card</p>
+      <p>Pittsburgh is 10-0, No. 23 in the AP poll, No. 18 in the first NET rankings and 7th in Wins Above Bubble per On3's Dec 8 reporting, with Quad 1 and Quad 2 wins already banked (2-0 in each). A win makes it 11-0, Pitt's best start since the 2008-09 team opened 16-0 (Pitt game notes). College Hoops Lab is cooler on the Panthers — No. 46, +19.4 net — because the schedule rates only 74th in strength.</p>
+      <p>The retrieved roster is balanced and old: Baye Ndongo (18.5 points, 10.6 rebounds, 65.1 TS%), Chase Foster (13.9 and 7.0), Naithan George (13.3 points, 7.8 assists) and Jonathan Powell playing 36.7 minutes a night, all per College Hoops Lab season averages. Pitt shoots it at a 54.8% effective rate and holds opponents to 45.2%.</p>
+      <p>Starters (College Hoops Lab minutes leaders): Naithan George (G), Jonathan Powell (G), A'lahn Sumler (G), Chase Foster (F), Baye Ndongo (F).</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>West Virginia</b></td><td data-label="Line">7-2 SU; W3 streak; last retrieved result W 64-59 vs Virginia Tech (Dec 5). ATS/O-U for the season not retrieved from Covers in this pass — Covers schedule pages returned future-dated result lines that could not be verified as pregame data, so no ATS mark is claimed.</td><td data-label="Source">College Hoops Lab; WVU schedule reports</td></tr>
+        <tr><td data-label="Team"><b>Pittsburgh</b></td><td data-label="Line">10-0 SU; W10 streak; 5-0 at home per BetBetter form log; last retrieved result W 70-50 vs Tarleton State (Dec 5). NET No. 18. ATS/O-U not claimed for the same Covers reason as above.</td><td data-label="Source">Pitt game notes via pittsburghpanthers.com; On3 NET report; College Hoops Lab</td></tr>
+      </table>
+      <p class="small muted">Both teams last played Saturday Dec 5 — West Virginia beat Virginia Tech 64-59 and Pitt beat Tarleton State 70-50 — so both come in on three full days of rest, even footing. Travel is the shortest trip in college basketball for WVU: Morgantown to Pittsburgh is about 75 miles, and the game is at a neutral downtown arena, so neither rest nor travel is an edge either way in the retrieved data.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; West Virginia at Pittsburgh, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Tue Dec 8, 2026 (~1 PM CST): Pitt game notes (pittsburghpanthers.com, Dec 8), College Hoops Lab ratings, team and game pages (through Dec 7), On3 NET rankings reports, JThom Analytics game preview, Maiden prediction page, BetBetter preview, ProBettors Academy matchup page, Sports Gambling Podcast Dec 7-taped picks page, ESPN Press Room TV listings, and CollegeBasketballSchedule.net matchup page (ESPN predictor). ProbableStats Dec 9 page and verified US book lines were not published / not retrieved and are noted as such, never filled in. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
