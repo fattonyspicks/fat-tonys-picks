@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Southeast Missouri State at Southern Illinois</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">SOUTHEAST MISSOURI STATE REDHAWKS <span class="at">AT</span> SOUTHERN ILLINOIS SALUKIS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 7:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">SOUTHEAST MISSOURI STATE <span class="at">AT</span> SOUTHERN ILLINOIS</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 7:00 PM CST (8:00 PM ET) &middot; Banterra Center, Carbondale, IL &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Southern Illinois −10</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">166.5</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Southern Illinois Win Probability</div><div class="val">82%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Southern Illinois 88, Southeast Missouri State 78 — Southern Illinois −10, total 166.5. The panel is unusually tight for a mid-major game: Southern Illinois by 9, 10.7, 11 and 12.6, with totals from 157 to 161 and win chances of 80-86%. My Number (−10, 82%) sits dead center on the side; its 166.5 total is the panel's high mark, driven by Southeast Missouri's 115.6 defensive efficiency in the formula.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY: This is a rivalry game where the boring numbers and the story agree. Southern Illinois is better on both ends — modestly on offense, clearly on defense (108.3 allowed per 100 against 115.6) — and Southeast Missouri is 0-6 on the road and 12-44 all-time in this building. My Number says Southern Illinois −10 with an 82% win chance, dead center of a tight panel. Jalen Haynes (22.9 a game) is the best player on the floor and Max Pikaar owns the glass matchup. The one live wire is Southeast Missouri's three-point variance — 12 made threes at Saint Louis — which can shrink a 10-point game fast. No US price has posted in anything I could verify, so nothing is graded until one does.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>These schools sit 48 miles apart and meet for the 122nd time in a series dating to 1914 — Southern Illinois leads 75-46, has won the last five, and the teams had not played in five years before this renewal, which starts a two-for-one series (SEMO athletics, Dec 7). Southeast Missouri head coach Brad Korn is a Southern Illinois alumnus coaching against his alma mater for the fourth time; he is 0-3 in the first three.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: Southeast Missouri State 4-7 (Ohio Valley Conference) &middot; Southern Illinois 4-5 (Missouri Valley Conference). Series: Southern Illinois leads 75-46 all-time since 1914, has won the last five meetings, and Southeast Missouri is 12-44 all-time in Carbondale (SEMO athletics). Southeast Missouri is 4-7 and 0-6 on the road this season; Southern Illinois is 4-5. College Hoops Lab ranks Southern Illinois #152 and Southeast Missouri #278. NET rankings were not published in the sources retrieved.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Southeast Missouri State:</b> No Southeast Missouri player was listed as an expected out on The Breakdown's Dec 9 schedule page (read Dec 8), and SEMO's Dec 7 game preview reported no absence in the sections retrieved; Covers injury pages were not retrieved for this game.</p>
+        <p><b>Southern Illinois:</b> No Southern Illinois player was listed as an expected out on The Breakdown's Dec 9 schedule page (read Dec 8), and no Southern Illinois injury report was found in the sources retrieved.</p>
+        <p class="gn-market">Read Tuesday Dec 8, about 1 PM CST. No regulated US book line was verified in any source retrieved: the Wise Guy Desk stated the opening line was not posted yet, TruRanking listed the game with 'No line yet, so no pick,' and no DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle price was retrieved, so every book is recorded as not posted. A prediction-market moneyline price for Southeast Missouri (16% implied, prices only) was reported by the Wise Guy Desk and is recorded under extra_prices.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; BANTERRA CENTER</h3>
+      <p style="margin:6px 0;">The Banterra Center (8,339) in Carbondale has been a house of horrors for this visitor: Southeast Missouri is 12-44 all-time at Southern Illinois and lost its last trip there 80-55 in 2021 (SEMO athletics). The Salukis are at home for the second straight retrieved game on their schedule page, and My Number's +3.0 is part of a 10-point margin the panel broadly agrees with — College Hoops Lab and The Breakdown both project Southern Illinois by 9-11 in this building.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: a 48-mile rivalry renewed after five years, with a road team that is 0-6 away from home and a head coach who has never beaten his alma mater. The story writes itself, and the numbers mostly agree with it — Southern Illinois by 9 to 12.6 across the panel, My Number at −10. But stories are not prices, and no US book has posted one I could verify.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; On the spread: My Number is Southern Illinois −10, inside a panel that runs from −9 (The Breakdown's 74-83 score) to −12.6 (TruRanking). That is agreement, not edge — a Strong needs a 3-point gap against a posted price, and no price at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle was retrieved. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; On the total: My Number is 166.5, above TruRanking's 157.4 and College Hoops Lab's 161. The formula's 70-possession blend and Southeast Missouri's leaky 115.6 defense push it up, while the panel is more restrained. Totals need a posted price and a 5-point gap for a Strong; with no posted total, there is nothing to grade. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; On the moneyline: My Number gives Southern Illinois an 82% win chance, against College Hoops Lab's 80% and TruRanking's 86%. Prediction-market pricing tracked by the Wise Guy Desk put Southeast Missouri at a 16% chance (prices only). No US sportsbook moneyline has posted in the sources retrieved. Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: Korn vs. his alma mater, and a road team that never wins here.</b> Brad Korn is 0-3 against his alma mater as Southeast Missouri's head coach (SEMO athletics), and the Redhawks are 0-6 on the road this season and 12-44 all-time in Carbondale. That is a pattern, not a price — it explains the home edge the models already have, and it does not clear any bar by itself. Labeled an angle.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Southern Illinois Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Southern Illinois 86, Southeast Missouri State 75</td><td class="num" data-label="Spread">Southern Illinois −11</td><td class="num" data-label="Total">161</td><td class="num" data-label="Southern Illinois Win %">80%</td><td data-label="Note">Forecast as of Dec 7; about 72 possessions.</td></tr>
+        <tr><td data-label="Model"><b>TruRanking</b></td><td data-label="Projected Score">Southern Illinois 85, Southeast Missouri State 72</td><td class="num" data-label="Spread">Southern Illinois −12.6</td><td class="num" data-label="Total">157.4</td><td class="num" data-label="Southern Illinois Win %">86%</td><td data-label="Note">Ratings as of Dec 7; lists the game as no line yet.</td></tr>
+        <tr><td data-label="Model"><b>The Breakdown</b></td><td data-label="Projected Score">Southern Illinois 83, Southeast Missouri State 74</td><td class="num" data-label="Spread">Southern Illinois −9</td><td class="num" data-label="Total">157</td><td class="num" data-label="Southern Illinois Win %">—</td><td data-label="Note">Dec 9 schedule projection (listed as 74-83, Southern Illinois).</td></tr>
+        <tr><td data-label="Model"><b>GordStats</b></td><td data-label="Projected Score">Southern Illinois 84, Southeast Missouri State 74</td><td class="num" data-label="Spread">Southern Illinois −10.7</td><td class="num" data-label="Total">158</td><td class="num" data-label="Southern Illinois Win %">82%</td><td data-label="Note">Projection from Southeast Missouri's schedule page.</td></tr>
+        <tr><td data-label="Model"><b>ProbableStats</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Southern Illinois Win %">—</td><td data-label="Note">ProbableStats game page was not found in search results retrieved Dec 8; not used.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Southern Illinois 88, Southeast Missouri State 78</td><td class="num" data-label="Spread"><b>Southern Illinois −10</b></td><td class="num" data-label="Total"><b>166.5</b></td><td class="num" data-label="Southern Illinois Win %"><b>82%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel is unusually tight for a mid-major game: Southern Illinois by 9, 10.7, 11 and 12.6, with totals from 157 to 161 and win chances of 80-86%. My Number (−10, 82%) sits dead center on the side; its 166.5 total is the panel's high mark, driven by Southeast Missouri's 115.6 defensive efficiency in the formula. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Southern Illinois −10</b></td><td data-label="Moneyline">Southern Illinois win probability 82%</td><td class="num" data-label="Total"><b>166.5</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources retrieved Dec 8</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Wise Guy Desk / Polymarket US listing</b></td><td data-label="What It Is">Moneyline implied chance, Southeast Missouri State</td><td data-label="The Number">Southeast Missouri State 16% implied chance (price only)</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Southern Illinois &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Jalen Haynes</b> (G)</td><td class="num" data-label="Min">31.6</td><td class="num" data-label="Pts"><b>22.9</b></td><td class="num" data-label="Reb">2.7</td><td class="num" data-label="Ast">5.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">The game's best player: 22.9 points and 5.1 assists per ModelingForge; College Hoops Lab has him at 23.2 points on 31.3 usage.</td></tr>
+        <tr><td data-label="Player"><b>Damien Mayo Jr.</b> (G)</td><td class="num" data-label="Min">29.4</td><td class="num" data-label="Pts"><b>15.9</b></td><td class="num" data-label="Reb">3.8</td><td class="num" data-label="Ast">2.5</td><td class="num" data-label="3s">—</td><td data-label="The Read">Second scorer; 62.4 true shooting in College Hoops Lab's table.</td></tr>
+        <tr><td data-label="Player"><b>Jeremiah Jackson</b> (G)</td><td class="num" data-label="Min">30.9</td><td class="num" data-label="Pts"><b>12.4</b></td><td class="num" data-label="Reb">3.2</td><td class="num" data-label="Ast">2.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">Third guard in a three-guard engine; RealGM's leaders had him as the team's top three-point maker (2.71 a game in that sample).</td></tr>
+        <tr><td data-label="Player"><b>Jaheem Webber</b> (C)</td><td class="num" data-label="Min">20.3</td><td class="num" data-label="Pts"><b>7.3</b></td><td class="num" data-label="Reb">4.4</td><td class="num" data-label="Ast">0.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Starting frontcourt piece per RealGM's depth chart; 68.3 true shooting per College Hoops Lab.</td></tr>
+        <tr><td data-label="Player"><b>Max Pikaar</b> (F)</td><td class="num" data-label="Min">29.3</td><td class="num" data-label="Pts"><b>6.9</b></td><td class="num" data-label="Reb">8.8</td><td class="num" data-label="Ast">1.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Low-usage, high-impact: team-best 8.8 rebounds a game and the rim protection in this matchup.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Southeast Missouri State &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Fontaine Williams Jr.</b> (G)</td><td class="num" data-label="Min">28.0</td><td class="num" data-label="Pts"><b>15.0</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Team leader in scoring (15.0), assists (38 total) and made threes (23) through 11 games per SEMO athletics; career-high 22 at Saint Louis on Dec 6.</td></tr>
+        <tr><td data-label="Player"><b>Marqueas Bell</b> (G)</td><td class="num" data-label="Min">23.3</td><td class="num" data-label="Pts"><b>11.3</b></td><td class="num" data-label="Reb">6.0</td><td class="num" data-label="Ast">2.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Second scorer in RealGM's six-game table, with a team-best 6.0 rebounds in that sample.</td></tr>
+        <tr><td data-label="Player"><b>Landren Blocker</b> (G/F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Starter per RealGM's depth chart; hit three of SEMO's season-high 12 threes at Saint Louis (SEMO athletics). His verified per-game scoring line was not retrieved.</td></tr>
+        <tr><td data-label="Player"><b>C. Jewell</b> (F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Starter per RealGM's depth chart. A verified per-game line was not retrieved from the sources above.</td></tr>
+        <tr><td data-label="Player"><b>D. Sutton</b> (C)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Starting center per RealGM's depth chart. A verified per-game line was not retrieved from the sources above.</td></tr>
+      </table>
+      <p class="small muted">No ProbableStats player projections or posted player-prop lines were retrieved for this game. Lines below are 2026-27 season per-game averages: Southern Illinois from ModelingForge / College Hoops Lab roster tables, Southeast Missouri from SEMO athletics' Dec 7 preview and RealGM's player table. Three Southeast Missouri starters had no verified per-game line in the sources retrieved, so their stat fields are marked — rather than filled in. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Southern Illinois 88.25, Southeast Missouri State 78.25.</b> That is My Number (Southern Illinois 88, Southeast Missouri State 78) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel is unusually tight for a mid-major game: Southern Illinois by 9, 10.7, 11 and 12.6, with totals from 157 to 161 and win chances of 80-86%. My Number (−10, 82%) sits dead center on the side; its 166.5 total is the panel's high mark, driven by Southeast Missouri's 115.6 defensive efficiency in the formula. When the US books post a total Wednesday, the refresh measures it against our 166.5 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Southern Illinois team total points</b></td><td class="num" data-label="Line">88.25</td><td data-label="Source">Derived from My Number (Southern Illinois −10, total 166.5) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Southeast Missouri State team total points</b></td><td class="num" data-label="Line">78.25</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Southeast Missouri State</th><th class="num">Southern Illinois</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Offensive efficiency (adj. pts/100)</b></td><td class="num" data-label="Southeast Missouri State">104.7</td><td class="num" data-label="Southern Illinois">107.3</td><td data-label="The Read">A modest 2.6-point edge to Southern Illinois, per College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Defensive efficiency (adj. pts allowed/100)</b></td><td class="num" data-label="Southeast Missouri State">115.6</td><td class="num" data-label="Southern Illinois">108.3</td><td data-label="The Read">The separator: Southeast Missouri's defense is 7.3 points per 100 worse. Lower is better.</td></tr>
+        <tr><td data-label="Measure"><b>eFG%</b></td><td class="num" data-label="Southeast Missouri State">—</td><td class="num" data-label="Southern Illinois">—</td><td data-label="The Read">Not published as eFG in sources retrieved; raw FG% in RealGM's table was 48.5% for Southeast Missouri and 44.5% for Southern Illinois.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="Southeast Missouri State">—</td><td class="num" data-label="Southern Illinois">—</td><td data-label="The Read">Not published as eFG; RealGM's opponent table had Southeast Missouri opponents at 42.4% FG and Southern Illinois opponents at 42.8%.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Southeast Missouri State">11.5 turnovers/game</td><td class="num" data-label="Southern Illinois">11.1 turnovers/game</td><td data-label="The Read">Raw turnovers per game from RealGM — essentially even, slight edge to the home team.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Southeast Missouri State">36.0 reb/game</td><td class="num" data-label="Southern Illinois">36.0 reb/game</td><td data-label="The Read">Rate not published; raw rebounds per game are dead even at 36.0 each in RealGM's table. Max Pikaar (8.8 a game) is the best individual rebounder in the game.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions/40 min)</b></td><td class="num" data-label="Southeast Missouri State">70.0</td><td class="num" data-label="Southern Illinois">71.6</td><td data-label="The Read">Both play at a real pace; the formula blends to 70 possessions.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Southeast Missouri State&rsquo;s expected efficiency is its 104.7 offense against Southern Illinois&rsquo;s 108.3 defense (112.0 per 100 after the league-average blend); Southern Illinois&rsquo;s is 107.3 against 115.6 (121.9 per 100). At 70 possessions, plus 3 for home court, that lands on Southern Illinois −10 and a 166.5 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Southeast Missouri State &mdash; Report Card</p>
+      <p>Southeast Missouri is 4-7 and winless on the road at 0-6, with the road losses getting worse lately: 97-70 at Wichita State on Nov 30 and 98-73 at Saint Louis on Dec 6 (SEMO athletics). Fontaine Williams Jr. is the offense — 15.0 points a game, team highs in assists and made threes — and he just hung a career-high 22 on Saint Louis while the team hit a season-high 12 threes in a 25-point loss. That sentence tells you where this team is: the offense can pop, the defense (115.6 per 100, College Hoops Lab) gives it all back.</p>
+      <p>Head coach Brad Korn, a Southern Illinois alumnus, is 0-3 against his alma mater as Southeast Missouri's coach, and the program is 12-44 all-time in Carbondale. None of that is a stat a model needs — the 7.3-point defensive-efficiency gap already says it — but it is the backdrop of this trip.</p>
+      <p>Starters (RealGM depth chart): Fontaine Williams Jr., Marqueas Bell, Landren Blocker, C. Jewell, D. Sutton.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Southern Illinois &mdash; Report Card</p>
+      <p>Southern Illinois is 4-5 with a top-heavy guard room and one genuine star: Jalen Haynes at 22.9 points and 5.1 assists a game (ModelingForge), with Damien Mayo Jr. (15.9) and Jeremiah Jackson (12.4) behind him. The Salukis' offense rates 107.3 per 100 to Southeast Missouri's 104.7, and their defense is 7.3 points per 100 better — the actual separator in this game.</p>
+      <p>Max Pikaar (8.8 rebounds a game) gives them the best glass player on the floor, and the Wise Guy Desk's preview leaned on Haynes plus a rested home team. Southern Illinois last played Dec 3 against Washington State in the retrieved schedule records, so the rest edge sits with the home team.</p>
+      <p>Starters (RealGM depth chart): Jalen Haynes, Damien Mayo Jr., Jeremiah Jackson, Jaheem Webber, Max Pikaar.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Southeast Missouri State</b></td><td data-label="Line">4-7 SU, 0-6 on the road; last five in retrieved results include losses at Wichita State (70-97) and Saint Louis (73-98); 82.5 points per game in RealGM's six-game table; ATS record not verified in sources retrieved</td><td data-label="Source">SEMO athletics; RealGM</td></tr>
+        <tr><td data-label="Team"><b>Southern Illinois</b></td><td data-label="Line">4-5 SU; 81.0 points per game and 74.1 allowed in RealGM's seven-game team table; ATS record not verified in sources retrieved</td><td data-label="Source">RealGM; College Hoops Lab</td></tr>
+      </table>
+      <p class="small muted">Southeast Missouri played Sunday Dec 6 at Saint Louis and makes the short 48-mile trip to Carbondale (SEMO athletics) — minimal travel, two rest days, but it is the second straight road game. Southern Illinois' last game in the retrieved schedule records was Dec 3, giving the home team the rest edge with no travel. The Wise Guy Desk also described Southern Illinois as 'a rested home team.'</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Southeast Missouri State at Southern Illinois, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Dec 8, 2026: Southeast Missouri athletics Dec 7 game preview (series, records, road splits, leaders, venue), College Hoops Lab game page (ratings, tempo, projection), TruRanking Southeast Missouri page (projection, win chance), The Breakdown Dec 9 schedule, GordStats Southeast Missouri page, Wise Guy Desk preview (no line posted, market price), RealGM game preview (team stats, depth charts), ModelingForge and College Hoops Lab roster tables (player averages). ProbableStats and Covers pages were not found in the sources retrieved; no US sportsbook line was verified. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
