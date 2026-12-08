@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Kent State at Central Michigan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">KENT STATE GOLDEN FLASHES <span class="at">AT</span> CENTRAL MICHIGAN CHIPPEWAS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">KENT STATE <span class="at">AT</span> CENTRAL MICHIGAN</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; McGuirk Arena, Mount Pleasant, MI &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Kent State −2.5</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">158</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Central Michigan Win Probability</div><div class="val">41%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Kent State 80, Central Michigan 78 — Kent State −2.5, total 158. The panel agrees on the winner and argues about the margin: The Breakdown −4.8, College Hoops Lab −1, Hardwood Bricks and Maiden −0.6. My Number (Kent State −2.5) lands in the middle of that range. Totals cluster 151-155.2; My Number's 158.0 is the high mark. Player values were not published on the retrieved game page, so value_rows is empty.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY — Form says blowout, the numbers say a game. Kent State has won five straight and Central Michigan has lost five straight, but the efficiency gap is mostly one thing: Kent State defends (104.8, No. 149) and CMU does not (112.3, No. 306, with a 56.5% opponent eFG). Phat Phat Brooks (20.0 a game) at home is a real equalizer, which is why the panel spreads from −0.6 to −4.8 and My Number lands at Kent State −2.5 with a 158.0 total. Woidke being out is already in The Breakdown's number. None of it is bettable yet — no US book had posted the game when read — so every verdict is Nothing cleared the bar until a price exists.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>Kent State leads the all-time series 56-37 and has won seven of the last ten meetings, but Central Michigan took last season's game in Mount Pleasant 87-85 — and in the most recent meeting, Feb 24, 2026, Kent State had to rally from 19 down to win 83-81 on a jumper with under a second left (Kent State athletics; The Breakdown). McGuirk has seen this movie.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: Kent State 6-3 (Mid-American) &middot; Central Michigan 4-5 (Mid-American). MAC game: Kent State 6-3 overall and 2-0 in the MAC, riding a five-game win streak; Central Michigan 4-5 and 0-2 in the MAC, on a five-game losing streak (Kent State athletics; College Hoops Lab). NET: Kent State No. 140, Central Michigan No. 255 (NCAAB.co preview). Series: Kent State leads 56-37 all-time and has won seven of the last ten; the schools split last season, Central Michigan winning 87-85 in Mount Pleasant (Kent State athletics). The Breakdown's last-meeting note: Kent State won 83-81 on Feb 24, 2026 at Kent State, rallying from 19 down.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Kent State:</b> Quinn Woidke is expected to miss the game — listed as an expected out, 'not with the team,' by The Breakdown (ProbableStats model); its projection already counts him out. He has played only 3 games this season (18.7 minutes a game, NCAAB.co).</p>
+        <p><b>Central Michigan:</b> No Central Michigan absence was reported in the sources retrieved in this pass (The Breakdown, College Hoops Lab, Kent State athletics).</p>
+        <p class="gn-market">No US sportsbook line was posted for this game when read on Tuesday Dec 8 at about 1 PM CST. Wise Guy Team stated 'the opening line is not posted yet' (page updated Dec 6) and ProBettors Academy stated 'No real live market line available yet' next to its own projection. All six books in the set — DraftKings, FanDuel, BetMGM, Caesars, bet365 and Pinnacle — are recorded as not posted, because no price at any of them was retrieved. With no posted US price, every market verdict is Nothing cleared the bar.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; MCGUIRK ARENA</h3>
+      <p style="margin:6px 0;">McGuirk Arena in Mount Pleasant is CMU's home floor, and the Chippewas play faster there (73.7 possessions per 40, No. 75) than Kent State wants to. A home team on a five-game losing streak with the league's most explosive guard is a classic live crowd spot: if Brooks gets cooking early, the building keeps a shaky favorite honest for 40 minutes.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: a 2-0 MAC team at a 0-2 MAC team, and the models still cannot agree whether it is a one-possession game or a five-point game. With no market posted, the Cut is about where My Number sits in the panel — and what would have to post to make it a play.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; My Number is Kent State −2.5 (80-78, home win probability 41% for Central Michigan). The panel runs −0.6 to −4.8, so My Number is mid-pack, built off Kent State's defensive edge and dragged back by CMU's home court and pace. Spread verdict: Nothing cleared the bar — there is no posted spread to measure the 3-point Strong / 2-point Lean gaps against.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; My total is 158.0, the highest number in the room (panel: 151 to 155.2). The formula gets there because CMU's 112.3 defense inflates Kent State's expected efficiency to 114.5 per 100. Totals need a 5-point gap versus a posted price for Strong — no total is posted, so the verdict is Nothing cleared the bar, and frankly my 158 is the number in this pack I trust least against the panel.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; No moneyline was posted at any US book in this pass. The only winner price retrieved was Polymarket's 57% on Kent State (price only, via Wise Guy Team) against My Number's 59% Kent State win probability — a two-point gap is not a moneyline edge. Verdict: Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: Brooks vs the Kent State pressure.</b> Angle only, not a pick: Brooks carries a 31.1% usage rate (College Hoops Lab) against a Kent State defense that forces turnovers on 17.9% of possessions (No. 105) while CMU forces just 14.9% (No. 267). If Brooks protects the ball, CMU's offense functions; if Kent State speeds him up, the five-game skid extends. Watch the first ten minutes of turnovers, not the score.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Central Michigan Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>ProbableStats / The Breakdown</b></td><td data-label="Projected Score">Kent State 80, Central Michigan 75</td><td class="num" data-label="Spread">Kent State −4.8</td><td class="num" data-label="Total">155</td><td class="num" data-label="Central Michigan Win %">Kent State 68%</td><td data-label="Note">Projected Dec 8, 11:21 AM ET; Woidke's absence already counted.</td></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Kent State 76, Central Michigan 75</td><td class="num" data-label="Spread">Kent State −1</td><td class="num" data-label="Total">151</td><td class="num" data-label="Central Michigan Win %">Kent State 52%</td><td data-label="Note">Ratings through Dec 6-7.</td></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks</b></td><td data-label="Projected Score">Kent State 77, Central Michigan 76</td><td class="num" data-label="Spread">Kent State −0.6</td><td class="num" data-label="Total">153</td><td class="num" data-label="Central Michigan Win %">—</td><td data-label="Note">Model post ahead of Dec 9.</td></tr>
+        <tr><td data-label="Model"><b>Maiden</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">Kent State −0.6</td><td class="num" data-label="Total">155.2</td><td class="num" data-label="Central Michigan Win %">Kent State 52%</td><td data-label="Note">Projected pace 71 possessions; published Dec 8.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Kent State 80, Central Michigan 78</td><td class="num" data-label="Spread"><b>Kent State −2.5</b></td><td class="num" data-label="Total"><b>158</b></td><td class="num" data-label="Central Michigan Win %"><b>41%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel agrees on the winner and argues about the margin: The Breakdown −4.8, College Hoops Lab −1, Hardwood Bricks and Maiden −0.6. My Number (Kent State −2.5) lands in the middle of that range. Totals cluster 151-155.2; My Number's 158.0 is the high mark. Player values were not published on the retrieved game page, so value_rows is empty. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Kent State −2.5</b></td><td data-label="Moneyline">Central Michigan win probability 41%</td><td class="num" data-label="Total"><b>158</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted as of Tue Dec 8, ~1 PM CST — no line retrieved at this book in this pass.</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Prices That Do Exist &mdash; Verified, and Labeled for What They Are</p>
+      <table>
+        <tr class="hrow"><th>Source</th><th>What It Is</th><th>The Number</th></tr>
+        <tr><td data-label="Source"><b>Polymarket (via Wise Guy Team, read Dec 8)</b></td><td data-label="What It Is">Kent State moneyline, price only</td><td data-label="The Number">57%</td></tr>
+      </table>
+      <p class="small muted">Every row names where it came from and when it was read. There is no stale or borrowed price anywhere in this section.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Central Michigan &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Phat Phat Brooks</b> (G)</td><td class="num" data-label="Min">30.6</td><td class="num" data-label="Pts"><b>20</b></td><td class="num" data-label="Reb">3.1</td><td class="num" data-label="Ast">4.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">The whole CMU offense: 20.0 points and 4.8 assists a game, 31.1% usage (College Hoops Lab). If Kent State's pressure (17.9% turnovers forced) does not bother him, CMU hangs around.</td></tr>
+        <tr><td data-label="Player"><b>Conrad Luczynski</b> (C)</td><td class="num" data-label="Min">21</td><td class="num" data-label="Pts"><b>12.8</b></td><td class="num" data-label="Reb">5.7</td><td class="num" data-label="Ast">2.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">7-2 senior center at 12.8 points and 5.7 rebounds in 21.0 minutes — per-minute production Kent State has no size answer for; foul trouble is his only limiter.</td></tr>
+        <tr><td data-label="Player"><b>Keenan Garner</b> (F)</td><td class="num" data-label="Min">29</td><td class="num" data-label="Pts"><b>10.9</b></td><td class="num" data-label="Reb">7.2</td><td class="num" data-label="Ast">1.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">10.9 points and a team-best 7.2 rebounds; CMU's best two-way forward.</td></tr>
+        <tr><td data-label="Player"><b>Jayson Petty</b> (G)</td><td class="num" data-label="Min">23.6</td><td class="num" data-label="Pts"><b>9.9</b></td><td class="num" data-label="Reb">4.5</td><td class="num" data-label="Ast">0.6</td><td class="num" data-label="3s">—</td><td data-label="The Read">9.9 a game as a secondary scorer; CMU needs a second 15-point night next to Brooks and Petty is the candidate.</td></tr>
+        <tr><td data-label="Player"><b>Jaxson Whitaker</b> (G)</td><td class="num" data-label="Min">28</td><td class="num" data-label="Pts"><b>7.2</b></td><td class="num" data-label="Reb">1.9</td><td class="num" data-label="Ast">1.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">28.0 minutes a game of starting guard minutes at 7.2 points — steady, not explosive.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Kent State &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Chansey Willis Jr.</b> (G)</td><td class="num" data-label="Min">33</td><td class="num" data-label="Pts"><b>16.6</b></td><td class="num" data-label="Reb">3.3</td><td class="num" data-label="Ast">3.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Kent State's engine: 16.6 points and 3.4 assists in 33.0 minutes against D-I teams, and he just put 18 on Toledo. Everything Kent State does late runs through him.</td></tr>
+        <tr><td data-label="Player"><b>Dhani Miller</b> (G)</td><td class="num" data-label="Min">28.1</td><td class="num" data-label="Pts"><b>10.7</b></td><td class="num" data-label="Reb">5.6</td><td class="num" data-label="Ast">2.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Freshman wing at 10.7 points and 5.6 rebounds — real two-way size against a CMU defense that allows a 56.5% eFG.</td></tr>
+        <tr><td data-label="Player"><b>Christian Henry</b> (G)</td><td class="num" data-label="Min">24.6</td><td class="num" data-label="Pts"><b>10.4</b></td><td class="num" data-label="Reb">2.9</td><td class="num" data-label="Ast">1.7</td><td class="num" data-label="3s">—</td><td data-label="The Read">Third double-figure guard (10.4 a game); Kent State's three-guard scoring is the matchup problem for CMU.</td></tr>
+        <tr><td data-label="Player"><b>Latif Diouf</b> (F)</td><td class="num" data-label="Min">24.7</td><td class="num" data-label="Pts"><b>7.6</b></td><td class="num" data-label="Reb">6.1</td><td class="num" data-label="Ast">1.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">7.6 points and a team-best 6.1 rebounds in D-I games; the interior piece against Luczynski's size.</td></tr>
+        <tr><td data-label="Player"><b>Jamal Sumlin</b> (G)</td><td class="num" data-label="Min">27</td><td class="num" data-label="Pts"><b>6.6</b></td><td class="num" data-label="Reb">4.1</td><td class="num" data-label="Ast">1.7</td><td class="num" data-label="3s">—</td><td data-label="The Read">27.0 minutes a game of veteran guard depth — with Woidke out, Sumlin's minutes matter more than his 6.6 points.</td></tr>
+      </table>
+      <p class="small muted">Season per-game averages (College Hoops Lab Division I games unless a player's read says otherwise) — season averages, NOT game projections. The Breakdown's per-player game projections sit inside its engine and were not retrieved, and no sportsbook player-prop prices were posted, so every prop verdict is Nothing cleared the bar. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Central Michigan 77.75, Kent State 80.25.</b> That is My Number (Kent State 80, Central Michigan 78) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel agrees on the winner and argues about the margin: The Breakdown −4.8, College Hoops Lab −1, Hardwood Bricks and Maiden −0.6. My Number (Kent State −2.5) lands in the middle of that range. Totals cluster 151-155.2; My Number's 158.0 is the high mark. Player values were not published on the retrieved game page, so value_rows is empty. When the US books post a total Wednesday, the refresh measures it against our 158 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Central Michigan team total points</b></td><td class="num" data-label="Line">77.75</td><td data-label="Source">Derived from My Number (Kent State −2.5, total 158) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Kent State team total points</b></td><td class="num" data-label="Line">80.25</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+        <tr><td data-label="Market"><b>ProbableStats&rsquo; split</b></td><td class="num" data-label="Line">Kent State 80, Central Michigan 75</td><td data-label="Source">That model&rsquo;s projected score (total 155)</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Kent State</th><th class="num">Central Michigan</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency</b></td><td class="num" data-label="Kent State">103.2 (No. 200)</td><td class="num" data-label="Central Michigan">103.0 (No. 207)</td><td data-label="The Read">Dead even. Neither offense is good; this game is decided at the other end.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency</b></td><td class="num" data-label="Kent State">104.8 (No. 149)</td><td class="num" data-label="Central Michigan">112.3 (No. 306)</td><td data-label="The Read">Kent State defends 7.5 points per 100 better — the single biggest team gap in the game.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="Kent State">48.3% (No. 256)</td><td class="num" data-label="Central Michigan">50.2% (No. 213)</td><td data-label="The Read">CMU actually shoots it a touch better; Kent State wins games without shooting well.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="Kent State">51.9% (No. 214)</td><td class="num" data-label="Central Michigan">56.5% (No. 334)</td><td data-label="The Read">CMU lets opponents shoot 56.5% effective — No. 334 nationally. That is the leak Kent State's guards attack.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Kent State">16.7% (No. 190)</td><td class="num" data-label="Central Michigan">17.0% (No. 208)</td><td data-label="The Read">Even on offense; Kent State forces turnovers on 17.9% (No. 105) against CMU's 14.9% (No. 267) the other way.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Kent State">34.6% (No. 73)</td><td class="num" data-label="Central Michigan">32.8% (No. 105)</td><td data-label="The Read">Small Kent State edge in second chances, on top of its defensive edge.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="Kent State">69.2 (No. 248)</td><td class="num" data-label="Central Michigan">73.7 (No. 75)</td><td data-label="The Read">CMU wants pace at home; more possessions at McGuirk is how an underdog on a five-game skid stays loud.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Kent State&rsquo;s expected efficiency is its 103.2 offense against Central Michigan&rsquo;s 112.3 defense (114.5 per 100 after the league-average blend); Central Michigan&rsquo;s is 103.0 against 104.8 (106.8 per 100). At 70 possessions, plus 3 for home court, that lands on Kent State −2.5 and a 158 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Kent State &mdash; Report Card</p>
+      <p>Kent State (6-3, 2-0 MAC) is the MAC's early pace-setter: five straight wins, capped by a 72-56 win at Toledo on Dec 5, built on a defense that allows 72.6 points a game and forces turnovers on 17.9% of possessions. Chansey Willis Jr. (16.6 points, 3.4 assists vs D-I) leads a three-guard attack with Dhani Miller and Christian Henry both in double figures.</p>
+      <p>The Flashes are not a shooting team — 28.9% from three (No. 311) and a 48.3% eFG — they win with pressure, second chances (34.6% OREB) and depth. Quinn Woidke is expected out (The Breakdown), which trims the guard rotation against Brooks.</p>
+      <p>Starters (recent Kent State listings): Chansey Willis Jr., Dhani Miller, Christian Henry, Cameron Williams and Latif Diouf (per Sportradar box-score listings; Williams' season line was not retrieved in this pass).</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Central Michigan &mdash; Report Card</p>
+      <p>Central Michigan (4-5, 0-2 MAC) has lost five straight, the latest 91-77 at home to Ohio on Dec 5, and the defense is why: 84.6 points allowed a game (No. 330), a 112.3 adjusted defense and a 56.5% opponent eFG (No. 334). The offense is one star and a center: Phat Phat Brooks at 20.0 points and 4.8 assists, and 7-2 Conrad Luczynski at 12.8 points in 21 minutes a night.</p>
+      <p>CMU's path is pace and Brooks: the Chippewas play at 73.7 possessions per 40 (No. 75) and shoot a respectable 50.2% eFG themselves. Wise Guy Team noted CMU was 4-2 ATS with a 5-1 over-under mark across six graded games despite sitting last in the MAC — this team has been losing games it keeps close.</p>
+      <p>Starters (from CMU's Notre Dame game listing, Nov 24): Phat Phat Brooks, Jaxson Whitaker, Jayson Petty, Keenan Garner and Conrad Luczynski.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Kent State</b></td><td data-label="Line">6-3 SU, 2-0 MAC; ATS record not retrieved (listed n/a by Wise Guy Team). 5-0 over its last five; scores 71.1 ppg and allows 72.6 ppg vs Division I (The Breakdown). NET No. 140 (NCAAB.co).</td><td data-label="Source">The Breakdown; Kent State athletics; NCAAB.co</td></tr>
+        <tr><td data-label="Team"><b>Central Michigan</b></td><td data-label="Line">4-5 SU, 0-2 MAC; 4-2 ATS and 5-1 O-U across six graded games (Wise Guy Team). 0-5 over its last five; scores 77.1 ppg and allows 84.6 ppg vs Division I (The Breakdown). NET No. 255 (NCAAB.co).</td><td data-label="Source">Wise Guy Team; The Breakdown; NCAAB.co</td></tr>
+      </table>
+      <p class="small muted">Kent State's last game was Dec 5 at Toledo — a short in-state trip home, then the ride up to Mount Pleasant for Dec 9. Central Michigan last played Dec 5 at home against Ohio and is on game two of a home stand with no travel (Wise Guy Team noted three days of rest and zero travel for CMU). Rest is even; the travel edge, such as it is, sits with the home team.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Kent State at Central Michigan, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Tue Dec 8, 2026: The Breakdown (ProbableStats model) game page for projections, efficiency, four factors and expected outs; College Hoops Lab game and team pages for ratings and D-I rosters; Kent State athletics for the series, streaks and broadcast; NCAAB.co preview for NET rankings and leaders; Wise Guy Team for market state, CMU ATS/O-U and the Polymarket price; Hardwood Bricks and Maiden for additional model projections. My Number was computed from The Breakdown's adjusted efficiency and tempo using the standard Fat Tony formula. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
