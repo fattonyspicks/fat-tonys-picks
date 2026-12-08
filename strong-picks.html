@@ -82,7 +82,15 @@ img.ftp-mark{object-fit:cover;background:none}
     <meta name="twitter:title" content="Strong Picks Today" />
     <meta name="twitter:description" content="Fat Tony's Picks — the Strong Picks board: only the day's Strong picks from all four sports, with the number behind each one." />
     <meta name="twitter:image" content="https://fattonyspicks.github.io/fat-tonys-picks/og-image-v3.png" />
-  </head>
+  <style>
+.dd-wrap{position:relative;display:inline-flex}
+.dd-pop{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);width:280px;max-width:calc(100vw - 16px);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:12px 14px;z-index:1002;box-shadow:0 10px 28px rgba(0,0,0,.55);text-align:left;cursor:default}
+.dd-pop .dd-t{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:17px;letter-spacing:.06em;color:#e8bc3a;margin:0 0 5px}
+.dd-pop .dd-b{display:block;font-family:"Barlow",Arial,Helvetica,sans-serif;font-size:13px;font-weight:400;line-height:1.5;color:#d8d4c6;white-space:normal}
+.dd-wrap:hover .dd-pop,.dd-wrap:focus-within .dd-pop,.dd-wrap.open .dd-pop{display:block}
+@media (max-width:640px){.topnav .dd-wrap{flex:1}.topnav .dd-wrap>a{width:100%;justify-content:center}}
+</style>
+</head>
 <body>
 <header class="ftp-topbar">
   <div class="ftp-topbar-in">
@@ -93,7 +101,7 @@ img.ftp-mark{object-fit:cover;background:none}
     <nav class="ftp-nav" aria-label="Site">
       <a href="index.html#strong">Strong Picks</a>
       <span class="ftp-drop"><a class="ftp-drop-link" href="index.html#boards" aria-haspopup="true">Boards <span class="ftp-caret">▾</span></a><span class="ftp-menu"><a href="index.html#boards">All Boards</a><a href="nfl-sunday.html">NFL Sunday</a><a href="nfl-thursday-night.html">NFL Thursday Night</a><a href="nfl-sunday-night.html">NFL Sunday Night</a><a href="nfl-monday-night.html">NFL Monday Night</a><a href="college-football.html">College Football</a><a href="nba.html">NBA</a><a href="college-basketball.html">College Basketball</a></span></span>
-      <a href="deep-dive.html" class="ftp-dd">Deep Dive</a>
+      <span class="dd-wrap"><a href="deep-dive.html" class="ftp-dd dd-link" aria-haspopup="true">Deep Dive</a><span class="dd-pop"><span class="dd-t">THE DEEP DIVE</span><span class="dd-b">One game, everything we have on it: every prop with the model's projection right next to the book's price, ranked by the gap. $10 a game · Pick 6 $30 · Whole Weekend $50. In your inbox 30 minutes before kickoff.</span></span></span>
       <a href="index.html#method">The Method</a>
       <a href="index.html#terms">The Lingo</a>
       <a href="index.html#follow">Follow</a>
@@ -168,5 +176,18 @@ img.ftp-mark{object-fit:cover;background:none}
 </div>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script><!-- End Cloudflare Web Analytics -->
 <script>document.querySelectorAll('.ftp-drop-link,.nav-drop-link').forEach(function(l){l.addEventListener('click',function(e){var d=l.parentElement;if(!d.classList.contains('open')){e.preventDefault();document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')});d.classList.add('open');}})});document.addEventListener('click',function(e){if(!e.target.closest('.ftp-drop,.nav-drop')){document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')})}});</script>
+<script>
+(function(){
+function clampPop(w){var p=w.querySelector('.dd-pop');if(!p)return;p.style.transform='translateX(-50%)';var r=p.getBoundingClientRect();var shift=0;if(r.left<8){shift=8-r.left;}else if(r.right>window.innerWidth-8){shift=(window.innerWidth-8)-r.right;}if(shift){p.style.transform='translateX(calc(-50% + '+shift+'px))';}}
+function closePops(){document.querySelectorAll('.dd-wrap.open').forEach(function(o){o.classList.remove('open');});}
+document.querySelectorAll('.dd-link').forEach(function(l){var w=l.parentElement;
+l.addEventListener('click',function(e){if(!w.classList.contains('open')){e.preventDefault();document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')});closePops();w.classList.add('open');clampPop(w);}});
+if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){w.addEventListener('mouseenter',function(){document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')});requestAnimationFrame(function(){clampPop(w);});});w.addEventListener('mouseleave',function(){w.classList.remove('open');});}
+});
+if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){document.querySelectorAll('.ftp-drop,.nav-drop').forEach(function(w){w.addEventListener('mouseenter',function(){closePops();});});}
+document.addEventListener('click',function(e){if(!e.target.closest('.dd-wrap')){closePops();}});
+window.addEventListener('resize',function(){document.querySelectorAll('.dd-wrap.open').forEach(clampPop);});
+})();
+</script>
 </body>
 </html>
