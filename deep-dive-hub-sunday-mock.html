@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — Your Deep Dives</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  .muted { color: #9b978a; }
+  /* --- Hub head --- */
+  .hub-head { margin: 22px 0 4px; }
+  .hub-head h1 { margin: 0; font-size: 48px; font-weight: 700; letter-spacing: 1.5px; color: #e8bc3a; text-transform: uppercase; line-height: 1; }
+  .pkg { font-family: 'Barlow Condensed', sans-serif; font-size: 25px; letter-spacing: 1px; color: #fff; margin-top: 8px; }
+  .pkg b { color: #e8bc3a; }
+  .deliv { color: #c9c6ba; font-size: 16.5px; margin: 10px 0 0; max-width: 780px; }
+  .deliv b { color: #e8bc3a; }
+  .prep { color: #9b978a; font-size: 14px; font-weight: 700; letter-spacing: 1.2px; margin-top: 10px; text-transform: uppercase; }
+  /* --- Controls (sort + sport filter, sales-page chip pattern) --- */
+  .controls { position: sticky; top: 0; z-index: 900; background: rgba(16,17,20,.97); padding: 14px 0 12px; margin-top: 16px; border-bottom: 1px solid #2c2d33; }
+  .crow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .crow + .crow { margin-top: 10px; }
+  .clabel { font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #9b978a; margin-right: 2px; }
+  .fbtn { background: #26272c; color: #f0efe9; border: 1px solid #3a3b42; font-family: inherit; font-weight: 700; font-size: 15px; padding: 10px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+  .fbtn.active { background: #c9a227; color: #101114; border-color: #c9a227; }
+  /* --- Game rows --- */
+  #hublist { margin-top: 18px; }
+  .sport-div { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 25px; letter-spacing: .08em; text-transform: uppercase; margin: 26px 0 10px; padding-top: 12px; border-top: 2px solid #c9a227; }
+  .hrow { display: flex; align-items: center; gap: 18px; background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+  .hrow.ready { border-color: rgba(201,162,39,.6); }
+  .hinfo { flex: 1; min-width: 0; }
+  .match { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; letter-spacing: .6px; line-height: 1.1; color: #fff; }
+  .when { color: #c9c6ba; font-size: 16px; font-weight: 600; margin-top: 3px; }
+  .tags { margin-top: 8px; display: flex; gap: 9px; flex-wrap: wrap; align-items: center; }
+  .sporttag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1.2px; font-size: 13.5px; color: #e8bc3a; border: 1px solid #c9a227; border-radius: 999px; padding: 2px 11px; text-transform: uppercase; }
+  .evtag { color: #9b978a; font-size: 14px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; }
+  .hstatus { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 9px; min-width: 178px; }
+  .st-ready { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1.5px; font-size: 15px; background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; border-radius: 20px; padding: 3px 13px; }
+  .openbtn { display: inline-block; background: #c9a227; color: #101114; font-weight: 700; font-size: 16px; letter-spacing: .6px; padding: 11px 28px; border-radius: 9px; text-decoration: none; }
+  .st-posts-lbl { font-family: 'Barlow Condensed', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 2.5px; color: #9b978a; }
+  .st-posts-time { font-size: 17px; font-weight: 700; color: #e8e6df; white-space: nowrap; }
+  /* --- Leak notice + footer (same treatment as the dive) --- */
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  footer.foot { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  footer.foot .fb { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1.5px; }
+  footer.foot .tagline { font-family: 'Barlow Condensed', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: 1.5px; color: #e8bc3a; margin: 10px 0 4px; }
+  .mockbar { background: #c9a227; color: #101114; font-family: 'Barlow Condensed', sans-serif;
+             font-weight: 700; letter-spacing: 1.2px; font-size: 17px; text-transform: uppercase;
+             text-align: center; padding: 9px 14px; border-radius: 9px; margin-bottom: 20px; line-height: 1.3; }
+  @media (max-width: 640px) {
+    .page { padding: 20px 16px 32px; }
+    header.brand { gap: 14px; }
+    header.brand img { width: 84px; height: 84px; }
+    .wordmark .wm-name { font-size: 32px; }
+    .wordmark .wm-sub { font-size: 18px; letter-spacing: 3px; }
+    .hub-head h1 { font-size: 38px; }
+    .pkg { font-size: 21px; }
+    .hrow { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .hstatus { align-items: flex-start; min-width: 0; }
+    .match { font-size: 25px; }
+    .st-posts-time { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="mockbar">Mock &mdash; How this page looks Sunday afternoon &middot; The OPEN links lead to the sample dive.</div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <div class="hub-head">
+    <h1>Your Deep Dives</h1>
+    <div class="pkg">Package: <b>WHOLE WEEKEND</b> &middot; 15 games</div>
+    <p class="deliv">Every dive posts here <b>1 hour before its kickoff</b>, after the final inactives are in. A game that has not posted yet shows the exact time it lands. Your dives also arrive by email &mdash; this page is the shelf they live on.</p>
+    <div class="prep">Prepared for: fattonyspicks@gmail.com</div>
+  </div>
+
+  <div class="controls" aria-label="Sort and filter your dives">
+    <div class="crow">
+      <span class="clabel">SORT</span>
+      <button class="fbtn sbtn active" type="button" data-sort="kickoff">By Kickoff</button>
+      <button class="fbtn sbtn" type="button" data-sort="sport">By Sport</button>
+    </div>
+    <div class="crow">
+      <span class="clabel">SHOW</span>
+      <button class="fbtn active" type="button" data-filter="all">All</button>
+      <button class="fbtn" type="button" data-filter="nfl">NFL</button>
+      <button class="fbtn" type="button" data-filter="cfb">College Football</button>
+      <button class="fbtn" type="button" data-filter="nba">NBA</button>
+      <button class="fbtn" type="button" data-filter="cbb">College Basketball</button>
+    </div>
+  </div>
+
+  <div id="hublist">
+
+    <div class="hrow ready" data-sport="cfb" data-kickoff="2026-12-12T11:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">South Carolina State vs. Prairie View A&amp;M</div>
+        <div class="when">Sat, Dec 12 &middot; 11:00 AM CST &middot; ABC</div>
+        <div class="tags"><span class="sporttag">College Football</span><span class="evtag">Celebration Bowl</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Atlanta Falcons at Cleveland Browns</div>
+        <div class="when">Sun, Dec 13 &middot; 12:00 PM CST &middot; CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Denver Broncos at New York Jets</div>
+        <div class="when">Sun, Dec 13 &middot; 12:00 PM CST &middot; CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Indianapolis Colts at Philadelphia Eagles</div>
+        <div class="when">Sun, Dec 13 &middot; 12:00 PM CST &middot; FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">New Orleans Saints at Carolina Panthers</div>
+        <div class="when">Sun, Dec 13 &middot; 12:00 PM CST &middot; CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Chicago Bears at Miami Dolphins</div>
+        <div class="when">Sun, Dec 13 &middot; 12:00 PM CST &middot; CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Tampa Bay Buccaneers at Baltimore Ravens</div>
+        <div class="when">Sun, Dec 13 &middot; 12:00 PM CST &middot; FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Kansas City Chiefs at Cincinnati Bengals</div>
+        <div class="when">Sun, Dec 13 &middot; 12:00 PM CST &middot; FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Tennessee Titans at Detroit Lions</div>
+        <div class="when">Sun, Dec 13 &middot; 12:00 PM CST &middot; FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T12:00:00-06:00">
+      <div class="hinfo">
+        <div class="match">Houston Texans at Washington Commanders</div>
+        <div class="when">Sun, Dec 13 &middot; 12:00 PM CST &middot; CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T15:05:00-06:00">
+      <div class="hinfo">
+        <div class="match">Los Angeles Chargers at Las Vegas Raiders</div>
+        <div class="when">Sun, Dec 13 &middot; 3:05 PM CST &middot; CBS</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T15:25:00-06:00">
+      <div class="hinfo">
+        <div class="match">Los Angeles Rams at San Francisco 49ers</div>
+        <div class="when">Sun, Dec 13 &middot; 3:25 PM CST &middot; FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow ready" data-sport="nfl" data-kickoff="2026-12-13T15:25:00-06:00">
+      <div class="hinfo">
+        <div class="match">New York Giants at Seattle Seahawks</div>
+        <div class="when">Sun, Dec 13 &middot; 3:25 PM CST &middot; FOX</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">NFL Week 14</span></div>
+      </div>
+      <div class="hstatus">
+        <span class="st-ready">READY</span>
+        <a class="openbtn" href="https://fattonyspicks.com/deep-dive-sample.html" target="_blank" rel="noopener">OPEN</a>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-13T19:20:00-06:00">
+      <div class="hinfo">
+        <div class="match">Buffalo Bills at Green Bay Packers</div>
+        <div class="when">Sun, Dec 13 &middot; 7:20 PM CST &middot; NBC</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">Sunday Night Football</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Sun, Dec 13 &middot; 6:20 PM CST</div>
+      </div>
+    </div>
+
+    <div class="hrow" data-sport="nfl" data-kickoff="2026-12-14T19:15:00-06:00">
+      <div class="hinfo">
+        <div class="match">Pittsburgh Steelers at Jacksonville Jaguars</div>
+        <div class="when">Mon, Dec 14 &middot; 7:15 PM CST &middot; ESPN</div>
+        <div class="tags"><span class="sporttag">NFL</span><span class="evtag">Monday Night Football</span></div>
+      </div>
+      <div class="hstatus">
+        <div class="st-posts-lbl">POSTS</div>
+        <div class="st-posts-time">Mon, Dec 14 &middot; 6:15 PM CST</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ LEAK NOTICE ============ -->
+  <div class="leak">
+    <div class="stamp">PREPARED FOR: fattonyspicks@gmail.com</div>
+    <p>Made for one buyer: you. This copy is watermarked with your name on it &mdash; leak it, and we'll know it was you before your group chat finishes downloading it. Account closed, no refunds, no appeals. Don't steal from Fat Tony. He finds out. He always finds out.</p>
+  </div>
+
+  <footer class="foot">
+    <div class="fb">FAT TONY'S PICKS &middot; THE DEEP DIVE &middot; FAT TONYSPICKS.COM</div>
+    <div class="tagline">Bet the data, not your heart.</div>
+    <p>21+ only. If you or someone you know has a gambling problem, help is available at 1-800-GAMBLER. Picks are model output and research, not a guarantee of any outcome.</p>
+  </footer>
+
+</div>
+<script>
+(function () {
+  var list = document.getElementById('hublist');
+  var rows = Array.prototype.slice.call(list.querySelectorAll('.hrow'));
+  var SPORTS = [
+    { key: 'nfl', label: 'NFL' },
+    { key: 'cfb', label: 'College Football' },
+    { key: 'nba', label: 'NBA' },
+    { key: 'cbb', label: 'College Basketball' }
+  ];
+  var mode = 'kickoff';
+  var filter = 'all';
+  var dividers = {};
+
+  function dividerFor(s) {
+    if (!dividers[s.key]) {
+      var d = document.createElement('div');
+      d.className = 'sport-div';
+      d.textContent = s.label;
+      dividers[s.key] = d;
+    }
+    return dividers[s.key];
+  }
+  function byKickoff(a, b) {
+    return new Date(a.getAttribute('data-kickoff')) - new Date(b.getAttribute('data-kickoff'));
+  }
+  function render() {
+    Object.keys(dividers).forEach(function (k) {
+      var d = dividers[k];
+      if (d.parentNode) d.parentNode.removeChild(d);
+    });
+    if (mode === 'sport') {
+      SPORTS.forEach(function (s) {
+        var sr = rows.filter(function (r) { return r.getAttribute('data-sport') === s.key; }).sort(byKickoff);
+        if (sr.length) {
+          list.appendChild(dividerFor(s));
+          sr.forEach(function (r) { list.appendChild(r); });
+        }
+      });
+    } else {
+      rows.slice().sort(byKickoff).forEach(function (r) { list.appendChild(r); });
+    }
+    rows.forEach(function (r) {
+      r.style.display = (filter === 'all' || r.getAttribute('data-sport') === filter) ? '' : 'none';
+    });
+    if (mode === 'sport') {
+      SPORTS.forEach(function (s) {
+        var d = dividers[s.key];
+        if (!d || !d.parentNode) return;
+        var any = rows.some(function (r) {
+          return r.getAttribute('data-sport') === s.key && r.style.display !== 'none';
+        });
+        d.style.display = any ? '' : 'none';
+      });
+    }
+  }
+  Array.prototype.slice.call(document.querySelectorAll('.sbtn')).forEach(function (b) {
+    b.addEventListener('click', function () {
+      Array.prototype.slice.call(document.querySelectorAll('.sbtn')).forEach(function (x) { x.classList.remove('active'); });
+      b.classList.add('active');
+      mode = b.getAttribute('data-sort');
+      render();
+    });
+  });
+  Array.prototype.slice.call(document.querySelectorAll('[data-filter]')).forEach(function (b) {
+    b.addEventListener('click', function () {
+      Array.prototype.slice.call(document.querySelectorAll('[data-filter]')).forEach(function (x) { x.classList.remove('active'); });
+      b.classList.add('active');
+      filter = b.getAttribute('data-filter');
+      render();
+    });
+  });
+  render();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
