@@ -92,6 +92,12 @@ img.ftp-mark{object-fit:cover;background:none}
 .dd-pop .dd-t{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:17px;letter-spacing:.06em;color:#e8bc3a;margin:0 0 5px}
 .dd-pop .dd-b{display:block;font-family:"Barlow",Arial,Helvetica,sans-serif;font-size:13px;font-weight:400;line-height:1.5;color:#d8d4c6;white-space:normal}
 .dd-wrap:hover .dd-pop,.dd-wrap:focus-within .dd-pop,.dd-wrap.open .dd-pop{display:block}
+.dd-pop .dd-rows{display:block}
+.dd-pop .dd-row{display:flex;align-items:center;gap:9px;padding:7px 8px;border-radius:6px;text-decoration:none;color:#f5f2ea;font-family:"Barlow",Arial,Helvetica,sans-serif;cursor:pointer}
+.dd-pop .dd-row:hover{background:#1a1b1f;color:#f5f2ea}
+.dd-pop .dd-row svg{width:16px;height:16px;flex-shrink:0;color:#e8bc3a}
+.dd-pop .dd-row .dd-pname{font-weight:700;font-size:13.5px;letter-spacing:.02em}
+.dd-pop .dd-row .dd-handle{margin-left:auto;font-size:12.5px;font-weight:400;color:#a3a093}
 @media (max-width:640px){.topnav .dd-wrap{flex:1}.topnav .dd-wrap>a{width:100%;justify-content:center}}
 </style>
 </head>
@@ -102,12 +108,12 @@ img.ftp-mark{object-fit:cover;background:none}
       <span class="ftp-name">Fat Tony's <em>Picks</em></span>
     </a>
     <nav class="ftp-nav" aria-label="Site">
-      <a href="index.html#strong">Strong Picks</a>
+      <span class="dd-wrap"><a href="index.html#strong" class="dd-link" aria-haspopup="true">Strong Picks</a><span class="dd-pop"><span class="dd-t">STRONG PICKS</span><span class="dd-b">The best of today's boards in one place. Only the picks that cleared the bar, every sport, ranked by the size of the gap.</span></span></span>
       <span class="ftp-drop"><a class="ftp-drop-link" href="index.html#boards" aria-haspopup="true">Boards <span class="ftp-caret">▾</span></a><span class="ftp-menu"><a href="index.html#boards">All Boards</a><a href="nfl-sunday.html">NFL Sunday</a><a href="nfl-thursday-night.html">NFL Thursday Night</a><a href="nfl-sunday-night.html">NFL Sunday Night</a><a href="nfl-monday-night.html">NFL Monday Night</a><a href="college-football.html">College Football</a><a href="nba.html">NBA</a><a href="college-basketball.html">College Basketball</a></span></span>
       <span class="dd-wrap"><a href="deep-dive.html" class="ftp-dd dd-link" aria-haspopup="true">Deep Dive</a><span class="dd-pop"><span class="dd-t">THE DEEP DIVE</span><span class="dd-b">One game, everything we have on it: every prop with the model's projection right next to the book's price, ranked by the gap. $10 a game · Pick 6 $30 · Whole Weekend $50. In your inbox 30 minutes before kickoff.</span></span></span>
-      <a href="index.html#method">The Method</a>
-      <a href="index.html#terms">The Lingo</a>
-      <a href="index.html#follow">Follow</a>
+      <span class="dd-wrap"><a href="index.html#method" class="dd-link" aria-haspopup="true">The Method</a><span class="dd-pop"><span class="dd-t">THE METHOD</span><span class="dd-b">How every number gets built. Model first, then the price gets shopped across five books, then the pick gets ranked. No number, no pick.</span></span></span>
+      <span class="dd-wrap"><a href="index.html#terms" class="dd-link" aria-haspopup="true">The Lingo</a><span class="dd-pop"><span class="dd-t">THE LINGO</span><span class="dd-b">The words on the boards, in plain English. My Number, the gap, cover probability, all of it translated.</span></span></span>
+      <span class="dd-wrap"><a href="index.html#follow" class="dd-link" aria-haspopup="true">Follow</a><span class="dd-pop"><span class="dd-t">FOLLOW ALONG</span><span class="dd-rows"><a class="dd-row" href="https://x.com/FatTonysPicks" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span class="dd-pname">X</span><span class="dd-handle">@FatTonysPicks</span></a><a class="dd-row" href="https://www.instagram.com/fattonyspicks/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.5" r="1.15" fill="currentColor" stroke="none"/></svg><span class="dd-pname">Instagram</span><span class="dd-handle">@fattonyspicks</span></a><a class="dd-row" href="https://www.youtube.com/@FatTonysPicks" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.2 9.3v5.4L15.3 12z" fill="currentColor"/></svg><span class="dd-pname">YouTube</span><span class="dd-handle">@FatTonysPicks</span></a><a class="dd-row" href="https://www.tiktok.com/@fattonyspicks" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 18.2V6.1L19.5 4v11.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.8" cy="18.2" r="2.7" fill="currentColor"/><circle cx="16.8" cy="15.7" r="2.7" fill="currentColor"/></svg><span class="dd-pname">TikTok</span><span class="dd-handle">@fattonyspicks</span></a></span></span></span>
     </nav>
   </div>
 </header>
