@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Kennesaw State at Georgia State</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">KENNESAW STATE OWLS <span class="at">AT</span> GEORGIA STATE PANTHERS</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">KENNESAW STATE <span class="at">AT</span> GEORGIA STATE</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; GSU Convocation Center, Atlanta, GA &middot; ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Kennesaw State −1.0</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">158.5</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">Georgia State Win Probability</div><div class="val">47%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it Georgia State 79, Kennesaw State 80 — Kennesaw State −1.0, total 158.5. The thinnest panel of the six games: College Hoops Lab and the ProBettorsAcademy model make Kennesaw State a 1-point favorite, The Breakdown −2, TruRanking lists Kennesaw State −2.1 while giving Georgia State the higher win chance, and GordStats projects Georgia State by 1. Win chances run 47-57% depending on the model and the team. My Number (Kennesaw State −1.0, total 158.5, Georgia State 47%) matches College Hoops Lab on the side and runs above every total in the panel on the Owls' tempo.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            ★ KEY TAKEAWAY: This is a one-point game by My Number — Kennesaw State −1.0, total 158.5, Georgia State a 47% home win chance — and the model panel is just as split, with GordStats even projecting Georgia State by 1. The matchup is clean: Georgia State owns the better offense (106.1 to 103.8), Kennesaw State owns the much better defense (103.3 to 111.2), and the Owls' 72.8 tempo against that Panther defense is why my total runs above the panel. It is also a metro-Atlanta trip, so Georgia State's home edge is softer than the building usually gives. No US book had posted a line at any tracked book when this was read Tuesday. Nothing cleared the bar — in a coin-flip game, the price is the whole decision, and there is no price yet.</div>
+          <div class="betweenus"><span class="bu-lbl">BETWEEN US</span>
+            <p>An Atlanta-area meeting: Kennesaw State, from Kennesaw in the northwest suburbs, visits Georgia State in downtown Atlanta — a short trip down the interstate for the Owls and their fans, which softens the usual road edge at the GSU Convocation Center. Kennesaw State's athletics site published a fan's guide and pick for the trip, calling it a strength-against-strength game.</p></div>
+          <p class="small muted" style="margin-top:10px;">Records: Kennesaw State 7-3 (Conference USA) &middot; Georgia State 4-6 (Sun Belt). College Hoops Lab ranks: Kennesaw State No. 135, Georgia State No. 205 of 365. TruRanking ranks Kennesaw State No. 141 and Georgia State No. 218 (as of Dec 8). Records: Kennesaw State 7-3, Georgia State 4-6. NET rankings and ATS/O-U records for either team were not retrieved this run. Series note: a metro-Atlanta matchup; no all-time series record was retrieved.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Kennesaw State:</b> No Kennesaw State absence was reported in the sources read Dec 8 (College Hoops Lab, The Breakdown schedule page, KSU fan's guide). A ProBettorsAcademy page said Kennesaw State's injury report was quiet, but that page's sections appeared to draw on last-season data, so it is noted as unconfirmed. No Covers injury page for this game was retrieved.</p>
+        <p><b>Georgia State:</b> No Georgia State absence was reported in the sources read Dec 8, and no expected out for either team appeared on The Breakdown's Dec 9 schedule page for this game.</p>
+        <p class="gn-market">Read Tuesday Dec 8, about 1 PM CST. No US sportsbook line was posted in any source read: WiseGuyTeam said 'the opening line is not posted yet' and 'Sportsbooks have not posted odds, so the market has not named a favorite' (page last changed Dec 6), ProBettorsAcademy said 'No real live market line available yet,' and TruRanking said 'No line yet, so no pick.' DraftKings, FanDuel, BetMGM, Caesars, bet365 and Pinnacle are all recorded as not posted, and no exchange price for this game was retrieved, so extra_prices is empty rather than padded.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; GSU CONVOCATION CENTER</h3>
+      <p style="margin:6px 0;">The GSU Convocation Center in downtown Atlanta is Georgia State's home building — a modern arena where the Panthers host an opponent that only has to travel across its own metro area. Kennesaw State fans can make the trip in under an hour in normal traffic, so the building will not be the hostile road environment the +3.0 home term usually assumes. That matters in a game My Number prices at one point: the home term is the whole margin.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony's Cut: call it what it is — a coin flip with a zip code. Kennesaw State has the better record and the much better defense, Georgia State has the better offense and the building, and every model in the room has this game within a possession or two either way. Games like this are where the formula earns its keep: price it, respect how thin the edge is, and do not manufacture a pick out of a one-point number and no market.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; Spread: My Number is Kennesaw State −1.0 (home-perspective margin −0.9, Georgia State win chance 47%). The panel cannot agree on a favorite: College Hoops Lab Kennesaw State −1, TruRanking Kennesaw State −2.1, GordStats Georgia State −1.0, The Breakdown Kennesaw State −2, ProBettorsAcademy model Kennesaw State −1. A one-point number against a panel split around zero would need a posted market several points away to clear even the 2-point Lean bar, and no US book had posted a spread when this was read Dec 8. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; Total: My Number is 158.5. The panel: The Breakdown 156, TruRanking 149.7, ProBettorsAcademy model 155.5, College Hoops Lab 151, BetBetter 155. My Number runs hot because Kennesaw State's 72.8 tempo — the fastest in this game — blends to 70 possessions against Georgia State's 111.2 defense. Totals need a 5-point gap against a posted market total for Strong, 2 for a Lean, and no total was posted at any tracked book. Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; Moneyline: My Number gives Georgia State a 47% home win chance — Kennesaw State 53% — matching College Hoops Lab's 52% for the Owls almost exactly, while TruRanking flips it to Georgia State 57% and GordStats has Georgia State at 47% to win (Kennesaw State 53% by implication of its 75-74 home projection). No sportsbook moneyline was posted at any tracked book, so there is no price to measure. Nothing cleared the bar.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle only: the glass vs the three-point line.</b> Kennesaw State's own fan's guide frames it as strength against strength: Georgia State wants to shoot threes and protect the ball, Kennesaw State wants to win the boards by double digits and turn defense into easy points, and the Owls 'have done the second part all season.' If the glass battle goes the way the guide describes, a one-possession game tilts to the visitor late. Labeled an angle only — the guide is a Kennesaw State publication, and there is no posted price to measure.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">Georgia State Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">Kennesaw State 76, Georgia State 75</td><td class="num" data-label="Spread">Kennesaw State −1</td><td class="num" data-label="Total">151</td><td class="num" data-label="Georgia State Win %">Kennesaw State 52%</td><td data-label="Note">Ratings as of Dec 7, 2026; about 72 possessions.</td></tr>
+        <tr><td data-label="Model"><b>The Breakdown (GetTheBreakdown)</b></td><td data-label="Projected Score">Kennesaw State 78, Georgia State 76</td><td class="num" data-label="Spread">Kennesaw State −2</td><td class="num" data-label="Total">154</td><td class="num" data-label="Georgia State Win %">—</td><td data-label="Note">Dec 9 schedule projection, read Dec 8; no expected out listed for this game.</td></tr>
+        <tr><td data-label="Model"><b>TruRanking</b></td><td data-label="Projected Score">Georgia State 75.9, Kennesaw State 73.8 (projected scores as listed)</td><td class="num" data-label="Spread">Kennesaw State −2.1 (as listed by TruRanking)</td><td class="num" data-label="Total">149.7</td><td class="num" data-label="Georgia State Win %">Georgia State 57% / Kennesaw State 43%</td><td data-label="Note">Ratings as of Dec 8, 5:02 AM CT; explicitly 'No line yet.'</td></tr>
+        <tr><td data-label="Model"><b>GordStats</b></td><td data-label="Projected Score">Kennesaw State 75, Georgia State 74</td><td class="num" data-label="Spread">Georgia State −1.0 (expected margin +1.0 for Georgia State as listed)</td><td class="num" data-label="Total">149</td><td class="num" data-label="Georgia State Win %">Kennesaw State 53% (Georgia State win chance listed as 47%)</td><td data-label="Note">Georgia State team page projection, read Dec 8.</td></tr>
+        <tr><td data-label="Model"><b>ProbableStats</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="Georgia State Win %">—</td><td data-label="Note">No ProbableStats page for this game was found in search this run; not used. Efficiency inputs are College Hoops Lab's.</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">Georgia State 79, Kennesaw State 80</td><td class="num" data-label="Spread"><b>Kennesaw State −1.0</b></td><td class="num" data-label="Total"><b>158.5</b></td><td class="num" data-label="Georgia State Win %"><b>47%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The thinnest panel of the six games: College Hoops Lab and the ProBettorsAcademy model make Kennesaw State a 1-point favorite, The Breakdown −2, TruRanking lists Kennesaw State −2.1 while giving Georgia State the higher win chance, and GordStats projects Georgia State by 1. Win chances run 47-57% depending on the model and the team. My Number (Kennesaw State −1.0, total 158.5, Georgia State 47%) matches College Hoops Lab on the side and runs above every total in the panel on the Owls' tempo. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Kennesaw State −1.0</b></td><td data-label="Moneyline">Georgia State win probability 47%</td><td class="num" data-label="Total"><b>158.5</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8.</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8.</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8.</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8.</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8.</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted in sources read Dec 8; no Pinnacle reference line retrieved.</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">Georgia State &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Georgia State player season lines were not reported in the current-season sources read Dec 8; left blank rather than filled in with last-season figures.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Kennesaw State &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Kennesaw State player season lines were not reported in the current-season sources read Dec 8; left blank rather than filled in with last-season figures.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+        <tr><td data-label="Player"><b>—</b> (—)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">—</td><td class="num" data-label="Ast">—</td><td class="num" data-label="3s">—</td><td data-label="The Read">Not reported in sources read.</td></tr>
+      </table>
+      <p class="small muted">No ProbableStats player projections and no sportsbook player-prop prices were retrieved for this game on Dec 8. The only player figures in the sources read were last-season (2025-26) lines on a ProBettorsAcademy page (e.g. Jacoby Hill for Kennesaw State, Jaden Jackson for Georgia State), which are not current-season data and were not used as props. Player rows are therefore left as '—' and no prop verdict is made. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: Georgia State 78.8, Kennesaw State 79.7.</b> That is My Number (Georgia State 79, Kennesaw State 80) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The thinnest panel of the six games: College Hoops Lab and the ProBettorsAcademy model make Kennesaw State a 1-point favorite, The Breakdown −2, TruRanking lists Kennesaw State −2.1 while giving Georgia State the higher win chance, and GordStats projects Georgia State by 1. Win chances run 47-57% depending on the model and the team. My Number (Kennesaw State −1.0, total 158.5, Georgia State 47%) matches College Hoops Lab on the side and runs above every total in the panel on the Owls' tempo. When the US books post a total Wednesday, the refresh measures it against our 158.5 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>Georgia State team total points</b></td><td class="num" data-label="Line">78.8</td><td data-label="Source">Derived from My Number (Kennesaw State −1.0, total 158.5) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Kennesaw State team total points</b></td><td class="num" data-label="Line">79.7</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Kennesaw State</th><th class="num">Georgia State</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency</b></td><td class="num" data-label="Kennesaw State">103.8</td><td class="num" data-label="Georgia State">106.1</td><td data-label="The Read">College Hoops Lab, per 100, opponent-adjusted. Georgia State owns the better offense by 2.3 points per 100.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency</b></td><td class="num" data-label="Kennesaw State">103.3</td><td class="num" data-label="Georgia State">111.2</td><td data-label="The Read">College Hoops Lab; lower is better. Kennesaw State owns the better defense by 7.9 points per 100 — the biggest single edge in the game, and the reason a 7-3 road team is favored at all.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="Kennesaw State">—</td><td class="num" data-label="Georgia State">—</td><td data-label="The Read">Not published on the College Hoops Lab game page read Dec 8; not retrieved this run.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent eFG%</b></td><td class="num" data-label="Kennesaw State">—</td><td class="num" data-label="Georgia State">—</td><td data-label="The Read">Not retrieved this run.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Kennesaw State">—</td><td class="num" data-label="Georgia State">—</td><td data-label="The Read">Not retrieved as a rate. Qualitatively, Kennesaw State's own fan's guide says Georgia State 'wants to shoot threes and keep its turnovers down' — ball security is a stated Panther strength, per that (partisan) source.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Kennesaw State">—</td><td class="num" data-label="Georgia State">—</td><td data-label="The Read">Not retrieved as a rate. Kennesaw State's fan's guide says the Owls 'want to win the boards by double digits' and have done it all season — again, a partisan source, noted as such.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="Kennesaw State">72.8</td><td class="num" data-label="Georgia State">68.2</td><td data-label="The Read">College Hoops Lab. Kennesaw State pushes it; Georgia State does not. The formula blends to 70 possessions.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Kennesaw State&rsquo;s expected efficiency is its 103.8 offense against Georgia State&rsquo;s 111.2 defense (114.0 per 100 after the league-average blend); Georgia State&rsquo;s is 106.1 against 103.3 (108.4 per 100). At 70 possessions, plus 3 for home court, that lands on Kennesaw State −1.0 and a 158.5 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Kennesaw State &mdash; Report Card</p>
+      <p>Kennesaw State (7-3) is the road team with the better record and the better defense, and its own athletics site is confident enough to publish a fan's guide picking the Owls 82-76: win the boards by double digits, turn defense into easy points, and hold Georgia State near its three-point average. Strip out the school spirit and the underlying profile is real — College Hoops Lab rates the Owls No. 135 at +0.5 net, with a 103.3 adjusted defense that is 7.9 points per 100 better than Georgia State's.</p>
+      <p>The Owls' weakness is the other end and the pace math: a 103.8 adjusted offense is the worse offense in the game, and their 72.8 tempo hands Georgia State extra possessions to shoot threes in its own building. Every neutral model has Kennesaw State between 74 and 78 points and the game inside two possessions. The Owls are the slightly better team; 'slightly' is doing real work in that sentence.</p>
+      <p>Starters line: a confirmed starting five was not published in the sources read Dec 8, and no current-season Kennesaw State player line was reported in those sources.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Georgia State &mdash; Report Card</p>
+      <p>Georgia State (4-6, Sun Belt) hosts with the better offense (106.1 adjusted, College Hoops Lab) and the worse everything else: a 111.2 adjusted defense (the leak My Number's total is built on), a No. 205 rating at −5.1 net, and a 4-6 record. The Panthers' identity, per Kennesaw State's own scouting-flavored fan's guide, is three-point shooting and ball security — a low-mistake, high-variance offense that can absolutely steal a one-possession game at home.</p>
+      <p>The models cannot settle the Panthers: GordStats projects them by 1 at home, TruRanking gives them a 57% win chance, and College Hoops Lab and The Breakdown both have them losing by 1-2. That spread of opinion is the honest summary of Georgia State's season — good enough offense to beat a 7-3 team on a good shooting night, bad enough defense to lose to almost anyone on a bad one.</p>
+      <p>Starters line: a confirmed starting five was not published in the sources read Dec 8, and no current-season Georgia State player line was reported in those sources.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Kennesaw State</b></td><td data-label="Line">7-3 SU; ATS and O-U records were not retrieved this run; College Hoops Lab rank No. 135, net +0.5</td><td data-label="Source">College Hoops Lab game page</td></tr>
+        <tr><td data-label="Team"><b>Georgia State</b></td><td data-label="Line">4-6 SU; ATS and O-U records were not retrieved this run; College Hoops Lab rank No. 205, net −5.1</td><td data-label="Source">College Hoops Lab game page</td></tr>
+      </table>
+      <p class="small muted">Neither team's immediately preceding game date was reported in the sources read for this matchup, so a precise rest count is not claimed. Travel is the shortest on the slate: Kennesaw State crosses metro Atlanta to downtown, a bus trip, not a flight, and Georgia State does not travel at all. In a game priced at one point, the softened road environment is a genuine factor — and it is already the reason the home win chance sits at 47% instead of lower.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Kennesaw State at Georgia State, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources read Dec 8, 2026: College Hoops Lab game page (ratings, projection), The Breakdown / GetTheBreakdown Dec 9 schedule page (projection, no expected out listed), TruRanking Kennesaw State page (projection, total, no-line status), GordStats Georgia State page (projection), Kennesaw State athletics fan's guide (ksuowlsports.com — records, venue, strength-on-strength framing, 82-76 school pick, noted as a partisan source), WiseGuyTeam game page (no-line status, 74-70 projection), BetBetter preview (78-77 projection) and ProBettorsAcademy (model −1 / 155.5, no live market line; its player sections used last-season data and were not relied on). No ProbableStats page and no Covers game page for this matchup were retrieved this run, and no US sportsbook line was posted in any source read. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
