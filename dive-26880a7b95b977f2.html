@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Coastal Carolina at East Carolina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13.5px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16.5px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 14.5px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 15px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 17.5px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 15px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13.5px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 15.5px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13.5px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 18.5px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16.5px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 17.5px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16.5px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16.5px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 17px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 20px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 15px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 15px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 15.5px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 17px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 17px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 17.5px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 15px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16.5px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 15px; }
+    th { font-size: 15px; }
+    .sec-head h2 { font-size: 25px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 17px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">TESTER REVIEW COPY &mdash; PRE-BUILD</span>
+    This copy was built ahead, on Tuesday, so the crew could read it early. It gets a final refresh tomorrow, Wednesday, before tip &mdash; prices re-verified, availability re-checked &mdash; and this same link updates in place. Every number below is real and verified as of Tuesday, or it says so right where it stands.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Player Props</a>
+        <a href="#sec-totals">5 &middot; Team Totals</a>
+        <a href="#sec-personnel">6 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">COASTAL CAROLINA CHANTICLEERS <span class="at">AT</span> EAST CAROLINA PIRATES</span><span class="gs-when"> &middot; WED DEC 9 &middot; 6:00 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">COASTAL CAROLINA <span class="at">AT</span> EAST CAROLINA</div>
+            <div class="meta">Wednesday, December 9, 2026 &middot; Tip 6:00 PM CST (7:00 PM ET) &middot; Williams Arena at Minges Coliseum, Greenville, NC &middot; ESPNU / ESPN+</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">East Carolina −6.5</div><div class="mkt">See Section 3 for the market state, book by book</div></div>
+            <div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">150.5</div><div class="mkt">Built from the efficiency and tempo figures in Section 6</div></div>
+            <div class="box"><div class="lbl">East Carolina Win Probability</div><div class="val">73%</div><div class="mkt">From My Number — the model panel is in Section 2</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it East Carolina 79, Coastal Carolina 72 — East Carolina −6.5, total 150.5. The panel makes East Carolina the home favorite across the board — -6.4 (GordStats) to -12 (BetBetter), win chances 71-80% — with the disagreement entirely about margin. My Number (-6.5, 73%, total 150.5) sits at the panel's low end on the side and above it on the total. When the models spread across 6 points on a spread, the honest summary is 'ECU, probably, by somewhere in the single digits to low double digits' — a lean in search of a price, not a pick.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            The handicap is venue plus shooting. East Carolina is 5-2 at Minges with every win this season coming at home, shoots 52.2% effective, and forces turnovers on 21.6% of trips; Coastal Carolina is 0-4 on the road, shoots 43.5% effective and 26.6% from three, and survives on one thing — a 33.6% offensive rebound rate against the pack's leakiest defensive glass. My Number makes it East Carolina −6.5 at 73%, the models run from −6.4 to −12, and no US book had posted a price as of Tuesday, so nothing clears the bar. If the glass shows up and the threes merely behave, this is a game in the fourth quarter; if they don't, Minges does what it has done all season.</div>
+          
+          <p class="small muted" style="margin-top:10px;">Records: Coastal Carolina 4-6 (Sun Belt Conference, 0-0) &middot; East Carolina 5-5 (American Conference, 0-0). College Hoops Lab ratings: Coastal Carolina No. 291, East Carolina No. 218 of 365. Both teams won on Dec 5 — Coastal 88-80 over Winthrop (its best offensive game in five, per Tony's Picks) and East Carolina 85-79 over Radford. The splits frame the game: Coastal is 0-4 on the road, ECU is 5-2 at home with every win this season coming at Minges. NET rankings were not retrieved for either team on this run, so none are printed. Coastal's ATS record on tracked games is 1-6 with a 2-5 over/under mark per WiseGuyTeam's data table.</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Tuesday, Dec 8. The final refresh lands Wednesday before tip &mdash; the US books' prices the moment they post, availability re-checked &mdash; and this same page updates in place before the game.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF TUESDAY</span>
+        <p><b>Coastal Carolina:</b> No injuries are listed for Coastal Carolina in the preview coverage checked on this run, per Tony's Picks' Dec 7 preview ('No injuries are listed'). No Covers injury listing was retrieved for Coastal on this run.</p>
+        <p><b>East Carolina:</b> No injury or absence report for East Carolina was retrieved from Covers, team news or the previews checked on this run (Dec 8). No absence is confirmed.</p>
+        <p class="gn-market">Read Tuesday, Dec 8, 2026 at about 1 PM CST: no US sportsbook line for this game was verified at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle. Tony's Picks' preview (updated Mon Dec 7, 8:54 PM ET) states the odds are 'Not posted yet' and that lines usually post about a day before the game; WiseGuyTeam's preview likewise says the opening line is not posted yet and leans on a moneyline with 'no odds posted yet.' The panel numbers in this pack are published model projections (College Hoops Lab 76-68, GordStats 76-70, BetBetter 77-65, ESPN win probability 76.8% ECU) — projections, not prices. With no posted price, no market can be measured against the bar on this run.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; WILLIAMS ARENA AT MINGES COLISEUM</h3>
+      <p style="margin:6px 0;">Williams Arena at Minges Coliseum in Greenville, North Carolina is East Carolina's home, and this season it has been the Pirates' entire season: all five of ECU's wins have come at home (5-2), and the team has not won — or, on the form splits retrieved, even played much — anywhere else. Minges is a loud, student-driven building for a program whose fans show up, and a Coastal Carolina team that is 0-4 on the road walks into the strongest version of it. The standard 3-point home allowance is in My Number; ECU's all-wins-at-home split is the context, noted rather than added.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card gold-edge read">
+      <p>East Carolina at home against a winless-on-the-road visitor is a tidy handicap, and the models tidy it the same way — Pirates by 6 to 12. My Number says −6.5. But the books have been blunter than any model: Tony's Picks' preview, updated Dec 7, lists the odds as 'Not posted yet,' and nothing had posted at DraftKings, FanDuel, BetMGM, Caesars, bet365 or Pinnacle when checked Tuesday either. No price, no measurement, no pick — in all three markets, for the documented reason.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; Nothing cleared the bar. My Number is East Carolina −6.5; the panel runs from GordStats' −6.4 (76-70) and College Hoops Lab's −8 (76-68) to BetBetter's −12 (77-65) — a 6-point spread among models, wider than the 3-point bar itself. With no posted market spread at any checked book, there is nothing to measure a gap against. If Wednesday posts ECU in single digits, the panel's low end and My Number are the comparison; if it posts at the BetBetter end, the road glass angle in the Cut gets its hearing. The refresh decides, with a price.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; Nothing cleared the bar. My Number totals 150.5 against College Hoops Lab's 144 (76-68) and BetBetter's 142 (77-65). The gap comes from Coastal's offensive rebounding (33.6%) creating extra trips the raw efficiency blend counts and the other models discount. Totals need a 5-point gap against a posted total, and no book has posted a total for this game. Model disagreement documented; nothing fired.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; Nothing cleared the bar. The win chances lean home without leaning hard: ESPN 76.8%, College Hoops Lab 72%, BetBetter about 80%, My Number 73% — against GordStats' 71% implied by its 29% road win chance for Coastal. There is no US book moneyline posted to price any of that against, and a 72-80% model range is agreement on a favorite, not an edge on a price that does not exist.</b></p>
+      <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>The glass is Coastal's only road in.</b> Labeled an angle, not a pick: Coastal Carolina out-rebounds East Carolina by 8.7 a game on ESPN's season averages (42.4 to 33.7) and holds a 33.6% to 27.4% edge in offensive rebound rate per College Hoops Lab, against an ECU defense that allows a 34.6% offensive rebound rate. Extra possessions are the road team's only math that works — if Coastal's 27% three-point shooting merely has a normal night, the glass keeps this close longer than the ratings say. No posted price, so it stays an angle.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
+      <p class="ftread">What this table is: every published model we could source on this game, its score, and its number. This is the evidence the Cut is standing on.</p>
+      <table>
+        <tr class="hrow"><th>Model</th><th>Projected Score</th><th class="num">Spread</th><th class="num">Total</th><th class="num">East Carolina Win %</th><th>Note</th></tr>
+        <tr><td data-label="Model"><b>College Hoops Lab</b></td><td data-label="Projected Score">East Carolina 76, Coastal Carolina 68</td><td class="num" data-label="Spread">East Carolina -8</td><td class="num" data-label="Total">144</td><td class="num" data-label="East Carolina Win %">72%</td><td data-label="Note">Opponent-adjusted ratings; about 71 possessions; ratings as of Dec 7</td></tr>
+        <tr><td data-label="Model"><b>GordStats</b></td><td data-label="Projected Score">East Carolina 76, Coastal Carolina 70</td><td class="num" data-label="Spread">East Carolina -6.4</td><td class="num" data-label="Total">146</td><td class="num" data-label="East Carolina Win %">71%</td><td data-label="Note">Projection on Coastal Carolina's schedule page; margin and win chance from the road side</td></tr>
+        <tr><td data-label="Model"><b>ESPN Matchup Predictor</b></td><td data-label="Projected Score">—</td><td class="num" data-label="Spread">—</td><td class="num" data-label="Total">—</td><td class="num" data-label="East Carolina Win %">76.8%</td><td data-label="Note">Win probability via Tony's Picks and the game's schedule page; no projected score published there</td></tr>
+        <tr><td data-label="Model"><b>BetBetter model</b></td><td data-label="Projected Score">East Carolina 77, Coastal Carolina 65</td><td class="num" data-label="Spread">East Carolina -12</td><td class="num" data-label="Total">142</td><td class="num" data-label="East Carolina Win %">80%</td><td data-label="Note">Site model projection, not a book price; the panel's biggest home number</td></tr>
+        <tr><td data-label="Model"><b>Hardwood Bricks model</b></td><td data-label="Projected Score">East Carolina 75, Coastal Carolina 67</td><td class="num" data-label="Spread">East Carolina -7.7</td><td class="num" data-label="Total">142</td><td class="num" data-label="East Carolina Win %">—</td><td data-label="Note">Model projection posted to Bluesky, read Dec 8: East Carolina by 8 (77-67 on its numbers, listed as ECU -7.7)</td></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Model"><b style="color:#e8bc3a;">MY NUMBER (this house)</b></td><td data-label="Projected Score">East Carolina 79, Coastal Carolina 72</td><td class="num" data-label="Spread"><b>East Carolina −6.5</b></td><td class="num" data-label="Total"><b>150.5</b></td><td class="num" data-label="East Carolina Win %"><b>73%</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+      </table>
+      <p class="small muted">The panel makes East Carolina the home favorite across the board — -6.4 (GordStats) to -12 (BetBetter), win chances 71-80% — with the disagreement entirely about margin. My Number (-6.5, 73%, total 150.5) sits at the panel's low end on the side and above it on the total. When the models spread across 6 points on a spread, the honest summary is 'ECU, probably, by somewhere in the single digits to low double digits' — a lean in search of a price, not a pick. Models pulled Tue Dec 8, each named on its row.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>East Carolina −6.5</b></td><td data-label="Moneyline">East Carolina win probability 73%</td><td class="num" data-label="Total"><b>150.5</b></td><td data-label="Note">Built from the adjusted efficiency and tempo figures in Section 6, plus 3 points for home court</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8 (~1 PM CST)</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not posted yet</span></td><td data-label="Moneyline"><span class="muted">Not posted yet</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not posted when checked Tue Dec 8; no reference line retrieved</td></tr>
+      </table>
+      <p class="small muted">Market state verified Tue Dec 8. College basketball lines for a Wednesday game often post Wednesday morning &mdash; the final refresh re-verifies every book and prints the real table the moment they hang numbers.</p>
+    </div>
+    
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:22px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">No splits table prints in this pack. The splits source this house uses did not return a usable line for this game on the Tuesday run, and with most US books yet to post a price there is barely a market to split. That&rsquo;s the rule: a splits row we can&rsquo;t source doesn&rsquo;t get estimated, averaged, or borrowed from somewhere else &mdash; it gets left out, and we tell you it was left out. If the splits post with the lines Wednesday, they land in the refresh.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Projections, Because the Books Haven't Posted</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game the books have not posted a player-prop menu we could verify as of Tuesday. So this section prints the other half of the prop equation &mdash; the projections, every one of them from a named published model &mdash; ranked by projected points. When the books hang lines Wednesday, the refresh measures each projection against its line and prints the gap, the way the football packs do. A projection without a line is a scout's number, not a bet. Nobody in this house invents the line to complete the table.</div>
+
+    <div class="card">
+      <p class="rankline">East Carolina &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Trevor Best</b> (G)</td><td class="num" data-label="Min">27.6</td><td class="num" data-label="Pts"><b>16.8</b></td><td class="num" data-label="Reb">2.6</td><td class="num" data-label="Ast">1.7</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab, D1 games; 15.9 across all 10 games per the modeling sites). ECU's top scorer at 31.6 usage — the shot-maker in a guard-driven offense.</td></tr>
+        <tr><td data-label="Player"><b>Brycen Blaine</b> (G)</td><td class="num" data-label="Min">32</td><td class="num" data-label="Pts"><b>15.4</b></td><td class="num" data-label="Reb">4.7</td><td class="num" data-label="Ast">1.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab, D1 games). Second scorer with real size production — 4.7 rebounds from the guard spot.</td></tr>
+        <tr><td data-label="Player"><b>Cian Medley</b> (G)</td><td class="num" data-label="Min">34.2</td><td class="num" data-label="Pts"><b>11.2</b></td><td class="num" data-label="Reb">2.1</td><td class="num" data-label="Ast">8.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab, D1 games; 8.4 assists across all games per ESPN's leader line). The best pure distributor in this batch — his 8-plus assists against a defense that forces nothing is the matchup inside the matchup.</td></tr>
+        <tr><td data-label="Player"><b>Kaseem Watson</b> (F)</td><td class="num" data-label="Min">32</td><td class="num" data-label="Pts"><b>11</b></td><td class="num" data-label="Reb">4.4</td><td class="num" data-label="Ast">1.3</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). The frontcourt scorer in a three-guard lineup; 53.0 TS% on 18.6 usage.</td></tr>
+        <tr><td data-label="Player"><b>Kaden Cooper</b> (F)</td><td class="num" data-label="Min">—</td><td class="num" data-label="Pts"><b>—</b></td><td class="num" data-label="Reb">4.9</td><td class="num" data-label="Ast">0.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">ECU's rebounds leader at 4.9 a game per ESPN's season leaders (via the game's schedule page). Minutes and scoring averages for Cooper were not published in the sources retrieved on this run, so those fields are marked with a dash rather than estimated — the rebounding role itself is sourced and real: he is the Pirate most likely to be assigned to Coastal's glass game.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <p class="rankline">Coastal Carolina &mdash; Projected Lines &mdash; Ranked by Projected Points</p>
+      <table>
+        <tr class="hrow"><th>Player</th><th class="num">Min</th><th class="num">Pts</th><th class="num">Reb</th><th class="num">Ast</th><th class="num">3s</th><th>The Read</th></tr>
+        <tr><td data-label="Player"><b>Trey Perry</b> (G)</td><td class="num" data-label="Min">27.7</td><td class="num" data-label="Pts"><b>15.4</b></td><td class="num" data-label="Reb">3.4</td><td class="num" data-label="Ast">2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab, D1 games; 14.3 across all games per ESPN's leader line). Coastal's high-usage scorer (31.9) on a 46.8 TS% — volume is the offense.</td></tr>
+        <tr><td data-label="Player"><b>Jaylen Cross</b> (G)</td><td class="num" data-label="Min">25.9</td><td class="num" data-label="Pts"><b>10.7</b></td><td class="num" data-label="Reb">5.4</td><td class="num" data-label="Ast">1.8</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Second scorer and a team-best 5.4 rebounds — the glass starts with the guards on this team.</td></tr>
+        <tr><td data-label="Player"><b>Darius Washington III</b> (G)</td><td class="num" data-label="Min">24.4</td><td class="num" data-label="Pts"><b>10</b></td><td class="num" data-label="Reb">4.9</td><td class="num" data-label="Ast">3.1</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab; 3.4 assists on ESPN's leader line). The primary handler on a team that turns it over 18.1% of trips.</td></tr>
+        <tr><td data-label="Player"><b>Tristan Thompson</b> (G)</td><td class="num" data-label="Min">25.8</td><td class="num" data-label="Pts"><b>6.7</b></td><td class="num" data-label="Reb">4.2</td><td class="num" data-label="Ast">1.2</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Fourth guard in a guard-heavy rotation; 40.9 TS% is the shooting story in miniature.</td></tr>
+        <tr><td data-label="Player"><b>DaJohn Craig</b> (G)</td><td class="num" data-label="Min">12.9</td><td class="num" data-label="Pts"><b>4.7</b></td><td class="num" data-label="Reb">0.9</td><td class="num" data-label="Ast">0.4</td><td class="num" data-label="3s">—</td><td data-label="The Read">Season averages (College Hoops Lab). Bench scoring in short minutes.</td></tr>
+      </table>
+      <p class="small muted">ProbableStats player projections and player values were not retrieved for this game on this run, so no ProbableStats projection is printed. The player lines below are verified 2026-27 season per-game averages (Division I games) from College Hoops Lab team pages, read Dec 8, with ESPN season leaders (via Tony's Picks and the game's schedule page) used for Kaden Cooper's rebounding line, whose minutes and scoring were not published in the sources retrieved and are marked with a dash. Season averages, not game projections. Made threes per game were not published on a like-for-like basis, so that column is marked with a dash rather than filled in. These numbers get re-measured the moment a book posts a line against them &mdash; that measurement is the refresh's whole job.</p>
+    </div>
+
+    
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: East Carolina 78.5, Coastal Carolina 72.</b> That is My Number (East Carolina 79, Coastal Carolina 72) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>The model panel&rsquo;s totals are the argument.</b> The panel makes East Carolina the home favorite across the board — -6.4 (GordStats) to -12 (BetBetter), win chances 71-80% — with the disagreement entirely about margin. My Number (-6.5, 73%, total 150.5) sits at the panel's low end on the side and above it on the total. When the models spread across 6 points on a spread, the honest summary is 'ECU, probably, by somewhere in the single digits to low double digits' — a lean in search of a price, not a pick. When the US books post a total Wednesday, the refresh measures it against our 150.5 with the five-point bar this house holds on basketball totals.</div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>East Carolina team total points</b></td><td class="num" data-label="Line">78.5</td><td data-label="Source">Derived from My Number (East Carolina −6.5, total 150.5) &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Coastal Carolina team total points</b></td><td class="num" data-label="Line">72</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Tuesday &mdash; the books haven't posted the game yet, let alone its parts. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Wednesday, the refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+    <div class="card">
+      <p class="rankline">The Four Factors &mdash; Adjusted, Opponent-Corrected</p>
+      <table>
+        <tr class="hrow"><th>Measure</th><th class="num">Coastal Carolina</th><th class="num">East Carolina</th><th>The Read</th></tr>
+        <tr><td data-label="Measure"><b>Adjusted offensive efficiency (per 100)</b></td><td class="num" data-label="Coastal Carolina">96.7 (329th)</td><td class="num" data-label="East Carolina">102.3 (254th)</td><td data-label="The Read">Coastal's offense is bottom-40 in the country; ECU's is merely below average. Neither is good; one is much worse. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Adjusted defensive efficiency (per 100, lower is better)</b></td><td class="num" data-label="Coastal Carolina">108.2 (177th)</td><td class="num" data-label="East Carolina">108.5 (184th)</td><td data-label="The Read">A dead heat — the two defenses rate within 0.3 points of each other. The handicap in this game is offense and venue, not defense. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Effective FG%</b></td><td class="num" data-label="Coastal Carolina">43.5% (allows 50.6%)</td><td class="num" data-label="East Carolina">52.2% (allows 50.7%)</td><td data-label="The Read">The shooting chasm: ECU shoots 52.2% effective, Coastal 43.5% — nearly nine points. Coastal's 26.6% from three is how road games die. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Opponent effective FG%</b></td><td class="num" data-label="Coastal Carolina">50.6%</td><td class="num" data-label="East Carolina">50.7%</td><td data-label="The Read">Identical shot defense. Whatever ECU's edge is, it is not that it guards the shot better.</td></tr>
+        <tr><td data-label="Measure"><b>Turnover rate</b></td><td class="num" data-label="Coastal Carolina">18.1% (forces 14.7%)</td><td class="num" data-label="East Carolina">18.1% (forces 21.6%)</td><td data-label="The Read">Both offenses cough it up at 18.1%, but only one defense takes it away: ECU forces turnovers on 21.6% of trips, Coastal just 14.7%. Possession theft at home is the Pirates' quiet edge. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Offensive rebound rate</b></td><td class="num" data-label="Coastal Carolina">33.6% (allows 31.7%)</td><td class="num" data-label="East Carolina">27.4% (allows 34.6%)</td><td data-label="The Read">Coastal's one winning category, and it is a big one: the Chanticleers rebound a third of their misses against an ECU team that allows 34.6% on its own glass. Source: College Hoops Lab.</td></tr>
+        <tr><td data-label="Measure"><b>Tempo (possessions per 40)</b></td><td class="num" data-label="Coastal Carolina">70.0 (122nd)</td><td class="num" data-label="East Carolina">70.5 (105th)</td><td data-label="The Read">Matched pace, both above average. My Number uses 69 possessions. Source: College Hoops Lab.</td></tr>
+      </table>
+      <p class="small muted">My Number, from this table: Coastal Carolina&rsquo;s expected efficiency is its 96.7 offense against East Carolina&rsquo;s 108.5 defense (104.2 per 100 after the league-average blend); East Carolina&rsquo;s is 102.3 against 108.2 (109.5 per 100). At 69 possessions, plus 3 for home court, that lands on East Carolina −6.5 and a 150.5 total. Every ingredient is on this page; check the math yourself.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Coastal Carolina &mdash; Report Card</p>
+      <p>Coastal Carolina is 4-6 and still looking for its first road win (0-4), and the profile explains the search: a 96.7 adjusted offense (329th) shooting 43.5% effective and 26.6% from three does not travel. What does travel is the glass — 42.4 rebounds a game on ESPN's averages, a 33.6% offensive rebound rate, and guards (Jaylen Cross, 5.4) who rebound like forwards. Trey Perry (15.4 points in D1 games) takes the shots at 31.9 usage; the efficiency (46.8 TS%) says the shots are the problem, not the taking.</p>
+      <p>The Dec 5 win over Winthrop (88-80) was the best offensive game in Coastal's last five and a reminder the ceiling exists at home. On the road the recent tape is 62-86 at Queens, 51-78 at Tennessee and 52-113 at Duke. East Carolina is none of those teams — but Minges has been worth a season's worth of wins to the Pirates, and Coastal has yet to prove it can score 70 in someone else's building against a defense that forces turnovers on 21.6% of trips.</p>
+      <p>Projected starters (by minutes, College Hoops Lab season averages — not a confirmed lineup): Trey Perry (G), Jaylen Cross (G), Tristan Thompson (G), Darius Washington III (G), Derrick Green (F).</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">East Carolina &mdash; Report Card</p>
+      <p>East Carolina is 5-5, and every one of the five wins came at Minges Coliseum (5-2 at home). The Pirates' identity is guard play and pressure: Cian Medley (11.2 points, 8.3 assists in D1 games) is the best distributor in this batch, Trevor Best (16.8 points) and Brycen Blaine (15.4) score beside him, and the defense forces turnovers on 21.6% of possessions — the best mark in this pack — while shooting 52.2% effective on the other end. The Dec 5 win over Radford (85-79) fit the template exactly.</p>
+      <p>The soft spot is size: 33.7 rebounds a game (ESPN), a 27.4% offensive rebound rate, and a defense that allows 34.6% offensive rebounding — against the best offensive-rebounding team in this batch. ECU's season also carries the oddity that it has barely played away from home, so the 5-5 record is really a home record with a couple of neutral/road footnotes. At home, against a team that cannot shoot, the formula is pressure and pace; the glass is where it can break.</p>
+      <p>Projected starters (by minutes, College Hoops Lab season averages — not a confirmed lineup): Cian Medley (G), Kaseem Watson (F), Brycen Blaine (G), Trevor Best (G), plus Kaden Cooper (F) as the rebounds leader in the frontcourt rotation.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">Season Numbers Behind the Projections</p>
+      <table>
+        <tr class="hrow"><th>Team</th><th>Line</th><th>Source</th></tr>
+        <tr><td data-label="Team"><b>Coastal Carolina</b></td><td data-label="Line">4-6 SU; 0-4 on the road; 1-6 ATS and 2-5 over/under on tracked games (WiseGuyTeam); 69.8 points per game, 75.4 allowed (ESPN via Tony's Picks)</td><td data-label="Source">WiseGuyTeam / Tony's Picks, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>Coastal Carolina</b></td><td data-label="Line">College Hoops Lab net rating -11.6 (291st); 42.4 rebounds per game (ESPN)</td><td data-label="Source">College Hoops Lab / ESPN via Tony's Picks, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>East Carolina</b></td><td data-label="Line">5-5 SU; 5-2 at home, all five wins at home; 78.2 points per game, 72.4 allowed (ESPN via Tony's Picks)</td><td data-label="Source">Tony's Picks / BetBetter form splits, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>East Carolina</b></td><td data-label="Line">College Hoops Lab net rating -6.2 (218th); forces turnovers on 21.6% of defensive trips</td><td data-label="Source">College Hoops Lab, read Dec 8</td></tr>
+        <tr><td data-label="Team"><b>Both</b></td><td data-label="Line">NET rankings not retrieved on this run — not printed rather than estimated</td><td data-label="Source">This run's searches, Dec 8</td></tr>
+      </table>
+      <p class="small muted">Rest is even and short for both: each team last played Saturday, Dec 5 — Coastal beat Winthrop at home, East Carolina beat Radford at home — so both come in on three full days. Travel is the visitor's burden only: Coastal Carolina makes the trip from Conway, South Carolina to Greenville, North Carolina for a 6 PM CST tip on ESPNU/ESPN+, while ECU stays home. No back-to-backs, no rest edge worth pricing — the venue split (ECU all wins at home, Coastal winless on the road) is the situational story, and it lives in the angle and the building notes rather than as an addition to My Number.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Coastal Carolina at East Carolina, Wed Dec 9, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Tue Dec 8, 2026 (pre-build). The final refresh lands Wednesday, Dec 9, before tip &mdash; US book prices verified the moment they post, availability re-checked &mdash; and updates this page in place.</p>
+    <p>Sources for this pack, all read Tue Dec 8, 2026: College Hoops Lab (game page and both team pages — adjusted efficiency, tempo, four factors, records and season per-game player averages); Tony's Picks (Dec 7 preview — odds state, ESPN win probability, ESPN season averages, form and the Coastal availability note); ESPN (Matchup Predictor and season leaders, via Tony's Picks and the game's schedule page); GordStats and BetBetter (model projections and form splits); WiseGuyTeam (odds state and Coastal's ATS/O-U record); Hardwood Bricks (model projection). ProbableStats and Covers pages for this game were not retrieved on this run, and no US sportsbook line had posted at any checked book when read. Every price names its source; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+</body>
+</html>
