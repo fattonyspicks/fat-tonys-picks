@@ -90,8 +90,7 @@
     .game .bowl { font-size:17px; }
     .game .match { font-size:17px; }
     .gactions { order:2; flex:0 0 150px; flex-direction:column; align-items:stretch; gap:8px; margin-left:0; }
-    .gactions .gbtn, .gactions .pickbtn { width:100%; text-align:center; padding:11px 4px; font-size:13.5px; }
-  }
+    .gactions .gbtn, .gactions .pickbtn { width:100%; text-align:center; padding:11px 4px; font-size:13.5px; }}
 
   /* --- Deep Dive tap-to-pick picker --- */
   body { padding-bottom:118px; }
@@ -124,44 +123,14 @@
   @media (max-width:700px) {
     .pickbar.three .pb-btns { gap:8px; }
     .pickbar.three .pb-btn { font-size:13.5px; padding:11px 8px; letter-spacing:0; }
-    body:has(.pickbar.three) { padding-bottom:228px; }
-  }
+    body:has(.pickbar.three) { padding-bottom:228px; }}
   @media (max-width:700px) {
     .filterbar { top:89px; }
     #games { scroll-margin-top:97px; }
     .game { scroll-margin-top:210px; }
     body { padding-bottom:204px; }
     .pb-btns { width:100%; }
-    .pb-btn { flex:1; text-align:center; }
-  }
-</style>
-<style>
-.ftp-topbar{position:sticky;top:0;z-index:999;background:rgba(12,13,15,.97);border-bottom:2px solid #c9a227;font-family:Arial,Helvetica,sans-serif}
-.ftp-topbar-in{max-width:1100px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:20px;min-height:52px;flex-wrap:wrap}
-.ftp-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#f5f2ea;flex-shrink:0}
-.ftp-mark{width:32px;height:32px;border-radius:8px;background:#c9a227;color:#1a1405;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;letter-spacing:.03em}
-img.ftp-mark{object-fit:cover;background:none}
-.ftp-name{font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;line-height:1;white-space:nowrap}
-.ftp-name em{font-style:normal;color:#e8bc3a}
-.ftp-nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-left:auto}
-.ftp-nav a{color:#f5f2ea;text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.02em;line-height:1.2;display:inline-flex;align-items:center}
-.ftp-nav a:hover{color:#e8bc3a}.ftp-nav a.ftp-dd{color:#e8bc3a}
-.ftp-drop{position:relative;display:inline-flex;align-items:center}.ftp-caret{font-size:10px;line-height:1;color:#e8bc3a}.ftp-menu{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:6px;min-width:220px;z-index:1001;box-shadow:0 10px 28px rgba(0,0,0,.55)}.ftp-drop::after{content:'';position:absolute;left:0;right:0;top:100%;height:10px}.ftp-menu{max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain}.ftp-drop.hover-open .ftp-menu{display:block}.ftp-menu a{display:block;padding:8px 12px;border-radius:6px;white-space:nowrap}.ftp-menu a:hover{background:#1a1b1f}.ftp-drop:hover .ftp-menu,.ftp-drop:focus-within .ftp-menu,.ftp-drop.open .ftp-menu{display:block}
-</style>
-<style>
-.dd-wrap{position:relative;display:inline-flex;align-items:center}
-.dd-pop{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);width:280px;max-width:calc(100vw - 16px);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:12px 14px;z-index:1002;box-shadow:0 10px 28px rgba(0,0,0,.55);text-align:left;cursor:default}
-.dd-pop .dd-t{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:17px;letter-spacing:.06em;color:#e8bc3a;margin:0 0 5px}
-.dd-pop .dd-b{display:block;font-family:"Barlow",Arial,Helvetica,sans-serif;font-size:13px;font-weight:400;line-height:1.5;color:#d8d4c6;white-space:normal}
-.dd-wrap:hover .dd-pop,.dd-wrap:focus-within .dd-pop,.dd-wrap.open .dd-pop{display:block}
-.dd-pop .dd-rows{display:block}
-.dd-pop .dd-row{display:flex;align-items:center;gap:9px;padding:7px 8px;border-radius:6px;text-decoration:none;color:#f5f2ea;font-family:"Barlow",Arial,Helvetica,sans-serif;cursor:pointer}
-.dd-pop .dd-row:hover{background:#1a1b1f;color:#f5f2ea}
-.dd-pop .dd-row svg{width:16px;height:16px;flex-shrink:0;color:#e8bc3a}
-.dd-pop .dd-row .dd-pname{font-weight:700;font-size:13.5px;letter-spacing:.02em}
-.dd-pop .dd-row .dd-handle{margin-left:auto;font-size:12.5px;font-weight:400;color:#a3a093}
-@media (max-width:640px){.topnav .dd-wrap{flex:1}.topnav .dd-wrap>a{width:100%;justify-content:center}}
-</style>
+    .pb-btn { flex:1; text-align:center; }}</style>
 
 <style>
 /* ---------- hero (rolled out from homepage, Dec 8 2026) ---------- */
@@ -176,13 +145,38 @@ img.ftp-mark{object-fit:cover;background:none}
 .hero h1{font-family:'Barlow Condensed','Barlow',sans-serif;font-size:clamp(44px,5.8vw,64px);font-weight:700;line-height:.98;letter-spacing:.01em;text-transform:uppercase;margin:0;color:#f5f2ea}
 .hero h1 em{font-style:normal;color:#e8bc3a}
 .hero p.lede{font-size:clamp(17px,2.4vw,20px);color:#cfccc0;max-width:56ch;margin:16px 0 0;line-height:1.55}
-.hero .kicker{margin-top:0}
+.hero .kicker{margin-top:0}</style>
+
+<style>
+.ftp-topbar{position:sticky;top:0;z-index:999;background:rgba(12,13,15,.97);border-bottom:2px solid #c9a227;font-family:Arial,Helvetica,sans-serif}
+.ftp-topbar-in{max-width:1100px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:20px;min-height:52px;flex-wrap:wrap}
+.ftp-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#f5f2ea;flex-shrink:0}
+.ftp-mark{width:32px;height:32px;border-radius:8px;background:#c9a227;color:#1a1405;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;letter-spacing:.03em}
+img.ftp-mark{object-fit:cover;background:none}
+.ftp-name{font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;line-height:1;white-space:nowrap}
+.ftp-name em{font-style:normal;color:#e8bc3a}
+.ftp-nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-left:auto}
+.ftp-nav a{color:#f5f2ea;text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.02em;line-height:1.2;display:inline-flex;align-items:center}
+.ftp-nav a:hover{color:#e8bc3a}.ftp-nav a.ftp-dd{color:#e8bc3a}
+.ftp-drop{position:relative;display:inline-flex;align-items:center}.ftp-caret{font-size:10px;line-height:1;color:#e8bc3a}.ftp-menu{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:6px;min-width:220px;z-index:1001;box-shadow:0 10px 28px rgba(0,0,0,.55)}.ftp-drop::after{content:'';position:absolute;left:0;right:0;top:100%;height:10px}.ftp-menu{max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain}.ftp-drop.hover-open .ftp-menu{display:block}.ftp-menu a{display:block;padding:8px 12px;border-radius:6px;white-space:nowrap}.ftp-menu a:hover{background:#1a1b1f}.ftp-drop:hover .ftp-menu,.ftp-drop:focus-within .ftp-menu,.ftp-drop.open .ftp-menu{display:block}
+.dd-wrap{position:relative;display:inline-flex;align-items:center}
+.dd-pop{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);width:280px;max-width:calc(100vw - 16px);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:12px 14px;z-index:1002;box-shadow:0 10px 28px rgba(0,0,0,.55);text-align:left;cursor:default}
+.dd-pop .dd-t{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:17px;letter-spacing:.06em;color:#e8bc3a;margin:0 0 5px}
+.dd-pop .dd-b{display:block;font-family:"Barlow",Arial,Helvetica,sans-serif;font-size:13px;font-weight:400;line-height:1.5;color:#d8d4c6;white-space:normal}
+.dd-wrap:hover .dd-pop,.dd-wrap:focus-within .dd-pop,.dd-wrap.open .dd-pop{display:block}
+.dd-pop .dd-rows{display:block}
+.dd-pop .dd-row{display:flex;align-items:center;gap:9px;padding:7px 8px;border-radius:6px;text-decoration:none;color:#f5f2ea;font-family:"Barlow",Arial,Helvetica,sans-serif;cursor:pointer}
+.dd-pop .dd-row:hover{background:#1a1b1f;color:#f5f2ea}
+.dd-pop .dd-row svg{width:16px;height:16px;flex-shrink:0;color:#e8bc3a}
+.dd-pop .dd-row .dd-pname{font-weight:700;font-size:13.5px;letter-spacing:.02em}
+.dd-pop .dd-row .dd-handle{margin-left:auto;font-size:12.5px;font-weight:400;color:#a3a093}
 </style>
 </head>
 <body>
 <header class="ftp-topbar">
   <div class="ftp-topbar-in">
     <a class="ftp-brand" href="index.html" aria-label="Fat Tony's Picks — home">
+      
       <span class="ftp-name">Fat Tony's <em>Picks</em></span>
     </a>
     <nav class="ftp-nav" aria-label="Site">
@@ -195,6 +189,7 @@ img.ftp-mark{object-fit:cover;background:none}
     </nav>
   </div>
 </header>
+
 <div class="hero">
   <div class="hero-in">
     <div class="hero-date"><span class="dot" aria-hidden="true"></span> Updated: Tuesday, December 8, 2026 <span class="rule" aria-hidden="true"></span></div>
@@ -784,11 +779,7 @@ if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){w.addEventLi
 if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){document.querySelectorAll('.ftp-drop,.nav-drop').forEach(function(w){w.addEventListener('mouseenter',function(){closePops();});});}
 document.addEventListener('click',function(e){if(!e.target.closest('.dd-wrap')){closePops();}});
 window.addEventListener('resize',function(){document.querySelectorAll('.dd-wrap.open').forEach(clampPop);});
-})();
-</script>
-<script>
-(function(){
-if(!window.matchMedia('(hover: hover) and (pointer: fine)').matches)return;
+if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){
 var drops=document.querySelectorAll('.ftp-drop,.nav-drop');
 function clearDrops(){drops.forEach(function(o){o.classList.remove('hover-open');if(o._ht){clearTimeout(o._ht);o._ht=null;}});}
 drops.forEach(function(w){
@@ -796,6 +787,7 @@ w.addEventListener('mouseenter',function(){if(w._ht){clearTimeout(w._ht);w._ht=n
 w.addEventListener('mouseleave',function(){if(w._ht){clearTimeout(w._ht);}w._ht=setTimeout(function(){w.classList.remove('hover-open');w._ht=null;},350);});
 });
 document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mouseenter',clearDrops);});
+}
 })();
 </script>
 </body>
