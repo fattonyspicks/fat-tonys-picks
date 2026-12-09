@@ -74,14 +74,12 @@
 
 <style>
 .dive-bar{position:fixed;left:0;right:0;bottom:0;z-index:900;background:rgba(12,13,15,.98);border-top:2px solid #c9a227;box-shadow:0 -6px 24px rgba(0,0,0,.45);font-family:"Barlow",Arial,Helvetica,sans-serif}
-.dive-bar-in{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px}
-.db-text{flex:1 1 auto;min-width:0;display:flex;align-items:baseline;gap:10px;white-space:nowrap;overflow:hidden}
-.db-t{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:19px;letter-spacing:.06em;color:#e8bc3a;flex:0 0 auto}
-.db-d{font-size:16px;color:#f0efe9;overflow:hidden;text-overflow:ellipsis;min-width:0}
-.db-btn{flex:0 0 auto;display:inline-block;background:#c9a227;color:#101114;font-weight:700;font-size:16px;letter-spacing:.3px;line-height:1.3;padding:10px 16px;border-radius:10px;text-decoration:none;white-space:nowrap}
+.dive-bar-in{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:14px}
+.db-btn{flex:0 0 auto;display:inline-block;background:#c9a227;color:#101114;font-weight:700;font-size:21px;letter-spacing:.06em;line-height:1.3;padding:16px 38px;border-radius:12px;text-decoration:none;white-space:nowrap;box-shadow:0 2px 16px rgba(201,162,39,.4)}
 .db-btn:hover{background:#e8bc3a}
-body{padding-bottom:78px}
-@media (max-width:640px){.dive-bar-in{padding:8px 6px;gap:5px}.db-text{gap:6px}.db-t{font-size:13px;letter-spacing:0}.db-d{font-size:11px}.db-btn{font-size:11px;padding:8px 7px}body{padding-bottom:66px}}</style>
+body{padding-bottom:88px}
+@media (max-width:640px){.dive-bar-in{padding:9px 10px;gap:5px}.db-btn{font-size:18px;padding:14px 28px}body{padding-bottom:76px}}
+</style>
 
 <style>
 .ftp-social{display:flex;align-items:center;gap:20px;margin:16px 0 4px}
@@ -192,10 +190,9 @@ img.ftp-mark{object-fit:cover;background:none}
   </div>
 </footer>
 <script>document.querySelectorAll('.ftp-drop-link,.nav-drop-link').forEach(function(l){l.addEventListener('click',function(e){var d=l.parentElement;if(!d.classList.contains('open')){e.preventDefault();document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')});d.classList.add('open');}})});document.addEventListener('click',function(e){if(!e.target.closest('.ftp-drop,.nav-drop')){document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')})}});</script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script><!-- End Cloudflare Web Analytics --><div class="dive-bar">
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "05415276ee3e4b5e8dfcefa58efcc894"}'></script><!-- End Cloudflare Web Analytics --><div class="dive-bar">
   <div class="dive-bar-in">
-    <div class="db-text"><span class="db-t">THE DEEP DIVE</span><span class="db-d">Every piece of data on every game.</span></div>
-    <a class="db-btn" href="https://fattonyspicks.com/deep-dive.html">GET THE DIVE</a>
+    <a class="db-btn" href="family.html">JOIN THE FAMILY</a>
   </div>
 </div><script>
 (function(){
