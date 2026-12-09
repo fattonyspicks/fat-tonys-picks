@@ -46,7 +46,7 @@ img.ftp-mark{object-fit:cover;background:none}
 .ftp-nav a:hover{color:#e8bc3a}.ftp-nav a.ftp-dd{color:#e8bc3a}
 .ftp-drop{position:relative;display:inline-block}.ftp-caret{font-size:10px;color:#e8bc3a}.ftp-menu{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:6px;min-width:220px;z-index:1001;box-shadow:0 10px 28px rgba(0,0,0,.55)}.ftp-drop::after{content:'';position:absolute;left:0;right:0;top:100%;height:10px}.ftp-menu{max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain}.ftp-drop.hover-open .ftp-menu{display:block}.ftp-menu a{display:block;padding:8px 12px;border-radius:6px;white-space:nowrap}.ftp-menu a:hover{background:#1a1b1f}.ftp-drop:hover .ftp-menu,.ftp-drop:focus-within .ftp-menu,.ftp-drop.open .ftp-menu{display:block}
 .badges{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;margin-left:auto;align-items:flex-start}
-.head-right{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:4px}.hr-top{display:flex;gap:6px 10px;align-items:center;justify-content:flex-end;flex-wrap:wrap}.head-right .badges{margin-left:0}.dive-btn{display:inline-block;background:#c9a227;color:#101114;font-weight:700;font-size:11px;letter-spacing:.3px;line-height:1.25;padding:4px 11px;border-radius:999px;text-decoration:none;white-space:nowrap}.dive-btn:hover{background:#e8bc3a}
+.head-right{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:4px}.hr-top{display:flex;gap:6px 10px;align-items:center;justify-content:flex-end;flex-wrap:wrap}.head-right .badges{margin-left:0}.dive-btn{display:inline-block;background:#c9a227;color:#101114;font-weight:700;font-size:11px;letter-spacing:.3px;line-height:1.25;padding:4px 11px;border-radius:999px;text-decoration:none;white-space:nowrap}.dive-btn.closed{background:#33343a;color:#a3a093;pointer-events:none;cursor:default}.dive-btn:hover{background:#e8bc3a}
 .badges .badge{display:inline-flex;align-items:center;justify-content:center;line-height:1;text-align:center;font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--warn-bg);color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 35%, transparent)}.badges .badge.none,.badge.none{background:var(--surface);color:var(--muted);border:1px solid var(--line);white-space:nowrap}
 .badges .badge.green{background:var(--good-bg);color:var(--good);border-color:color-mix(in srgb,var(--good) 35%, transparent)}
 </style>
@@ -146,7 +146,7 @@ body{padding-bottom:78px}
         <h2 class="sec-title">Game Cards</h2>
 
         <div class="game" id="game-atlanta-falcons-at-cleveland-browns">
-          <div class="game-head"><h3>Atlanta Falcons at Cleveland Browns</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl02">GET THE DIVE — $10</a></span><span class="venue">Huntington Bank Field, Cleveland, OH · Early forecast: 48°F, rain, wind S 11 mph · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>Atlanta Falcons at Cleveland Browns</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T12:00:00-06:00">GET THE DIVE — $10</a></span><span class="venue">Huntington Bank Field, Cleveland, OH · Early forecast: 48°F, rain, wind S 11 mph · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>CLE −4.5 · Total 36.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>CLE −4.5 · Total 36.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>CLE −4.5 · Total 36.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>CLE −4.5 · Total 36.5</span></div><div class="bookrow"><span class="bk">bet365</span><span>CLE −4.5 · ML CLE −230 · Total 36.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>CLE −4.5 · ML CLE −221 · Total 36.5</span></div></div>
@@ -160,7 +160,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-denver-broncos-at-new-york-jets">
-          <div class="game-head"><h3>Denver Broncos at New York Jets</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl03">GET THE DIVE — $10</a></span><span class="venue">MetLife Stadium, East Rutherford, NJ · Early forecast: 50°F, wind 8 mph · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>Denver Broncos at New York Jets</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T12:00:00-06:00">GET THE DIVE — $10</a></span><span class="venue">MetLife Stadium, East Rutherford, NJ · Early forecast: 50°F, wind 8 mph · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>DEN −3 · Total 42.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>DEN −3 · Total 42.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>DEN −3 · Total 42.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>DEN −3 · Total 43</span></div><div class="bookrow"><span class="bk">bet365</span><span>DEN −2.5 · ML DEN −160 · Total 41.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>NYJ +3 · ML DEN −154 · Total 43</span></div></div>
@@ -175,7 +175,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-indianapolis-colts-at-philadelphia-eagles">
-          <div class="game-head"><h3>Indianapolis Colts at Philadelphia Eagles</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl04">GET THE DIVE — $10</a></span><span class="venue">Lincoln Financial Field, Philadelphia, PA · Early forecast: 53°F, wind 8 mph · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>Indianapolis Colts at Philadelphia Eagles</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T12:00:00-06:00">GET THE DIVE — $10</a></span><span class="venue">Lincoln Financial Field, Philadelphia, PA · Early forecast: 53°F, wind 8 mph · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>PHI −3 · Total 41.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>PHI −3 · Total 41.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>PHI −3 · Total 41.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>PHI −3 · Total 41</span></div><div class="bookrow"><span class="bk">bet365</span><span>PHI −3.5 · ML PHI −200 · Total 42.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>PHI −3 · ML PHI −155 · Total 41</span></div></div>
@@ -190,7 +190,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-new-orleans-saints-at-carolina-panthers">
-          <div class="game-head"><h3>New Orleans Saints at Carolina Panthers</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl05">GET THE DIVE — $10</a></span><span class="venue">Bank of America Stadium, Charlotte, NC · Early forecast: 56°F, wind 4 mph · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>New Orleans Saints at Carolina Panthers</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T12:00:00-06:00">GET THE DIVE — $10</a></span><span class="venue">Bank of America Stadium, Charlotte, NC · Early forecast: 56°F, wind 4 mph · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>CAR −5.5 · Total 45.5–46.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>CAR −5.5 · Total 45.5–46.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>CAR −5.5 · Total 45.5–46.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>CAR −5.5 · Total 45.5–46.5</span></div><div class="bookrow"><span class="bk">bet365</span><span>CAR −5.5 · ML CAR −260 · Total 45.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>CAR −5.5 · ML CAR −245 · Total 45.5</span></div></div>
@@ -205,7 +205,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-chicago-bears-at-miami-dolphins">
-          <div class="game-head"><h3>Chicago Bears at Miami Dolphins</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl06">GET THE DIVE — $10</a></span><span class="venue">Hard Rock Stadium, Miami Gardens, FL · Early forecast: 79°F, rain possible, wind E 15 mph · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>Chicago Bears at Miami Dolphins</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T12:00:00-06:00">GET THE DIVE — $10</a></span><span class="venue">Hard Rock Stadium, Miami Gardens, FL · Early forecast: 79°F, rain possible, wind E 15 mph · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>CHI −16.5 · Total 43–43.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>CHI −17 · Total 43–43.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>CHI −17 · Total 43–43.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>CHI −17.5 · Total 43–43.5</span></div><div class="bookrow"><span class="bk">bet365</span><span>CHI −17.5 · ML CHI −2200 · Total 43.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>MIA +17.5 · ML CHI −1882 · Total 43.5</span></div></div>
@@ -219,7 +219,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-tampa-bay-buccaneers-at-baltimore-ravens">
-          <div class="game-head"><h3>Tampa Bay Buccaneers at Baltimore Ravens</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl07">GET THE DIVE — $10</a></span><span class="venue">M&T Bank Stadium, Baltimore, MD · Early forecast: 53°F, wind 7 mph · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>Tampa Bay Buccaneers at Baltimore Ravens</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T12:00:00-06:00">GET THE DIVE — $10</a></span><span class="venue">M&T Bank Stadium, Baltimore, MD · Early forecast: 53°F, wind 7 mph · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>BAL −2.5 · Total 43.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>BAL −2.5 · Total 43.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>BAL −2.5 · Total 43.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>BAL −2.5 · Total 43</span></div><div class="bookrow"><span class="bk">bet365</span><span>BAL −2.5 · ML BAL −136 · Total 43.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>BAL −2.5 · ML BAL −135 · Total 43.5</span></div></div>
@@ -233,7 +233,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-kansas-city-chiefs-at-cincinnati-bengals">
-          <div class="game-head"><h3>Kansas City Chiefs at Cincinnati Bengals</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl08">GET THE DIVE — $10</a></span><span class="venue">Paycor Stadium, Cincinnati, OH · Early forecast: 47°F, rain, wind 7 mph · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>Kansas City Chiefs at Cincinnati Bengals</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T12:00:00-06:00">GET THE DIVE — $10</a></span><span class="venue">Paycor Stadium, Cincinnati, OH · Early forecast: 47°F, rain, wind 7 mph · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>KC −3 · Total 47.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>KC −2.5 · Total 47.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>KC −2.5 · Total 47.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>KC −2.5 · Total 47.5</span></div><div class="bookrow"><span class="bk">bet365</span><span>KC −2.5 · Total 48.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>CIN +2.5 · ML KC −146 · Total 47.5</span></div></div>
@@ -248,7 +248,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-tennessee-titans-at-detroit-lions">
-          <div class="game-head"><h3>Tennessee Titans at Detroit Lions</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl09">GET THE DIVE — $10</a></span><span class="venue">Ford Field, Detroit, MI · Indoor · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>Tennessee Titans at Detroit Lions</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T12:00:00-06:00">GET THE DIVE — $10</a></span><span class="venue">Ford Field, Detroit, MI · Indoor · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>DET −8.5 · Total 54.5–55.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>DET −8.5 · Total 54.5–55.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>DET −8.5 · Total 54.5–55.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>DET −8.5 · Total 54.5–55.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>DET −8.5 · ML DET −438 · Total 54.5</span></div></div>
@@ -262,7 +262,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-houston-texans-at-washington-commanders">
-          <div class="game-head"><h3>Houston Texans at Washington Commanders</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl10">GET THE DIVE — $10</a></span><span class="venue">Northwest Stadium, Landover, MD · Early forecast: 54°F, wind 8 mph · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>Houston Texans at Washington Commanders</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 12:00 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T12:00:00-06:00">GET THE DIVE — $10</a></span><span class="venue">Northwest Stadium, Landover, MD · Early forecast: 54°F, wind 8 mph · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>HOU −2.5 · Total 44.5–45.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>HOU −2.5 · Total 44.5–45.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>HOU −2.5 · Total 44.5–45.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>HOU −2.5 · Total 44.5–45.5</span></div><div class="bookrow"><span class="bk">bet365</span><span>HOU −3.5 · ML HOU −183 · Total 44.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>WAS +3 · ML HOU −147 · Total 45</span></div></div>
@@ -277,7 +277,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-los-angeles-chargers-at-las-vegas-raiders">
-          <div class="game-head"><h3>Los Angeles Chargers at Las Vegas Raiders</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 3:05 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl11">GET THE DIVE — $10</a></span><span class="venue">Allegiant Stadium, Las Vegas, NV · Indoor · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>Los Angeles Chargers at Las Vegas Raiders</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 3:05 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T15:05:00-06:00">GET THE DIVE — $10</a></span><span class="venue">Allegiant Stadium, Las Vegas, NV · Indoor · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>LV −3.5 · Total 43.5–44.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>LV −3.5 · Total 43.5–44.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>LV −3.5 · Total 43.5–44.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>LV −3.5 · Total 43.5–44.5</span></div><div class="bookrow"><span class="bk">bet365</span><span>LV −3.5 · ML LV −200 · Total 43.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>LV −3.5 · ML LV −181 · Total 44</span></div></div>
@@ -291,7 +291,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-los-angeles-rams-at-san-francisco-49ers">
-          <div class="game-head"><h3>Los Angeles Rams at San Francisco 49ers</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 3:25 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl12">GET THE DIVE — $10</a></span><span class="venue">Levi's Stadium, Santa Clara, CA · Early forecast: 57°F, wind 4 mph · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>Los Angeles Rams at San Francisco 49ers</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 3:25 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T15:25:00-06:00">GET THE DIVE — $10</a></span><span class="venue">Levi's Stadium, Santa Clara, CA · Early forecast: 57°F, wind 4 mph · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>SF −5.5 · Total 46.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>SF −6.5 · Total 46.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>SF −6.5 · Total 46.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>SF −6.5 · Total 46.5</span></div><div class="bookrow"><span class="bk">Pinnacle (reference)</span><span>SF −6.5 · ML SF −261 · Total 47.5</span></div></div>
@@ -305,7 +305,7 @@ body{padding-bottom:78px}
           </div>
         </div>
         <div class="game" id="game-new-york-giants-at-seattle-seahawks">
-          <div class="game-head"><h3>New York Giants at Seattle Seahawks</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 3:25 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#nfl13">GET THE DIVE — $10</a></span><span class="venue">Lumen Field, Seattle, WA · Early forecast: 48°F, 33% chance of rain, wind 5 mph · Lines as of Tue 6:14 AM CST</span></div>
+          <div class="game-head"><h3>New York Giants at Seattle Seahawks</h3><span class="head-right"><span class="hr-top"><span class="badges"><span class="badge none">Nothing cleared the bar</span></span><span class="when">Sun 3:25 PM CST</span></span><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-13T15:25:00-06:00">GET THE DIVE — $10</a></span><span class="venue">Lumen Field, Seattle, WA · Early forecast: 48°F, 33% chance of rain, wind 5 mph · Lines as of Tue 6:14 AM CST</span></div>
           <div class="game-body">
             <div class="box"><h4>Lines</h4>
               <div class="books"><div class="bookrow"><span class="bk">DraftKings</span><span>SEA −7 · Total 40.5</span></div><div class="bookrow"><span class="bk">FanDuel</span><span>SEA −7 · Total 40.5</span></div><div class="bookrow"><span class="bk">Caesars</span><span>SEA −7 · Total 40.5</span></div><div class="bookrow"><span class="bk">BetMGM</span><span>SEA −6.5 · Total 40.5</span></div><div class="bookrow"><span class="bk">bet365</span><span>SEA −6.5 · ML SEA −310 · Total 40.5</span></div></div>
@@ -356,6 +356,24 @@ document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mo
 </div>
 <script>
 (function(){var a=document.querySelector('.ftp-back');if(!a)return;a.addEventListener('click',function(e){try{if(document.referrer&&new URL(document.referrer).origin===window.location.origin&&window.history.length>1){e.preventDefault();window.history.back();}}catch(err){}});})();
+</script>
+
+<script>
+/* DIVE PILL CUTOFF (2026-12-08): grey out a game card's GET THE DIVE pill once orders close, 1 hour before kickoff. Runs on load and every 60 seconds; closed pills lose their link and turn muted grey. */
+(function(){
+  function divePillCutoff(){
+    var now = Date.now();
+    document.querySelectorAll('a.dive-btn[data-kickoff]').forEach(function(p){
+      var k = Date.parse(p.getAttribute('data-kickoff'));
+      if(!isNaN(k) && now >= k - 3600000){
+        p.classList.add('closed');
+        p.removeAttribute('href');
+      }
+    });
+  }
+  divePillCutoff();
+  setInterval(divePillCutoff, 60000);
+})();
 </script>
 </body>
 </html>
