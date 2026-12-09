@@ -176,6 +176,29 @@ img.ftp-mark{object-fit:cover;background:none}
 .dd-pop .dd-row .dd-pname{font-weight:700;font-size:13px;letter-spacing:.02em}
 .dd-pop .dd-row .dd-handle{margin-left:auto;font-size:13px;font-weight:400;color:#a3a093}
 </style>
+
+<style>
+/* Collapsible sport sections + touch-working pricing cards (2026-12-08) */
+.sport-group { scroll-margin-top:128px; }
+button.sport-div { display:flex; align-items:baseline; gap:12px; width:100%; background:none; border:none; border-top:2px solid #c9a227; -webkit-appearance:none; appearance:none; font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:28px; letter-spacing:.08em; text-transform:uppercase; color:#e8bc3a; margin:24px 0 2px; padding:12px 0 0; cursor:pointer; text-align:left; }
+.sport-group:first-of-type button.sport-div { margin-top:8px; }
+.sport-count { font-family:'Barlow',Arial,sans-serif; font-weight:600; font-size:14px; letter-spacing:.05em; color:#a3a093; text-transform:none; white-space:nowrap; }
+button.sport-div .chev { margin-left:auto; font-size:19px; line-height:1; transition:transform .3s ease; }
+.sport-group.collapsed button.sport-div .chev { transform:rotate(-90deg); }
+.sport-body { display:grid; grid-template-rows:1fr; transition:grid-template-rows .38s ease; }
+.sport-body-in { overflow:hidden; min-height:0; }
+.sport-group.collapsed .sport-body { grid-template-rows:0fr; }
+.sport-body .date-div { font-size:17px; color:#8f8b7f; letter-spacing:.16em; border-bottom:none; margin:18px 0 0; padding-bottom:0; }
+.sport-body .date-div:first-of-type { margin-top:12px; }
+@media (max-width:700px) { .sport-group { scroll-margin-top:216px; } }
+@media (prefers-reduced-motion: reduce) { .sport-body, button.sport-div .chev { transition:none; } }
+/* Touch cards: whole card is the tap target; gold fill is the press feedback. */
+.pcard { cursor:pointer; -webkit-tap-highlight-color:transparent; }
+.pcard:active { border-color:#c9a227; background:#c9a227; color:#101114; }
+.pcard:active .ptag, .pcard:active .pprice { color:#101114; }
+.pcard:active .pdesc { color:rgba(16,17,20,.78); }
+.pcard:active .pbtn { background:#101114; color:#f0efe9; }
+</style>
 </head>
 <body>
 <header class="ftp-topbar">
@@ -310,10 +333,11 @@ img.ftp-mark{object-fit:cover;background:none}
     <button class="fbtn" type="button" data-filter="cbb">College Basketball</button>
   </div>
   <section class="sport-group" data-sport="nfl">
-  <div class="sport-div">NFL</div>
-  <div class="date-div">Thursday, December 10</div>
+  <button type="button" class="sport-div sport-toggle" aria-expanded="true"><span class="sport-name">NFL</span><span class="sport-count"></span><span class="chev" aria-hidden="true">▾</span></button>
+  <div class="sport-body"><div class="sport-body-in">
+  <div class="date-div">THU DEC 10</div>
   <div class="game" id="nfl01" data-code="nfl01" data-matchup="Minnesota Vikings at New England Patriots" data-kickoff="2026-12-10T19:15:00-06:00"><div class="ginfo"><div class="bowl">Thursday Night Football</div><div class="match">Minnesota Vikings at New England Patriots</div><div class="when">Thu, Dec 10 · 7:15 PM CST · Prime Video</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Sunday, December 13</div>
+  <div class="date-div">SUN DEC 13</div>
   <div class="game" id="nfl02" data-code="nfl02" data-matchup="Atlanta Falcons at Cleveland Browns" data-kickoff="2026-12-13T12:00:00-06:00"><div class="ginfo"><div class="bowl">NFL Week 14</div><div class="match">Atlanta Falcons at Cleveland Browns</div><div class="when">Sun, Dec 13 · 12:00 PM CST · CBS</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="nfl03" data-code="nfl03" data-matchup="Denver Broncos at New York Jets" data-kickoff="2026-12-13T12:00:00-06:00"><div class="ginfo"><div class="bowl">NFL Week 14</div><div class="match">Denver Broncos at New York Jets</div><div class="when">Sun, Dec 13 · 12:00 PM CST · CBS</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="nfl04" data-code="nfl04" data-matchup="Indianapolis Colts at Philadelphia Eagles" data-kickoff="2026-12-13T12:00:00-06:00"><div class="ginfo"><div class="bowl">NFL Week 14</div><div class="match">Indianapolis Colts at Philadelphia Eagles</div><div class="when">Sun, Dec 13 · 12:00 PM CST · FOX</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
@@ -327,86 +351,89 @@ img.ftp-mark{object-fit:cover;background:none}
   <div class="game" id="nfl12" data-code="nfl12" data-matchup="Los Angeles Rams at San Francisco 49ers" data-kickoff="2026-12-13T15:25:00-06:00"><div class="ginfo"><div class="bowl">NFL Week 14</div><div class="match">Los Angeles Rams at San Francisco 49ers</div><div class="when">Sun, Dec 13 · 3:25 PM CST · FOX</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="nfl13" data-code="nfl13" data-matchup="New York Giants at Seattle Seahawks" data-kickoff="2026-12-13T15:25:00-06:00"><div class="ginfo"><div class="bowl">NFL Week 14</div><div class="match">New York Giants at Seattle Seahawks</div><div class="when">Sun, Dec 13 · 3:25 PM CST · FOX</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="nfl14" data-code="nfl14" data-matchup="Buffalo Bills at Green Bay Packers" data-kickoff="2026-12-13T19:20:00-06:00"><div class="ginfo"><div class="bowl">Sunday Night Football</div><div class="match">Buffalo Bills at Green Bay Packers</div><div class="when">Sun, Dec 13 · 7:20 PM CST · NBC</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Monday, December 14</div>
+  <div class="date-div">MON DEC 14</div>
   <div class="game" id="nfl15" data-code="nfl15" data-matchup="Pittsburgh Steelers at Jacksonville Jaguars" data-kickoff="2026-12-14T19:15:00-06:00"><div class="ginfo"><div class="bowl">Monday Night Football</div><div class="match">Pittsburgh Steelers at Jacksonville Jaguars</div><div class="when">Mon, Dec 14 · 7:15 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
+  </div></div>
   </section>
   <section class="sport-group" data-sport="cfb">
-  <div class="sport-div">College Football</div>
-  <div class="date-div">Saturday, December 12</div>
+  <button type="button" class="sport-div sport-toggle" aria-expanded="true"><span class="sport-name">College Football</span><span class="sport-count"></span><span class="chev" aria-hidden="true">▾</span></button>
+  <div class="sport-body"><div class="sport-body-in">
+  <div class="date-div">SAT DEC 12</div>
   <div class="game" id="cfb01" data-code="cfb01" data-matchup="South Carolina State vs. Prairie View A&amp;M" data-kickoff="2026-12-12T11:00:00-06:00"><div class="ginfo"><div class="bowl">Celebration Bowl (FCS)</div><div class="match">South Carolina State vs. Prairie View A&amp;M</div><div class="when">Sat, Dec 12 · 11:00 AM CST · ABC</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Tuesday, December 15</div>
+  <div class="date-div">TUE DEC 15</div>
   <div class="game" id="cfb02" data-code="cfb02" data-matchup="Tulsa vs. Kennesaw State" data-kickoff="2026-12-15T16:30:00-06:00"><div class="ginfo"><div class="bowl">Salute to Veterans Bowl</div><div class="match">Tulsa vs. Kennesaw State</div><div class="when">Tue, Dec 15 · 4:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb03" data-code="cfb03" data-matchup="North Texas vs. Buffalo" data-kickoff="2026-12-15T20:00:00-06:00"><div class="ginfo"><div class="bowl">Frisco Football Classic</div><div class="match">North Texas vs. Buffalo</div><div class="when">Tue, Dec 15 · 8:00 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Wednesday, December 16</div>
+  <div class="date-div">WED DEC 16</div>
   <div class="game" id="cfb04" data-code="cfb04" data-matchup="South Alabama vs. Fresno State" data-kickoff="2026-12-16T18:30:00-06:00"><div class="ginfo"><div class="bowl">San Juan Bowl</div><div class="match">South Alabama vs. Fresno State</div><div class="when">Wed, Dec 16 · 6:30 PM CST · CBSSN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Friday, December 18</div>
+  <div class="date-div">FRI DEC 18</div>
   <div class="game" id="cfb05" data-code="cfb05" data-matchup="UConn vs. Florida Atlantic" data-kickoff="2026-12-18T10:00:00-06:00"><div class="ginfo"><div class="bowl">Boca Raton Bowl</div><div class="match">UConn vs. Florida Atlantic</div><div class="when">Fri, Dec 18 · 10:00 AM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb06" data-code="cfb06" data-matchup="Cincinnati vs. Alabama" data-kickoff="2026-12-18T13:30:00-06:00"><div class="ginfo"><div class="bowl">Gasparilla Bowl</div><div class="match">Cincinnati vs. Alabama</div><div class="when">Fri, Dec 18 · 1:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb07" data-code="cfb07" data-matchup="Indiana at BYU" data-kickoff="2026-12-18T19:00:00-06:00"><div class="ginfo"><div class="bowl">College Football Playoff</div><div class="match">Indiana at BYU</div><div class="when">Fri, Dec 18 · 7:00 PM CST · ESPN</div><span class="gtag">FIRST ROUND</span></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Saturday, December 19</div>
+  <div class="date-div">SAT DEC 19</div>
   <div class="game" id="cfb08" data-code="cfb08" data-matchup="Iowa at Tennessee" data-kickoff="2026-12-19T11:00:00-06:00"><div class="ginfo"><div class="bowl">College Football Playoff</div><div class="match">Iowa at Tennessee</div><div class="when">Sat, Dec 19 · 11:00 AM CST · ABC/ESPN</div><span class="gtag">FIRST ROUND</span></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb09" data-code="cfb09" data-matchup="Boise State at Texas" data-kickoff="2026-12-19T14:30:00-06:00"><div class="ginfo"><div class="bowl">College Football Playoff</div><div class="match">Boise State at Texas</div><div class="when">Sat, Dec 19 · 2:30 PM CST · TNT/HBO Max</div><span class="gtag">FIRST ROUND</span></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb10" data-code="cfb10" data-matchup="Texas Tech at Miami" data-kickoff="2026-12-19T18:30:00-06:00"><div class="ginfo"><div class="bowl">College Football Playoff</div><div class="match">Texas Tech at Miami</div><div class="when">Sat, Dec 19 · 6:30 PM CST · TNT/HBO Max</div><span class="gtag">FIRST ROUND</span></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Monday, December 21</div>
+  <div class="date-div">MON DEC 21</div>
   <div class="game" id="cfb11" data-code="cfb11" data-matchup="Appalachian State vs. Middle Tennessee" data-kickoff="2026-12-21T10:00:00-06:00"><div class="ginfo"><div class="bowl">Myrtle Beach Bowl</div><div class="match">Appalachian State vs. Middle Tennessee</div><div class="when">Mon, Dec 21 · 10:00 AM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb12" data-code="cfb12" data-matchup="Western Michigan vs. Texas State" data-kickoff="2026-12-21T13:30:00-06:00"><div class="ginfo"><div class="bowl">Famous Idaho Potato Bowl</div><div class="match">Western Michigan vs. Texas State</div><div class="when">Mon, Dec 21 · 1:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Tuesday, December 22</div>
+  <div class="date-div">TUE DEC 22</div>
   <div class="game" id="cfb13" data-code="cfb13" data-matchup="Delaware vs. Miami (Ohio)" data-kickoff="2026-12-22T12:30:00-06:00"><div class="ginfo"><div class="bowl">Puerto Rico Bowl</div><div class="match">Delaware vs. Miami (Ohio)</div><div class="when">Tue, Dec 22 · 12:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb14" data-code="cfb14" data-matchup="Toledo vs. Georgia Southern" data-kickoff="2026-12-22T16:00:00-06:00"><div class="ginfo"><div class="bowl">Cure Bowl</div><div class="match">Toledo vs. Georgia Southern</div><div class="when">Tue, Dec 22 · 4:00 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb15" data-code="cfb15" data-matchup="Arizona State vs. Washington" data-kickoff="2026-12-22T19:30:00-06:00"><div class="ginfo"><div class="bowl">Independence Bowl</div><div class="match">Arizona State vs. Washington</div><div class="when">Tue, Dec 22 · 7:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Wednesday, December 23</div>
+  <div class="date-div">WED DEC 23</div>
   <div class="game" id="cfb16" data-code="cfb16" data-matchup="Louisiana vs. Jacksonville State" data-kickoff="2026-12-23T13:00:00-06:00"><div class="ginfo"><div class="bowl">New Orleans Bowl</div><div class="match">Louisiana vs. Jacksonville State</div><div class="when">Wed, Dec 23 · 1:00 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb17" data-code="cfb17" data-matchup="UTSA vs. Air Force" data-kickoff="2026-12-23T16:30:00-06:00"><div class="ginfo"><div class="bowl">Armed Forces Bowl</div><div class="match">UTSA vs. Air Force</div><div class="when">Wed, Dec 23 · 4:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb18" data-code="cfb18" data-matchup="Stanford vs. Oregon State" data-kickoff="2026-12-23T18:30:00-06:00"><div class="ginfo"><div class="bowl">Poinsettia Bowl</div><div class="match">Stanford vs. Oregon State</div><div class="when">Wed, Dec 23 · 6:30 PM CST · The CW</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb19" data-code="cfb19" data-matchup="Liberty vs. New Mexico" data-kickoff="2026-12-23T20:00:00-06:00"><div class="ginfo"><div class="bowl">Frisco Bowl</div><div class="match">Liberty vs. New Mexico</div><div class="when">Wed, Dec 23 · 8:00 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Thursday, December 24</div>
+  <div class="date-div">THU DEC 24</div>
   <div class="game" id="cfb20" data-code="cfb20" data-matchup="Wyoming vs. Tulane" data-kickoff="2026-12-24T13:30:00-06:00"><div class="ginfo"><div class="bowl">New Mexico Bowl</div><div class="match">Wyoming vs. Tulane</div><div class="when">Thu, Dec 24 · 1:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb21" data-code="cfb21" data-matchup="San Diego State vs. UNLV" data-kickoff="2026-12-24T18:00:00-06:00"><div class="ginfo"><div class="bowl">Hawai'i Bowl</div><div class="match">San Diego State vs. UNLV</div><div class="when">Thu, Dec 24 · 6:00 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Saturday, December 26</div>
+  <div class="date-div">SAT DEC 26</div>
   <div class="game" id="cfb22" data-code="cfb22" data-matchup="Virginia vs. Northwestern" data-kickoff="2026-12-26T11:00:00-06:00"><div class="ginfo"><div class="bowl">Pinstripe Bowl</div><div class="match">Virginia vs. Northwestern</div><div class="when">Sat, Dec 26 · 11:00 AM CST · ABC</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb23" data-code="cfb23" data-matchup="James Madison vs. Pittsburgh" data-kickoff="2026-12-26T13:00:00-06:00"><div class="ginfo"><div class="bowl">Fenway Bowl</div><div class="match">James Madison vs. Pittsburgh</div><div class="when">Sat, Dec 26 · 1:00 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb24" data-code="cfb24" data-matchup="Illinois vs. North Carolina" data-kickoff="2026-12-26T14:30:00-06:00"><div class="ginfo"><div class="bowl">Duke's Mayo Bowl</div><div class="match">Illinois vs. North Carolina</div><div class="when">Sat, Dec 26 · 2:30 PM CST · ABC</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb25" data-code="cfb25" data-matchup="Marshall vs. Central Michigan" data-kickoff="2026-12-26T16:30:00-06:00"><div class="ginfo"><div class="bowl">68 Ventures Bowl</div><div class="match">Marshall vs. Central Michigan</div><div class="when">Sat, Dec 26 · 4:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb26" data-code="cfb26" data-matchup="Minnesota vs. UCF" data-kickoff="2026-12-26T18:30:00-06:00"><div class="ginfo"><div class="bowl">Cactus Bowl</div><div class="match">Minnesota vs. UCF</div><div class="when">Sat, Dec 26 · 6:30 PM CST · ABC</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Monday, December 28</div>
+  <div class="date-div">MON DEC 28</div>
   <div class="game" id="cfb27" data-code="cfb27" data-matchup="Army vs. Virginia Tech" data-kickoff="2026-12-28T13:00:00-06:00"><div class="ginfo"><div class="bowl">Military Bowl</div><div class="match">Army vs. Virginia Tech</div><div class="when">Mon, Dec 28 · 1:00 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb28" data-code="cfb28" data-matchup="Duke vs. Arizona" data-kickoff="2026-12-28T16:00:00-06:00"><div class="ginfo"><div class="bowl">Holiday Bowl</div><div class="match">Duke vs. Arizona</div><div class="when">Mon, Dec 28 · 4:00 PM CST · The CW</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Tuesday, December 29</div>
+  <div class="date-div">TUE DEC 29</div>
   <div class="game" id="cfb29" data-code="cfb29" data-matchup="East Carolina vs. South Carolina" data-kickoff="2026-12-29T13:00:00-06:00"><div class="ginfo"><div class="bowl">Birmingham Bowl</div><div class="match">East Carolina vs. South Carolina</div><div class="when">Tue, Dec 29 · 1:00 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb30" data-code="cfb30" data-matchup="Oklahoma State vs. Clemson" data-kickoff="2026-12-29T16:30:00-06:00"><div class="ginfo"><div class="bowl">Pop-Tarts Bowl</div><div class="match">Oklahoma State vs. Clemson</div><div class="when">Tue, Dec 29 · 4:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb31" data-code="cfb31" data-matchup="Houston vs. Oregon" data-kickoff="2026-12-29T20:00:00-06:00"><div class="ginfo"><div class="bowl">Alamo Bowl</div><div class="match">Houston vs. Oregon</div><div class="when">Tue, Dec 29 · 8:00 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Wednesday, December 30</div>
+  <div class="date-div">WED DEC 30</div>
   <div class="game" id="cfb32" data-code="cfb32" data-matchup="Louisville vs. Auburn" data-kickoff="2026-12-30T10:30:00-06:00"><div class="ginfo"><div class="bowl">Gator Bowl</div><div class="match">Louisville vs. Auburn</div><div class="when">Wed, Dec 30 · 10:30 AM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb33" data-code="cfb33" data-matchup="Penn State vs. Kentucky" data-kickoff="2026-12-30T14:00:00-06:00"><div class="ginfo"><div class="bowl">Music City Bowl</div><div class="match">Penn State vs. Kentucky</div><div class="when">Wed, Dec 30 · 2:00 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb34" data-code="cfb34" data-matchup="No. 2 Utah vs. Texas Tech/Miami winner" data-kickoff="2026-12-30T18:30:00-06:00"><div class="ginfo"><div class="bowl">Fiesta Bowl</div><div class="match">No. 2 Utah vs. Texas Tech/Miami winner</div><div class="when">Wed, Dec 30 · 6:30 PM CST · TNT/HBO Max</div><span class="gtag">CFP QUARTERFINAL</span></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Thursday, December 31</div>
+  <div class="date-div">THU DEC 31</div>
   <div class="game" id="cfb35" data-code="cfb35" data-matchup="Florida vs. Nebraska" data-kickoff="2026-12-31T11:00:00-06:00"><div class="ginfo"><div class="bowl">ReliaQuest Bowl</div><div class="match">Florida vs. Nebraska</div><div class="when">Thu, Dec 31 · 11:00 AM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb36" data-code="cfb36" data-matchup="SMU vs. UCLA" data-kickoff="2026-12-31T13:00:00-06:00"><div class="ginfo"><div class="bowl">Sun Bowl</div><div class="match">SMU vs. UCLA</div><div class="when">Thu, Dec 31 · 1:00 PM CST · CBS</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb37" data-code="cfb37" data-matchup="USC vs. Ole Miss" data-kickoff="2026-12-31T14:45:00-06:00"><div class="ginfo"><div class="bowl">Las Vegas Bowl</div><div class="match">USC vs. Ole Miss</div><div class="when">Thu, Dec 31 · 2:45 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb38" data-code="cfb38" data-matchup="Baylor vs. Missouri" data-kickoff="2026-12-31T18:30:00-06:00"><div class="ginfo"><div class="bowl">Texas Bowl</div><div class="match">Baylor vs. Missouri</div><div class="when">Thu, Dec 31 · 6:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Friday, January 1</div>
+  <div class="date-div">FRI JAN 1</div>
   <div class="game" id="cfb39" data-code="cfb39" data-matchup="No. 3 Notre Dame vs. Iowa/Tennessee winner" data-kickoff="2027-01-01T11:00:00-06:00"><div class="ginfo"><div class="bowl">Cotton Bowl</div><div class="match">No. 3 Notre Dame vs. Iowa/Tennessee winner</div><div class="when">Fri, Jan 1 · 11:00 AM CST · TNT/HBO Max</div><span class="gtag">CFP QUARTERFINAL</span></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb40" data-code="cfb40" data-matchup="No. 1 Georgia vs. Indiana/BYU winner" data-kickoff="2027-01-01T15:00:00-06:00"><div class="ginfo"><div class="bowl">Peach Bowl</div><div class="match">No. 1 Georgia vs. Indiana/BYU winner</div><div class="when">Fri, Jan 1 · 3:00 PM CST · ABC/ESPN</div><span class="gtag">CFP QUARTERFINAL</span></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb41" data-code="cfb41" data-matchup="No. 4 Wake Forest vs. Boise State/Texas winner" data-kickoff="2027-01-01T19:00:00-06:00"><div class="ginfo"><div class="bowl">Rose Bowl</div><div class="match">No. 4 Wake Forest vs. Boise State/Texas winner</div><div class="when">Fri, Jan 1 · 7:00 PM CST · ABC/ESPN</div><span class="gtag">CFP QUARTERFINAL</span></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Saturday, January 2</div>
+  <div class="date-div">SAT JAN 2</div>
   <div class="game" id="cfb42" data-code="cfb42" data-matchup="Oklahoma vs. Wisconsin" data-kickoff="2027-01-02T11:00:00-06:00"><div class="ginfo"><div class="bowl">Citrus Bowl</div><div class="match">Oklahoma vs. Wisconsin</div><div class="when">Sat, Jan 2 · 11:00 AM CST · ABC</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb43" data-code="cfb43" data-matchup="Memphis vs. Louisiana Tech" data-kickoff="2027-01-02T14:30:00-06:00"><div class="ginfo"><div class="bowl">First Responder Bowl</div><div class="match">Memphis vs. Louisiana Tech</div><div class="when">Sat, Jan 2 · 2:30 PM CST · ABC</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb44" data-code="cfb44" data-matchup="Ohio vs. North Dakota State" data-kickoff="2027-01-02T15:30:00-06:00"><div class="ginfo"><div class="bowl">Arizona Bowl</div><div class="match">Ohio vs. North Dakota State</div><div class="when">Sat, Jan 2 · 3:30 PM CST · The CW</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cfb45" data-code="cfb45" data-matchup="Iowa State vs. LSU" data-kickoff="2027-01-02T18:30:00-06:00"><div class="ginfo"><div class="bowl">Liberty Bowl</div><div class="match">Iowa State vs. LSU</div><div class="when">Sat, Jan 2 · 6:30 PM CST · ABC</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Thursday, January 14</div>
+  <div class="date-div">THU JAN 14</div>
   <div class="game" id="cfb46" data-code="cfb46" data-matchup="Matchup TBD — set after the quarterfinals" data-kickoff="2027-01-14T18:30:00-06:00"><div class="ginfo"><div class="bowl">Orange Bowl</div><div class="match">Matchup TBD — set after the quarterfinals</div><div class="when">Thu, Jan 14 · 6:30 PM CST · TNT/HBO Max</div><span class="gtag">CFP SEMIFINAL</span></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Friday, January 15</div>
+  <div class="date-div">FRI JAN 15</div>
   <div class="game" id="cfb47" data-code="cfb47" data-matchup="Matchup TBD — set after the quarterfinals" data-kickoff="2027-01-15T18:30:00-06:00"><div class="ginfo"><div class="bowl">Sugar Bowl</div><div class="match">Matchup TBD — set after the quarterfinals</div><div class="when">Fri, Jan 15 · 6:30 PM CST · ABC/ESPN</div><span class="gtag">CFP SEMIFINAL</span></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Monday, January 25</div>
+  <div class="date-div">MON JAN 25</div>
   <div class="game" id="cfb48" data-code="cfb48" data-matchup="Matchup TBD — set after the semifinals" data-kickoff="2027-01-25T18:30:00-06:00"><div class="ginfo"><div class="bowl">CFP National Championship</div><div class="match">Matchup TBD — set after the semifinals</div><div class="when">Mon, Jan 25 · 6:30 PM CST · ABC</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-
+  </div></div>
   </section>
   <section class="sport-group" data-sport="nba">
-  <div class="sport-div">NBA</div>
-  <div class="date-div">Tuesday, December 8</div>
+  <button type="button" class="sport-div sport-toggle" aria-expanded="true"><span class="sport-name">NBA</span><span class="sport-count"></span><span class="chev" aria-hidden="true">▾</span></button>
+  <div class="sport-body"><div class="sport-body-in">
+  <div class="date-div">TUE DEC 8</div>
   <div class="game" id="nba01" data-code="nba01" data-matchup="Boston Celtics at Atlanta Hawks" data-kickoff="2026-12-08T18:00:00-06:00"><div class="ginfo"><div class="bowl">NBA Cup Semifinal</div><div class="match">Boston Celtics at Atlanta Hawks</div><div class="when">Tue, Dec 8 · 6:00 PM CST · Prime Video</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="nba02" data-code="nba02" data-matchup="San Antonio Spurs at Memphis Grizzlies" data-kickoff="2026-12-08T20:30:00-06:00"><div class="ginfo"><div class="bowl">NBA Cup Semifinal</div><div class="match">San Antonio Spurs at Memphis Grizzlies</div><div class="when">Tue, Dec 8 · 8:30 PM CST · Prime Video</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Thursday, December 10</div>
+  <div class="date-div">THU DEC 10</div>
   <div class="game" id="nba03" data-code="nba03" data-matchup="New York Knicks at Charlotte Hornets" data-kickoff="2026-12-10T18:00:00-06:00"><div class="ginfo"><div class="bowl">NBA Regular Season</div><div class="match">New York Knicks at Charlotte Hornets</div><div class="when">Thu, Dec 10 · 6:00 PM CST</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="nba04" data-code="nba04" data-matchup="Chicago Bulls at Orlando Magic" data-kickoff="2026-12-10T18:00:00-06:00"><div class="ginfo"><div class="bowl">NBA Regular Season</div><div class="match">Chicago Bulls at Orlando Magic</div><div class="when">Thu, Dec 10 · 6:00 PM CST</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="nba05" data-code="nba05" data-matchup="Indiana Pacers at Washington Wizards" data-kickoff="2026-12-10T18:00:00-06:00"><div class="ginfo"><div class="bowl">NBA Regular Season</div><div class="match">Indiana Pacers at Washington Wizards</div><div class="when">Thu, Dec 10 · 6:00 PM CST</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
@@ -420,10 +447,12 @@ img.ftp-mark{object-fit:cover;background:none}
   <div class="game" id="nba13" data-code="nba13" data-matchup="Utah Jazz at Los Angeles Lakers" data-kickoff="2026-12-10T21:00:00-06:00"><div class="ginfo"><div class="bowl">NBA Regular Season</div><div class="match">Utah Jazz at Los Angeles Lakers</div><div class="when">Thu, Dec 10 · 9:00 PM CST</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="nba14" data-code="nba14" data-matchup="Minnesota Timberwolves at Sacramento Kings" data-kickoff="2026-12-10T21:00:00-06:00"><div class="ginfo"><div class="bowl">NBA Regular Season</div><div class="match">Minnesota Timberwolves at Sacramento Kings</div><div class="when">Thu, Dec 10 · 9:00 PM CST</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="nba15" data-code="nba15" data-matchup="Houston Rockets at LA Clippers" data-kickoff="2026-12-10T21:30:00-06:00"><div class="ginfo"><div class="bowl">NBA Regular Season</div><div class="match">Houston Rockets at LA Clippers</div><div class="when">Thu, Dec 10 · 9:30 PM CST</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
+  </div></div>
   </section>
   <section class="sport-group" data-sport="cbb">
-  <div class="sport-div">College Basketball</div>
-  <div class="date-div">Tuesday, December 8</div>
+  <button type="button" class="sport-div sport-toggle" aria-expanded="true"><span class="sport-name">College Basketball</span><span class="sport-count"></span><span class="chev" aria-hidden="true">▾</span></button>
+  <div class="sport-body"><div class="sport-body-in">
+  <div class="date-div">TUE DEC 8</div>
   <div class="game" id="cbb01" data-code="cbb01" data-matchup="Alabama vs. Houston" data-kickoff="2026-12-08T17:30:00-06:00"><div class="ginfo"><div class="bowl">Jimmy V Classic</div><div class="match">Alabama vs. Houston</div><div class="when">Tue, Dec 8 · 5:30 PM CST · ESPN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb02" data-code="cbb02" data-matchup="Wagner at St. John&#x27;s" data-kickoff="2026-12-08T17:30:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Wagner at St. John&#x27;s</div><div class="when">Tue, Dec 8 · 5:30 PM CST · ESPN+</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb03" data-code="cbb03" data-matchup="Illinois at Minnesota" data-kickoff="2026-12-08T18:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Illinois at Minnesota</div><div class="when">Tue, Dec 8 · 6:00 PM CST · Peacock</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
@@ -467,7 +496,7 @@ img.ftp-mark{object-fit:cover;background:none}
   <div class="game" id="cbb41" data-code="cbb41" data-matchup="Southern Utah at Washington" data-kickoff="2026-12-08T21:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Southern Utah at Washington</div><div class="when">Tue, Dec 8 · 9:00 PM CST · BTN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb42" data-code="cbb42" data-matchup="Mercer at Arizona State" data-kickoff="2026-12-08T21:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Mercer at Arizona State</div><div class="when">Tue, Dec 8 · 9:00 PM CST · ESPN+</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb43" data-code="cbb43" data-matchup="Long Beach State at San Jose State" data-kickoff="2026-12-08T21:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Long Beach State at San Jose State</div><div class="when">Tue, Dec 8 · 9:00 PM CST · MW+</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Wednesday, December 9</div>
+  <div class="date-div">WED DEC 9</div>
   <div class="game" id="cbb44" data-code="cbb44" data-matchup="West Virginia at Pittsburgh" data-kickoff="2026-12-09T17:00:00-06:00"><div class="ginfo"><div class="bowl">Backyard Basketball Classic</div><div class="match">West Virginia at Pittsburgh</div><div class="when">Wed, Dec 9 · 5:00 PM CST · ESPN2</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb45" data-code="cbb45" data-matchup="The Citadel at Georgia Tech" data-kickoff="2026-12-09T18:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">The Citadel at Georgia Tech</div><div class="when">Wed, Dec 9 · 6:00 PM CST · ACC Network</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb46" data-code="cbb46" data-matchup="Michigan State at Maryland" data-kickoff="2026-12-09T19:30:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Michigan State at Maryland</div><div class="when">Wed, Dec 9 · 7:30 PM CST · BTN</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
@@ -506,7 +535,7 @@ img.ftp-mark{object-fit:cover;background:none}
   <div class="game" id="cbb79" data-code="cbb79" data-matchup="Prairie View A&amp;M at Pepperdine" data-kickoff="2026-12-09T20:30:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Prairie View A&amp;M at Pepperdine</div><div class="when">Wed, Dec 9 · 8:30 PM CST · ESPN+</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb80" data-code="cbb80" data-matchup="New Mexico State at Saint Mary&#x27;s" data-kickoff="2026-12-09T21:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">New Mexico State at Saint Mary&#x27;s</div><div class="when">Wed, Dec 9 · 9:00 PM CST · ESPN+</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb81" data-code="cbb81" data-matchup="Loyola Marymount at Nevada" data-kickoff="2026-12-09T21:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Loyola Marymount at Nevada</div><div class="when">Wed, Dec 9 · 9:00 PM CST · MW+</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
-  <div class="date-div">Thursday, December 10</div>
+  <div class="date-div">THU DEC 10</div>
   <div class="game" id="cbb82" data-code="cbb82" data-matchup="Maryland Eastern Shore at Virginia Tech" data-kickoff="2026-12-10T18:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Maryland Eastern Shore at Virginia Tech</div><div class="when">Thu, Dec 10 · 6:00 PM CST · ACC Network</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb83" data-code="cbb83" data-matchup="Southeastern Louisiana at California" data-kickoff="2026-12-10T21:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Southeastern Louisiana at California</div><div class="when">Thu, Dec 10 · 9:00 PM CST · ACCNX</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb84" data-code="cbb84" data-matchup="Lamar at Portland" data-kickoff="2026-12-10T13:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Lamar at Portland</div><div class="when">Thu, Dec 10 · 1:00 PM CST · ESPN+</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
@@ -522,6 +551,7 @@ img.ftp-mark{object-fit:cover;background:none}
   <div class="game" id="cbb94" data-code="cbb94" data-matchup="UNC Asheville at St. Thomas" data-kickoff="2026-12-10T19:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">UNC Asheville at St. Thomas</div><div class="when">Thu, Dec 10 · 7:00 PM CST · Summit League Network / Midco Sports Plus</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb95" data-code="cbb95" data-matchup="Air Force at Austin Peay" data-kickoff="2026-12-10T19:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Air Force at Austin Peay</div><div class="when">Thu, Dec 10 · 7:00 PM CST · ESPN+</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
   <div class="game" id="cbb96" data-code="cbb96" data-matchup="Cal State Fullerton at Idaho State" data-kickoff="2026-12-10T20:00:00-06:00"><div class="ginfo"><div class="bowl">College Basketball</div><div class="match">Cal State Fullerton at Idaho State</div><div class="when">Thu, Dec 10 · 8:00 PM CST · ESPN+</div></div><div class="gactions"><button class="pickbtn" type="button" aria-pressed="false">+ PICK</button><span class="closedtag" hidden>ORDERS CLOSED</span></div></div>
+  </div></div>
   </section>
   <p class="more">Every game on the boards &mdash; football and basketball &mdash; grouped by sport, in date order. The list updates as the boards publish.</p>
 </div>
@@ -737,21 +767,68 @@ img.ftp-mark{object-fit:cover;background:none}
 </script>
 <script>
 (function () {
+  // Collapsible sport sections + cooperating filter (2026-12-08).
+  // Defaults: the section holding the soonest upcoming game starts OPEN, the
+  // rest CLOSED. Filter: choosing a sport hides the others (as before) and
+  // opens + scrolls to the chosen one; "All" restores the default
+  // open/closed state. Picks live in the picker script's own state and the
+  // pick buttons stay in the DOM, so collapsing a section never loses a pick.
   var btns = Array.prototype.slice.call(document.querySelectorAll('.fbtn'));
   var groups = Array.prototype.slice.call(document.querySelectorAll('.sport-group'));
+
+  function setOpen(g, open) {
+    g.classList.toggle('collapsed', !open);
+    var t = g.querySelector('.sport-toggle');
+    if (t) t.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+
+  groups.forEach(function (g) {
+    var n = g.querySelectorAll('.game').length;
+    var c = g.querySelector('.sport-count');
+    if (c) c.textContent = n + (n === 1 ? ' game' : ' games');
+    var t = g.querySelector('.sport-toggle');
+    if (t) t.addEventListener('click', function () {
+      setOpen(g, g.classList.contains('collapsed'));
+    });
+  });
+
+  // The section with the soonest upcoming game is the default-open one.
+  var now = Date.now();
+  var upGroup = null, upKo = Infinity, anyGroup = null, anyKo = Infinity;
+  groups.forEach(function (g) {
+    Array.prototype.forEach.call(g.querySelectorAll('.game[data-kickoff]'), function (gm) {
+      var ko = Date.parse(gm.getAttribute('data-kickoff'));
+      if (isNaN(ko)) return;
+      if (ko < anyKo) { anyKo = ko; anyGroup = g; }
+      if (ko > now && ko < upKo) { upKo = ko; upGroup = g; }
+    });
+  });
+  var defaultGroup = upGroup || anyGroup || groups[0];
+  groups.forEach(function (g) { setOpen(g, g === defaultGroup); });
+
   function apply(f) {
+    var target = null;
     groups.forEach(function (g) {
-      g.style.display = (f === 'all' || g.getAttribute('data-sport') === f) ? '' : 'none';
+      var match = (f === 'all' || g.getAttribute('data-sport') === f);
+      g.style.display = match ? '' : 'none';
+      if (!match) return;
+      if (f === 'all') setOpen(g, g === defaultGroup);
+      else { setOpen(g, true); target = g; }
     });
     btns.forEach(function (b) {
       var on = b.getAttribute('data-filter') === f;
       b.classList.toggle('active', on);
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
+    if (target) setTimeout(function () {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 40);
   }
   btns.forEach(function (b) {
     b.addEventListener('click', function () { apply(b.getAttribute('data-filter')); });
   });
+
+  window.__sections = { groups: groups, setOpen: setOpen, defaultGroup: defaultGroup, apply: apply };
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script><!-- End Cloudflare Web Analytics -->
@@ -776,6 +853,24 @@ w.addEventListener('mouseleave',function(){if(w._ht){clearTimeout(w._ht);}w._ht=
 });
 document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mouseenter',clearDrops);});
 }
+})();
+</script>
+<script>
+(function () {
+  // Touch cards (2026-12-08): the whole pricing card is the tap target. A
+  // tap anywhere on the card performs its button's own action (Single/Pick
+  // 6/Pick 15 start their pick modes exactly as their buttons do; bundle
+  // cards follow their button's checkout link). A tap that lands on the
+  // button itself is left alone, so nothing double-fires. The gold fill
+  // fires on :active as the press feedback (see the stylesheet above).
+  Array.prototype.forEach.call(document.querySelectorAll('.pcard'), function (card) {
+    var btn = card.querySelector('.pbtn');
+    if (!btn) return;
+    card.addEventListener('click', function (e) {
+      if (e.target === btn || btn.contains(e.target)) return;
+      btn.click();
+    });
+  });
 })();
 </script>
 </body>
