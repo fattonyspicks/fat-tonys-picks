@@ -38,6 +38,8 @@
       .hero-right{align-self:center}
       .hero-logo{width:216px;height:216px;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 6px rgba(201,162,39,.12),0 14px 34px rgba(0,0,0,.5);object-fit:cover}
       @media (max-width:560px){ .hero-logo{width:158px;height:158px}}
+      .hero-logo-still{display:none}
+      @media (prefers-reduced-motion: reduce){ .hero-logo-video{display:none} .hero-logo-still{display:block} }
       @media (max-width:820px){ .hero-grid{grid-template-columns:1fr;gap:16px}}
       .hero-date{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:20px}
       .hero-date .rule{flex:1;height:1px;background:#2b2716}
@@ -282,7 +284,7 @@ img.ftp-mark{object-fit:cover;background:none}
       <div class="wrap hero-in">
         <div class="hero-date"><span class="dot" aria-hidden="true"></span> Tuesday, December 8, 2026 · Boards updated today <span class="rule" aria-hidden="true"></span></div>
         <div class="hero-grid">
-          <img class="hero-logo" src="logo.png" alt="Fat Tony's Picks logo">
+          <video class="hero-logo hero-logo-video" autoplay muted loop playsinline preload="auto" poster="logo.png" aria-label="Fat Tony's Picks animated logo"><source src="hero-logo-anim.mp4" type="video/mp4"></video><img class="hero-logo hero-logo-still" src="logo.png" alt="Fat Tony's Picks logo">
           <div class="hero-left">
             <h1>Picks with a <em>number</em> behind them.</h1>
             <p class="lede">Daily sports picks across the major sports. Built model-first, then price-shopped across the top books until the edge is real. Only the Strong picks clear the bar. Bet the data, not your heart.</p>
@@ -775,5 +777,6 @@ document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mo
 }
 })();
 </script>
+<script>(function(){var v=document.querySelector(".hero-logo-video");if(!v)return;var swap=function(){v.style.display="none";var st=document.querySelector(".hero-logo-still");if(st)st.style.display="block";};v.addEventListener("error",swap,true);var so=v.querySelector("source");if(so)so.addEventListener("error",swap);})();</script>
 </body>
 </html>
