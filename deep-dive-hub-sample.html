@@ -10,7 +10,7 @@
 <style>
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
   html, body { margin: 0; padding: 0; background: #101114; }
-  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 17px; line-height: 1.45; position: relative; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 16px; line-height: 1.45; position: relative; }
   .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
         background-image: url('logo.png');
         background-repeat: repeat; background-size: 300px 300px;
@@ -18,65 +18,65 @@
   .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
   h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
   .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
-                   padding: 16px 20px; font-weight: 700; font-size: 17.5px; line-height: 1.4; margin-bottom: 22px;
+                   padding: 16px 20px; font-weight: 700; font-size: 19px; line-height: 1.4; margin-bottom: 22px;
                    border: 2px solid #8a6d14; }
-  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
   header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
   header.brand img { width: 118px; height: 118px; }
   .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
   .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
-  .wordmark .wm-sub { font-size: 25px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-sub { font-size: 23px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
   .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
   .muted { color: #9b978a; }
   /* --- Hub head --- */
   .hub-head { margin: 22px 0 4px; }
   .hub-head h1 { margin: 0; font-size: 48px; font-weight: 700; letter-spacing: 1.5px; color: #e8bc3a; text-transform: uppercase; line-height: 1; }
-  .pkg { font-family: 'Barlow Condensed', sans-serif; font-size: 25px; letter-spacing: 1px; color: #fff; margin-top: 8px; }
+  .pkg { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #fff; margin-top: 8px; }
   .pkg b { color: #e8bc3a; }
-  .deliv { color: #c9c6ba; font-size: 16.5px; margin: 10px 0 0; max-width: 780px; }
+  .deliv { color: #c9c6ba; font-size: 16px; margin: 10px 0 0; max-width: 780px; }
   .deliv b { color: #e8bc3a; }
-  .prep { color: #9b978a; font-size: 14px; font-weight: 700; letter-spacing: 1.2px; margin-top: 10px; text-transform: uppercase; }
+  .prep { color: #9b978a; font-size: 13px; font-weight: 700; letter-spacing: 1.2px; margin-top: 10px; text-transform: uppercase; }
   /* --- Controls (sort + sport filter, sales-page chip pattern) --- */
   .controls { position: sticky; top: 0; z-index: 900; background: rgba(16,17,20,.97); padding: 14px 0 12px; margin-top: 16px; border-bottom: 1px solid #2c2d33; }
   .crow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .crow + .crow { margin-top: 10px; }
-  .clabel { font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #9b978a; margin-right: 2px; }
-  .fbtn { background: #26272c; color: #f0efe9; border: 1px solid #3a3b42; font-family: inherit; font-weight: 700; font-size: 15px; padding: 10px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+  .clabel { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 2px; color: #9b978a; margin-right: 2px; }
+  .fbtn { background: #26272c; color: #f0efe9; border: 1px solid #3a3b42; font-family: inherit; font-weight: 700; font-size: 16px; padding: 10px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
   .fbtn.active { background: #c9a227; color: #101114; border-color: #c9a227; }
   /* --- Game rows --- */
   #hublist { margin-top: 18px; }
-  .sport-div { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 25px; letter-spacing: .08em; text-transform: uppercase; margin: 26px 0 10px; padding-top: 12px; border-top: 2px solid #c9a227; }
+  .sport-div { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 23px; letter-spacing: .08em; text-transform: uppercase; margin: 26px 0 10px; padding-top: 12px; border-top: 2px solid #c9a227; }
   .hrow { display: flex; align-items: center; gap: 18px; background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
   .hrow.ready { border-color: rgba(201,162,39,.6); }
   .hinfo { flex: 1; min-width: 0; }
   .match { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; letter-spacing: .6px; line-height: 1.1; color: #fff; }
   .when { color: #c9c6ba; font-size: 16px; font-weight: 600; margin-top: 3px; }
   .tags { margin-top: 8px; display: flex; gap: 9px; flex-wrap: wrap; align-items: center; }
-  .sporttag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1.2px; font-size: 13.5px; color: #e8bc3a; border: 1px solid #c9a227; border-radius: 999px; padding: 2px 11px; text-transform: uppercase; }
-  .evtag { color: #9b978a; font-size: 14px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; }
+  .sporttag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1.2px; font-size: 13px; color: #e8bc3a; border: 1px solid #c9a227; border-radius: 999px; padding: 2px 11px; text-transform: uppercase; }
+  .evtag { color: #9b978a; font-size: 13px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; }
   .hstatus { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 9px; min-width: 178px; }
-  .st-ready { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1.5px; font-size: 15px; background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; border-radius: 20px; padding: 3px 13px; }
+  .st-ready { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1.5px; font-size: 16px; background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; border-radius: 20px; padding: 3px 13px; }
   .openbtn { display: inline-block; background: #c9a227; color: #101114; font-weight: 700; font-size: 16px; letter-spacing: .6px; padding: 11px 28px; border-radius: 9px; text-decoration: none; }
-  .st-posts-lbl { font-family: 'Barlow Condensed', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 2.5px; color: #9b978a; }
-  .st-posts-time { font-size: 17px; font-weight: 700; color: #e8e6df; white-space: nowrap; }
+  .st-posts-lbl { font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 2.5px; color: #9b978a; }
+  .st-posts-time { font-size: 16px; font-weight: 700; color: #e8e6df; white-space: nowrap; }
   /* --- Leak notice + footer (same treatment as the dive) --- */
   .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
-  .leak .stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 21px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
-  .leak p { margin: 6px 0; font-size: 17.5px; }
-  footer.foot { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 15px; line-height: 1.5; }
+  .leak .stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
+  .leak p { margin: 6px 0; font-size: 19px; }
+  footer.foot { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 16px; line-height: 1.5; }
   footer.foot .fb { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1.5px; }
-  footer.foot .tagline { font-family: 'Barlow Condensed', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: 1.5px; color: #e8bc3a; margin: 10px 0 4px; }
+  footer.foot .tagline { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; letter-spacing: 1.5px; color: #e8bc3a; margin: 10px 0 4px; }
   @media (max-width: 640px) {
     .page { padding: 20px 16px 32px; }
     header.brand { gap: 14px; }
     header.brand img { width: 84px; height: 84px; }
     .wordmark .wm-name { font-size: 32px; }
-    .wordmark .wm-sub { font-size: 18px; letter-spacing: 3px; }
+    .wordmark .wm-sub { font-size: 19px; letter-spacing: 3px; }
     .hub-head h1 { font-size: 38px; }
-    .pkg { font-size: 21px; }
+    .pkg { font-size: 23px; }
     .hrow { flex-direction: column; align-items: flex-start; gap: 10px; }
     .hstatus { align-items: flex-start; min-width: 0; }
-    .match { font-size: 25px; }
+    .match { font-size: 23px; }
     .st-posts-time { white-space: normal; }
   }
 </style>
