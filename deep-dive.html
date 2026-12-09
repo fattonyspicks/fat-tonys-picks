@@ -28,6 +28,10 @@
   .hero-date { display:flex; align-items:center; gap:9px; font-size:12px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#e8bc3a; margin-top:36px; }
   .hero-date .rule { flex:1; height:1px; background:#2b2716; }
   .hero-date .dot { width:7px; height:7px; border-radius:50%; background:#e8bc3a; }
+  .brand-head { text-align:center; margin-top:34px; padding-bottom:20px; border-bottom:3px solid #c9a227; }
+  .brand-head img { width:118px; height:118px; }
+  .brand-head .bh-name { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:44px; letter-spacing:2px; color:#e8bc3a; line-height:1; margin-top:12px; }
+  .brand-head .bh-sub { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:22px; letter-spacing:4px; color:#e8e6df; margin-top:5px; }
   .kicker { color:#e8bc3a; font-weight:700; letter-spacing:3px; font-size:14px; margin-top:20px; }
   h1 { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:76px; line-height:.95; margin-top:8px; }
   h1 span { color:#e8bc3a; }
@@ -74,6 +78,9 @@
   footer p { font-size:13.5px; line-height:1.6; margin:10px 0 0; }
   footer .fine { color:#7e7a6c; font-size:12.5px; margin-top:16px; }
   @media (max-width:700px) {
+    .brand-head img { width:88px; height:88px; }
+    .brand-head .bh-name { font-size:33px; }
+    .brand-head .bh-sub { font-size:18px; }
     h1 { font-size:54px; }
     .prices { grid-template-columns:1fr; }
     .inside { grid-template-columns:1fr; }
@@ -136,13 +143,13 @@
 img.ftp-mark{object-fit:cover;background:none}
 .ftp-name{font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;line-height:1;white-space:nowrap}
 .ftp-name em{font-style:normal;color:#e8bc3a}
-.ftp-nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
-.ftp-nav a{color:#f5f2ea;text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.02em}
+.ftp-nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-left:auto}
+.ftp-nav a{color:#f5f2ea;text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.02em;line-height:1.2;display:inline-flex;align-items:center}
 .ftp-nav a:hover{color:#e8bc3a}.ftp-nav a.ftp-dd{color:#e8bc3a}
-.ftp-drop{position:relative;display:inline-block}.ftp-caret{font-size:10px;color:#e8bc3a}.ftp-menu{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:6px;min-width:220px;z-index:1001;box-shadow:0 10px 28px rgba(0,0,0,.55)}.ftp-drop::after{content:'';position:absolute;left:0;right:0;top:100%;height:10px}.ftp-menu{max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain}.ftp-drop.hover-open .ftp-menu{display:block}.ftp-menu a{display:block;padding:8px 12px;border-radius:6px;white-space:nowrap}.ftp-menu a:hover{background:#1a1b1f}.ftp-drop:hover .ftp-menu,.ftp-drop:focus-within .ftp-menu,.ftp-drop.open .ftp-menu{display:block}
+.ftp-drop{position:relative;display:inline-flex;align-items:center}.ftp-caret{font-size:10px;line-height:1;color:#e8bc3a}.ftp-menu{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:6px;min-width:220px;z-index:1001;box-shadow:0 10px 28px rgba(0,0,0,.55)}.ftp-drop::after{content:'';position:absolute;left:0;right:0;top:100%;height:10px}.ftp-menu{max-height:calc(100vh - 76px);overflow-y:auto;overscroll-behavior:contain}.ftp-drop.hover-open .ftp-menu{display:block}.ftp-menu a{display:block;padding:8px 12px;border-radius:6px;white-space:nowrap}.ftp-menu a:hover{background:#1a1b1f}.ftp-drop:hover .ftp-menu,.ftp-drop:focus-within .ftp-menu,.ftp-drop.open .ftp-menu{display:block}
 </style>
 <style>
-.dd-wrap{position:relative;display:inline-flex}
+.dd-wrap{position:relative;display:inline-flex;align-items:center}
 .dd-pop{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);width:280px;max-width:calc(100vw - 16px);background:#0c0d0f;border:1px solid #c9a227;border-radius:10px;padding:12px 14px;z-index:1002;box-shadow:0 10px 28px rgba(0,0,0,.55);text-align:left;cursor:default}
 .dd-pop .dd-t{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:17px;letter-spacing:.06em;color:#e8bc3a;margin:0 0 5px}
 .dd-pop .dd-b{display:block;font-family:"Barlow",Arial,Helvetica,sans-serif;font-size:13px;font-weight:400;line-height:1.5;color:#d8d4c6;white-space:normal}
@@ -173,6 +180,11 @@ img.ftp-mark{object-fit:cover;background:none}
   </div>
 </header>
 <div class="page">
+  <div class="brand-head">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="bh-name">FAT TONY'S PICKS</div>
+    <div class="bh-sub">THE DEEP DIVE</div>
+  </div>
   <!-- DATELINE: any future edit or refresh run of this page must bump the date in the hero-date line below to that run's date (same rule as the board headers). -->
   <div class="hero-date"><span class="dot" aria-hidden="true"></span> Updated: Tuesday, December 8, 2026 <span class="rule" aria-hidden="true"></span></div>
   <div class="kicker">PAID RESEARCH &middot; PER GAME</div>
