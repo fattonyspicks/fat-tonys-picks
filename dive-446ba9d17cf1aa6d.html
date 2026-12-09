@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
+<link rel="apple-touch-icon" href="fat-tony-logo-family.png">
 <meta name="apple-mobile-web-app-title" content="Fat Tony's Family">
 <title>Fat Tony's Picks — The Deep Dive: Kennesaw State at Georgia State</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -476,5 +477,27 @@
 })();
 </script>
 <!-- /tth-widget -->
+<!-- fam-nav: family back/refresh controls (standalone app mode) -->
+<style>
+.fam-nav { position: fixed; left: 14px; bottom: 76px; z-index: 1190; display: flex; gap: 2px; padding: 4px; background: rgba(16,17,20,.94); border: 1.5px solid #c9a227; border-radius: 999px; box-shadow: 0 8px 20px rgba(0,0,0,.55); }
+.fam-nav button { width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0; border: none; border-radius: 999px; background: transparent; color: #e8bc3a; font-size: 23px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
+.fam-nav button:active { background: rgba(201,162,39,.25); color: #ffd94d; }
+</style>
+<div class="fam-nav" role="navigation" aria-label="Back and refresh">
+  <button type="button" id="famNavBack" aria-label="Go back">&#8592;</button>
+  <button type="button" id="famNavRefresh" aria-label="Refresh this page">&#10227;</button>
+</div>
+<script>
+(function () {
+  var back = document.getElementById('famNavBack');
+  var refresh = document.getElementById('famNavRefresh');
+  if (back) back.addEventListener('click', function () {
+    if (window.history.length > 1) { window.history.back(); }
+    else { window.location.href = 'https://fattonyspicks.com/testers-d10c91e441373774.html'; }
+  });
+  if (refresh) refresh.addEventListener('click', function () { window.location.reload(); });
+})();
+</script>
+<!-- /fam-nav -->
 </body>
 </html>
