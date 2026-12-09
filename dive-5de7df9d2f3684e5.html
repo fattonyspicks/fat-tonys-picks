@@ -12,84 +12,84 @@
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
   html, body { margin: 0; padding: 0; background: #101114; }
   body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 16px; line-height: 1.45; position: relative; }
-  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+.wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
         background-image: url('logo.png');
         background-repeat: repeat; background-size: 300px 300px;
         opacity: 0.075; transform: rotate(-24deg); }
-  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
-  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
-  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+.page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3,.cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+.sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
                    padding: 16px 20px; font-weight: 700; font-size: 19px; line-height: 1.4; margin-bottom: 22px;
                    border: 2px solid #8a6d14; }
-  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+.sample-banner.sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
   header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
   header.brand img { width: 118px; height: 118px; }
-  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
-  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
-  .wordmark .wm-sub { font-size: 23px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
-  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+.wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+.wordmark.wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+.wordmark.wm-sub { font-size: 23px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+.wordmark.wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
   section { margin-top: 30px; }
-  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
-  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
-  .sec-head .sec-brand { font-size: 13px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
-  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
-  .card.gold-edge { border: 1.5px solid #c9a227; }
+.sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+.sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+.sec-head.sec-brand { font-size: 13px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+.card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+.card.gold-edge { border: 1.5px solid #c9a227; }
   table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
-  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; letter-spacing:.6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
   td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
   tr:last-child td { border-bottom: none; }
   td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
-  .soft { background: rgba(201,162,39,.20); color: #ffd94d; font-weight: 700; border-radius: 4px; }
-  .best { color: #7dd87d; font-weight: 700; }
-  .muted { color: #9b978a; }
-  .small { font-size: 16px; }
-  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 16px; }
-  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
-  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+.soft { background: rgba(201,162,39,.20); color: #ffd94d; font-weight: 700; border-radius: 4px; }
+.best { color: #7dd87d; font-weight: 700; }
+.muted { color: #9b978a; }
+.small { font-size: 16px; }
+.tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 16px; }
+.tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+.tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
 .tag.lean { background: #2a2410; color: #e8bc3a; border: 1px solid #c9a227; }
 .tag.strong { background: #c9a227; color: #141414; border: 1px solid #8a6d14; }
-  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
-  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
-  .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
-  .cover-flex { display: flex; gap: 20px; align-items: center; }
-  .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
-  .weather { display: flex; gap: 10px; flex-wrap: wrap; }
-  .weather .hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
-  .weather .hr .t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
-  .weather .hr .big { font-size: 23px; font-weight: 700; }
-  .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
-  .read p { margin: 8px 0; }
-  .read b, .card b.gold { color: #e8bc3a; }
-  .cols { display: flex; gap: 16px; flex-wrap: wrap; }
-  .cols > .card { flex: 1; min-width: 300px; }
+.matchup.teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+.matchup.teams.at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+.matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
+.cover-flex { display: flex; gap: 20px; align-items: center; }
+.cover-flex img { width: 170px; height: 170px; flex: none; }
+.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.weather { display: flex; gap: 10px; flex-wrap: wrap; }
+.weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
+.weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
+.weather.hr.big { font-size: 23px; font-weight: 700; }
+.brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+.read p { margin: 8px 0; }
+.read b,.card b.gold { color: #e8bc3a; }
+.cols { display: flex; gap: 16px; flex-wrap: wrap; }
+.cols >.card { flex: 1; min-width: 300px; }
   ul.tight { margin: 6px 0 6px 18px; padding: 0; }
   ul.tight li { margin: 4px 0; }
-  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 19px; line-height: 1.5; }
-  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 4px; }
-  .topplays { border: 2px solid #c9a227; background: #17181c; border-radius: 12px; padding: 18px 20px 10px; margin-bottom: 16px; }
-  .topplays h3 { margin: 0 0 6px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
-  .tp-row:last-child { border-bottom: none; }
-  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
-  .tp-main { flex: 1; font-size: 19px; }
-  .tp-main b { color: #fff; }
-  .tp-gap { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #7dd87d; white-space: nowrap; }
-  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
-  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
-  .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
-  .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-  .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
-  .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
-  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
-  .leak .stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
-  .leak p { margin: 6px 0; font-size: 19px; }
+.takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 19px; line-height: 1.5; }
+.takeaway.tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 4px; }
+.topplays { border: 2px solid #c9a227; background: #17181c; border-radius: 12px; padding: 18px 20px 10px; margin-bottom: 16px; }
+.topplays h3 { margin: 0 0 6px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
+.tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+.tp-row:last-child { border-bottom: none; }
+.tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+.tp-main { flex: 1; font-size: 19px; }
+.tp-main b { color: #fff; }
+.tp-gap { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #7dd87d; white-space: nowrap; }
+.legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+.legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
+.top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+.top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
+.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
+.leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+.leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
+.leak p { margin: 6px 0; font-size: 19px; }
   footer.foot { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 16px; line-height: 1.5; }
-  footer.foot .fb { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1.5px; }
-  .gapfig { color: #7dd87d; font-weight: 700; white-space: nowrap; }
+  footer.foot.fb { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1.5px; }
+.gapfig { color: #7dd87d; font-weight: 700; white-space: nowrap; }
   @media (min-width: 641px) {
     table.props { table-layout: fixed; }
     table.props th:nth-child(1) { width: 22%; }
@@ -100,72 +100,72 @@
     table.props th:nth-child(6) { width: 24%; }
     table.props td[colspan] { text-align: left; }
   }
-  .gapfig .gappct { color: #e8bc3a; }
-  .gapfig.big { background: rgba(201,162,39,.11); border: 1px solid rgba(201,162,39,.30); border-radius: 5px; padding: 1px 7px; }
-  .tp-mag { flex: none; width: 112px; text-align: center; }
-  .tp-mag .pct { font-family: 'Barlow Condensed', sans-serif; font-size: 31px; font-weight: 700; color: #e8bc3a; line-height: 1; }
-  .tp-mag .cap { font-size: 11px; letter-spacing: 1.5px; color: #9b978a; font-weight: 700; text-transform: uppercase; margin-top: 3px; }
-  .tp-mag .bar { height: 5px; background: #2c2d33; border-radius: 3px; margin-top: 6px; overflow: hidden; text-align: left; }
-  .tp-mag .bar i { display: block; height: 100%; background: linear-gradient(90deg, #c9a227, #e8bc3a); border-radius: 3px; }
-  .cols .topplays { border-width: 1.5px; }
-  .cols .tp-mag { width: 84px; }
-  .cols .tp-mag .pct { font-size: 19px; }
-  .cols .tp-mag .cap { font-size: 11px; letter-spacing: 1.2px; margin-top: 2px; }
-  .cols .tp-mag .bar { height: 3px; margin-top: 5px; }
-  .top3 { border: 1px solid #2c2d33; }
-  .top3 .tp-rank { font-size: 23px; }
+.gapfig.gappct { color: #e8bc3a; }
+.gapfig.big { background: rgba(201,162,39,.11); border: 1px solid rgba(201,162,39,.30); border-radius: 5px; padding: 1px 7px; }
+.tp-mag { flex: none; width: 112px; text-align: center; }
+.tp-mag.pct { font-family: 'Barlow Condensed', sans-serif; font-size: 31px; font-weight: 700; color: #e8bc3a; line-height: 1; }
+.tp-mag.cap { font-size: 11px; letter-spacing: 1.5px; color: #9b978a; font-weight: 700; text-transform: uppercase; margin-top: 3px; }
+.tp-mag.bar { height: 5px; background: #2c2d33; border-radius: 3px; margin-top: 6px; overflow: hidden; text-align: left; }
+.tp-mag.bar i { display: block; height: 100%; background: linear-gradient(90deg, #c9a227, #e8bc3a); border-radius: 3px; }
+.cols.topplays { border-width: 1.5px; }
+.cols.tp-mag { width: 84px; }
+.cols.tp-mag.pct { font-size: 19px; }
+.cols.tp-mag.cap { font-size: 11px; letter-spacing: 1.2px; margin-top: 2px; }
+.cols.tp-mag.bar { height: 3px; margin-top: 5px; }
+.top3 { border: 1px solid #2c2d33; }
+.top3.tp-rank { font-size: 23px; }
   #sec-props, #sec-defense, #sec-totals, #sec-kickers, #sec-specials, #sec-combos, #sec-personnel { margin-top: 42px; }
-  #sec-props .sec-head, #sec-defense .sec-head, #sec-totals .sec-head, #sec-kickers .sec-head, #sec-specials .sec-head, #sec-combos .sec-head, #sec-personnel .sec-head { border-bottom: 1px solid rgba(201,162,39,.55); }
-  #sec-props .sec-head h2, #sec-defense .sec-head h2, #sec-totals .sec-head h2, #sec-kickers .sec-head h2, #sec-specials .sec-head h2, #sec-combos .sec-head h2, #sec-personnel .sec-head h2 { font-size: 28px; }
-  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
-  .ftread { font-size: 16px; line-height: 1.5; margin: 0 0 10px; }
-  .ftread b { color: #e8bc3a; }
-  .howto-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 23px; font-weight: 700; display: block; margin-bottom: 6px; }
-  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 16px; font-weight: 700; display: block; margin-top: 14px; }
-  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16px; }
-  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
-  .navbar .toc-lbl { margin-top: 0; }
+  #sec-props.sec-head, #sec-defense.sec-head, #sec-totals.sec-head, #sec-kickers.sec-head, #sec-specials.sec-head, #sec-combos.sec-head, #sec-personnel.sec-head { border-bottom: 1px solid rgba(201,162,39,.55); }
+  #sec-props.sec-head h2, #sec-defense.sec-head h2, #sec-totals.sec-head h2, #sec-kickers.sec-head h2, #sec-specials.sec-head h2, #sec-combos.sec-head h2, #sec-personnel.sec-head h2 { font-size: 28px; }
+.rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+.ftread { font-size: 16px; line-height: 1.5; margin: 0 0 10px; }
+.ftread b { color: #e8bc3a; }
+.howto-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 23px; font-weight: 700; display: block; margin-bottom: 6px; }
+.toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 16px; font-weight: 700; display: block; margin-top: 14px; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing:.8px; font-size: 16px; }
+.navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+.navbar.toc-lbl { margin-top: 0; }
   section[id] { scroll-margin-top: 54px; }
-  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+.gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
                background: #0c0d0f; border-bottom: 2px solid #c9a227;
                display: flex; align-items: stretch; gap: 6px;
                font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
                line-height: 1.15; }
-  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+.gamestrip.gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
                text-decoration: none; font-size: 16px; letter-spacing: 1.5px;
                padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
-  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
-  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+.gamestrip.gs-back:hover,.gamestrip.gs-back:active { color: #ffd94d; }
+.gamestrip.gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
                white-space: nowrap; overflow: hidden; padding: 9px 0; }
-  .gamestrip .gs-match { color: #e8bc3a; font-size: 19px; text-transform: uppercase; }
-  .gamestrip .gs-match .at { color: #c9a227; font-size: 16px; margin: 0 6px; }
-  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
-  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
-  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
-  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 5px; }
-  .gamenight p { margin: 3px 0; font-size: 16px; }
-  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
-  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 16px; line-height: 1.5; color: #e8e6df; }
-  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 4px; }
-  .betweenus p { margin: 0; }
+.gamestrip.gs-match { color: #e8bc3a; font-size: 19px; text-transform: uppercase; }
+.gamestrip.gs-match.at { color: #c9a227; font-size: 16px; margin: 0 6px; }
+.gamestrip.gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) {.gamestrip.gs-when { display: none; } }
+.gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+.gamenight.gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 5px; }
+.gamenight p { margin: 3px 0; font-size: 16px; }
+.gamenight.gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+.betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 16px; line-height: 1.5; color: #e8e6df; }
+.betweenus.bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 4px; }
+.betweenus p { margin: 0; }
   @media (max-width: 640px) {
-    .page { padding: 18px 14px 30px; }
-    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
-    .gamestrip .gs-back { font-size: 16px; letter-spacing: 1px; padding: 10px; }
-    .gamestrip .gs-line { padding: 8px 0; }
-    .gamestrip .gs-match { font-size: 16px; }
-    .matchup .teams { font-size: 34px; }
-    .cover-flex { flex-direction: column; text-align: center; }
+.page { padding: 18px 14px 30px; }
+.gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing:.6px; }
+.gamestrip.gs-back { font-size: 16px; letter-spacing: 1px; padding: 10px; }
+.gamestrip.gs-line { padding: 8px 0; }
+.gamestrip.gs-match { font-size: 16px; }
+.matchup.teams { font-size: 34px; }
+.cover-flex { flex-direction: column; text-align: center; }
     table { font-size: 16px; }
     th { font-size: 16px; }
-    .sec-head h2 { font-size: 23px; }
-    .sec-head .sec-brand { display: none; }
-    .tp-mag { width: 86px; }
-    .tp-mag .pct { font-size: 28px; }
-    .cols .tp-mag { width: 66px; }
-    .cols .tp-mag .pct { font-size: 19px; }
-    #sec-props .sec-head h2, #sec-defense .sec-head h2, #sec-totals .sec-head h2, #sec-kickers .sec-head h2, #sec-specials .sec-head h2, #sec-combos .sec-head h2, #sec-personnel .sec-head h2 { font-size: 23px; }
+.sec-head h2 { font-size: 23px; }
+.sec-head.sec-brand { display: none; }
+.tp-mag { width: 86px; }
+.tp-mag.pct { font-size: 28px; }
+.cols.tp-mag { width: 66px; }
+.cols.tp-mag.pct { font-size: 19px; }
+    #sec-props.sec-head h2, #sec-defense.sec-head h2, #sec-totals.sec-head h2, #sec-kickers.sec-head h2, #sec-specials.sec-head h2, #sec-combos.sec-head h2, #sec-personnel.sec-head h2 { font-size: 23px; }
     table { display: block; margin: 10px 0 6px; }
     table tbody { display: block; }
     table tr.hrow { display: none; }
@@ -177,7 +177,7 @@
     table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
     table td:first-child { font-size: 16px; }
     table td:first-child::before { color: #c9a227; }
-    table .gapfig { white-space: normal; }
+    table.gapfig { white-space: normal; }
   }
 </style>
 </head>
@@ -187,8 +187,7 @@
 
   <div class="sample-banner">
     <span class="sb-title">REVIEW COPY &mdash; PRE-BUILD</span>
-    The full data pack for this game, built the way every paid dive is built: every number verified, or it doesn't print. This is the Wednesday pre-build, built off the bowl board's research &mdash; the final pass lands on game day after the last personnel news posts, and this same page updates in place before kickoff.
-  </div>
+    The full data pack for this game, built the way every paid dive is built: every number verified, or it doesn't print.</div>
 
   <header class="brand">
     <img src="logo.png" alt="Fat Tony's Picks logo">
@@ -249,7 +248,7 @@
         <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
           This game is one press release away from being the first promotion candidate on the board, and one press release away from being unbettable. Today it is neither: it is a hold. Oklahoma State's Drew Mestemaker (3,926 yards, 34 TD) has not decided whether to opt out. Clemson's quarterback room is depleted by injury, with starter Tait Reynolds out for the season and third-string Trent Pearman possibly starting. Until the quarterback news settles, the fattest paper edge in this pack buys exactly nothing.</div>
         <p class="small muted" style="margin-top:10px;">My Number and verdict from the Fat Tony's Picks College Football Bowl Games board (refreshed Tue Dec 8, 2026).</p>
-        <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built off the bowl board's research. The final pass lands on game day after the last personnel news posts, and this same page updates in place; the dive posts 1 hour before kickoff.</p>
+        <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built Wednesday, off the bowl board. The final pass lands Tuesday after the final opt-out and lineup news (about 3:30 PM CST), designations resolved, prices re-verified, and this same page updates in place before kickoff.</p>
       </div>
     </div>
     <div class="gamenight">
@@ -285,7 +284,7 @@
       <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread">OKST &minus;1.5</td><td class="num" data-label="Price">&mdash;</td><td data-label="Moneyline">OKST &minus;118 / CLEM &minus;102</td><td class="num" data-label="Total">49.5</td><td data-label="Note">Spread price not printed on the board pull</td></tr>
       <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread">OKST &minus;1.5</td><td class="num" data-label="Price">&mdash;</td><td data-label="Moneyline">&minus;110 / &minus;110</td><td class="num" data-label="Total">49.5</td><td data-label="Note">Moneyline both sides &minus;110, as printed; Dec 6, 10:00 PM stamp</td></tr>
     </table>
-    <p class="small muted">Not verified this run: DraftKings, Caesars, bet365, Pinnacle. Lines from the College Football Bowl Games board, verified Dec 8, 2026. Prices move: the final pass re-verifies every book before kickoff.</p>
+    <p class="small muted">Not verified this run: DraftKings, Caesars, bet365, Pinnacle. Lines from the College Football Bowl Games board, verified Dec 8, 2026. Prices move.</p>
   </div>
   <div class="card">
     <h3 class="cond" style="margin:0 0 4px; font-size:23px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
@@ -299,7 +298,7 @@
   <div class="sec-head"><h2>4 &middot; Offensive Props</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
   <div class="card">
     <p class="rankline">Player Props &mdash; Not Posted Yet</p>
-    <p class="ftread">Player props for this game have not posted at DraftKings, FanDuel, bet365, BetMGM or Caesars as of this build. Bowl props go up late, and this far out there is nothing to verify, so there are no prop tables in this pack and no projections printed. In this game more than any other, a prop board hung before the quarterback news settles would be priced off a guess. The final pass prices every prop for both teams when the books hang them, and this page updates in place.</p>
+    <p class="ftread">Player props for this game have not posted at DraftKings, FanDuel, bet365, BetMGM or Caesars as of this build. Bowl props go up late, and this far out there is nothing to verify, so there are no prop tables in this pack and no projections printed. In this game more than any other, a prop board hung before the quarterback news settles would be priced off a guess.</p>
   </div>
   <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
 </section>
@@ -309,8 +308,8 @@
   <div class="sec-head"><h2>5 &middot; Defensive Player Props</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
   <div class="card">
     <p class="rankline">Defensive Props &mdash; Not Posted Yet</p>
-    <p class="ftread">Sack, tackle and interception props for this game have not posted at any of the five books as of this build. The final pass prices them off the matchup when they hang.</p>
-    <p class="ftread">One sourced note the final pass will price off: Clemson DE London Merritt and DT Kourtney Kelly are suspended for the 1st half of this game (Nov 28 fight) (Greenville News, Dec 6). Two defensive linemen missing a half is exactly the kind of fact first-half and sack markets get priced from, and it is printed here so it is on the record before any price exists.</p>
+    <p class="ftread">Sack, tackle and interception props for this game have not posted at any of the five books as of this build.</p>
+    <p class="ftread">One sourced note: Clemson DE London Merritt and DT Kourtney Kelly are suspended for the 1st half of this game (Nov 28 fight) (Greenville News, Dec 6). Two defensive linemen missing a half is exactly the kind of fact first-half and sack markets get priced from, and it is printed here so it is on the record before any price exists.</p>
   </div>
   <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
 </section>
@@ -336,7 +335,7 @@
   <div class="sec-head"><h2>7 &middot; Kickers</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
   <div class="card">
     <p class="rankline">Kicker Props &mdash; Not Posted Yet</p>
-    <p class="ftread">Kicker props (field goals made, extra points, kicking points) have not posted for this game at any of the five books as of this build. The final pass covers both kickers when those markets hang. Nothing is estimated here in the meantime.</p>
+    <p class="ftread">Kicker props (field goals made, extra points, kicking points) have not posted for this game at any of the five books as of this build. Nothing is estimated here in the meantime.</p>
   </div>
   <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
 </section>
@@ -346,7 +345,7 @@
   <div class="sec-head"><h2>8 &middot; Team Defense &amp; Game Specials</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
   <div class="card">
     <p class="rankline">Anytime Touchdown &amp; Game Specials &mdash; Not Posted Yet</p>
-    <p class="ftread">Anytime-touchdown prices and game specials for this game have not posted at the five books this far out. The final pass prices them when they hang. Ingredients are not prices, and nothing here gets estimated.</p>
+    <p class="ftread">Anytime-touchdown prices and game specials for this game have not posted at the five books this far out. Ingredients are not prices, and nothing here gets estimated.</p>
   </div>
   <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
 </section>
@@ -356,7 +355,7 @@
   <div class="sec-head"><h2>9 &middot; Quads &amp; Combined-Player Markets</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
   <div class="card">
     <p class="rankline">Quads &amp; Combos &mdash; Not Posted Yet</p>
-    <p class="ftread">Combined-player markets live in the books' specials tabs, and none are posted for this game yet. They are prime arbitrage-hunting targets in this house: books price them off the sum of the individual lines, and the gaps show up exactly there. The final pass prices every combo the books hang for this game. Until a combined price exists, there is no combo math to print, and none is invented.</p>
+    <p class="ftread">Combined-player markets live in the books' specials tabs, and none are posted for this game yet. They are prime arbitrage-hunting targets in this house: books price them off the sum of the individual lines, and the gaps show up exactly there. Until a combined price exists, there is no combo math to print, and none is invented.</p>
   </div>
   <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
 </section>
@@ -372,7 +371,6 @@
     <p class="rankline">Clemson &mdash; Report Card</p>
     <p><b>The quarterback room is depleted by injury:</b> starter Tait Reynolds (knee) is out for the season, backup Christopher Vizzina (concussion) has been inactive, and third-string Trent Pearman may start the bowl (Greenville News, Dec 6). Whoever takes the snaps does it against a number the blend built at &minus;8.4, which is part of why the paper case looks the way it does.</p>
     <p><b>Two defenders sit a half:</b> DE London Merritt and DT Kourtney Kelly are suspended for the 1st half (Nov 28 fight) (Greenville News, Dec 6).</p>
-    <p>What the final pass checks: opt-outs, portal movement, quarterback status and late injury news, the things that move bowl lines, re-verified on game day before this page updates and the dive posts 1 hour before kickoff.</p>
   </div>
   <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
 </section>
@@ -383,7 +381,7 @@
   </div>
 
   <div class="footer">
-    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Wed Dec 9, 2026 (pre-build). The final pass lands on game day and updates this page in place; the dive posts at Tue, Dec 29 · 3:30 PM CST (1 hour before kickoff).</p>
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Wed Dec 9, 2026.</p>
     <p>Sources: My Number, game lines and personnel notes from the Fat Tony's Picks College Football Bowl Games board (refreshed Tue Dec 8, 2026): FanDuel and BetMGM lines as printed on the board, Mestemaker's status and Clemson's quarterback room and suspensions from the Greenville News (Dec 6). A fresh Dec 9 check found conflicting reports of FanDuel's current number for this game, so the board's Dec 8 prices stand untouched.</p>
     <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
   </div>
@@ -391,35 +389,35 @@
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "05415276ee3e4b5e8dfcefa58efcc894"}'></script>
 <!-- tth-widget: TELL THE HOUSE feedback (crew pages only) -->
 <style>
-  .tth-btn { position: fixed; right: 14px; bottom: 76px; z-index: 1200; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+.tth-btn { position: fixed; right: 14px; bottom: 76px; z-index: 1200; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
              font-weight: 700; font-size: 16px; letter-spacing: 1.2px; color: #141414; cursor: pointer;
              background: linear-gradient(180deg, #e8bc3a, #c9a227); border: 2px solid #8a6d14; border-radius: 999px;
              padding: 11px 18px; box-shadow: 0 6px 20px rgba(0,0,0,.5); }
-  .tth-btn:hover { filter: brightness(1.07); }
-  .tth-panel { position: fixed; right: 14px; bottom: 132px; z-index: 1201; width: min(340px, calc(100vw - 28px));
+.tth-btn:hover { filter: brightness(1.07); }
+.tth-panel { position: fixed; right: 14px; bottom: 132px; z-index: 1201; width: min(340px, calc(100vw - 28px));
                max-height: calc(100vh - 160px); overflow-y: auto; background: #1a1b1f; border: 1.5px solid #c9a227;
                border-radius: 12px; padding: 16px 18px; box-shadow: 0 12px 34px rgba(0,0,0,.6);
                font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; }
-  .tth-panel[hidden] { display: none; }
-  .tth-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
-  .tth-head .tth-title { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; }
-  .tth-close { background: none; border: none; color: #9b978a; font-size: 23px; line-height: 1; cursor: pointer; padding: 2px 4px; }
-  .tth-close:hover { color: #e8e6df; }
-  .tth-sub { font-size: 16px; line-height: 1.4; color: #c9c6bb; margin: 2px 0 12px; }
-  .tth-panel label { display: block; font-size: 13px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; color: #c9a227; margin-bottom: 10px; }
-  .tth-panel textarea, .tth-panel input { display: block; width: 100%; margin-top: 5px; background: #101114; border: 1px solid #2c2d33;
+.tth-panel[hidden] { display: none; }
+.tth-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+.tth-head.tth-title { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; }
+.tth-close { background: none; border: none; color: #9b978a; font-size: 23px; line-height: 1; cursor: pointer; padding: 2px 4px; }
+.tth-close:hover { color: #e8e6df; }
+.tth-sub { font-size: 16px; line-height: 1.4; color: #c9c6bb; margin: 2px 0 12px; }
+.tth-panel label { display: block; font-size: 13px; font-weight: 600; letter-spacing:.6px; text-transform: uppercase; color: #c9a227; margin-bottom: 10px; }
+.tth-panel textarea,.tth-panel input { display: block; width: 100%; margin-top: 5px; background: #101114; border: 1px solid #2c2d33;
                border-radius: 8px; color: #e8e6df; font-family: 'Barlow', Arial, sans-serif; font-size: 16px; padding: 9px 10px; box-sizing: border-box; }
-  .tth-panel textarea { min-height: 92px; resize: vertical; text-transform: none; }
-  .tth-panel input { text-transform: none; }
-  .tth-panel textarea:focus, .tth-panel input:focus { outline: none; border-color: #c9a227; }
-  .tth-send { width: 100%; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 1.2px;
+.tth-panel textarea { min-height: 92px; resize: vertical; text-transform: none; }
+.tth-panel input { text-transform: none; }
+.tth-panel textarea:focus,.tth-panel input:focus { outline: none; border-color: #c9a227; }
+.tth-send { width: 100%; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 1.2px;
               color: #141414; background: linear-gradient(180deg, #e8bc3a, #c9a227); border: 2px solid #8a6d14;
               border-radius: 9px; padding: 10px; cursor: pointer; margin-top: 2px; }
-  .tth-send:hover { filter: brightness(1.07); }
-  .tth-send:disabled { opacity: .6; cursor: default; filter: none; }
-  .tth-note { font-size: 13px; line-height: 1.4; color: #c9c6bb; margin: 10px 0 0; }
-  .tth-note b { color: #e8bc3a; }
-  @media print { .tth-btn, .tth-panel { display: none !important; } }
+.tth-send:hover { filter: brightness(1.07); }
+.tth-send:disabled { opacity:.6; cursor: default; filter: none; }
+.tth-note { font-size: 13px; line-height: 1.4; color: #c9c6bb; margin: 10px 0 0; }
+.tth-note b { color: #e8bc3a; }
+  @media print {.tth-btn,.tth-panel { display: none !important; } }
 </style>
 <button class="tth-btn" id="tthBtn" type="button">TELL THE HOUSE</button>
 <div class="tth-panel" id="tthPanel" hidden>
@@ -428,7 +426,6 @@
   <label>What's on your mind?<textarea id="tthMsg" placeholder="Say it like you would say it to his face."></textarea></label>
   <label>Your name (optional)<input id="tthName" type="text" autocomplete="name"></label>
   <button class="tth-send" id="tthSend" type="button">SEND IT</button>
-  <p class="tth-note" id="tthNote" hidden></p>
 </div>
 <script>
 (function () {
