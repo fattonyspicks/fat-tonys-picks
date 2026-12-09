@@ -382,5 +382,101 @@
   </div>
 </div>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9803dd4a06164d239712ab7e93081765"}'></script>
+<!-- tth-widget: TELL THE HOUSE feedback (crew pages only) -->
+<style>
+  .tth-btn { position: fixed; right: 14px; bottom: 76px; z-index: 1200; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+             font-weight: 700; font-size: 17px; letter-spacing: 1.2px; color: #141414; cursor: pointer;
+             background: linear-gradient(180deg, #e8bc3a, #c9a227); border: 2px solid #8a6d14; border-radius: 999px;
+             padding: 11px 18px; box-shadow: 0 6px 20px rgba(0,0,0,.5); }
+  .tth-btn:hover { filter: brightness(1.07); }
+  .tth-panel { position: fixed; right: 14px; bottom: 132px; z-index: 1201; width: min(340px, calc(100vw - 28px));
+               max-height: calc(100vh - 160px); overflow-y: auto; background: #1a1b1f; border: 1.5px solid #c9a227;
+               border-radius: 12px; padding: 16px 18px; box-shadow: 0 12px 34px rgba(0,0,0,.6);
+               font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; }
+  .tth-panel[hidden] { display: none; }
+  .tth-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+  .tth-head .tth-title { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; }
+  .tth-close { background: none; border: none; color: #9b978a; font-size: 24px; line-height: 1; cursor: pointer; padding: 2px 4px; }
+  .tth-close:hover { color: #e8e6df; }
+  .tth-sub { font-size: 14.5px; line-height: 1.4; color: #c9c6bb; margin: 2px 0 12px; }
+  .tth-panel label { display: block; font-size: 13px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; color: #c9a227; margin-bottom: 10px; }
+  .tth-panel textarea, .tth-panel input { display: block; width: 100%; margin-top: 5px; background: #101114; border: 1px solid #2c2d33;
+               border-radius: 8px; color: #e8e6df; font-family: 'Barlow', Arial, sans-serif; font-size: 16px; padding: 9px 10px; box-sizing: border-box; }
+  .tth-panel textarea { min-height: 92px; resize: vertical; text-transform: none; }
+  .tth-panel input { text-transform: none; }
+  .tth-panel textarea:focus, .tth-panel input:focus { outline: none; border-color: #c9a227; }
+  .tth-send { width: 100%; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: 1.2px;
+              color: #141414; background: linear-gradient(180deg, #e8bc3a, #c9a227); border: 2px solid #8a6d14;
+              border-radius: 9px; padding: 10px; cursor: pointer; margin-top: 2px; }
+  .tth-send:hover { filter: brightness(1.07); }
+  .tth-send:disabled { opacity: .6; cursor: default; filter: none; }
+  .tth-note { font-size: 13.5px; line-height: 1.4; color: #c9c6bb; margin: 10px 0 0; }
+  .tth-note b { color: #e8bc3a; }
+  @media print { .tth-btn, .tth-panel { display: none !important; } }
+</style>
+<button class="tth-btn" id="tthBtn" type="button">TELL THE HOUSE</button>
+<div class="tth-panel" id="tthPanel" hidden>
+  <div class="tth-head"><span class="tth-title">TELL THE HOUSE</span><button class="tth-close" id="tthClose" type="button" aria-label="Close">&times;</button></div>
+  <p class="tth-sub">Something off? Something gold? Say it straight. The note carries this page with it, so the house sees exactly what you are looking at.</p>
+  <label>What's on your mind?<textarea id="tthMsg" placeholder="Say it like you would say it to his face."></textarea></label>
+  <label>Your name (optional)<input id="tthName" type="text" autocomplete="name"></label>
+  <button class="tth-send" id="tthSend" type="button">SEND IT</button>
+  <p class="tth-note" id="tthNote" hidden></p>
+</div>
+<script>
+(function () {
+  var btn = document.getElementById('tthBtn');
+  var panel = document.getElementById('tthPanel');
+  var closeBtn = document.getElementById('tthClose');
+  var sendBtn = document.getElementById('tthSend');
+  var note = document.getElementById('tthNote');
+  function toggle(force) {
+    var show = typeof force === 'boolean' ? force : panel.hidden;
+    panel.hidden = !show;
+    if (show) { var m = document.getElementById('tthMsg'); if (m) m.focus(); }
+  }
+  btn.addEventListener('click', function () { toggle(); });
+  closeBtn.addEventListener('click', function () { toggle(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') toggle(false); });
+  sendBtn.addEventListener('click', function () {
+    var msgEl = document.getElementById('tthMsg');
+    var msg = msgEl.value.trim();
+    var name = document.getElementById('tthName').value.trim();
+    if (!msg) { msgEl.focus(); return; }
+    var title = document.title || '';
+    var marker = 'The Deep Dive: ';
+    var idx = title.indexOf(marker);
+    var payload = { _subject: 'D-gen feedback', _captcha: 'false', Page: window.location.href };
+    if (idx >= 0) payload.Game = title.slice(idx + marker.length);
+    payload.From = name || '(no name given)';
+    payload.Feedback = msg;
+    sendBtn.disabled = true;
+    sendBtn.textContent = 'SENDING';
+    note.hidden = true;
+    fetch('https://formsubmit.co/ajax/fattonyspicks@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(function (res) {
+      return res.json().catch(function () { return null; });
+    }).then(function (data) {
+      if (data && (data.success === 'true' || data.success === true)) {
+        note.innerHTML = '<b>The house got it.</b> Your note is in the inbox. Say the next thing whenever it hits you.';
+        msgEl.value = '';
+      } else {
+        note.innerHTML = '<b>That one did not go through.</b> Write to <b>fattonyspicks@gmail.com</b> yourself and say it there.';
+      }
+      note.hidden = false;
+    }).catch(function () {
+      note.innerHTML = '<b>That one did not go through.</b> Write to <b>fattonyspicks@gmail.com</b> yourself and say it there.';
+      note.hidden = false;
+    }).then(function () {
+      sendBtn.disabled = false;
+      sendBtn.textContent = 'SEND IT';
+    });
+  });
+})();
+</script>
+<!-- /tth-widget -->
 </body>
 </html>
