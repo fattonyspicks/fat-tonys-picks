@@ -224,7 +224,8 @@ document.getElementById('signup-form').addEventListener('submit', function(e){
   }).then(function(res){
     if(!res.ok){ throw new Error('send failed'); }
     return res.json();
-  }).then(function(){
+  }).then(function(data){
+    if(data && data.success !== undefined && data.success !== true && data.success !== 'true'){ throw new Error('send failed'); }
     form.querySelectorAll('label, input, .hint, .go, .err').forEach(function(el){ el.style.display = 'none'; });
     document.getElementById('sent-note').style.display = 'block';
   }).catch(function(){
