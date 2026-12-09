@@ -186,10 +186,8 @@ img.ftp-mark{object-fit:cover;background:none}
       <p class="door-kicker">Free · The Newsletter</p>
       <h2 id="friend-h">A Friend of Ours</h2>
       <div id="friend-form-wrap">
-        <p class="door-body">The day's Strong Picks, free in your inbox on the mornings the boards post. Every pick that cleared the bar, with the best price we found for it. On a day nothing clears the bar, the email says exactly that and nothing more. No noise, no spam, and your name stays with the family.</p>
+        <p class="door-body">The day's Strong Picks, free in your inbox on the mornings the boards post. Every pick that cleared the bar, with the best price we found for it. On a day nothing clears the bar, the email says exactly that and nothing more. No noise, no spam, and your email stays with the family.</p>
         <form class="capture-form" id="friend-form">
-          <label for="friend-name" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Your name</label>
-          <input type="text" id="friend-name" name="name" placeholder="Your name" autocomplete="name" required />
           <label for="friend-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Your email address</label>
           <input type="email" id="friend-email" name="email" placeholder="Your email address" autocomplete="email" required />
           <button type="submit">Become a Friend of Ours</button>
@@ -207,7 +205,6 @@ img.ftp-mark{object-fit:cover;background:none}
       <p class="door-kicker">The Deep Dive · The Full Data Pack</p>
       <h2 id="family-h">Part of the Family</h2>
       <p class="door-body">Each game, taken apart. Every prop for both teams at verified prices across five books, the defensive soft spots, the weather, the usage, and Fat Tony's Cut on top. The full data pack, every time, in your inbox one hour before kickoff. We never short you on data.</p>
-      <p class="door-price">$10 a game · <span>Pick 6 $30</span> · Pick 15 $50 · Bundles from $40</p>
       <div class="door-actions">
         <a class="btn btn-gold" href="deep-dive.html">Get the Deep Dive</a>
         <a class="btn btn-ghost" href="deep-dive-sample.html">Read a Free Sample First</a>
@@ -234,15 +231,9 @@ img.ftp-mark{object-fit:cover;background:none}
 <script>
   document.getElementById('friend-form').addEventListener('submit', function (e) {
     e.preventDefault();
-    var name = document.getElementById('friend-name').value.trim();
     var email = document.getElementById('friend-email').value.trim();
     var err = document.getElementById('friend-err');
-    if (!name || !email) {
-      err.textContent = "Both of them, friend. A name and an email, that is the whole ask.";
-      err.style.display = 'block';
-      return;
-    }
-    if (email.indexOf('@') < 1 || email.indexOf('.') < 0) {
+    if (!email || email.indexOf('@') < 1 || email.indexOf('.') < 0) {
       err.textContent = "That email does not look right. The picks have to reach you somewhere real.";
       err.style.display = 'block';
       return;
@@ -255,7 +246,6 @@ img.ftp-mark{object-fit:cover;background:none}
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
-        "Name": name,
         "Email": email,
         "_replyto": email,
         "_subject": "Friend of ours signup - Newsletter",
