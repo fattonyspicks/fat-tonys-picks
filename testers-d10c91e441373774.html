@@ -132,12 +132,12 @@
     <span class="ftp-latest-line">The ACCESS panel came off the board &middot; Wed, Dec 9, 10:21 AM CST</span>
   </div>
 
-  <!-- UNIFIED STICKY CONTROL BAR (2026-12-09) — ONE bar, TWO questions, and it STICKS to the top of the viewport while scrolling (the Recently Updated banner above it scrolls away). VIEW group [data-view]: TOP PICKS shows only the Top Picks strip (game rows hidden); ALL GAMES (the default) shows strip + rows. SPORT group: the compact filter bubbles (13px labels, 6px 12px padding, 32px min-height, labels ALL · NFL · CFB · NBA · CBB) filtering the WHOLE board — strip and rows together; the strip displays at most 10 picks per view (top 10 by its existing edge ranking; the game rows below are never capped). There is NO sort control anywhere: game rows are permanently locked in kickoff/tip chronological order. On narrow screens the two groups stack on two slim lines inside the bar. Behavior + preservation spec: Deep Dive GOAL.md tester-board spec, "UNIFIED STICKY CONTROL BAR (2026-12-09)". -->
+  <!-- UNIFIED STICKY CONTROL BAR (2026-12-09) — ONE bar, TWO questions, and it STICKS to the top of the viewport while scrolling (the Recently Updated banner above it scrolls away). VIEW group [data-view]: TOP PICKS (the default — the board opens in this view on every load/refresh, per Jezmend's ruling 2026-12-09) shows only the Top Picks strip (game rows hidden); ALL GAMES shows strip + rows and stays one tap away. SPORT group: the compact filter bubbles (13px labels, 6px 12px padding, 32px min-height, labels ALL · NFL · CFB · NBA · CBB) filtering the WHOLE board — strip and rows together; the strip displays at most 10 picks per view (top 10 by its existing edge ranking; the game rows below are never capped). There is NO sort control anywhere: game rows are permanently locked in kickoff/tip chronological order. On narrow screens the two groups stack on two slim lines inside the bar. Behavior + preservation spec: Deep Dive GOAL.md tester-board spec, "UNIFIED STICKY CONTROL BAR (2026-12-09)". -->
   <div class="controlbar" id="controlbar">
     <div class="cb-group cb-view" role="group" aria-label="Choose what to show">
       <span class="cb-label">View</span>
-      <button class="vbtn" type="button" data-view="picks">Top Picks</button>
-      <button class="vbtn active" type="button" data-view="all">All Games</button>
+      <button class="vbtn active" type="button" data-view="picks">Top Picks</button>
+      <button class="vbtn" type="button" data-view="all">All Games</button>
     </div>
     <div class="cb-sep" aria-hidden="true"></div>
     <div class="cb-group cb-sports">
@@ -1771,7 +1771,7 @@
 (function () {
   var list = document.getElementById('hublist');
   var rows = Array.prototype.slice.call(list.querySelectorAll('.hrow'));
-  var view = 'all';
+  var view = 'picks';
   var filter = 'all';
   var hrefSport = {};
   rows.forEach(function (r) {
