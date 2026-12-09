@@ -40,8 +40,8 @@
   .sample-line { margin-top:18px; font-size:16.5px; color:#d8d5cb; }
   .sample-line a { color:#e8bc3a; font-weight:700; }
   .prices { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:36px; }
-  .pcard { background:#1a1b1f; border:1px solid #2c2d33; border-radius:16px; padding:28px 24px; display:flex; flex-direction:column; }
-  .pcard.hot { border:2px solid #c9a227; }
+  .pcard { background:#1a1b1f; border:1px solid #2c2d33; border-radius:16px; padding:28px 24px; display:flex; flex-direction:column; transition:border-color .18s ease; }
+  .pcard:hover { border-color:#c9a227; }
   .ptag { color:#e8bc3a; font-size:13px; font-weight:700; letter-spacing:2px; min-height:18px; }
   .pname { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:30px; margin-top:6px; letter-spacing:.5px; }
   .pprice { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:64px; color:#e8bc3a; line-height:1; margin-top:10px; }
