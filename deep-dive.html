@@ -40,14 +40,16 @@
   .sample-line { margin-top:18px; font-size:16px; color:#d8d5cb; }
   .sample-line a { color:#e8bc3a; font-weight:700; }
   .prices { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:36px; }
-  .pcard { background:#1a1b1f; border:1px solid #2c2d33; border-radius:16px; padding:28px 24px; display:flex; flex-direction:column; transition:border-color .18s ease; }
-  .pcard:hover { border-color:#c9a227; }
-  .ptag { color:#e8bc3a; font-size:13px; font-weight:700; letter-spacing:2px; min-height:18px; }
+  .pcard { background:#1a1b1f; border:1px solid #2c2d33; border-radius:16px; padding:28px 24px; display:flex; flex-direction:column; transition:border-color .18s ease, background-color .18s ease, color .18s ease; }
+  .pcard:hover { border-color:#c9a227; background:#c9a227; color:#101114; }
+  .pcard:hover .ptag, .pcard:hover .pprice { color:#101114; }
+  .pcard:hover .pdesc { color:rgba(16,17,20,.78); }
+  .pcard:hover .pbtn { background:#101114; color:#f0efe9; }
+  .ptag { color:#e8bc3a; font-size:13px; font-weight:700; letter-spacing:2px; min-height:18px; transition:color .18s ease; }
   .pname { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:30px; margin-top:6px; letter-spacing:.5px; }
-  .pprice { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:64px; color:#e8bc3a; line-height:1; margin-top:10px; }
-  .pdesc { color:#a3a093; font-size:16px; line-height:1.45; margin-top:10px; flex:1; }
-  .pbtn { display:block; margin-top:20px; background:#c9a227; color:#101114; text-align:center; font-weight:700; font-size:16px; padding:13px 0; border-radius:10px; letter-spacing:.5px; text-decoration:none; }
-  .pcard:not(.hot) .pbtn { background:#26272c; color:#f0efe9; }
+  .pprice { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:64px; color:#e8bc3a; line-height:1; margin-top:10px; transition:color .18s ease; }
+  .pdesc { color:#a3a093; font-size:16px; line-height:1.45; margin-top:10px; flex:1; transition:color .18s ease; }
+  .pbtn { display:block; margin-top:20px; background:#26272c; color:#f0efe9; text-align:center; font-weight:700; font-size:16px; padding:13px 0; border-radius:10px; letter-spacing:.5px; text-decoration:none; transition:background-color .18s ease, color .18s ease; }
   h2 { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:38px; margin-top:52px; }
   .inside { display:grid; grid-template-columns:1fr 1fr; gap:12px 28px; margin-top:18px; }
   .inside div { color:#d8d5cb; font-size:16px; line-height:1.45; padding-left:22px; position:relative; }
@@ -221,7 +223,7 @@ img.ftp-mark{object-fit:cover;background:none}
       <p class="pdesc">One game, the full pack. Pick it from the list below.</p>
       <a class="pbtn" href="#games">PICK FROM THE LIST</a>
     </div>
-    <div class="pcard hot">
+    <div class="pcard">
       <div class="ptag">HALF PRICE PER GAME</div>
       <div class="pname">PICK 6</div>
       <div class="pprice">$30</div>
