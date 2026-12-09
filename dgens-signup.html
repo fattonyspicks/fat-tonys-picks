@@ -175,11 +175,7 @@ img.ftp-mark{object-fit:cover;background:none}
 <div class="page">
   <h2>PUT YOUR NAME <span>IN THE BOOK</span></h2>
   <p class="sec-sub">Fill in all three and knock. Your application goes straight to the house the second you do. No mail app, no middleman.</p>
-  <form class="form-card" id="signup-form" action="https://formsubmit.co/fattonyspicks@gmail.com" method="POST" novalidate>
-    <input type="hidden" name="_subject" value="Friend of ours signup - Fat Tony's D-gens">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_next" value="https://fattonyspicks.com/welcome-c6762343fc229525.html">
+  <form class="form-card" id="signup-form" novalidate>
     <label for="f-name">What the crew calls you</label>
     <input id="f-name" name="Name" type="text" autocomplete="nickname" placeholder="Your name, or the name you answer to">
     <label for="f-email">Your email</label>
@@ -210,22 +206,24 @@ img.ftp-mark{object-fit:cover;background:none}
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "05415276ee3e4b5e8dfcefa58efcc894"}'></script><!-- End Cloudflare Web Analytics --><script>
 (function(){
   var form = document.getElementById('signup-form');
-  // Classic server-side submit: the browser posts the form and FormSubmit
-  // redirects to the welcome page (the form's _next). This listener only
-  // validates and sets the button state; it never intercepts a good knock.
+  var WELCOME = 'https://fattonyspicks.com/welcome-c6762343fc229525.html';
+  // Instant knock (2026-12-09): the friend never waits on the relay. On a
+  // good knock the data fires to the house in the background (keepalive, so
+  // it completes as the page changes; the response is ignored entirely) and
+  // the browser walks straight to the welcome page. The sweep checks the
+  // code word afterward, for the ledger, exactly as before.
   form.addEventListener('submit', function(e){
+    e.preventDefault();
     var name = document.getElementById('f-name').value.trim();
     var email = document.getElementById('f-email').value.trim();
     var word = document.getElementById('f-word').value.trim();
     var err = document.getElementById('form-err');
     if(!name || !email || !word){
-      e.preventDefault();
       err.textContent = "All three, friend. A request with a hole in it goes nowhere.";
       err.style.display = 'block';
       return;
     }
     if(email.indexOf('@') < 1 || email.indexOf('.') < 0){
-      e.preventDefault();
       err.textContent = "That email does not look right. The board link has to reach you somewhere real.";
       err.style.display = 'block';
       return;
@@ -234,6 +232,20 @@ img.ftp-mark{object-fit:cover;background:none}
     var btn = form.querySelector('.go');
     btn.disabled = true;
     btn.textContent = "KNOCKING...";
+    try {
+      fetch('https://formsubmit.co/ajax/fattonyspicks@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          'Name': name,
+          'Email': email,
+          'Code word': word,
+          '_subject': "Friend of ours signup - Fat Tony's D-gens"
+        }),
+        keepalive: true
+      }).catch(function(){});
+    } catch (ignored) {}
+    window.location.href = WELCOME;
   });
 })();
 </script>
