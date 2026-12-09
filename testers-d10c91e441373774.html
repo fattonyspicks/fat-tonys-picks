@@ -35,15 +35,21 @@
   .ftp-latest { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; background: #1a1b1f; border: 1px solid rgba(201,162,39,.55); border-left: 4px solid #c9a227; border-radius: 10px; padding: 8px 14px; margin: 14px 0 0; }
   .ftp-latest-lbl { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 2px; color: #e8bc3a; text-transform: uppercase; white-space: nowrap; }
   .ftp-latest-line { font-size: 16px; font-weight: 600; color: #e8e6df; }
-  .sport-bubbles { display: flex; flex-wrap: nowrap; gap: 7px; margin: 10px 0 0; }
+  .controlbar { position: sticky; top: 0; z-index: 950; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; background: #101114; padding: 10px 2px; margin: 12px 0 0; border-bottom: 1px solid #2c2d33; box-shadow: 0 12px 16px -14px rgba(0,0,0,.9); }
+  .cb-group { display: flex; align-items: center; flex-wrap: nowrap; gap: 7px; }
+  .cb-label { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 2px; color: #9b978a; text-transform: uppercase; white-space: nowrap; }
+  .cb-sep { width: 1px; align-self: stretch; background: #3a3b42; flex: none; }
+  .vbtn { background: #26272c; color: #f0efe9; border: 1px solid #3a3b42; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase; padding: 6px 12px; min-height: 32px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+  .vbtn.active { background: #c9a227; color: #101114; border-color: #c9a227; }
+  @media (max-width: 720px) {
+    .cb-group { flex-basis: 100%; }
+    .cb-sep { display: none; }
+    .cb-sports { border-top: 1px solid #2c2d33; padding-top: 8px; }
+  }
+  @media (max-width: 480px) { .cb-sports .cb-label { display: none; } }
+  .sport-bubbles { display: flex; flex-wrap: nowrap; gap: 7px; margin: 0; }
   .sbub { background: #26272c; color: #f0efe9; border: 1px solid #3a3b42; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase; padding: 6px 12px; min-height: 32px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
   .sbub.active { background: #c9a227; color: #101114; border-color: #c9a227; }
-  .controls { position: sticky; top: 0; z-index: 900; background: rgba(16,17,20,.97); padding: 14px 0 12px; margin-top: 16px; border-bottom: 1px solid #2c2d33; }
-  .crow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .crow + .crow { margin-top: 10px; }
-  .clabel { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 2px; color: #9b978a; margin-right: 2px; }
-  .fbtn { background: #26272c; color: #f0efe9; border: 1px solid #3a3b42; font-family: inherit; font-weight: 700; font-size: 16px; padding: 10px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
-  .fbtn.active { background: #c9a227; color: #101114; border-color: #c9a227; }
   .toppicks { margin-top: 22px; }
   .toppicks h2 { margin: 0 0 10px; font-size: 30px; font-weight: 700; letter-spacing: 1.5px; color: #e8bc3a; text-transform: uppercase; line-height: 1; }
   .none-note { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 14px 18px; color: #c9c6ba; font-size: 16px; }
@@ -126,16 +132,27 @@
   <!-- RECENTLY UPDATED BANNER — machine-fed, never hand-maintained: every job that changes a tester surface rewrites the .ftp-latest-line text below as its LAST step (what it did, in plain words, day/time CST). Standing spec: Deep Dive GOAL.md, "RECENTLY UPDATED BANNER (2026-12-09)". Do not edit the line by hand outside a refresh run. -->
   <div class="ftp-latest" id="ftp-latest">
     <span class="ftp-latest-lbl">Latest in the House</span>
-    <span class="ftp-latest-line">Filter bubbles slimmed down &middot; Wed, Dec 9, 9:55 AM CST</span>
+    <span class="ftp-latest-line">One sticky control bar up top: Top Picks view + sport filters, sort row gone &middot; Wed, Dec 9, 10:12 AM CST</span>
   </div>
 
-  <!-- SPORT FILTER BUBBLES — the board's ONE sport filter (the duplicate SHOW row in .controls was removed 2026-12-09). Compact sizing in the public main board's style: 13px labels, 6px 12px padding, 32px min-height, all five on ONE line at 360px (labels ALL · NFL · CFB · NBA · CBB). Filter the WHOLE board: the Top Picks strip and the game rows. The strip displays at most 10 picks per view (top 10 by its existing edge ranking; the game rows below are never capped). Behavior + preservation spec: Deep Dive GOAL.md tester-board spec, "SPORT FILTER BUBBLES (2026-12-09)". -->
-  <div class="sport-bubbles" role="group" aria-label="Filter the board by sport">
-    <button class="sbub active" type="button" data-filter="all">All</button>
-    <button class="sbub" type="button" data-filter="nfl">NFL</button>
-    <button class="sbub" type="button" data-filter="cfb" aria-label="College Football">CFB</button>
-    <button class="sbub" type="button" data-filter="nba">NBA</button>
-    <button class="sbub" type="button" data-filter="cbb" aria-label="College Basketball">CBB</button>
+  <!-- UNIFIED STICKY CONTROL BAR (2026-12-09) — ONE bar, TWO questions, and it STICKS to the top of the viewport while scrolling (the Recently Updated banner above it scrolls away). VIEW group [data-view]: TOP PICKS shows only the Top Picks strip (game rows hidden); ALL GAMES (the default) shows strip + rows. SPORT group: the compact filter bubbles (13px labels, 6px 12px padding, 32px min-height, labels ALL · NFL · CFB · NBA · CBB) filtering the WHOLE board — strip and rows together; the strip displays at most 10 picks per view (top 10 by its existing edge ranking; the game rows below are never capped). There is NO sort control anywhere: game rows are permanently locked in kickoff/tip chronological order. On narrow screens the two groups stack on two slim lines inside the bar. Behavior + preservation spec: Deep Dive GOAL.md tester-board spec, "UNIFIED STICKY CONTROL BAR (2026-12-09)". -->
+  <div class="controlbar" id="controlbar">
+    <div class="cb-group cb-view" role="group" aria-label="Choose what to show">
+      <span class="cb-label">View</span>
+      <button class="vbtn" type="button" data-view="picks">Top Picks</button>
+      <button class="vbtn active" type="button" data-view="all">All Games</button>
+    </div>
+    <div class="cb-sep" aria-hidden="true"></div>
+    <div class="cb-group cb-sports">
+      <span class="cb-label">Sport</span>
+      <div class="sport-bubbles" role="group" aria-label="Filter the board by sport">
+        <button class="sbub active" type="button" data-filter="all">All</button>
+        <button class="sbub" type="button" data-filter="nfl">NFL</button>
+        <button class="sbub" type="button" data-filter="cfb" aria-label="College Football">CFB</button>
+        <button class="sbub" type="button" data-filter="nba">NBA</button>
+        <button class="sbub" type="button" data-filter="cbb" aria-label="College Basketball">CBB</button>
+      </div>
+    </div>
   </div>
 
   <!-- TOP PICKS START — regenerated by the refresh pass from the Cuts inside the live dive pages on this board (the MNF sample dive is a review copy of a finished game and is excluded). Strong rows first, then Lean rows; each row: tier tag + pick + matchup + the dive's OPEN link. Each .tpick row ALSO carries data-sport (the game's sport key, same key as its board row) — the sport filter bubbles key off it; a regenerated strip must keep data-sport on every row. Labeled ANGLES are never Top Picks. When a refresh produces zero Strong picks, the section carries the standing line in .none-note before any Lean rows; with zero Strong and zero Lean it carries only: No Strong picks today — nothing cleared the bar. -->
@@ -192,14 +209,6 @@
     <div class="tpick" data-sport="cbb"><span class="tp-tier lean">LEAN</span><div class="tp-info"><div class="tp-pick">Utah State +5.5 (-102, FanDuel)</div><div class="tp-match">Utah State at BYU</div></div><a class="openbtn" href="dive-6bf3790e3caa23e0.html">OPEN</a></div>
   </section>
   <!-- TOP PICKS END -->
-
-  <div class="controls" aria-label="Sort the board">
-    <div class="crow">
-      <span class="clabel">SORT</span>
-      <button class="fbtn sbtn active" type="button" data-sort="kickoff">By Kickoff</button>
-      <button class="fbtn sbtn" type="button" data-sort="sport">By Sport</button>
-    </div>
-  </div>
 
   <div id="hublist">
 
@@ -1771,15 +1780,8 @@
 (function () {
   var list = document.getElementById('hublist');
   var rows = Array.prototype.slice.call(list.querySelectorAll('.hrow'));
-  var SPORTS = [
-    { key: 'nfl', label: 'NFL' },
-    { key: 'cfb', label: 'College Football' },
-    { key: 'nba', label: 'NBA' },
-    { key: 'cbb', label: 'College Basketball' }
-  ];
-  var mode = 'kickoff';
+  var view = 'all';
   var filter = 'all';
-  var dividers = {};
   var hrefSport = {};
   rows.forEach(function (r) {
     var a = r.querySelector('a[href]');
@@ -1794,37 +1796,16 @@
   });
   var tpEmpty = document.getElementById('tpEmpty');
 
-  function dividerFor(s) {
-    if (!dividers[s.key]) {
-      var d = document.createElement('div');
-      d.className = 'sport-div';
-      d.textContent = s.label;
-      dividers[s.key] = d;
-    }
-    return dividers[s.key];
-  }
   function byKickoff(a, b) {
     return new Date(a.getAttribute('data-kickoff')) - new Date(b.getAttribute('data-kickoff'));
   }
   function render() {
-    Object.keys(dividers).forEach(function (k) {
-      var d = dividers[k];
-      if (d.parentNode) d.parentNode.removeChild(d);
-    });
-    if (mode === 'sport') {
-      SPORTS.forEach(function (s) {
-        var sr = rows.filter(function (r) { return r.getAttribute('data-sport') === s.key; }).sort(byKickoff);
-        if (sr.length) {
-          list.appendChild(dividerFor(s));
-          sr.forEach(function (r) { list.appendChild(r); });
-        }
-      });
-    } else {
-      rows.slice().sort(byKickoff).forEach(function (r) { list.appendChild(r); });
-    }
+    /* Game rows are permanently locked in kickoff/tip chronological order — there is no sort control. */
+    rows.slice().sort(byKickoff).forEach(function (r) { list.appendChild(r); });
     rows.forEach(function (r) {
       r.style.display = (filter === 'all' || r.getAttribute('data-sport') === filter) ? '' : 'none';
     });
+    list.style.display = (view === 'picks') ? 'none' : '';
     var anyTp = false;
     var matchTp = 0;
     tpicks.forEach(function (p) {
@@ -1835,22 +1816,14 @@
       if (showTp) anyTp = true;
     });
     if (tpEmpty) tpEmpty.style.display = (filter !== 'all' && !anyTp) ? '' : 'none';
-    if (mode === 'sport') {
-      SPORTS.forEach(function (s) {
-        var d = dividers[s.key];
-        if (!d || !d.parentNode) return;
-        var any = rows.some(function (r) {
-          return r.getAttribute('data-sport') === s.key && r.style.display !== 'none';
-        });
-        d.style.display = any ? '' : 'none';
-      });
-    }
   }
-  Array.prototype.slice.call(document.querySelectorAll('.sbtn')).forEach(function (b) {
+  Array.prototype.slice.call(document.querySelectorAll('[data-view]')).forEach(function (b) {
     b.addEventListener('click', function () {
-      Array.prototype.slice.call(document.querySelectorAll('.sbtn')).forEach(function (x) { x.classList.remove('active'); });
-      b.classList.add('active');
-      mode = b.getAttribute('data-sort');
+      var v = b.getAttribute('data-view');
+      Array.prototype.slice.call(document.querySelectorAll('[data-view]')).forEach(function (x) {
+        x.classList.toggle('active', x.getAttribute('data-view') === v);
+      });
+      view = v;
       render();
     });
   });
