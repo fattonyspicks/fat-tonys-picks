@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="apple-touch-icon" href="fat-tony-logo-family.png" />
 <title>A Friend of Ours - Fat Tony's D-gens Signup</title>
-<meta name="description" content="The D-gens crew signup. Friends of ours get the full board and every Deep Dive, free, for as long as the house says so. Bring your email and the crew word." />
+<meta name="description" content="The D-gens crew signup. Friends of ours get the full board and every Deep Dive, free, for as long as the house says so. Bring your email and the code word." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -155,7 +155,7 @@ body{padding-bottom:78px}
     <input id="f-name" name="name" type="text" autocomplete="nickname" placeholder="Your name, or the name you answer to">
     <label for="f-email">Your email</label>
     <input id="f-email" name="email" type="email" autocomplete="email" placeholder="Where the board news reaches you">
-    <label for="f-word">The crew word</label>
+    <label for="f-word">The code word</label>
     <input id="f-word" name="word" type="password" autocomplete="off" placeholder="Exactly how you heard it">
     <p class="hint">Checked by hand, by a person, before any link goes out.</p>
     <button class="go" type="submit">KNOCK ON THE DOOR</button>
@@ -229,7 +229,7 @@ document.getElementById('signup-form').addEventListener('submit', function(e){
     body: JSON.stringify({
       "Name": name,
       "Email": email,
-      "Crew word": word,
+      "Code word": word,
       "_replyto": email,
       "_subject": "Friend of ours signup - Fat Tony's D-gens",
       "_template": "table",
