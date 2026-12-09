@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Fat Tony's Picks — The Deep Dive: Boise State at Texas (College Football Playoff)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 16px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 19px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 23px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .soft { background: rgba(201,162,39,.20); color: #ffd94d; font-weight: 700; border-radius: 4px; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 16px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 16px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+.tag.lean { background: #2a2410; color: #e8bc3a; border: 1px solid #c9a227; }
+.tag.strong { background: #c9a227; color: #141414; border: 1px solid #8a6d14; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .weather { display: flex; gap: 10px; flex-wrap: wrap; }
+  .weather .hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
+  .weather .hr .t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
+  .weather .hr .big { font-size: 23px; font-weight: 700; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .cols { display: flex; gap: 16px; flex-wrap: wrap; }
+  .cols > .card { flex: 1; min-width: 300px; }
+  ul.tight { margin: 6px 0 6px 18px; padding: 0; }
+  ul.tight li { margin: 4px 0; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 19px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .topplays { border: 2px solid #c9a227; background: #17181c; border-radius: 12px; padding: 18px 20px 10px; margin-bottom: 16px; }
+  .topplays h3 { margin: 0 0 6px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 19px; }
+  .tp-main b { color: #fff; }
+  .tp-gap { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #7dd87d; white-space: nowrap; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
+  .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
+  .leak p { margin: 6px 0; font-size: 19px; }
+  footer.foot { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 16px; line-height: 1.5; }
+  footer.foot .fb { color: #e8bc3a; font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1.5px; }
+  .gapfig { color: #7dd87d; font-weight: 700; white-space: nowrap; }
+  @media (min-width: 641px) {
+    table.props { table-layout: fixed; }
+    table.props th:nth-child(1) { width: 22%; }
+    table.props th:nth-child(2) { width: 7%; }
+    table.props th:nth-child(3) { width: 14%; }
+    table.props th:nth-child(4) { width: 14%; }
+    table.props th:nth-child(5) { width: 19%; }
+    table.props th:nth-child(6) { width: 24%; }
+    table.props td[colspan] { text-align: left; }
+  }
+  .gapfig .gappct { color: #e8bc3a; }
+  .gapfig.big { background: rgba(201,162,39,.11); border: 1px solid rgba(201,162,39,.30); border-radius: 5px; padding: 1px 7px; }
+  .tp-mag { flex: none; width: 112px; text-align: center; }
+  .tp-mag .pct { font-family: 'Barlow Condensed', sans-serif; font-size: 31px; font-weight: 700; color: #e8bc3a; line-height: 1; }
+  .tp-mag .cap { font-size: 11px; letter-spacing: 1.5px; color: #9b978a; font-weight: 700; text-transform: uppercase; margin-top: 3px; }
+  .tp-mag .bar { height: 5px; background: #2c2d33; border-radius: 3px; margin-top: 6px; overflow: hidden; text-align: left; }
+  .tp-mag .bar i { display: block; height: 100%; background: linear-gradient(90deg, #c9a227, #e8bc3a); border-radius: 3px; }
+  .cols .topplays { border-width: 1.5px; }
+  .cols .tp-mag { width: 84px; }
+  .cols .tp-mag .pct { font-size: 19px; }
+  .cols .tp-mag .cap { font-size: 11px; letter-spacing: 1.2px; margin-top: 2px; }
+  .cols .tp-mag .bar { height: 3px; margin-top: 5px; }
+  .top3 { border: 1px solid #2c2d33; }
+  .top3 .tp-rank { font-size: 23px; }
+  #sec-props, #sec-defense, #sec-totals, #sec-kickers, #sec-specials, #sec-combos, #sec-personnel { margin-top: 42px; }
+  #sec-props .sec-head, #sec-defense .sec-head, #sec-totals .sec-head, #sec-kickers .sec-head, #sec-specials .sec-head, #sec-combos .sec-head, #sec-personnel .sec-head { border-bottom: 1px solid rgba(201,162,39,.55); }
+  #sec-props .sec-head h2, #sec-defense .sec-head h2, #sec-totals .sec-head h2, #sec-kickers .sec-head h2, #sec-specials .sec-head h2, #sec-combos .sec-head h2, #sec-personnel .sec-head h2 { font-size: 28px; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .howto-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 23px; font-weight: 700; display: block; margin-bottom: 6px; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 16px; font-weight: 700; display: block; margin-top: 14px; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .8px; font-size: 16px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+  .navbar .toc-lbl { margin-top: 0; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 16px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 19px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 16px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 16px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 16px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 16px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 16px; }
+    th { font-size: 16px; }
+    .sec-head h2 { font-size: 23px; }
+    .sec-head .sec-brand { display: none; }
+    .tp-mag { width: 86px; }
+    .tp-mag .pct { font-size: 28px; }
+    .cols .tp-mag { width: 66px; }
+    .cols .tp-mag .pct { font-size: 19px; }
+    #sec-props .sec-head h2, #sec-defense .sec-head h2, #sec-totals .sec-head h2, #sec-kickers .sec-head h2, #sec-specials .sec-head h2, #sec-combos .sec-head h2, #sec-personnel .sec-head h2 { font-size: 23px; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 16px; }
+    table td:first-child::before { color: #c9a227; }
+    table .gapfig { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">REVIEW COPY &mdash; PRE-BUILD</span>
+    The full data pack for this game, built the way every paid dive is built: every number verified, or it doesn't print. This is the Wednesday pre-build, built off the bowl board's research &mdash; the final pass lands on game day after the last personnel news posts, and this same page updates in place before kickoff.
+  </div>
+
+  <header class="brand">
+    <img src="logo.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <!-- ============ NAV — WHERE EVERYTHING LIVES ============ -->
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc">
+        <a href="#sec-cover">1 &middot; Cover Card</a>
+        <a href="#sec-cut">2 &middot; Fat Tony's Cut</a>
+        <a href="#sec-lines">3 &middot; Game Lines</a>
+        <a href="#sec-props">4 &middot; Offensive Props</a>
+        <a href="#sec-defense">5 &middot; Defensive Props</a>
+        <a href="#sec-totals">6 &middot; Team Totals</a>
+        <a href="#sec-kickers">7 &middot; Kickers</a>
+        <a href="#sec-specials">8 &middot; Defense &amp; Specials</a>
+        <a href="#sec-combos">9 &middot; Quads &amp; Combos</a>
+        <a href="#sec-personnel">10 &middot; Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">BOISE STATE <span class="at">AT</span> TEXAS</span><span class="gs-when"> &middot; SAT, DEC 19 &middot; 2:30 PM CST</span></span></div>
+  <script>
+    (function () {
+      var b = document.getElementById('gs-back');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+      });
+    })();
+  </script>
+
+<section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+<div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">BOISE STATE BRONCOS <span class="at">AT</span></div>
+            <div class="meta">TEXAS LONGHORNS &middot; College Football Playoff, First Round &middot; Saturday, December 19, 2026 &middot; Kickoff 2:30 PM CST &middot; Darrell K. Royal&ndash;Texas Memorial Stadium, Austin, TX &middot; TNT/HBO Max</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">Texas &minus;14.4</div><div class="mkt">SP+ + FPI blend, incl. +2.5 home field</div></div>
+            <div class="box"><div class="lbl">Market Total</div><div class="val">51.5</div><div class="mkt">Texas &minus;20.5 verified at three books</div></div>
+            <div class="box"><div class="lbl">Texas Win Probability</div><div class="val">85.6%</div><div class="mkt">Model gives Boise State 14.4%</div></div>
+            <div class="box"><div class="lbl">Board Verdict</div><div class="val" style="color:#a3a093; font-size:28px;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">My Number makes Texas a 14.4-point favorite. The market says &minus;20.5, verified at three books. Six points of daylight, and the board still posts nothing, because the daylight rests on the two softest model inputs on the whole board. Read Section 2 before you call that cowardice: around here it is called the talent-gap hold.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            The paper math screams one thing and the board does another, on purpose. Boise State +20.5 prices out at a 67.6% cover probability in the blend, and the board posts no pick, because both models' Boise State ratings are the softest inputs on the board, SP+ 14.7 against FPI 9.0, for a Group-of-6 champion stepping up to a top-4 SEC team. When the model admits its own input is soft, the honest play is no play.</div>
+          <p class="small muted" style="margin-top:10px;">My Number and verdict from the Fat Tony's Picks College Football Bowl Games board (refreshed Tue Dec 8, 2026).</p>
+          <p class="small muted" style="margin-top:6px;"><b>PRE-BUILD:</b> this page was built ahead of game day off the bowl board's research. The final pass lands on game day, this same page updates in place, and the dive posts 1 hour before kickoff.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">PERSONNEL NEWS &mdash; WHAT THE BOARD CARRIES</span>
+        <p><b>Texas:</b> QB Arch Manning took heavy hits in the SEC title game and dismissed injury concern postgame (USA Today, Dec 5-6).</p>
+        <p><b>Boise State:</b> QB Maddux Madsen started the Pac-12 title win after missing Nov 7. No availability report published for either team, and no opt-outs announced.</p>
+      </div>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+<section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+<div class="card gold-edge read">
+      <p><b class="gold">Here is the thing:</b> every sheet in America is going to wave the Boise State number at you this week. Six points of model daylight against a brand-name favorite is catnip. Fat Tony reads the fine print on his own model first, and the fine print says the Boise State rating is the softest number on the board. So the card says what it says.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread, Texas &minus;20.5: nothing cleared the bar.</b> The paper math favours Boise State: Boise State +20.5 carries a 67.6% cover probability and EV +$0.29 at DraftKings. It is not posted as a pick. Both models' Boise State ratings are the softest inputs on the board, SP+ 14.7 against FPI 9.0, for a Group-of-6 champion stepping up to a top-4 SEC team, so the talent-gap hold stands.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> Boise State's moneyline is explicitly not a pick: the model's 14.4% win probability against a +950 price, paper EV +$0.51, is a model artifact, not an edge. The Pinnacle reference prices Texas at &minus;1320. When a model hands you a lottery ticket and calls it value, check the model's eyesight before you check your wallet.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total, 51.5: nothing cleared the bar.</b> Bowls carry no My Total in this house, and the board posted no total pick for this game.</p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles, research that did not clear the bar for a published pick. There is a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+<section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; Verified Board Numbers</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+<div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th class="num">Price</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>Texas &minus;14.4</b></td><td class="num" data-label="Price">&mdash;</td><td data-label="Moneyline">Win probability 85.6% (Texas)</td><td class="num" data-label="Total"><b>51.5</b></td><td data-label="Note">SP+ + FPI blend, incl. +2.5 home field</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread">Texas &minus;20.5</td><td class="num" data-label="Price">&minus;110</td><td data-label="Moneyline">&mdash;</td><td class="num" data-label="Total">51.5</td><td data-label="Note">Verified</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread">Texas &minus;20.5</td><td class="num" data-label="Price">&minus;110</td><td data-label="Moneyline">&mdash;</td><td class="num" data-label="Total">51.5</td><td data-label="Note">Verified</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread">Texas &minus;20.5</td><td class="num" data-label="Price">&minus;114</td><td data-label="Moneyline">&mdash;</td><td class="num" data-label="Total">51.5</td><td data-label="Note">Verified</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread">Texas &minus;20.5</td><td class="num" data-label="Price">&mdash;</td><td data-label="Moneyline">&mdash;</td><td class="num" data-label="Total">51.5</td><td data-label="Note">Number only, no price retrieved</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread">&mdash;</td><td class="num" data-label="Price">&mdash;</td><td data-label="Moneyline">Texas &minus;1320</td><td class="num" data-label="Total">&mdash;</td><td data-label="Note">Reference moneyline only</td></tr>
+      </table>
+      <p class="small muted">Not verified this run: bet365. Lines from the College Football Bowl Games board, verified Dec 8, 2026. Prices move, and the final pass re-verifies every book before kickoff.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:23px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS &mdash; NOT PULLED THIS RUN</h3>
+      <p style="margin:6px 0;">This game's splits were not pulled on the bowl board run, so there is no splits table in this pack. That is the rule: a splits row we cannot source does not get estimated, averaged, or borrowed from somewhere else. It gets left out, and we tell you it was left out.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+<section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Offensive Props &mdash; Market State</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+<div class="card">
+      <p class="rankline">Offensive Player Props &mdash; Not Posted Yet</p>
+      <p class="ftread">Player props for this game have not posted at DraftKings, FanDuel, bet365, BetMGM or Caesars as of this build. Bowl props hang late, and a number we cannot point to at a named book does not print in this house. The final pass prices every prop for both teams when the books hang them, and this section runs at full depth then.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+<section id="sec-defense">
+    <div class="sec-head"><h2>5 &middot; Defensive Player Props &mdash; Market State</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+<div class="card">
+      <p class="rankline">Defensive Player Props &mdash; Not Posted Yet</p>
+      <p class="ftread">Defensive player props for this game have not posted at DraftKings, FanDuel, bet365, BetMGM or Caesars as of this build: no sack, tackle or interception lines to verify, and none invented to fill the page. The final pass prices them when the books hang them.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+<section id="sec-totals">
+    <div class="sec-head"><h2>6 &middot; Team Totals &mdash; Derived</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+<div class="card">
+      <table>
+        <tr class="hrow"><th>Team</th><th class="num">Market Spread + Total</th><th class="num">My Number + Market Total</th><th>How It Is Built</th></tr>
+        <tr><td data-label="Team"><b>Texas</b></td><td class="num" data-label="Market Spread + Total">36.0</td><td class="num" data-label="My Number + Market Total">32.95</td><td data-label="How It Is Built">Derived from the spread and total, not book prices</td></tr>
+        <tr><td data-label="Team"><b>Boise State</b></td><td class="num" data-label="Market Spread + Total">15.5</td><td class="num" data-label="My Number + Market Total">18.55</td><td data-label="How It Is Built">Derived from the spread and total, not book prices</td></tr>
+      </table>
+      <p class="small muted">Derived from the spread and total, not book prices. Market split uses Texas &minus;20.5 and the 51.5 total; the My Number split uses Texas &minus;14.4 against the same market total, because bowls carry no My Total. Posted team-total prices were not in the board's data, so none print.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+<section id="sec-kickers">
+    <div class="sec-head"><h2>7 &middot; Kickers &mdash; Market State</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+<div class="card">
+      <p class="rankline">Kicker Props &mdash; Not Posted Yet</p>
+      <p class="ftread">Kicker props for this game, field goals made, extra points and kicking points, have not posted at DraftKings, FanDuel, bet365, BetMGM or Caesars as of this build. No kicker prices print until a named book hangs them. The final pass covers both kickers in full.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+<section id="sec-specials">
+    <div class="sec-head"><h2>8 &middot; Team Defense &amp; Game Specials &mdash; Market State</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+<div class="card">
+      <p class="rankline">Anytime Touchdowns &amp; Game Specials &mdash; Not Posted Yet</p>
+      <p class="ftread">Anytime-touchdown markets and team game specials for this game have not posted at the five books as of this build. They live in specials tabs that hang late for bowl games. The final pass prices them when they post, and anything that cannot be verified at a named book stays off the page.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+<section id="sec-combos">
+    <div class="sec-head"><h2>9 &middot; Quads &amp; Combined-Player Markets &mdash; Market State</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+<div class="card">
+      <p class="rankline">Quads &amp; Combos &mdash; Not Posted Yet</p>
+      <p class="ftread">Combined-player markets live in specials tabs the aggregators do not carry, and none are posted yet for this game at the five books. These are prime arbitrage-hunting targets: books price combos off the sum of the individual lines, and lazy sums are where the gaps hide. The final pass prices every combo the books hang for this game. Until one posts at a named book, there is no combo price to print and no combo gets called anything.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+<section id="sec-personnel">
+    <div class="sec-head"><h2>10 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2><span class="sec-brand">FAT TONY'S PICKS &middot; THE DEEP DIVE</span></div>
+<div class="card read">
+      <p class="rankline">Texas &mdash; Report Card</p>
+      <p><b>The quarterback took a beating and waved it off:</b> Arch Manning took heavy hits in the SEC title game and dismissed injury concern postgame (USA Today, Dec 5-6). No availability report has been published for Texas.</p>
+      <p><b>No opt-outs announced</b> for Texas as of the board's Dec 8 run.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Boise State &mdash; Report Card</p>
+      <p><b>The quarterback is back:</b> Maddux Madsen started the Pac-12 title win after missing Nov 7. No availability report has been published for Boise State.</p>
+      <p><b>No opt-outs announced</b> for Boise State as of the board's Dec 8 run.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">What the Final Pass Checks</p>
+      <p class="ftread">Opt-outs and portal movement are what move bowl lines, so the final pass re-checks every name in this section, confirms the starting quarterbacks, and re-verifies every price at every book before this page updates on game day.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <div class="leak">
+    <b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.
+    <div class="prepared">PREPARED FOR: feedback review &middot; Deep Dive &mdash; Boise State at Texas (College Football Playoff), Saturday, December 19, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Built Wed Dec 9, 2026 (pre-build). The final pass lands on game day and updates this page in place; the dive posts at Sat, Dec 19 · 1:30 PM CST (1 hour before kickoff).</p>
+    <p>Sources: My Number, win probability and all book lines from the Fat Tony's Picks College Football Bowl Games board (refreshed Dec 8, 2026), with the Pinnacle reference moneyline carried on the board; personnel notes as sourced in the board's research: USA Today on Arch Manning.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "05415276ee3e4b5e8dfcefa58efcc894"}'></script>
+<!-- tth-widget: TELL THE HOUSE feedback (crew pages only) -->
+<style>
+  .tth-btn { position: fixed; right: 14px; bottom: 76px; z-index: 1200; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+             font-weight: 700; font-size: 16px; letter-spacing: 1.2px; color: #141414; cursor: pointer;
+             background: linear-gradient(180deg, #e8bc3a, #c9a227); border: 2px solid #8a6d14; border-radius: 999px;
+             padding: 11px 18px; box-shadow: 0 6px 20px rgba(0,0,0,.5); }
+  .tth-btn:hover { filter: brightness(1.07); }
+  .tth-panel { position: fixed; right: 14px; bottom: 132px; z-index: 1201; width: min(340px, calc(100vw - 28px));
+               max-height: calc(100vh - 160px); overflow-y: auto; background: #1a1b1f; border: 1.5px solid #c9a227;
+               border-radius: 12px; padding: 16px 18px; box-shadow: 0 12px 34px rgba(0,0,0,.6);
+               font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; }
+  .tth-panel[hidden] { display: none; }
+  .tth-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+  .tth-head .tth-title { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; }
+  .tth-close { background: none; border: none; color: #9b978a; font-size: 23px; line-height: 1; cursor: pointer; padding: 2px 4px; }
+  .tth-close:hover { color: #e8e6df; }
+  .tth-sub { font-size: 16px; line-height: 1.4; color: #c9c6bb; margin: 2px 0 12px; }
+  .tth-panel label { display: block; font-size: 13px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; color: #c9a227; margin-bottom: 10px; }
+  .tth-panel textarea, .tth-panel input { display: block; width: 100%; margin-top: 5px; background: #101114; border: 1px solid #2c2d33;
+               border-radius: 8px; color: #e8e6df; font-family: 'Barlow', Arial, sans-serif; font-size: 16px; padding: 9px 10px; box-sizing: border-box; }
+  .tth-panel textarea { min-height: 92px; resize: vertical; text-transform: none; }
+  .tth-panel input { text-transform: none; }
+  .tth-panel textarea:focus, .tth-panel input:focus { outline: none; border-color: #c9a227; }
+  .tth-send { width: 100%; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 1.2px;
+              color: #141414; background: linear-gradient(180deg, #e8bc3a, #c9a227); border: 2px solid #8a6d14;
+              border-radius: 9px; padding: 10px; cursor: pointer; margin-top: 2px; }
+  .tth-send:hover { filter: brightness(1.07); }
+  .tth-send:disabled { opacity: .6; cursor: default; filter: none; }
+  .tth-note { font-size: 13px; line-height: 1.4; color: #c9c6bb; margin: 10px 0 0; }
+  .tth-note b { color: #e8bc3a; }
+  @media print { .tth-btn, .tth-panel { display: none !important; } }
+</style>
+<button class="tth-btn" id="tthBtn" type="button">TELL THE HOUSE</button>
+<div class="tth-panel" id="tthPanel" hidden>
+  <div class="tth-head"><span class="tth-title">TELL THE HOUSE</span><button class="tth-close" id="tthClose" type="button" aria-label="Close">&times;</button></div>
+  <p class="tth-sub">Something off? Something gold? Say it straight. The note carries this page with it, so the house sees exactly what you are looking at.</p>
+  <label>What's on your mind?<textarea id="tthMsg" placeholder="Say it like you would say it to his face."></textarea></label>
+  <label>Your name (optional)<input id="tthName" type="text" autocomplete="name"></label>
+  <button class="tth-send" id="tthSend" type="button">SEND IT</button>
+  <p class="tth-note" id="tthNote" hidden></p>
+</div>
+<script>
+(function () {
+  var btn = document.getElementById('tthBtn');
+  var panel = document.getElementById('tthPanel');
+  var closeBtn = document.getElementById('tthClose');
+  var sendBtn = document.getElementById('tthSend');
+  var note = document.getElementById('tthNote');
+  function toggle(force) {
+    var show = typeof force === 'boolean' ? force : panel.hidden;
+    panel.hidden = !show;
+    if (show) { var m = document.getElementById('tthMsg'); if (m) m.focus(); }
+  }
+  btn.addEventListener('click', function () { toggle(); });
+  closeBtn.addEventListener('click', function () { toggle(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') toggle(false); });
+  sendBtn.addEventListener('click', function () {
+    var msgEl = document.getElementById('tthMsg');
+    var msg = msgEl.value.trim();
+    var name = document.getElementById('tthName').value.trim();
+    if (!msg) { msgEl.focus(); return; }
+    var title = document.title || '';
+    var marker = 'The Deep Dive: ';
+    var idx = title.indexOf(marker);
+    var payload = { _subject: 'D-gen feedback', _captcha: 'false', Page: window.location.href };
+    if (idx >= 0) payload.Game = title.slice(idx + marker.length);
+    payload.From = name || '(no name given)';
+    payload.Feedback = msg;
+    sendBtn.disabled = true;
+    sendBtn.textContent = 'SENDING';
+    note.hidden = true;
+    fetch('https://formsubmit.co/ajax/fattonyspicks@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(function (res) {
+      return res.json().catch(function () { return null; });
+    }).then(function (data) {
+      if (data && (data.success === 'true' || data.success === true)) {
+        note.innerHTML = '<b>The house got it.</b> Your note is in the inbox. Say the next thing whenever it hits you.';
+        msgEl.value = '';
+      } else {
+        note.innerHTML = '<b>That one did not go through.</b> Write to <b>fattonyspicks@gmail.com</b> yourself and say it there.';
+      }
+      note.hidden = false;
+    }).catch(function () {
+      note.innerHTML = '<b>That one did not go through.</b> Write to <b>fattonyspicks@gmail.com</b> yourself and say it there.';
+      note.hidden = false;
+    }).then(function () {
+      sendBtn.disabled = false;
+      sendBtn.textContent = 'SEND IT';
+    });
+  });
+})();
+</script>
+<!-- /tth-widget -->
+</body>
+</html>
