@@ -139,7 +139,6 @@ body{padding-bottom:78px}
     <p class="err" id="form-err" role="alert"></p>
     <div class="sent-note" id="sent-note"><b>The house has your application.</b> It lands in front of a person, not a machine. If the word checks out, your key, the board link, comes back to the email you just gave us. Watch that inbox.</div>
   </form>
-  <p class="fallback">Knock not landing? Write to <b>fattonyspicks@gmail.com</b> yourself with the same three things: your name, your email, and the crew word.</p>
 
   <div class="note"><b>One rule of the house.</b> Access is a favor, and favors get pulled. The board link is for the crew and nobody else. If it travels outside the family, the door closes, for everybody, and it does not reopen on an apology.</div>
 
@@ -223,7 +222,7 @@ document.getElementById('signup-form').addEventListener('submit', function(e){
   }).catch(function(){
     btn.disabled = false;
     btn.textContent = "KNOCK ON THE DOOR";
-    err.textContent = "The knock did not land. Try once more, or write to fattonyspicks@gmail.com yourself with the same three things: your name, your email, and the crew word.";
+    err.textContent = "The knock did not land. Try once more.";
     err.style.display = 'block';
   });
 });
