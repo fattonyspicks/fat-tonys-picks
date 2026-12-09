@@ -45,8 +45,7 @@
 .db-btn{flex:0 0 auto;display:inline-block;background:#c9a227;color:#101114;font-weight:700;font-size:21px;letter-spacing:.06em;line-height:1.3;padding:16px 38px;border-radius:12px;text-decoration:none;white-space:nowrap;box-shadow:0 2px 16px rgba(201,162,39,.4)}
 .db-btn:hover{background:#e8bc3a}
 body{padding-bottom:88px}
-@media (max-width:640px){.dive-bar-in{padding:9px 10px;gap:5px}.db-btn{font-size:18px;padding:14px 28px}body{padding-bottom:76px}}
-</style>
+@media (max-width:640px){.dive-bar-in{padding:9px 10px;gap:5px}.db-btn{font-size:18px;padding:14px 28px}body{padding-bottom:76px}}</style>
 
 <style>
 .ftp-backbar{margin:2px 0 6px}
@@ -156,7 +155,11 @@ img.ftp-mark{object-fit:cover;background:none}
   setInterval(divePillCutoff, 60000);
 })();
 </script>
-<footer class="ftp-foot"><div class="ftp-foot-in"><div class="ftp-social"><a href="https://x.com/FatTonysPicks" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a><a href="https://www.instagram.com/fattonyspicks/" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.5" r="1.15" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@FatTonysPicks" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.2 9.3v5.4L15.3 12z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@fattonyspicks" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 18.2V6.1L19.5 4v11.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.8" cy="18.2" r="2.7" fill="currentColor"/><circle cx="16.8" cy="15.7" r="2.7" fill="currentColor"/></svg></a></div></div></footer><script>
+<footer class="ftp-foot"><div class="ftp-foot-in"><div class="ftp-social"><a href="https://x.com/FatTonysPicks" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a><a href="https://www.instagram.com/fattonyspicks/" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.5" r="1.15" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@FatTonysPicks" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.2 9.3v5.4L15.3 12z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@fattonyspicks" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 18.2V6.1L19.5 4v11.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.8" cy="18.2" r="2.7" fill="currentColor"/><circle cx="16.8" cy="15.7" r="2.7" fill="currentColor"/></svg></a></div></div></footer><div class="dive-bar">
+  <div class="dive-bar-in">
+    <a class="db-btn" href="family.html">JOIN THE FAMILY</a>
+  </div>
+</div><script>
 (function(){
 function clampPop(w){var p=w.querySelector('.dd-pop');if(!p)return;p.style.transform='translateX(-50%)';var r=p.getBoundingClientRect();var shift=0;if(r.left<8){shift=8-r.left;}else if(r.right>window.innerWidth-8){shift=(window.innerWidth-8)-r.right;}if(shift){p.style.transform='translateX(calc(-50% + '+shift+'px))';}}
 function closePops(){document.querySelectorAll('.dd-wrap.open').forEach(function(o){o.classList.remove('open');});}
@@ -178,9 +181,4 @@ document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mo
 }
 })();
 </script>
-<div class="dive-bar">
-  <div class="dive-bar-in">
-    <a class="db-btn" href="family.html">JOIN THE FAMILY</a>
-  </div>
-</div>
 </body></html>
