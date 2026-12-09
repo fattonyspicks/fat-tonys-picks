@@ -134,7 +134,7 @@ body{padding-bottom:78px}
   </div>
 
   <h2>PUT YOUR NAME <span>IN THE BOOK</span></h2>
-  <p class="sec-sub">Fill in all three. The button opens a letter in your own mail app, already addressed to the house. You just hit send.</p>
+  <p class="sec-sub">Fill in all three and knock. Your application goes straight to the house the second you do. No mail app, no middleman.</p>
   <form class="form-card" id="signup-form" novalidate>
     <label for="f-name">What the crew calls you</label>
     <input id="f-name" name="name" type="text" autocomplete="nickname" placeholder="Your name, or the name you answer to">
@@ -145,9 +145,9 @@ body{padding-bottom:78px}
     <p class="hint">Checked by hand, by a person, before any link goes out.</p>
     <button class="go" type="submit">KNOCK ON THE DOOR</button>
     <p class="err" id="form-err" role="alert"></p>
-    <div class="sent-note" id="sent-note"><b>Your mail app is opening.</b> The request is filled in and addressed to the house. Hit send in the mail app, and the house takes it from there. When you are approved, the board link comes back to that same email.</div>
+    <div class="sent-note" id="sent-note"><b>The house has your application.</b> It lands in front of a person, not a machine. If the word checks out, your key, the board link, comes back to the email you just gave us. Watch that inbox.</div>
   </form>
-  <p class="fallback">Mail app giving you trouble? Write to <b>fattonyspicks@gmail.com</b> yourself with the same three things: your name, your email, and the crew word.</p>
+  <p class="fallback">Knock not landing? Write to <b>fattonyspicks@gmail.com</b> yourself with the same three things: your name, your email, and the crew word.</p>
 
   <div class="note"><b>One rule of the house.</b> Access is a favor, and favors get pulled. The board link is for the crew and nobody else. If it travels outside the family, the door closes, for everybody, and it does not reopen on an apology.</div>
 
@@ -188,13 +188,9 @@ document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mo
 })();
 </script>
 <script>
-function buildSignupMailto(name, email, word){
-  var subject = "Friend of ours signup - Fat Tony's D-gens";
-  var body = "Name: " + name + "\nEmail: " + email + "\nCrew word: " + word + "\n\nSent from the D-gens signup page.";
-  return "mailto:fattonyspicks@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-}
 document.getElementById('signup-form').addEventListener('submit', function(e){
   e.preventDefault();
+  var form = e.target;
   var name = document.getElementById('f-name').value.trim();
   var email = document.getElementById('f-email').value.trim();
   var word = document.getElementById('f-word').value.trim();
@@ -210,8 +206,33 @@ document.getElementById('signup-form').addEventListener('submit', function(e){
     return;
   }
   err.style.display = 'none';
-  document.getElementById('sent-note').style.display = 'block';
-  window.location.href = buildSignupMailto(name, email, word);
+  var btn = form.querySelector('.go');
+  btn.disabled = true;
+  btn.textContent = "KNOCKING...";
+  fetch('https://formsubmit.co/ajax/fattonyspicks@gmail.com', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify({
+      "Name": name,
+      "Email": email,
+      "Crew word": word,
+      "_replyto": email,
+      "_subject": "Friend of ours signup - Fat Tony's D-gens",
+      "_template": "table",
+      "_captcha": "false"
+    })
+  }).then(function(res){
+    if(!res.ok){ throw new Error('send failed'); }
+    return res.json();
+  }).then(function(){
+    form.querySelectorAll('label, input, .hint, .go, .err').forEach(function(el){ el.style.display = 'none'; });
+    document.getElementById('sent-note').style.display = 'block';
+  }).catch(function(){
+    btn.disabled = false;
+    btn.textContent = "KNOCK ON THE DOOR";
+    err.textContent = "The knock did not land. Try once more, or write to fattonyspicks@gmail.com yourself with the same three things: your name, your email, and the crew word.";
+    err.style.display = 'block';
+  });
 });
 </script>
 <div class="dive-bar">
