@@ -22,7 +22,10 @@
   .panel p { font-size:16px; line-height:1.55; color:#f0ead6; margin-top:12px; }
   .panel p b, .panel p strong { color:#ffffff; }
   .lede { font-size:19px; line-height:1.5; font-weight:700; color:#ffffff; margin-top:26px; }
-  .board-card { margin-top:16px; display:flex; align-items:center; gap:18px; background:#101114; border:1px solid #2c2d33; border-radius:12px; padding:18px 20px; }
+  .board-card { margin-top:16px; display:flex; align-items:center; gap:18px; background:#101114; border:1.5px solid #c9a227; border-radius:12px; padding:18px 20px; color:inherit; text-decoration:none; cursor:pointer; box-shadow:0 0 0 3px rgba(201,162,39,.10); transition:background .15s ease, border-color .15s ease, box-shadow .15s ease, transform .1s ease; }
+  .board-card:hover { background:#17181d; border-color:#e8bc3a; box-shadow:0 0 0 4px rgba(201,162,39,.16); }
+  .board-card:active { transform:scale(.99); background:#1d1e24; box-shadow:0 0 0 2px rgba(201,162,39,.18); }
+  .board-card:focus-visible { outline:3px solid #e8bc3a; outline-offset:3px; }
   .board-card img { width:74px; height:74px; border-radius:50%; border:2px solid #c9a227; object-fit:contain; background:#0f1014; padding:7px; flex:none; }
   .board-card .bc-name { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:23px; letter-spacing:.04em; text-transform:uppercase; color:#f0efe9; line-height:1.1; }
   .board-card .bc-sub { font-size:13px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#e8bc3a; margin-top:5px; }
@@ -137,13 +140,13 @@
 
     <!-- YOUR BOARD -->
     <div class="sec-h">Your Board</div>
-    <div class="board-card">
+    <a class="board-card" href="https://fattonyspicks.com/testers-d10c91e441373774.html" aria-label="Accept and open the Testers' Board">
       <img src="fat-tony-logo-family.png" alt="Fat Tony's Picks family crest">
       <div>
         <div class="bc-name">The Testers' Board</div>
         <div class="bc-sub">Full access · Every Deep Dive</div>
       </div>
-    </div>
+    </a>
 
     <!-- PUT THE BUTTON ON YOUR PHONE -->
     <div class="sec-h">Put the Button on Your Phone</div>
@@ -156,7 +159,6 @@
 
     <!-- Sign-off + the one action -->
     <p class="welcome-line">Welcome to the family.</p>
-    <a class="accept" href="https://fattonyspicks.com/testers-d10c91e441373774.html">Accept</a>
     <p class="sign-tag">Bet the data, not your heart.</p>
     <p class="sign-name">Fat Tony's Picks</p>
 
