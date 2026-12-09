@@ -164,7 +164,7 @@ img.ftp-mark{object-fit:cover;background:none}
 <!-- DATELINE: any future edit or refresh run of this page must bump the date in the hero-date line below to that run's date (same rule as the board headers). -->
 <div class="hero">
   <div class="hero-in">
-    <div class="hero-date"><span class="dot" aria-hidden="true"></span> Updated: Tuesday, December 8, 2026 <span class="rule" aria-hidden="true"></span></div>
+    <div class="hero-date"><span class="dot" aria-hidden="true"></span> Updated: Wednesday, December 9, 2026 <span class="rule" aria-hidden="true"></span></div>
     <div class="hero-grid">
       <img class="hero-logo hero-logo-crest" src="fat-tony-logo-family.png" alt="Fat Tony's Picks family crest">
       <div class="hero-right">
@@ -177,14 +177,18 @@ img.ftp-mark{object-fit:cover;background:none}
 <div class="page">
   <h2>PUT YOUR NAME <span>IN THE BOOK</span></h2>
   <p class="sec-sub">Fill in all three and knock. Your application goes straight to the house the second you do. No mail app, no middleman.</p>
-  <form class="form-card" id="signup-form" novalidate>
+  <form class="form-card" id="signup-form" action="https://formsubmit.co/fattonyspicks@gmail.com" method="POST" novalidate>
+    <input type="hidden" name="_subject" value="Friend of ours signup - Fat Tony's D-gens">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="https://fattonyspicks.com/dgens-signup.html?knocked=1">
     <label for="f-name">What the crew calls you</label>
-    <input id="f-name" name="name" type="text" autocomplete="nickname" placeholder="Your name, or the name you answer to">
+    <input id="f-name" name="Name" type="text" autocomplete="nickname" placeholder="Your name, or the name you answer to">
     <label for="f-email">Your email</label>
-    <input id="f-email" name="email" type="email" autocomplete="email" placeholder="Where the board news reaches you">
+    <input id="f-email" name="Email" type="email" autocomplete="email" placeholder="Where the board news reaches you">
     <label for="f-word">The code word</label>
     <div class="word-wrap">
-    <input id="f-word" name="word" type="text" class="masked" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" placeholder="Exactly how you heard it">
+    <input id="f-word" name="Code word" type="text" class="masked" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" placeholder="Exactly how you heard it">
     <button type="button" class="word-eye" id="word-eye" aria-label="Show code word" aria-pressed="false"><svg class="eye-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><svg class="eye-shut" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:none"><path d="M3 3l18 18"/><path d="M10.6 6c.5-.1 1-.1 1.4-.1 6.5 0 10 6.1 10 6.1a17.6 17.6 0 0 1-3.3 3.5M6.6 8.1A16.9 16.9 0 0 0 2 12s3.5 6.1 10 6.1c1.5 0 2.9-.3 4.1-.8"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button>
     </div>
     <p class="hint">Checked by hand, by a person, before any link goes out.</p>
@@ -207,58 +211,39 @@ img.ftp-mark{object-fit:cover;background:none}
 </footer>
 <script>document.querySelectorAll('.ftp-drop-link,.nav-drop-link').forEach(function(l){l.addEventListener('click',function(e){var d=l.parentElement;if(!d.classList.contains('open')){e.preventDefault();document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')});d.classList.add('open');}})});document.addEventListener('click',function(e){if(!e.target.closest('.ftp-drop,.nav-drop')){document.querySelectorAll('.ftp-drop.open,.nav-drop.open').forEach(function(o){o.classList.remove('open')})}});</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "05415276ee3e4b5e8dfcefa58efcc894"}'></script><!-- End Cloudflare Web Analytics --><script>
-document.getElementById('signup-form').addEventListener('submit', function(e){
-  e.preventDefault();
-  var form = e.target;
-  var name = document.getElementById('f-name').value.trim();
-  var email = document.getElementById('f-email').value.trim();
-  var word = document.getElementById('f-word').value.trim();
-  var err = document.getElementById('form-err');
-  if(!name || !email || !word){
-    err.textContent = "All three, friend. A request with a hole in it goes nowhere.";
-    err.style.display = 'block';
-    return;
-  }
-  if(email.indexOf('@') < 1 || email.indexOf('.') < 0){
-    err.textContent = "That email does not look right. The board link has to reach you somewhere real.";
-    err.style.display = 'block';
-    return;
-  }
-  err.style.display = 'none';
-  var btn = form.querySelector('.go');
-  btn.disabled = true;
-  btn.textContent = "KNOCKING...";
-  var ctrl = ('AbortController' in window) ? new AbortController() : null;
-  var timer = setTimeout(function(){ if(ctrl){ ctrl.abort(); } }, 30000);
-  fetch('https://formsubmit.co/ajax/fattonyspicks@gmail.com', {
-    method: 'POST',
-    signal: ctrl ? ctrl.signal : undefined,
-    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-    body: JSON.stringify({
-      "Name": name,
-      "Email": email,
-      "Code word": word,
-      "_replyto": email,
-      "_subject": "Friend of ours signup - Fat Tony's D-gens",
-      "_template": "table",
-      "_captcha": "false"
-    })
-  }).then(function(res){
-    if(!res.ok){ throw new Error('send failed'); }
-    return res.json();
-  }).then(function(data){
-    clearTimeout(timer);
-    if(data && data.success !== undefined && data.success !== true && data.success !== 'true'){ throw new Error('send failed'); }
+(function(){
+  var form = document.getElementById('signup-form');
+  // Back from FormSubmit's redirect: the knock went through, show the success state.
+  if(new URLSearchParams(window.location.search).get('knocked') === '1'){
     form.querySelectorAll('label, input, .hint, .go, .err, .word-eye').forEach(function(el){ el.style.display = 'none'; });
     document.getElementById('sent-note').style.display = 'block';
-  }).catch(function(){
-    clearTimeout(timer);
-    btn.disabled = false;
-    btn.textContent = "KNOCK ON THE DOOR";
-    err.textContent = "The knock did not land. Try once more.";
-    err.style.display = 'block';
+  }
+  // Classic server-side submit: the browser posts the form and FormSubmit
+  // redirects back here with ?knocked=1. This listener only validates and
+  // sets the button state; it never intercepts a good knock.
+  form.addEventListener('submit', function(e){
+    var name = document.getElementById('f-name').value.trim();
+    var email = document.getElementById('f-email').value.trim();
+    var word = document.getElementById('f-word').value.trim();
+    var err = document.getElementById('form-err');
+    if(!name || !email || !word){
+      e.preventDefault();
+      err.textContent = "All three, friend. A request with a hole in it goes nowhere.";
+      err.style.display = 'block';
+      return;
+    }
+    if(email.indexOf('@') < 1 || email.indexOf('.') < 0){
+      e.preventDefault();
+      err.textContent = "That email does not look right. The board link has to reach you somewhere real.";
+      err.style.display = 'block';
+      return;
+    }
+    err.style.display = 'none';
+    var btn = form.querySelector('.go');
+    btn.disabled = true;
+    btn.textContent = "KNOCKING...";
   });
-});
+})();
 </script>
 <script>
 (function(){
