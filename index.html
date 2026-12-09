@@ -79,12 +79,12 @@
 
       /* strong picks — contained section, one compact line per pick */
       .strong-list{display:grid;grid-template-columns:1fr;gap:8px}
-      .strong-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;padding:6px 9px;box-shadow:var(--shadow);text-decoration:none;line-height:1.25;min-height:0;overflow:hidden}
+      .strong-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;padding:6px 9px;box-shadow:var(--shadow);text-decoration:none;line-height:1.25;min-height:0;overflow:hidden}
       .strong-row:hover{border-color:var(--line-strong)}
       .strong-row.no-pick{border-left-color:var(--line-strong);color:var(--muted);font-size:13.5px;font-weight:600}
       .strong-row .rank{font-family:"Barlow Condensed",sans-serif;font-size:17px;font-weight:700;color:var(--gold);width:13px;text-align:center;flex-shrink:0;line-height:1}
-      .strong-row .pick{display:block;flex:0 1 auto;min-width:0;overflow:hidden}
-      .strong-row .pick b{display:block;font-size:13.5px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .strong-row .pick{display:block;flex:0 1 auto;min-width:0;overflow:visible}
+      .strong-row .pick b{display:block;font-size:13.5px;line-height:1.25;white-space:normal;overflow:visible;text-overflow:clip}
       .strong-row .sport{font-size:10.5px;color:var(--muted);white-space:nowrap;flex-shrink:0}
       .strong-row .sport::before{content:"·";margin-right:6px;color:var(--line-strong)}
       .strong-row .prob{font-size:10.5px;color:var(--ink);font-weight:700;white-space:nowrap;flex-shrink:0}
@@ -98,7 +98,7 @@
         .strong-row{gap:5px;padding:6px 8px}
         .strong-row .rank{font-size:15px;width:11px}
         .strong-row .pick b{font-size:12.5px;letter-spacing:-.02em}
-        .strong-row .pick .pick-team{display:none}
+        .strong-row .pick .pick-team{display:block}
         .strong-row .sport{font-size:10px}
         .strong-row .sport::before{margin-right:4px}
         .strong-row .prob{font-size:10px}
