@@ -37,7 +37,7 @@ article.pick{background:var(--surface);border:1px solid var(--line);border-radiu
 .badges{display:flex;gap:6px;flex-wrap:wrap}
 .badge.unit{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
 .head-right{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
-.dive-btn{display:inline-block;background:#c9a227;color:#101114;font-weight:700;font-size:11px;letter-spacing:.3px;line-height:1.25;padding:4px 11px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.dive-btn{display:inline-block;background:#c9a227;color:#101114;font-weight:700;font-size:11px;letter-spacing:.3px;line-height:1.25;padding:4px 11px;border-radius:999px;text-decoration:none;white-space:nowrap}.dive-btn.closed{background:#33343a;color:#a3a093;pointer-events:none;cursor:default}
 .dive-btn:hover{background:#e8bc3a}
 .books{padding:12px 16px 2px}
 .books-label{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:7px;font-weight:700}
@@ -159,14 +159,14 @@ body{padding-bottom:78px}
       <a class="game-link" href="college-football.html#game-south-alabama-at-fresno-state">View game card &rarr;</a>
     </article>
     <article class="pick">
-      <div class="pick-top"><div><div class="pick-name">Tulsa −7 <span class='spread'>vs Kennesaw State</span></div><div class="pick-game">Salute to Veterans Bowl · Tue, Dec 15 · 4:30 PM CST</div></div><div class="head-right"><div class="badges"><span class="badge strong">Strong</span><span class="badge unit">High confidence</span></div><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#cfb02">GET THE DIVE — $10</a></div></div>
+      <div class="pick-top"><div><div class="pick-name">Tulsa −7 <span class='spread'>vs Kennesaw State</span></div><div class="pick-game">Salute to Veterans Bowl · Tue, Dec 15 · 4:30 PM CST</div></div><div class="head-right"><div class="badges"><span class="badge strong">Strong</span><span class="badge unit">High confidence</span></div><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-15T16:30:00-06:00">GET THE DIVE — $10</a></div></div>
       <div class="books"><div class="books-label">Best price</div><div class="bookrow"><span class="bk">BetMGM −108 ★</span></div></div>
       <div class="mynum"><div class="cell"><span class="k">My Number</span><span class="v">Tulsa −10.1</span></div><div class="cell"><span class="k">Market</span><span class="v">Tulsa −7</span></div><div class="cell"><span class="k">Edge</span><span class="v edge">7.6 pts</span></div><div class="cell"><span class="k">Cover Prob</span><span class="v">57.6%</span></div><div class="cell"><span class="k">EV</span><span class="v">+$0.14</span></div></div>
       <div class="why"><h3>Why it&rsquo;s Strong</h3><ul><li>The two models are nearly identical here — SP+ Tulsa &minus;10.0, FPI &minus;10.1 — the tightest agreement on the board, well clear of the market&rsquo;s &minus;7.</li></ul></div>
       <a class="game-link" href="college-football.html#game-tulsa-at-kennesaw-state">View game card &rarr;</a>
     </article>
     <article class="pick">
-      <div class="pick-top"><div><div class="pick-name">Indiana +1.5 <span class='spread'>vs BYU</span></div><div class="pick-game">College Football Playoff First Round · Fri, Dec 18 · 7:00 PM CST</div></div><div class="head-right"><div class="badges"><span class="badge strong">Strong</span><span class="badge unit">High confidence</span></div><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html#cfb07">GET THE DIVE — $10</a></div></div>
+      <div class="pick-top"><div><div class="pick-name">Indiana +1.5 <span class='spread'>vs BYU</span></div><div class="pick-game">College Football Playoff First Round · Fri, Dec 18 · 7:00 PM CST</div></div><div class="head-right"><div class="badges"><span class="badge strong">Strong</span><span class="badge unit">High confidence</span></div><a class="dive-btn" href="https://fattonyspicks.com/deep-dive.html" data-kickoff="2026-12-18T19:00:00-06:00">GET THE DIVE — $10</a></div></div>
       <div class="books"><div class="books-label">Best price</div><div class="bookrow"><span class="bk">FanDuel −105 ★</span></div></div>
       <div class="mynum"><div class="cell"><span class="k">My Number</span><span class="v">Indiana −0.9</span></div><div class="cell"><span class="k">Market</span><span class="v">BYU −1.5</span></div><div class="cell"><span class="k">Edge</span><span class="v edge">8.0 pts</span></div><div class="cell"><span class="k">Cover Prob</span><span class="v">56.9%</span></div><div class="cell"><span class="k">EV</span><span class="v">+$0.11</span></div></div>
       <div class="why"><h3>Why it&rsquo;s Strong</h3><ul><li>The market flipped toward BYU, but the two-model blend still makes Indiana the favorite: SP+ makes it BYU &minus;0.1 and FPI makes it Indiana &minus;1.8, and both components price Indiana +1.5 as value.</li></ul></div>
@@ -296,6 +296,24 @@ document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mo
 </div>
 <script>
 (function(){var a=document.querySelector('.ftp-back');if(!a)return;a.addEventListener('click',function(e){try{if(document.referrer&&new URL(document.referrer).origin===window.location.origin&&window.history.length>1){e.preventDefault();window.history.back();}}catch(err){}});})();
+</script>
+
+<script>
+/* DIVE PILL CUTOFF (2026-12-08): grey out a game card's GET THE DIVE pill once orders close, 1 hour before kickoff. Runs on load and every 60 seconds; closed pills lose their link and turn muted grey. */
+(function(){
+  function divePillCutoff(){
+    var now = Date.now();
+    document.querySelectorAll('a.dive-btn[data-kickoff]').forEach(function(p){
+      var k = Date.parse(p.getAttribute('data-kickoff'));
+      if(!isNaN(k) && now >= k - 3600000){
+        p.classList.add('closed');
+        p.removeAttribute('href');
+      }
+    });
+  }
+  divePillCutoff();
+  setInterval(divePillCutoff, 60000);
+})();
 </script>
 </body>
 </html>
