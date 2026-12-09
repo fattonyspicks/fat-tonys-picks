@@ -587,8 +587,9 @@ img.ftp-mark{object-fit:cover;background:none}
 
 <div class="pickbar" id="pickbar">
   <div class="pickbar-in">
-    <div class="pb-status" id="pbStatus">Tap <b>PICK</b> on any game below to build a Pick 6 or a Pick 15.</div>
+    <div class="pb-status" id="pbStatus"></div>
     <div class="pb-btns">
+      <a class="pb-btn gold" id="pbJump" href="#games">PICK THE GAMES</a>
       <a class="pb-btn" id="pbCheckout" href="#" hidden>CHECKOUT</a>
     </div>
   </div>
@@ -616,6 +617,7 @@ img.ftp-mark{object-fit:cover;background:none}
   var note = document.getElementById('pbNote');
   var bar = document.getElementById('pickbar');
   var checkoutBtn = document.getElementById('pbCheckout');
+  var jumpBtn = document.getElementById('pbJump');
   var noteTimer = null;
 
   function codesInOrder() {
@@ -657,9 +659,10 @@ img.ftp-mark{object-fit:cover;background:none}
     // ONE DOOR (2026-12-08): the bar carries a single checkout button whose
     // identity follows the pick count. One pick makes it the single dive;
     // a full Pick 6 or Pick 15 build arms its own checkout; anything in
-    // between sleeps and says what is being built. At zero picks there is
-    // no button, only the status line. The Sport Bundles door left the bar:
-    // the bundles live as cards on the page.
+    // between sleeps and says what is being built. At zero picks the
+    // checkout hides and the bar carries one live door instead: PICK THE
+    // GAMES, which jumps to the list (2026-12-08). The Sport Bundles door
+    // left the bar: the bundles live as cards on the page.
     var coArmed = false, coHref = '#games', coLabel = '';
     if (n === 1) {
       coArmed = true;
@@ -681,19 +684,20 @@ img.ftp-mark{object-fit:cover;background:none}
       coLabel = 'PICK 6 \u2014 $30 \u00b7 ' + n + ' OF 6';
     }
     checkoutBtn.hidden = (n === 0);
+    jumpBtn.hidden = (n !== 0);
     checkoutBtn.setAttribute('href', coHref);
     checkoutBtn.classList.toggle('ready', coArmed);
     checkoutBtn.textContent = coLabel;
     if (mode === 'p15') {
       if (n === 0) {
-        status.innerHTML = 'Tap <b>PICK</b> on any game below to build a Pick 15, or pick just one game for a single dive.';
+        status.innerHTML = '';
       } else if (n < 15) {
         status.innerHTML = '<b>Pick 15:</b> ' + n + ' of 15 picked \u2014 pick ' + (15 - n) + ' more.';
       } else {
         status.innerHTML = '<b>Pick 15 ready</b> \u2014 15 games picked. They ride along to checkout automatically.';
       }
     } else if (n === 0) {
-      status.innerHTML = 'Tap <b>PICK</b> on any game below to build a Pick 6, or pick just one game for a single dive.';
+      status.innerHTML = '';
     } else if (n < 6) {
       status.innerHTML = '<b>Pick 6:</b> ' + n + ' of 6 picked \u2014 pick ' + (6 - n) + ' more.';
     } else if (n === 6) {
@@ -786,6 +790,14 @@ img.ftp-mark{object-fit:cover;background:none}
     setPick(target, true);
     updateBar();
   })();
+
+  // PICK THE GAMES (2026-12-08): at zero picks the bar's one live door jumps
+  // to the games list instead of lecturing. The plain #games anchor is
+  // underneath, so the jump still lands with scripts off.
+  jumpBtn.addEventListener('click', function (e) {
+    var t = document.getElementById('games');
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
 
   applyCutoffs();
   setInterval(applyCutoffs, 60000);
