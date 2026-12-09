@@ -309,7 +309,7 @@ img.ftp-mark{object-fit:cover;background:none}
   </div>
 
   <h2 id="games">Games in line</h2>
-  <p class="pickhint">Tap <b>+ PICK</b> on games to build a Pick 6 or a Pick 15, or hit <b>GET THE DIVE &mdash; $10</b> on any row to grab just that game.</p>
+  <p class="pickhint">Tap <b>+ PICK</b> on games to build a dive: one game for $10, a Pick 6 for $30, a Pick 15 for $50. The bar at the bottom checks you out.</p>
   <div class="filterbar" id="filterbar" aria-label="Filter games by sport">
     <button class="fbtn active" type="button" data-filter="all">All</button>
     <button class="fbtn" type="button" data-filter="nfl">NFL</button>
@@ -638,14 +638,14 @@ img.ftp-mark{object-fit:cover;background:none}
     }
     if (mode === 'p15') {
       if (n === 0) {
-        status.innerHTML = 'Tap <b>PICK</b> on any game below to build a Pick 15 \u2014 or grab a single dive from any row.';
+        status.innerHTML = 'Tap <b>PICK</b> on any game below to build a Pick 15, or pick just one game for a single dive.';
       } else if (n < 15) {
         status.innerHTML = '<b>Pick 15:</b> ' + n + ' of 15 picked \u2014 pick ' + (15 - n) + ' more.';
       } else {
         status.innerHTML = '<b>Pick 15 ready</b> \u2014 15 games picked. They ride along to checkout automatically.';
       }
     } else if (n === 0) {
-      status.innerHTML = 'Tap <b>PICK</b> on any game below to build a Pick 6 \u2014 or grab a single dive from any row.';
+      status.innerHTML = 'Tap <b>PICK</b> on any game below to build a Pick 6, or pick just one game for a single dive.';
     } else if (n < 6) {
       status.innerHTML = '<b>Pick 6:</b> ' + n + ' of 6 picked \u2014 pick ' + (6 - n) + ' more.';
     } else if (n === 6) {
