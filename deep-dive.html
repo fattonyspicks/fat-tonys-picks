@@ -39,6 +39,16 @@
   .sub b { color:#f0efe9; }
   .sample-line { margin-top:12px; font-size:16px; color:#d8d5cb; }
   .sample-line a { color:#e8bc3a; font-weight:700; }
+  .freedoor { display:flex; align-items:center; gap:18px; margin-top:24px; padding:16px 20px; border:1.5px solid #c9a227; border-radius:12px; background:rgba(201,162,39,.05); }
+  .freedoor .fd-text { flex:1; font-size:19px; line-height:1.4; color:#d8d5cb; }
+  .freedoor .fd-text b { color:#f0efe9; }
+  .freedoor .fd-btn { flex:none; display:inline-block; background:transparent; border:1.5px solid #c9a227; color:#e8bc3a; font-weight:700; font-size:15px; letter-spacing:.5px; padding:12px 22px; border-radius:8px; text-decoration:none; text-align:center; transition:background-color .18s ease, color .18s ease; }
+  .freedoor .fd-btn:hover { background:#c9a227; color:#101114; }
+  @media (max-width:700px) {
+    .freedoor { flex-direction:column; align-items:stretch; gap:12px; margin-top:18px; padding:14px 16px; }
+    .freedoor .fd-text { font-size:17px; text-align:center; }
+    .freedoor .fd-btn { font-size:14px; padding:11px 0; }
+  }
   .prices { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:24px auto 0; max-width:none; }
   .pcard { background:#1a1b1f; border:1px solid #2c2d33; border-radius:12px; padding:16px 14px; display:flex; flex-direction:column; min-width:0; transition:border-color .18s ease, background-color .18s ease, color .18s ease; }
   .pcard:hover { border-color:#c9a227; background:#c9a227; color:#101114; }
@@ -234,7 +244,6 @@ img.ftp-mark{object-fit:cover;background:none}
         <div class="kicker">PAID RESEARCH &middot; PER GAME</div>
         <h1>The <em>Deep Dive</em></h1>
         <p class="lede">Each game, taken apart. Every prop for both teams at verified prices across five books, and <b>Fat Tony's Cut</b> on top. The full data pack, every time. <b>We never short you on data.</b> This is arbitrage hunting, the find-the-gap kind.</p>
-        <p class="sample-line">Want to see one first? <a href="deep-dive-sample.html">Read a full sample dive &mdash; free.</a></p>
       </div>
     </div>
   </div>
@@ -247,6 +256,11 @@ img.ftp-mark{object-fit:cover;background:none}
   
   
   
+
+  <div class="freedoor">
+    <p class="fd-text">New here? <b>Read a full Deep Dive first.</b> On the house.</p>
+    <a class="fd-btn" href="deep-dive-sample.html">READ THE SAMPLE &mdash; FREE</a>
+  </div>
 
   <div class="prices" id="bundles">
     <div class="pcard">
