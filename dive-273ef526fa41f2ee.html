@@ -54,11 +54,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -210,9 +211,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>The prices exist. The edge still does not print &mdash; the afternoon re-check changed nothing: Basketora's fresh update left this game's projection unchanged, so the one fact that moves this game, Don&#269;i&#263;'s absence, still cannot be verified inside the models' numbers. This house does not claim an edge it cannot verify. The 6 PM pass owns the final look.</p>
-      <p><span class="tag nobet">Spread &middot; Below the bar</span> &nbsp;<b>Spread &mdash; at face value, My Number (Lakers &minus;7.8) against the market (&minus;6.5) would make Utah +6.5 a 1.3-point edge: inside the no-edge band anyway. But the number itself cannot be trusted as a Don&#269;i&#263;-less number &mdash; DRatings predates the ruling entirely, and whether Basketora's number prices his absence cannot be verified from the published page. No spread edge is claimed. Spread verdict: Below the bar.</b></p>
-      <p><span class="tag nobet">Total &middot; Below the bar</span> &nbsp;<b>Total &mdash; at face value, My Total (225.5) against the market (222.5) would be a 3.0-point Over edge. It is NOT published as a pick: the model side of it is unverifiable against the one fact that moves this game, and Basketora's afternoon update &mdash; which left the projection unchanged &mdash; does not resolve the question. Total verdict: Below the bar.</b></p>
-      <p><span class="tag nobet">Moneyline &middot; Below the bar</span> &nbsp;<b>Moneyline &mdash; My Number gives the Lakers about a 76% win chance, with the same caveat: it is a midpoint of numbers that cannot be verified as pricing Don&#269;i&#263;'s absence. No moneyline pick is published. Moneyline verdict: Below the bar.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>at face value, My Number (Lakers &minus;7.8) against the market (&minus;6.5) would make Utah +6.5 a 1.3-point edge: inside the no-edge band anyway. But the number itself cannot be trusted as a Don&#269;i&#263;-less number &mdash; DRatings predates the ruling entirely, and whether Basketora's number prices his absence cannot be verified from the published page. No spread edge is claimed. Spread verdict: Below the bar.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>at face value, My Total (225.5) against the market (222.5) would be a 3.0-point Over edge. It is NOT published as a pick: the model side of it is unverifiable against the one fact that moves this game, and Basketora's afternoon update &mdash; which left the projection unchanged &mdash; does not resolve the question. Total verdict: Below the bar.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number gives the Lakers about a 76% win chance, with the same caveat: it is a midpoint of numbers that cannot be verified as pricing Don&#269;i&#263;'s absence. No moneyline pick is published. Moneyline verdict: Below the bar.</b></p>
     </div>
     <div class="card">
       <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
