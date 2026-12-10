@@ -335,6 +335,8 @@
 .strong-row.preview{border-color:rgba(201,162,39,.55)}
 .tag.st-preview{background:transparent;color:#e8bc3a;border:1px solid #c9a227}
 .openbtn{flex-shrink:0;margin-left:6px;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:12px;letter-spacing:1px;color:#141414;background:linear-gradient(180deg,#e8bc3a,#c9a227);border:1px solid #8a6d14;border-radius:999px;padding:3px 12px;white-space:nowrap}
+/* OPEN pill slot (2026-12-10): a pill row's first meta line always takes its own flex line, so the OPEN pill always lands in the same slot, right after the "Final posts" meta line — never positioned by text wrapping. */
+.strong-row:has(> .openbtn) .sport:nth-of-type(2),.strong-row.preview .sport:nth-of-type(2){flex:0 0 100%}
 </style>
 <div class="sec-head"><h2>All College Basketball Games</h2><span class="rule" aria-hidden="true"></span></div>
 <div class="strong-list games-list">
