@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<link rel="apple-touch-icon" href="fat-tony-logo-family.png">
+<meta name="apple-mobile-web-app-title" content="Fat Tony's Family">
+<title>Fat Tony's Picks — The Deep Dive: Southeastern Louisiana at California</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 420mm 6500mm; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #101114; }
+  body { font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; font-size: 16px; line-height: 1.45; position: relative; }
+  .wm { position: fixed; inset: -60%; z-index: 0; pointer-events: none;
+        background-image: url('logo.png');
+        background-repeat: repeat; background-size: 300px 300px;
+        opacity: 0.075; transform: rotate(-24deg); }
+  .page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 28px 30px 40px; }
+  h1, h2, h3, .cond { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+  .sample-banner { background: linear-gradient(180deg, #e8bc3a, #c9a227); color: #141414; border-radius: 10px;
+                   padding: 16px 20px; font-weight: 700; font-size: 19px; line-height: 1.4; margin-bottom: 22px;
+                   border: 2px solid #8a6d14; }
+  .sample-banner .sb-title { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1.5px; display: block; margin-bottom: 4px; }
+  header.brand { display: flex; align-items: center; gap: 22px; border-bottom: 3px solid #c9a227; padding-bottom: 18px; margin-bottom: 8px; }
+  header.brand img { width: 118px; height: 118px; }
+  .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 2px; }
+  .wordmark .wm-name { font-size: 44px; color: #e8bc3a; line-height: 1; }
+  .wordmark .wm-sub { font-size: 23px; color: #e8e6df; letter-spacing: 4px; margin-top: 4px; }
+  .wordmark .wm-url { font-size: 16px; color: #9b978a; letter-spacing: 1px; margin-top: 3px; font-family: 'Barlow', sans-serif; font-weight: 600; }
+  section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #c9a227; padding-bottom: 6px; margin-bottom: 14px; }
+  .sec-head h2 { margin: 0; font-size: 31px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; text-transform: uppercase; }
+  .sec-head .sec-brand { font-size: 13px; color: #9b978a; font-weight: 600; letter-spacing: 1px; white-space: nowrap; }
+  .card { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card.gold-edge { border: 1.5px solid #c9a227; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 4px; }
+  th { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; letter-spacing: .6px; text-align: left; color: #c9a227; border-bottom: 2px solid #3a3b42; padding: 7px 8px; text-transform: uppercase; }
+  td { padding: 8px; border-bottom: 1px solid #26272c; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .best { color: #7dd87d; font-weight: 700; }
+  .muted { color: #9b978a; }
+  .small { font-size: 16px; }
+  .tag { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1px; padding: 2px 10px; border-radius: 20px; font-size: 16px; }
+  .tag.nobet { background: #1b1e23; color: #a3a093; border: 1px solid #3a3b42; }
+  .tag.angle { background: #233a24; color: #8fe08f; border: 1px solid #3f7a3f; }
+  .matchup .teams { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 1px; line-height: 1.05; }
+  .matchup .teams .at { color: #c9a227; font-size: 28px; vertical-align: middle; margin: 0 8px; }
+  .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
+  .cover-flex { display: flex; gap: 20px; align-items: center; }
+  .cover-flex img { width: 170px; height: 170px; flex: none; }
+  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+  .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+  .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
+  .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
+  .read p { margin: 8px 0; }
+  .read b, .card b.gold { color: #e8bc3a; }
+  .takeaway { background: linear-gradient(180deg, rgba(201,162,39,.24), rgba(201,162,39,.09)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 14px 18px; margin-top: 14px; font-size: 19px; line-height: 1.5; }
+  .takeaway .tk-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .legend { border: 1.5px solid #c9a227; background: #17181c; border-radius: 10px; padding: 12px 16px; margin-bottom: 12px; font-size: 16px; line-height: 1.5; }
+  .legend .lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
+  .top3 { border: 1px solid #2c2d33; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
+  .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
+  .tp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #26272c; align-items: center; }
+  .tp-row:last-child { border-bottom: none; }
+  .tp-rank { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; color: #e8bc3a; min-width: 32px; }
+  .tp-main { flex: 1; font-size: 19px; }
+  .tp-main b { color: #fff; }
+  .rankline { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9b978a; margin: 0 0 8px; }
+  .ftread { font-size: 16px; line-height: 1.5; margin: 0 0 10px; }
+  .ftread b { color: #e8bc3a; }
+  .toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.6px; color: #9b978a; font-size: 13px; font-weight: 700; display: block; }
+  .toc { display: grid; grid-auto-flow: column; column-gap: 20px; margin-top: 5px; }
+  .toc.n10 { grid-template-rows: repeat(5, auto); }
+  .toc.n6 { grid-template-rows: repeat(3, auto); }
+  .toc a { color: #f0efe9; text-decoration: none; display: flex; align-items: center; gap: 7px; min-height: 31px; padding: 2px 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .6px; font-size: 15px; }
+  .toc a .tn { color: #e8bc3a; font-weight: 700; min-width: 17px; }
+  .navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 10px 16px 8px; }
+  section[id] { scroll-margin-top: 54px; }
+  .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
+               background: #0c0d0f; border-bottom: 2px solid #c9a227;
+               display: flex; align-items: stretch; gap: 6px;
+               font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1.2px;
+               line-height: 1.15; }
+  .gamestrip .gs-back { display: flex; align-items: center; flex: none; color: #e8bc3a;
+               text-decoration: none; font-size: 16px; letter-spacing: 1.5px;
+               padding: 10px 14px 10px 12px; border-right: 1px solid #2c2d33; }
+  .gamestrip .gs-back:hover, .gamestrip .gs-back:active { color: #ffd94d; }
+  .gamestrip .gs-line { display: flex; align-items: center; flex: 1; min-width: 0;
+               white-space: nowrap; overflow: hidden; padding: 9px 0; }
+  .gamestrip .gs-match { color: #e8bc3a; font-size: 19px; text-transform: uppercase; }
+  .gamestrip .gs-match .at { color: #c9a227; font-size: 16px; margin: 0 6px; }
+  .gamestrip .gs-when { color: #9b978a; font-size: 16px; letter-spacing: 1px; }
+  @media (max-width: 760px) { .gamestrip .gs-when { display: none; } }
+  .gamenight { border-top: 1px solid #2c2d33; margin-top: 14px; padding-top: 12px; }
+  .gamenight .gn-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 5px; }
+  .gamenight p { margin: 3px 0; font-size: 16px; }
+  .gamenight .gn-market { margin-top: 9px; color: #c9c6ba; font-weight: 600; }
+  .betweenus { background: linear-gradient(180deg, rgba(201,162,39,.22), rgba(201,162,39,.08)); border: 1.5px solid #c9a227; border-radius: 10px; padding: 13px 17px; margin-top: 12px; font-size: 16px; line-height: 1.5; color: #e8e6df; }
+  .betweenus .bu-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 4px; }
+  .betweenus p { margin: 0; }
+  .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
+  .leak .prepared { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; letter-spacing: 1px; color: #e8bc3a; border-top: 1px dashed #c9a227; padding-top: 8px; margin-top: 10px; }
+  .leak p { margin: 6px 0; font-size: 19px; }
+  .footer { margin-top: 26px; border-top: 2px solid #c9a227; padding-top: 14px; color: #9b978a; font-size: 16px; line-height: 1.5; }
+  .footer b { color: #e8bc3a; }
+  @media (max-width: 640px) {
+    .page { padding: 18px 14px 30px; }
+    .gamestrip { margin: 14px -14px 0; padding: 0 10px 0 2px; letter-spacing: .6px; }
+    .gamestrip .gs-back { font-size: 16px; letter-spacing: 1px; padding: 10px; }
+    .gamestrip .gs-line { padding: 8px 0; }
+    .gamestrip .gs-match { font-size: 16px; }
+    .matchup .teams { font-size: 34px; }
+    .cover-flex { flex-direction: column; text-align: center; }
+    table { font-size: 16px; }
+    th { font-size: 16px; }
+    .sec-head h2 { font-size: 23px; }
+    .sec-head .sec-brand { display: none; }
+    table { display: block; margin: 10px 0 6px; }
+    table tbody { display: block; }
+    table tr.hrow { display: none; }
+    table tr { display: block; background: #121317; border: 1px solid #2c2d33; border-radius: 10px; padding: 10px 14px 6px; margin-bottom: 12px; }
+    table tr.mynum-row { border: 1.5px solid #c9a227; }
+    table td { display: block; text-align: left; border-bottom: 1px solid #26272c; padding: 7px 0 8px; }
+    table td.num { text-align: left; }
+    table tr td:last-child { border-bottom: none; }
+    table td::before { content: attr(data-label); display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #9b978a; margin-bottom: 2px; }
+    table td:first-child { font-size: 16px; }
+    table td:first-child::before { color: #c9a227; }
+  }
+</style>
+</head>
+<body>
+<div class="wm"></div>
+<div class="page">
+
+  <div class="sample-banner">
+    <span class="sb-title">REVIEW COPY &mdash; PRE-BUILD</span>
+    The full data pack for this game, built the way every paid dive is built: every number verified, or it doesn't print. Built Wednesday night, Dec 9, from the public board's verified prices (as of 7:31 PM CST). The final refresh lands Thursday before tip, and this same link updates in place.
+  </div>
+
+  <header class="brand">
+    <img src="fat-tony-logo-family.png" alt="Fat Tony's Picks logo">
+    <div class="wordmark">
+      <div class="wm-name">FAT TONY'S PICKS</div>
+      <div class="wm-sub">THE DEEP DIVE</div>
+      <div class="wm-url">fattonyspicks.com</div>
+    </div>
+  </header>
+
+  <section style="margin-top:22px;">
+    <div class="navbar">
+      <span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span>
+      <div class="toc n6">
+        <a href="#sec-cover"><span class="tn">1</span>Cover Card</a>
+        <a href="#sec-cut"><span class="tn">2</span>Fat Tony's Cut</a>
+        <a href="#sec-lines"><span class="tn">3</span>Game Lines</a>
+        <a href="#sec-props"><span class="tn">4</span>Player Props</a>
+        <a href="#sec-totals"><span class="tn">5</span>Team Totals</a>
+        <a href="#sec-personnel"><span class="tn">6</span>Personnel &amp; Usage</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="gamestrip"><span class="gs-line"><span class="gs-match">SOUTHEASTERN LOUISIANA LIONS <span class="at">AT</span> CALIFORNIA GOLDEN BEARS</span><span class="gs-when"> &middot; THU DEC 10 &middot; 9:00 PM CST</span></span></div>
+
+
+  <!-- ============ 1. COVER CARD ============ -->
+  <section id="sec-cover">
+    <div class="sec-head"><h2>1 &middot; Cover Card</h2></div>
+    <div class="card gold-edge">
+      <div class="cover-flex">
+        <img src="logo.png" alt="Fat Tony's Picks">
+        <div style="flex:1;">
+          <div class="matchup">
+            <div class="teams">SOUTHEASTERN LOUISIANA <span class="at">AT</span> CALIFORNIA</div>
+            <div class="meta">Thursday, December 10, 2026 &middot; Tip 9:00 PM CST (12:00 AM ET) &middot; Haas Pavilion, Berkeley, CA &middot; ACC Network Extra</div>
+          </div>
+          <div class="mynum">
+            <div class="box"><div class="lbl">My Number &mdash; Spread</div><div class="val">California −19.3</div><div class="mkt">Market: California −19.5 at all four verified books</div></div><div class="box"><div class="lbl">My Number &mdash; Total</div><div class="val">143.5</div><div class="mkt">Market: 143.5 at all four verified books</div></div><div class="box"><div class="lbl">California Win Probability</div><div class="val">95%</div><div class="mkt">From My Number, as published on tonight's board</div></div><div class="box"><div class="lbl">Board Verdict</div><div class="val" style="font-size:26px;">Nothing cleared the bar</div></div>
+          </div>
+          <p class="mynum-read">Our number makes it California 81.4, Southeastern Louisiana 62.1 &mdash; California −19.3, total 143.5, and a 95% win probability for the Golden Bears. The market says −19.5 and 143.5. The cleanest no-pick on the slate.</p>
+          <div class="takeaway"><span class="tk-lbl">&#9733; KEY TAKEAWAY</span>
+            The cleanest no-pick on the slate: the models and the market are the same numbers on the spread and the total. California by 19 and change, a 143.5 total &mdash; both sides of the counter, same figures. Nothing to grade.</div>
+          
+          <p class="small muted" style="margin-top:10px;"><b>PRE-BUILD:</b> this page was built Wednesday, Dec 9, from the public board's verified numbers. Prices and availability get re-checked at the final refresh Thursday, before tip.</p>
+        </div>
+      </div>
+      <div class="gamenight">
+        <span class="gn-lbl">AVAILABILITY &mdash; THE REPORTS AS OF WEDNESDAY NIGHT</span>
+        <p><b>Southeastern Louisiana:</b> No player statuses were reported in the sources behind tonight&rsquo;s board.</p>
+        <p><b>California:</b> No player statuses were reported in the sources behind tonight&rsquo;s board.</p>
+        <p class="gn-market">Prices verified Wed Dec 9 at 7:31 PM CST: California −19.5 and a 143.5 total at DraftKings, FanDuel, bet365 and Caesars. BetMGM and Pinnacle were not verified in this run and no price from either is printed. ScoresAndOdds splits were not posted for this slate tonight.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 8px; font-size:23px; letter-spacing:1px; color:#e8bc3a;">THE BUILDING &mdash; HAAS PAVILION</h3>
+      <p style="margin:6px 0;">Haas Pavilion is California&rsquo;s on-campus home in Berkeley &mdash; a true road spot for Southeastern Louisiana, and a late local tip (6:00 PM Pacific) for a visiting team two time zones from home.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 2. FAT TONY'S CUT ============ -->
+  <section id="sec-cut">
+    <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
+    <div class="card gold-edge read">
+      <p>Fat Tony&rsquo;s Cut: every so often the panel, the house and the market all write down the same number. This is that game. California is a 19-to-20-point favorite by every measure retrieved, the total is 143.5 everywhere, and the only honest product is the agreement itself.</p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Spread &mdash; My Number is California −19.3; the market is −19.5 at all four verified books. Two-tenths of a point. Spread verdict: Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Total &mdash; My Number total is 143.5; the market total is 143.5 at all four verified books. Identical. Total verdict: Nothing cleared the bar.</b></p>
+      <p><span class="tag nobet">Nothing cleared the bar</span> &nbsp;<b>Moneyline &mdash; My Number gives California a 95% win probability; Southeastern Louisiana is +1400 to +1600 in the market. No graded edge. Moneyline verdict: Nothing cleared the bar.</b></p>
+      <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Model Picture &mdash; What the Published Models Say</p>
+      <p class="ftread">The blended My Number is <b>California −19.3</b> with a <b>143.5</b> total &mdash; and the market&rsquo;s numbers are <b>−19.5 and 143.5</b>. The models and the market are the same numbers on the spread and the total; there is no disagreement in this game to price.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 3. GAME LINES ============ -->
+  <section id="sec-lines">
+    <div class="sec-head"><h2>3 &middot; Game Lines &mdash; The Market, Honestly</h2></div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Book</th><th>Spread</th><th>Moneyline</th><th class="num">Total</th><th>Note</th></tr>
+        <tr style="background:rgba(201,162,39,.14);" class="mynum-row"><td data-label="Book"><b style="color:#e8bc3a;">MY NUMBER</b></td><td data-label="Spread"><b>California −19.3</b></td><td data-label="Moneyline">California Win Probability 95%</td><td class="num" data-label="Total"><b>143.5</b></td><td data-label="Note">As published on the Fat Tony's Picks college basketball board, Wed Dec 9</td></tr>
+        <tr><td data-label="Book"><b>DraftKings</b></td><td data-label="Spread">California −19.5 −110</td><td data-label="Moneyline"><span class="muted">Not on tonight&rsquo;s comparison</span></td><td class="num" data-label="Total">143.5</td><td data-label="Note">Verified Wed 7:31 PM CST</td></tr>
+        <tr><td data-label="Book"><b>FanDuel</b></td><td data-label="Spread">California −19.5 −110</td><td data-label="Moneyline">Southeastern Louisiana +1400 / California −4000</td><td class="num" data-label="Total">143.5</td><td data-label="Note">Verified Wed 7:31 PM CST</td></tr>
+        <tr><td data-label="Book"><b>bet365</b></td><td data-label="Spread">California −19.5 −110</td><td data-label="Moneyline">+1600 / −5000</td><td class="num" data-label="Total">143.5</td><td data-label="Note">Verified Wed 7:31 PM CST</td></tr>
+        <tr><td data-label="Book"><b>Caesars</b></td><td data-label="Spread">California −19.5 −110</td><td data-label="Moneyline"><span class="muted">Not on tonight&rsquo;s comparison</span></td><td class="num" data-label="Total">143.5</td><td data-label="Note">Verified Wed 7:31 PM CST</td></tr>
+        <tr><td data-label="Book"><b>BetMGM</b></td><td data-label="Spread"><span class="muted">Not verified</span></td><td data-label="Moneyline"><span class="muted">&mdash;</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not verified this run &mdash; no price printed</td></tr>
+        <tr><td data-label="Book"><b>Pinnacle (reference)</b></td><td data-label="Spread"><span class="muted">Not verified</span></td><td data-label="Moneyline"><span class="muted">&mdash;</span></td><td class="num" data-label="Total"><span class="muted">&mdash;</span></td><td data-label="Note">Not verified this run &mdash; no price printed</td></tr>
+      </table>
+      <p class="small muted">Prices as of Wed Dec 9, 7:31 PM CST, from the public board&rsquo;s per-book comparison. BetMGM and Pinnacle were not verified this run.</p>
+    </div>
+    <div class="card">
+      <h3 class="cond" style="margin:0 0 4px; font-size:23px; letter-spacing:1px; color:#e8bc3a;">PUBLIC BETTING SPLITS</h3>
+      <p style="margin:6px 0;">ScoresAndOdds splits were not posted for this slate on Wednesday night, so no split is printed. This house does not borrow a split from another game or another day; when the splits post, the final refresh prints them here.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 4. PLAYER PROPS ============ -->
+  <section id="sec-props">
+    <div class="sec-head"><h2>4 &middot; Player Props &mdash; Nothing Posted to Price Against Yet</h2></div>
+    <div class="legend"><span class="lg-lbl">HOW TO READ THIS SECTION</span>
+      College basketball prop menus are thin to begin with, and for this game no US book player-prop menu could be verified on Wednesday night. A projection without a line is a scout's number, not a bet &mdash; and this house does not invent projections either. When the books hang prop lines Thursday, the final refresh measures each published projection against its line and prints the gap, the way the football packs do.</div>
+    <div class="card">
+      <p class="rankline">Prop Market State &mdash; Wed Dec 9, 7:31 PM CST</p>
+      <p style="margin:6px 0;">No verified prop menu and no published prop projections were retrieved for Southeastern Louisiana at California on Wednesday night. The final refresh prices whatever posts on Thursday.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 5. TEAM TOTALS ============ -->
+  <section id="sec-totals">
+    <div class="sec-head"><h2>5 &middot; Team Totals &mdash; Derived, and Labeled Derived</h2></div>
+    <div class="top3">
+      <h3>THE TWO NUMBERS THAT MATTER</h3>
+      <div class="tp-row"><div class="tp-rank">1</div><div class="tp-main"><b>Our split: California 81.4, Southeastern Louisiana 62.1.</b> That is My Number (California −19.3, total 143.5) broken into its two team totals &mdash; derived from our own verified number, labeled derived, and printed where you can check the arithmetic.</div></div>
+      <div class="tp-row"><div class="tp-rank">2</div><div class="tp-main"><b>My Number and the market print the same total: 143.5. The derived split is the arithmetic of the house number &mdash; there is no total argument in this game, and this pack doesn&rsquo;t invent one.</b></div></div>
+    </div>
+    <div class="card">
+      <table>
+        <tr class="hrow"><th>Market</th><th class="num">Line</th><th>Source</th></tr>
+        <tr><td data-label="Market"><b>California team total points</b></td><td class="num" data-label="Line">81.4</td><td data-label="Source">Derived from My Number &mdash; arithmetic on our own number, not a posted price</td></tr>
+        <tr><td data-label="Market"><b>Southeastern Louisiana team total points</b></td><td class="num" data-label="Line">62.1</td><td data-label="Source">Derived from My Number, same as above</td></tr>
+      </table>
+      <p class="small muted">Posted team-total lines for this game could not be verified at any US book on Wednesday night. This section prints only what can be derived from verified numbers, and labels it derived, in the table, where you can see it. When the team totals post Thursday, the final refresh prints the real prices next to these.</p>
+    </div>
+    <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div>
+  </section>
+
+  <!-- ============ 6. PERSONNEL & USAGE ============ -->
+  <section id="sec-personnel">
+    <div class="sec-head"><h2>6 &middot; Personnel &amp; Usage &mdash; The Full Picture</h2></div>
+    <div class="card">
+      <p class="rankline">Availability &mdash; Reported Statuses Only</p>
+      <p><b>Southeastern Louisiana:</b> No player statuses reported in the sources behind tonight&rsquo;s board.</p><p><b>California:</b> No player statuses reported in the sources behind tonight&rsquo;s board.</p><p class="small muted">Availability gets re-checked at the final refresh Thursday; anything reported between now and tip prints there.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">Southeastern Louisiana &mdash; The Read</p>
+      <p>Southeastern Louisiana crosses the country to Berkeley as a +19.5 dog on the market and +19.3 on My Number, with a 5% win probability. The Lions&rsquo; price is exactly the models&rsquo; price &mdash; there is no discount in either direction.</p>
+    </div>
+    <div class="card read">
+      <p class="rankline">California &mdash; The Read</p>
+      <p>California is a 95% home favorite on My Number, laying −19.3 against a market −19.5, with a total both sides agree on to the half-point. The Golden Bears are the slate&rsquo;s most complete agreement: right team, right price, no pick.</p>
+    </div>
+    <div class="card">
+      <p class="rankline">The Numbers Behind My Number</p>
+      <p class="ftread">My Number is California −19.3 with a 143.5 total, built from the published model blend behind tonight&rsquo;s board &mdash; and it lands within two-tenths of the market spread and exactly on the market total.</p>
+      <p class="small muted">Four-factor and efficiency table values for these teams were not retrieved in Wednesday night's board pass and are not claimed here &mdash; the final refresh fills in what it can verify. No rest or travel edge is claimed from the retrieved data.</p>
+    </div>
+  </section>
+
+  <div class="leak">
+    <p><b>This page is watermarked and traceable.</b> Every Deep Dive is issued under the Fat Tony's Picks brand watermark and tied to the order that produced it. Screenshots and copies shared outside the buyer group are identifiable &mdash; and buyers who leak lose access, no refund, no second chance. The data is the product. Treat it like it cost you something, because it did.</p>
+    <div class="prepared">PREPARED FOR: Fat Tony's D-gens (tester review) &middot; Deep Dive &mdash; Southeastern Louisiana at California, Thu Dec 10, 2026</div>
+  </div>
+
+  <div class="footer">
+    <p><b>Fat Tony's Picks &mdash; The Deep Dive.</b> Pre-built Wed Dec 9, 2026; the final refresh lands Thu Dec 10, before tip.</p>
+    <p>Built from the Fat Tony's Picks college basketball board (refreshed Wed Dec 9, 2026 at 7:42 PM CST): My Numbers, verdicts and book prices are the board's, with prices as of 7:31 PM CST. BetMGM and Pinnacle were not verified in that run and no price from either is printed. Every price names its book; every projection names its model. Anything that couldn't be verified says so in its section.</p>
+    <p class="small">21+. If gambling stops being fun, call or text 1-800-GAMBLER. Fat Tony's Picks publishes model output and research &mdash; nothing here is a guarantee of any outcome.</p>
+  </div>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "05415276ee3e4b5e8dfcefa58efcc894"}'></script>
+<!-- tth-widget: TELL THE HOUSE feedback (crew pages only) -->
+<style>
+  .tth-btn { position: fixed; right: 14px; bottom: 76px; z-index: 1200; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+             font-weight: 700; font-size: 16px; letter-spacing: 1.2px; color: #141414; cursor: pointer;
+             background: linear-gradient(180deg, #e8bc3a, #c9a227); border: 2px solid #8a6d14; border-radius: 999px;
+             padding: 11px 18px; box-shadow: 0 6px 20px rgba(0,0,0,.5); }
+  .tth-btn:hover { filter: brightness(1.07); }
+  .tth-panel { position: fixed; right: 14px; bottom: 132px; z-index: 1201; width: min(340px, calc(100vw - 28px));
+               max-height: calc(100vh - 160px); overflow-y: auto; background: #1a1b1f; border: 1.5px solid #c9a227;
+               border-radius: 12px; padding: 16px 18px; box-shadow: 0 12px 34px rgba(0,0,0,.6);
+               font-family: 'Barlow', Arial, sans-serif; color: #e8e6df; }
+  .tth-panel[hidden] { display: none; }
+  .tth-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+  .tth-head .tth-title { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 700; letter-spacing: 1.2px; color: #e8bc3a; }
+  .tth-close { background: none; border: none; color: #9b978a; font-size: 23px; line-height: 1; cursor: pointer; padding: 2px 4px; }
+  .tth-close:hover { color: #e8e6df; }
+  .tth-sub { font-size: 16px; line-height: 1.4; color: #c9c6bb; margin: 2px 0 12px; }
+  .tth-panel label { display: block; font-size: 13px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; color: #c9a227; margin-bottom: 10px; }
+  .tth-panel textarea, .tth-panel input { display: block; width: 100%; margin-top: 5px; background: #101114; border: 1px solid #2c2d33;
+               border-radius: 8px; color: #e8e6df; font-family: 'Barlow', Arial, sans-serif; font-size: 16px; padding: 9px 10px; box-sizing: border-box; }
+  .tth-panel textarea { min-height: 92px; resize: vertical; text-transform: none; }
+  .tth-panel input { text-transform: none; }
+  .tth-panel textarea:focus, .tth-panel input:focus { outline: none; border-color: #c9a227; }
+  .tth-send { width: 100%; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 1.2px;
+              color: #141414; background: linear-gradient(180deg, #e8bc3a, #c9a227); border: 2px solid #8a6d14;
+              border-radius: 9px; padding: 10px; cursor: pointer; margin-top: 2px; }
+  .tth-send:hover { filter: brightness(1.07); }
+  .tth-send:disabled { opacity: .6; cursor: default; filter: none; }
+  .tth-note { font-size: 13px; line-height: 1.4; color: #c9c6bb; margin: 10px 0 0; }
+  .tth-note b { color: #e8bc3a; }
+  @media print { .tth-btn, .tth-panel { display: none !important; } }
+</style>
+<button class="tth-btn" id="tthBtn" type="button">TELL THE HOUSE</button>
+<div class="tth-panel" id="tthPanel" hidden>
+  <div class="tth-head"><span class="tth-title">TELL THE HOUSE</span><button class="tth-close" id="tthClose" type="button" aria-label="Close">&times;</button></div>
+  <p class="tth-sub">Something off? Something gold? Say it straight. The note carries this page with it, so the house sees exactly what you are looking at.</p>
+  <label>What's on your mind?<textarea id="tthMsg" placeholder="Say it like you would say it to his face."></textarea></label>
+  <label>Your name (optional)<input id="tthName" type="text" autocomplete="name"></label>
+  <button class="tth-send" id="tthSend" type="button">SEND IT</button>
+  <p class="tth-note" id="tthNote" hidden></p>
+</div>
+<script>
+(function () {
+  var btn = document.getElementById('tthBtn');
+  var panel = document.getElementById('tthPanel');
+  var closeBtn = document.getElementById('tthClose');
+  var sendBtn = document.getElementById('tthSend');
+  var note = document.getElementById('tthNote');
+  function toggle(force) {
+    var show = typeof force === 'boolean' ? force : panel.hidden;
+    panel.hidden = !show;
+    if (show) { var m = document.getElementById('tthMsg'); if (m) m.focus(); }
+  }
+  btn.addEventListener('click', function () { toggle(); });
+  closeBtn.addEventListener('click', function () { toggle(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') toggle(false); });
+  sendBtn.addEventListener('click', function () {
+    var msgEl = document.getElementById('tthMsg');
+    var msg = msgEl.value.trim();
+    var name = document.getElementById('tthName').value.trim();
+    if (!msg) { msgEl.focus(); return; }
+    var title = document.title || '';
+    var marker = 'The Deep Dive: ';
+    var idx = title.indexOf(marker);
+    var payload = { _subject: 'D-gen feedback', _captcha: 'false', Page: window.location.href };
+    if (idx >= 0) payload.Game = title.slice(idx + marker.length);
+    payload.From = name || '(no name given)';
+    payload.Feedback = msg;
+    sendBtn.disabled = true;
+    sendBtn.textContent = 'SENDING';
+    note.hidden = true;
+    fetch('https://formsubmit.co/ajax/fattonyspicks@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(function (res) {
+      return res.json().catch(function () { return null; });
+    }).then(function (data) {
+      if (data && (data.success === 'true' || data.success === true)) {
+        note.innerHTML = '<b>The house got it.</b> Your note is in the inbox. Say the next thing whenever it hits you.';
+        msgEl.value = '';
+      } else {
+        note.innerHTML = '<b>That one did not go through.</b> Write to <b>fattonyspicks@gmail.com</b> yourself and say it there.';
+      }
+      note.hidden = false;
+    }).catch(function () {
+      note.innerHTML = '<b>That one did not go through.</b> Write to <b>fattonyspicks@gmail.com</b> yourself and say it there.';
+      note.hidden = false;
+    }).then(function () {
+      sendBtn.disabled = false;
+      sendBtn.textContent = 'SEND IT';
+    });
+  });
+})();
+</script>
+<!-- /tth-widget -->
+<!-- fam-nav: family back/refresh controls (standalone app mode) -->
+<style>
+.fam-nav { position: fixed; left: 14px; bottom: 76px; z-index: 1190; display: flex; gap: 2px; padding: 4px; background: rgba(16,17,20,.94); border: 1.5px solid #c9a227; border-radius: 999px; box-shadow: 0 8px 20px rgba(0,0,0,.55); }
+.fam-nav button { width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0; border: none; border-radius: 999px; background: transparent; color: #e8bc3a; font-size: 23px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
+.fam-nav button:active { background: rgba(201,162,39,.25); color: #ffd94d; }
+</style>
+<div class="fam-nav" role="navigation" aria-label="Back and refresh">
+  <button type="button" id="famNavBack" aria-label="Go back">&#8592;</button>
+  <button type="button" id="famNavRefresh" aria-label="Refresh this page">&#10227;</button>
+</div>
+<script>
+(function () {
+  var back = document.getElementById('famNavBack');
+  var refresh = document.getElementById('famNavRefresh');
+  if (back) back.addEventListener('click', function () {
+    if (window.history.length > 1) { window.history.back(); }
+    else { window.location.href = 'https://fattonyspicks.com/testers-d10c91e441373774.html'; }
+  });
+  if (refresh) refresh.addEventListener('click', function () {
+    window.history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+    window.location.reload();
+  });
+})();
+</script>
+<!-- /fam-nav -->
+</body>
+</html>
