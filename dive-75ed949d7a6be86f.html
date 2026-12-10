@@ -52,11 +52,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -216,9 +217,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>Fat Tony's Cut: there is no clever way to write this one. Georgetown is better by 33 points per 100 possessions of net rating, Rider has won three games all season, and the only real questions are margin and garbage time. Big favorite numbers are where discipline matters most — a team can win by 22, play well, and still not cover a −26. That is exactly why the bars exist, and why a missing market ends the conversation before it starts.</p>
-      <p><span class="tag nobet">Spread · Below the bar</span> &nbsp;<b>Spread &mdash; Spread: My Number is Georgetown −25.0 (margin +25.2), inside a panel that runs Georgetown −23.5 (ProBettorsAcademy model) to −29.1 (GordStats), with College Hoops Lab and The Breakdown both at −26 and Hardwood Bricks at −25.4. Even if a book posted inside that range, the gap to My Number would not reach the 3-point Strong bar or the 2-point Lean bar. No US book had posted a spread when this was read Dec 8 — WiseGuyTeam and Legion Report both said lines were not posted. Nothing cleared the bar.</b></p>
-      <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total &mdash; Total: My Number is 158.0, above the panel (College Hoops Lab 148, The Breakdown 144, ProBettorsAcademy model 147). The formula gets there because Rider's 117.3 defense leaks at a blended 67 possessions; the models shade Rider's 95.3 offense down harder than the formula does. Totals need a 5-point gap against a posted market total for Strong, 2 for a Lean, and no total was posted at any tracked book. Nothing cleared the bar.</b></p>
-      <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline &mdash; Moneyline: My Number gives Georgetown a 99% home win chance, and the exchanges agree in their own language — Polymarket US priced Rider at 2 cents and Georgetown at 98 cents, Kalshi Rider at 1 cent. No sportsbook moneyline was posted at any tracked book, and a moneyline at this level would be unbettable at any realistic price anyway. Nothing cleared the bar.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number is Georgetown −25.0 (margin +25.2), inside a panel that runs Georgetown −23.5 (ProBettorsAcademy model) to −29.1 (GordStats), with College Hoops Lab and The Breakdown both at −26 and Hardwood Bricks at −25.4. Even if a book posted inside that range, the gap to My Number would not reach the 3-point Strong bar or the 2-point Lean bar. No US book had posted a spread when this was read Dec 8 — WiseGuyTeam and Legion Report both said lines were not posted. Nothing cleared the bar.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number is 158.0, above the panel (College Hoops Lab 148, The Breakdown 144, ProBettorsAcademy model 147). The formula gets there because Rider's 117.3 defense leaks at a blended 67 possessions; the models shade Rider's 95.3 offense down harder than the formula does. Totals need a 5-point gap against a posted market total for Strong, 2 for a Lean, and no total was posted at any tracked book. Nothing cleared the bar.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number gives Georgetown a 99% home win chance, and the exchanges agree in their own language — Polymarket US priced Rider at 2 cents and Georgetown at 98 cents, Kalshi Rider at 1 cent. No sportsbook moneyline was posted at any tracked book, and a moneyline at this level would be unbettable at any realistic price anyway. Nothing cleared the bar.</b></p>
       
       <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
     </div>
