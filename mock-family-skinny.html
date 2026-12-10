@@ -111,6 +111,9 @@
     .hub-head h1 { font-size: 38px; }
     .pkg { font-size: 23px; }
   }
+  .sport-bubbles a.sbub { text-decoration: none; display: inline-flex; align-items: center; }
+  .sport-divider { scroll-margin-top: 70px; }
+  html { scroll-behavior: smooth; }
   .fam-nav { position: fixed; left: 14px; bottom: 76px; z-index: 1190; display: flex; gap: 2px; padding: 4px; background: rgba(16,17,20,.94); border: 1.5px solid #c9a227; border-radius: 999px; box-shadow: 0 8px 20px rgba(0,0,0,.55); }
   .fam-nav button { width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0; border: none; border-radius: 999px; background: transparent; color: #e8bc3a; font-size: 23px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
   .fam-nav button:active { background: rgba(201,162,39,.25); color: #ffd94d; }
@@ -135,7 +138,7 @@
     <div class="prep">Access: Fat Tony's D-gens (tester crew) &middot; Live through December 21</div>
   </div>
 
-  <div class="mock-note"><b>MOCK</b> &mdash; the Family Board wearing the homepage's skinny rows. Same games, same picks, one line each. Judge the skin; nothing here replaces the live board.</div>
+  <div class="mock-note"><b>MOCK</b> &mdash; the Family Board as one list: each sport together, its Strong and Lean picks up top, then the rest of its games below, all in the homepage's skinny rows. The buttons up top just jump you down to a sport. Nothing here replaces the live board.</div>
 
   <div class="ftp-latest" id="ftp-latest">
     <span class="ftp-latest-lbl">Latest in the House</span>
@@ -143,32 +146,37 @@
   </div>
 
   <div class="controlbar" id="controlbar">
-    <div class="cb-group cb-view" role="group" aria-label="Choose what to show">
-      <span class="cb-label">View</span>
-      <button class="vbtn active" type="button" data-view="picks">Top Picks</button>
-      <button class="vbtn" type="button" data-view="all">All Games</button>
-    </div>
-    <div class="cb-sep" aria-hidden="true"></div>
     <div class="cb-group cb-sports">
-      <span class="cb-label">Sport</span>
-      <div class="sport-bubbles" role="group" aria-label="Filter the board by sport">
-        <button class="sbub active" type="button" data-filter="all">All</button>
-        <button class="sbub" type="button" data-filter="nfl">NFL</button>
-        <button class="sbub" type="button" data-filter="cfb" aria-label="College Football">CFB</button>
-        <button class="sbub" type="button" data-filter="nba">NBA</button>
-        <button class="sbub" type="button" data-filter="cbb" aria-label="College Basketball">CBB</button>
+      <span class="cb-label">Jump</span>
+      <div class="sport-bubbles" role="group" aria-label="Jump to a sport section">
+        <a class="sbub" href="#sec-nfl">NFL</a>
+        <a class="sbub" href="#sec-cfb" aria-label="College Football">CFB</a>
+        <a class="sbub" href="#sec-nba">NBA</a>
+        <a class="sbub" href="#sec-cbb" aria-label="College Basketball">CBB</a>
       </div>
     </div>
   </div>
 
-  <section class="toppicks" id="toppicks">
-    <h2>Top Picks</h2>
-    <div class="strong-row no-pick" id="tpEmpty" style="display:none">No Top Picks for this sport right now. The games are below.</div>
-    <div class="strong-list" id="tpList">
-<div class="sport-divider" data-sport="nfl">NFL</div>
-<div class="strong-row no-pick" id="tpNoStrong" data-sport="nfl" style="display:none">No Strong picks today — nothing cleared the bar. What's below is Leans: real edges, just smaller.</div>
+  <section class="toppicks" id="boardlist">
+    <div class="strong-list" id="mainList">
+<div class="sport-divider" id="sec-nfl" data-sport="nfl">NFL</div>
+<div class="strong-row no-pick" data-sport="nfl">No Strong picks today — nothing cleared the bar. What's below is Leans: real edges, just smaller.</div>
 <a class="strong-row tprow" data-sport="nfl" href="dive-257c0a6c707d3654.html"><span class="rank" aria-hidden="true">1</span><span class="pick"><b>Nico Collins (Texans) anytime TD vs Commanders</b></span><span class="prob">TD 46%</span><span class="price"><b>+180</b><span>DraftKings</span></span><span class="tag lean">Lean · Medium</span></a>
-<div class="sport-divider" data-sport="cfb">College Football Bowl Games</div>
+<a class="strong-row grow" data-sport="nfl" href="dive-d8c90ce8e67d6de9.html"><span class="pick"><b>Minnesota Vikings at New England Patriots</b></span><span class="sport">NFL · Thu, Dec 10 · 7:15 PM CST · Prime Video · Thursday Night Football</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-6b7bcfcd4ff3248c.html"><span class="pick"><b>Atlanta Falcons at Cleveland Browns</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-50672c33daa71c4c.html"><span class="pick"><b>Denver Broncos at New York Jets</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-90254d97c1f91cb6.html"><span class="pick"><b>Indianapolis Colts at Philadelphia Eagles</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-e6b26218bd1e5560.html"><span class="pick"><b>New Orleans Saints at Carolina Panthers</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-23d860ccf4c2460e.html"><span class="pick"><b>Chicago Bears at Miami Dolphins</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-b978fc4e627c996b.html"><span class="pick"><b>Tampa Bay Buccaneers at Baltimore Ravens</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-b04274851f939d82.html"><span class="pick"><b>Kansas City Chiefs at Cincinnati Bengals</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-32fd0e0ff738098b.html"><span class="pick"><b>Tennessee Titans at Detroit Lions</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-d679b4901967ae2e.html"><span class="pick"><b>Los Angeles Chargers at Las Vegas Raiders</b></span><span class="sport">NFL · Sun, Dec 13 · 3:05 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-7067fbd8f048d493.html"><span class="pick"><b>Los Angeles Rams at San Francisco 49ers</b></span><span class="sport">NFL · Sun, Dec 13 · 3:25 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-7d2316e600ede353.html"><span class="pick"><b>New York Giants at Seattle Seahawks</b></span><span class="sport">NFL · Sun, Dec 13 · 3:25 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-848c9665a6f08cfb.html"><span class="pick"><b>Buffalo Bills at Green Bay Packers</b></span><span class="sport">NFL · Sun, Dec 13 · 7:20 PM CST · NBC · Sunday Night Football</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="nfl" href="dive-b36d598a535bc986.html"><span class="pick"><b>Pittsburgh Steelers at Jacksonville Jaguars</b></span><span class="sport">NFL · Mon, Dec 14 · 7:15 PM CST · ESPN · Monday Night Football</span><span class="tag lean">Preview</span></a>
+<div class="sport-divider" id="sec-cfb" data-sport="cfb">College Football Bowl Games</div>
 <a class="strong-row tprow" data-sport="cfb" href="dive-0745b0c91321a0dc.html"><span class="rank" aria-hidden="true">1</span><span class="pick"><b>Fresno State −5.5 vs South Alabama</b></span><span class="prob">Cover 60%</span><span class="price"><b>−108</b><span>BetMGM</span></span><span class="tag">Strong · High</span></a>
 <a class="strong-row tprow" data-sport="cfb" href="dive-033b8f495b1b21b9.html"><span class="rank" aria-hidden="true">2</span><span class="pick"><b>Indiana +1.5 vs BYU</b></span><span class="prob">Cover 57%</span><span class="price"><b>−104</b><span>FanDuel</span></span><span class="tag">Strong · High</span></a>
 <a class="strong-row tprow" data-sport="cfb" href="dive-2ff2b2e964b3dcd4.html"><span class="rank" aria-hidden="true">3</span><span class="pick"><b>Tulsa −7 vs Kennesaw State</b></span><span class="prob">Cover 58%</span><span class="price"><b>−110</b><span>BetMGM</span></span><span class="tag">Strong · High</span></a>
@@ -178,17 +186,64 @@
 <a class="strong-row tprow" data-sport="cfb" href="dive-cdac83c16797943b.html"><span class="rank" aria-hidden="true">7</span><span class="pick"><b>Oregon moneyline vs Houston</b></span><span class="prob">Win 70%</span><span class="price"><b>−142</b><span>FanDuel</span></span><span class="tag lean">Lean · Medium</span></a>
 <a class="strong-row tprow" data-sport="cfb" href="dive-2fd04b46a3c86a0a.html"><span class="rank" aria-hidden="true">8</span><span class="pick"><b>Washington −4.5 vs Arizona State</b></span><span class="prob">Cover 61%</span><span class="price"><b>−112</b><span>FanDuel</span></span><span class="tag lean">Lean · Medium</span></a>
 <a class="strong-row tprow" data-sport="cfb" href="dive-39d048cc431368d5.html"><span class="rank" aria-hidden="true">9</span><span class="pick"><b>Tennessee −4 vs Iowa</b></span><span class="prob">Cover 53%</span><span class="price"><b>−110</b><span>Caesars</span></span><span class="tag lean">Lean · Medium</span></a>
-<div class="sport-divider" data-sport="nba">NBA</div>
-<div class="strong-row no-pick" data-sport="nba">No Top Picks for this sport right now.</div>
-<div class="sport-divider" data-sport="cbb">College Basketball</div>
+<a class="strong-row grow" data-sport="cfb" href="dive-d80df0c330e01c78.html"><span class="pick"><b>South Carolina State vs. Prairie View A&amp;M</b></span><span class="sport">College Football · Sat, Dec 12 · 11:00 AM CST · ABC · Celebration Bowl (FCS)</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-8b9db6027c27c69c.html"><span class="pick"><b>North Texas vs. Buffalo</b></span><span class="sport">College Football · Tue, Dec 15 · 8:00 PM CST · ESPN · Frisco Football Classic</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-6bc5ba71999a853b.html"><span class="pick"><b>Cincinnati vs. Alabama</b></span><span class="sport">College Football · Fri, Dec 18 · 1:30 PM CST · ESPN · Gasparilla Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-cf6b23a41003634c.html"><span class="pick"><b>Boise State at Texas</b></span><span class="sport">College Football · Sat, Dec 19 · 2:30 PM CST · TNT/HBO Max · College Football Playoff</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-d0f5c253bce4b8f9.html"><span class="pick"><b>Texas Tech at Miami</b></span><span class="sport">College Football · Sat, Dec 19 · 6:30 PM CST · TNT/HBO Max · College Football Playoff</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-2574e90d4a18bfee.html"><span class="pick"><b>Appalachian State vs. Middle Tennessee</b></span><span class="sport">College Football · Mon, Dec 21 · 10:00 AM CST · ESPN · Myrtle Beach Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-baaa2e7f72e8e221.html"><span class="pick"><b>Western Michigan vs. Texas State</b></span><span class="sport">College Football · Mon, Dec 21 · 1:30 PM CST · ESPN · Famous Idaho Potato Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-c50fb79954879d7a.html"><span class="pick"><b>Delaware vs. Miami (Ohio)</b></span><span class="sport">College Football · Tue, Dec 22 · 12:30 PM CST · ESPN · Puerto Rico Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-89c4ae50aabc9339.html"><span class="pick"><b>Toledo vs. Georgia Southern</b></span><span class="sport">College Football · Tue, Dec 22 · 4:00 PM CST · ESPN · Cure Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-79f80015f9a32ed1.html"><span class="pick"><b>Louisiana vs. Jacksonville State</b></span><span class="sport">College Football · Wed, Dec 23 · 1:00 PM CST · ESPN · New Orleans Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-c5aba9ef4e8f1752.html"><span class="pick"><b>UTSA vs. Air Force</b></span><span class="sport">College Football · Wed, Dec 23 · 4:30 PM CST · ESPN · Armed Forces Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-39379e666c3a250b.html"><span class="pick"><b>Stanford vs. Oregon State</b></span><span class="sport">College Football · Wed, Dec 23 · 6:30 PM CST · The CW · Poinsettia Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-bd086c29d8bff823.html"><span class="pick"><b>Liberty vs. New Mexico</b></span><span class="sport">College Football · Wed, Dec 23 · 8:00 PM CST · ESPN · Frisco Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-bb3ccf3182ea662d.html"><span class="pick"><b>Wyoming vs. Tulane</b></span><span class="sport">College Football · Thu, Dec 24 · 1:30 PM CST · ESPN · New Mexico Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-68329919966a2224.html"><span class="pick"><b>San Diego State vs. UNLV</b></span><span class="sport">College Football · Thu, Dec 24 · 6:00 PM CST · ESPN · Hawai'i Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-e4bce42356c0e703.html"><span class="pick"><b>Virginia vs. Northwestern</b></span><span class="sport">College Football · Sat, Dec 26 · 11:00 AM CST · ABC · Pinstripe Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-cc97b481f7bc89d1.html"><span class="pick"><b>James Madison vs. Pittsburgh</b></span><span class="sport">College Football · Sat, Dec 26 · 1:00 PM CST · ESPN · Fenway Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-1401ed6cef6913c4.html"><span class="pick"><b>Illinois vs. North Carolina</b></span><span class="sport">College Football · Sat, Dec 26 · 2:30 PM CST · ABC · Duke's Mayo Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-af016f5d2fd65f8e.html"><span class="pick"><b>Marshall vs. Central Michigan</b></span><span class="sport">College Football · Sat, Dec 26 · 4:30 PM CST · ESPN · 68 Ventures Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-7b02fe718c6ff664.html"><span class="pick"><b>Minnesota vs. UCF</b></span><span class="sport">College Football · Sat, Dec 26 · 6:30 PM CST · ABC · Cactus Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-3ed172a8091a8398.html"><span class="pick"><b>Army vs. Virginia Tech</b></span><span class="sport">College Football · Mon, Dec 28 · 1:00 PM CST · ESPN · Military Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-8f886ba03d4fae3d.html"><span class="pick"><b>Duke vs. Arizona</b></span><span class="sport">College Football · Mon, Dec 28 · 4:00 PM CST · The CW · Holiday Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-1fec75dd9c07e8dd.html"><span class="pick"><b>East Carolina vs. South Carolina</b></span><span class="sport">College Football · Tue, Dec 29 · 1:00 PM CST · ESPN · Birmingham Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-5de7df9d2f3684e5.html"><span class="pick"><b>Oklahoma State vs. Clemson</b></span><span class="sport">College Football · Tue, Dec 29 · 4:30 PM CST · ESPN · Pop-Tarts Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-7ad4bf596abb5182.html"><span class="pick"><b>Louisville vs. Auburn</b></span><span class="sport">College Football · Wed, Dec 30 · 10:30 AM CST · ESPN · Gator Bowl</span><span class="tag lean">Preview</span></a>
+<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>No. 2 Utah vs. Texas Tech/Miami winner</b></span><span class="sport">College Football · Wed, Dec 30 · 6:30 PM CST · TNT/HBO Max · Fiesta Bowl · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
+<a class="strong-row grow" data-sport="cfb" href="dive-d9077bd0e3b71308.html"><span class="pick"><b>SMU vs. UCLA</b></span><span class="sport">College Football · Thu, Dec 31 · 1:00 PM CST · CBS · Sun Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-4ab783dd967dcf99.html"><span class="pick"><b>USC vs. Ole Miss</b></span><span class="sport">College Football · Thu, Dec 31 · 2:45 PM CST · ESPN · Las Vegas Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-47a6870479bfe4e4.html"><span class="pick"><b>Baylor vs. Missouri</b></span><span class="sport">College Football · Thu, Dec 31 · 6:30 PM CST · ESPN · Texas Bowl</span><span class="tag lean">Preview</span></a>
+<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>No. 3 Notre Dame vs. Iowa/Tennessee winner</b></span><span class="sport">College Football · Fri, Jan 1 · 11:00 AM CST · TNT/HBO Max · Cotton Bowl · Posts 10:00 AM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>No. 1 Georgia vs. Indiana/BYU winner</b></span><span class="sport">College Football · Fri, Jan 1 · 3:00 PM CST · ABC/ESPN · Peach Bowl · Posts 2:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>No. 4 Wake Forest vs. Boise State/Texas winner</b></span><span class="sport">College Football · Fri, Jan 1 · 7:00 PM CST · ABC/ESPN · Rose Bowl · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
+<a class="strong-row grow" data-sport="cfb" href="dive-036c1ae16be2428e.html"><span class="pick"><b>Oklahoma vs. Wisconsin</b></span><span class="sport">College Football · Sat, Jan 2 · 11:00 AM CST · ABC · Citrus Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-e9e14de18f837719.html"><span class="pick"><b>Memphis vs. Louisiana Tech</b></span><span class="sport">College Football · Sat, Jan 2 · 2:30 PM CST · ABC · First Responder Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-08bac7247a2ed116.html"><span class="pick"><b>Ohio vs. North Dakota State</b></span><span class="sport">College Football · Sat, Jan 2 · 3:30 PM CST · The CW · Arizona Bowl</span><span class="tag lean">Preview</span></a>
+<a class="strong-row grow" data-sport="cfb" href="dive-2e8409916f611593.html"><span class="pick"><b>Iowa State vs. LSU</b></span><span class="sport">College Football · Sat, Jan 2 · 6:30 PM CST · ABC · Liberty Bowl</span><span class="tag lean">Preview</span></a>
+<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>Matchup TBD — set after the quarterfinals</b></span><span class="sport">College Football · Thu, Jan 14 · 6:30 PM CST · TNT/HBO Max · Orange Bowl · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>Matchup TBD — set after the quarterfinals</b></span><span class="sport">College Football · Fri, Jan 15 · 6:30 PM CST · ABC/ESPN · Sugar Bowl · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>Matchup TBD — set after the semifinals</b></span><span class="sport">College Football · Mon, Jan 25 · 6:30 PM CST · ABC · CFP National Championship · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="sport-divider" id="sec-nba" data-sport="nba">NBA</div>
+<div class="strong-row no-pick" data-sport="nba">No Top Picks for this sport right now. The games are below.</div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>New York Knicks at Charlotte Hornets</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Chicago Bulls at Orlando Magic</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Indiana Pacers at Washington Wizards</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Detroit Pistons at Philadelphia 76ers</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>New Orleans Pelicans at Brooklyn Nets</b></span><span class="sport">NBA · Thu, Dec 10 · 6:30 PM CST · NBA Regular Season · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Cleveland Cavaliers at Miami Heat</b></span><span class="sport">NBA · Thu, Dec 10 · 6:30 PM CST · NBA Regular Season · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Toronto Raptors at Milwaukee Bucks</b></span><span class="sport">NBA · Thu, Dec 10 · 7:00 PM CST · NBA Regular Season · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Portland Trail Blazers at Dallas Mavericks</b></span><span class="sport">NBA · Thu, Dec 10 · 7:00 PM CST · NBA Regular Season · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Oklahoma City Thunder at Phoenix Suns</b></span><span class="sport">NBA · Thu, Dec 10 · 8:00 PM CST · NBA Regular Season · Posts 7:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Denver Nuggets at Golden State Warriors</b></span><span class="sport">NBA · Thu, Dec 10 · 9:00 PM CST · NBA Regular Season · Posts 8:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Utah Jazz at Los Angeles Lakers</b></span><span class="sport">NBA · Thu, Dec 10 · 9:00 PM CST · NBA Regular Season · Posts 8:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Minnesota Timberwolves at Sacramento Kings</b></span><span class="sport">NBA · Thu, Dec 10 · 9:00 PM CST · NBA Regular Season · Posts 8:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Houston Rockets at LA Clippers</b></span><span class="sport">NBA · Thu, Dec 10 · 9:30 PM CST · NBA Regular Season · Posts 8:30 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="sport-divider" id="sec-cbb" data-sport="cbb">College Basketball</div>
+<div class="strong-row no-pick" data-sport="cbb">No Strong picks today — nothing cleared the bar. What's below is Leans: real edges, just smaller.</div>
 <a class="strong-row tprow" data-sport="cbb" href="dive-b70d27f3342941cd.html"><span class="rank" aria-hidden="true">1</span><span class="pick"><b>Michigan State −4.5 at Maryland</b></span><span class="prob">Cover 59%</span><span class="price"><b>−110</b><span>BetMGM</span></span><span class="tag lean">Lean · Medium</span></a>
 <a class="strong-row tprow" data-sport="cbb" href="dive-b70d27f3342941cd.html"><span class="rank" aria-hidden="true">2</span><span class="pick"><b>Coen Carr Over 11.5 points — Michigan State at Maryland</b></span><span class="price"><b>−110</b><span>FanDuel</span></span><span class="tag lean">Lean · Medium</span></a>
-    </div>
-  </section>
-
-  <section class="toppicks" id="gamesec">
-    <h2>All Games</h2>
-    <div class="strong-list" id="hublist">
 <a class="strong-row grow" data-sport="cbb" href="dive-4703325be824b8cf.html"><span class="pick"><b>UMass Lowell at Sacred Heart</b></span><span class="sport">College Basketball · Wed, Dec 9 · 10:00 AM CST · ESPN+</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-45b72186d62392e9.html"><span class="pick"><b>Washington State at Weber State</b></span><span class="sport">College Basketball · Wed, Dec 9 · 1:00 PM CST · ESPN+</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-c44ea2de1afe3d8a.html"><span class="pick"><b>Sam Houston at Denver</b></span><span class="sport">College Basketball · Wed, Dec 9 · 3:00 PM CST</span><span class="tag">Ready</span></a>
@@ -217,7 +272,6 @@
 <a class="strong-row grow" data-sport="cbb" href="dive-6fc298f5d473e049.html"><span class="pick"><b>Arkansas-Pine Bluff at Murray State</b></span><span class="sport">College Basketball · Wed, Dec 9 · 7:00 PM CST · ESPN+</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-c5ddd2f075fee54c.html"><span class="pick"><b>Southeast Missouri State at Southern Illinois</b></span><span class="sport">College Basketball · Wed, Dec 9 · 7:00 PM CST · ESPN+</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-2fdbdacd141e42dd.html"><span class="pick"><b>Queens at Baylor</b></span><span class="sport">College Basketball · Wed, Dec 9 · 7:00 PM CST · ESPN+</span><span class="tag">Ready</span></a>
-<a class="strong-row grow" data-sport="cbb" href="dive-b70d27f3342941cd.html"><span class="pick"><b>Michigan State at Maryland</b></span><span class="sport">College Basketball · Wed, Dec 9 · 7:30 PM CST · BTN</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-dfa48d3c38ca905b.html"><span class="pick"><b>Duquesne at Robert Morris</b></span><span class="sport">College Basketball · Wed, Dec 9 · 7:30 PM CST</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-362ef0c8ea40d1a7.html"><span class="pick"><b>Northeastern at Boston College</b></span><span class="sport">College Basketball · Wed, Dec 9 · 8:00 PM CST · ACC Network</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-54d8044c8b7fddd7.html"><span class="pick"><b>Incarnate Word at Gonzaga</b></span><span class="sport">College Basketball · Wed, Dec 9 · 8:00 PM CST · The CW</span><span class="tag">Ready</span></a>
@@ -225,102 +279,25 @@
 <a class="strong-row grow" data-sport="cbb" href="dive-7e93b9274e6bd4c9.html"><span class="pick"><b>Cal State Northridge at Fresno State</b></span><span class="sport">College Basketball · Wed, Dec 9 · 8:00 PM CST · YouTube</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-8617b24fc6c44039.html"><span class="pick"><b>Prairie View A&amp;M at Pepperdine</b></span><span class="sport">College Basketball · Wed, Dec 9 · 8:30 PM CST · ESPN+</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-6bf3790e3caa23e0.html"><span class="pick"><b>Utah State at BYU</b></span><span class="sport">College Basketball · Wed, Dec 9 · 9:00 PM CST · FS1</span><span class="tag">Ready</span></a>
-<a class="strong-row grow" data-sport="cbb" href="dive-e06ac81683ebbb7b.html"><span class="pick"><b>New Mexico State at Saint Mary&#x27;s</b></span><span class="sport">College Basketball · Wed, Dec 9 · 9:00 PM CST · ESPN+</span><span class="tag">Ready</span></a>
+<a class="strong-row grow" data-sport="cbb" href="dive-e06ac81683ebbb7b.html"><span class="pick"><b>New Mexico State at Saint Mary's</b></span><span class="sport">College Basketball · Wed, Dec 9 · 9:00 PM CST · ESPN+</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-7559b54bca7e44b6.html"><span class="pick"><b>Loyola Marymount at Nevada</b></span><span class="sport">College Basketball · Wed, Dec 9 · 9:00 PM CST · MW+</span><span class="tag">Ready</span></a>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Lamar at Portland</b></span><span class="sport">College Basketball · Thu, Dec 10 · 1:00 PM CST · ESPN+ · Posts 12:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>New York Knicks at Charlotte Hornets</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Chicago Bulls at Orlando Magic</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Indiana Pacers at Washington Wizards</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Detroit Pistons at Philadelphia 76ers</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Maryland Eastern Shore at Virginia Tech</b></span><span class="sport">College Basketball · Thu, Dec 10 · 6:00 PM CST · ACC Network · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Long Beach State at Illinois State</b></span><span class="sport">College Basketball · Thu, Dec 10 · 6:00 PM CST · ESPN+ · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Mount St. Mary&#x27;s at Coppin State</b></span><span class="sport">College Basketball · Thu, Dec 10 · 6:00 PM CST · MEAC Network · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
+<div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Mount St. Mary's at Coppin State</b></span><span class="sport">College Basketball · Thu, Dec 10 · 6:00 PM CST · MEAC Network · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Vermont at Merrimack</b></span><span class="sport">College Basketball · Thu, Dec 10 · 6:00 PM CST · ESPN+ · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>William &amp; Mary at Delaware</b></span><span class="sport">College Basketball · Thu, Dec 10 · 6:00 PM CST · ESPN+ · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Bryant at Fordham</b></span><span class="sport">College Basketball · Thu, Dec 10 · 6:00 PM CST · ESPN+ · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Iowa State at Iowa</b></span><span class="sport">College Basketball · Thu, Dec 10 · 6:00 PM CST · FS1 · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>New Orleans Pelicans at Brooklyn Nets</b></span><span class="sport">NBA · Thu, Dec 10 · 6:30 PM CST · NBA Regular Season · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Cleveland Cavaliers at Miami Heat</b></span><span class="sport">NBA · Thu, Dec 10 · 6:30 PM CST · NBA Regular Season · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Southern Miss at McNeese</b></span><span class="sport">College Basketball · Thu, Dec 10 · 6:30 PM CST · ESPN+ · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Toronto Raptors at Milwaukee Bucks</b></span><span class="sport">NBA · Thu, Dec 10 · 7:00 PM CST · NBA Regular Season · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Portland Trail Blazers at Dallas Mavericks</b></span><span class="sport">NBA · Thu, Dec 10 · 7:00 PM CST · NBA Regular Season · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Loyola Chicago at Howard</b></span><span class="sport">College Basketball · Thu, Dec 10 · 7:00 PM CST · BET · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Nicholls at Rice</b></span><span class="sport">College Basketball · Thu, Dec 10 · 7:00 PM CST · ESPN+ · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>UNC Asheville at St. Thomas</b></span><span class="sport">College Basketball · Thu, Dec 10 · 7:00 PM CST · Summit League Network / Midco Sports Plus · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Air Force at Austin Peay</b></span><span class="sport">College Basketball · Thu, Dec 10 · 7:00 PM CST · ESPN+ · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
-<a class="strong-row grow" data-sport="nfl" href="dive-d8c90ce8e67d6de9.html"><span class="pick"><b>Minnesota Vikings at New England Patriots</b></span><span class="sport">NFL · Thu, Dec 10 · 7:15 PM CST · Prime Video · Thursday Night Football</span><span class="tag lean">Preview</span></a>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Oklahoma City Thunder at Phoenix Suns</b></span><span class="sport">NBA · Thu, Dec 10 · 8:00 PM CST · NBA Regular Season · Posts 7:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Cal State Fullerton at Idaho State</b></span><span class="sport">College Basketball · Thu, Dec 10 · 8:00 PM CST · ESPN+ · Posts 7:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Denver Nuggets at Golden State Warriors</b></span><span class="sport">NBA · Thu, Dec 10 · 9:00 PM CST · NBA Regular Season · Posts 8:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Utah Jazz at Los Angeles Lakers</b></span><span class="sport">NBA · Thu, Dec 10 · 9:00 PM CST · NBA Regular Season · Posts 8:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Minnesota Timberwolves at Sacramento Kings</b></span><span class="sport">NBA · Thu, Dec 10 · 9:00 PM CST · NBA Regular Season · Posts 8:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Southeastern Louisiana at California</b></span><span class="sport">College Basketball · Thu, Dec 10 · 9:00 PM CST · ACCNX · Posts 8:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="nba"><span class="pick"><b>Houston Rockets at LA Clippers</b></span><span class="sport">NBA · Thu, Dec 10 · 9:30 PM CST · NBA Regular Season · Posts 8:30 PM CST</span><span class="tag lean">Posts</span></div>
-<a class="strong-row grow" data-sport="cfb" href="dive-d80df0c330e01c78.html"><span class="pick"><b>South Carolina State vs. Prairie View A&amp;M</b></span><span class="sport">College Football · Sat, Dec 12 · 11:00 AM CST · ABC · Celebration Bowl (FCS)</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-6b7bcfcd4ff3248c.html"><span class="pick"><b>Atlanta Falcons at Cleveland Browns</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-50672c33daa71c4c.html"><span class="pick"><b>Denver Broncos at New York Jets</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-90254d97c1f91cb6.html"><span class="pick"><b>Indianapolis Colts at Philadelphia Eagles</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-e6b26218bd1e5560.html"><span class="pick"><b>New Orleans Saints at Carolina Panthers</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-23d860ccf4c2460e.html"><span class="pick"><b>Chicago Bears at Miami Dolphins</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-b978fc4e627c996b.html"><span class="pick"><b>Tampa Bay Buccaneers at Baltimore Ravens</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-b04274851f939d82.html"><span class="pick"><b>Kansas City Chiefs at Cincinnati Bengals</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-32fd0e0ff738098b.html"><span class="pick"><b>Tennessee Titans at Detroit Lions</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-257c0a6c707d3654.html"><span class="pick"><b>Houston Texans at Washington Commanders</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-d679b4901967ae2e.html"><span class="pick"><b>Los Angeles Chargers at Las Vegas Raiders</b></span><span class="sport">NFL · Sun, Dec 13 · 3:05 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-7067fbd8f048d493.html"><span class="pick"><b>Los Angeles Rams at San Francisco 49ers</b></span><span class="sport">NFL · Sun, Dec 13 · 3:25 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-7d2316e600ede353.html"><span class="pick"><b>New York Giants at Seattle Seahawks</b></span><span class="sport">NFL · Sun, Dec 13 · 3:25 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-848c9665a6f08cfb.html"><span class="pick"><b>Buffalo Bills at Green Bay Packers</b></span><span class="sport">NFL · Sun, Dec 13 · 7:20 PM CST · NBC · Sunday Night Football</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="nfl" href="dive-b36d598a535bc986.html"><span class="pick"><b>Pittsburgh Steelers at Jacksonville Jaguars</b></span><span class="sport">NFL · Mon, Dec 14 · 7:15 PM CST · ESPN · Monday Night Football</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-2ff2b2e964b3dcd4.html"><span class="pick"><b>Tulsa vs. Kennesaw State</b></span><span class="sport">College Football · Tue, Dec 15 · 4:30 PM CST · ESPN · Salute to Veterans Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-8b9db6027c27c69c.html"><span class="pick"><b>North Texas vs. Buffalo</b></span><span class="sport">College Football · Tue, Dec 15 · 8:00 PM CST · ESPN · Frisco Football Classic</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-0745b0c91321a0dc.html"><span class="pick"><b>South Alabama vs. Fresno State</b></span><span class="sport">College Football · Wed, Dec 16 · 6:30 PM CST · CBSSN · San Juan Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-6e926204c97c95d5.html"><span class="pick"><b>UConn vs. Florida Atlantic</b></span><span class="sport">College Football · Fri, Dec 18 · 10:00 AM CST · ESPN · Boca Raton Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-6bc5ba71999a853b.html"><span class="pick"><b>Cincinnati vs. Alabama</b></span><span class="sport">College Football · Fri, Dec 18 · 1:30 PM CST · ESPN · Gasparilla Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-033b8f495b1b21b9.html"><span class="pick"><b>Indiana at BYU</b></span><span class="sport">College Football · Fri, Dec 18 · 7:00 PM CST · ESPN · College Football Playoff</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-39d048cc431368d5.html"><span class="pick"><b>Iowa at Tennessee</b></span><span class="sport">College Football · Sat, Dec 19 · 11:00 AM CST · ABC/ESPN · College Football Playoff</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-cf6b23a41003634c.html"><span class="pick"><b>Boise State at Texas</b></span><span class="sport">College Football · Sat, Dec 19 · 2:30 PM CST · TNT/HBO Max · College Football Playoff</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-d0f5c253bce4b8f9.html"><span class="pick"><b>Texas Tech at Miami</b></span><span class="sport">College Football · Sat, Dec 19 · 6:30 PM CST · TNT/HBO Max · College Football Playoff</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-2574e90d4a18bfee.html"><span class="pick"><b>Appalachian State vs. Middle Tennessee</b></span><span class="sport">College Football · Mon, Dec 21 · 10:00 AM CST · ESPN · Myrtle Beach Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-baaa2e7f72e8e221.html"><span class="pick"><b>Western Michigan vs. Texas State</b></span><span class="sport">College Football · Mon, Dec 21 · 1:30 PM CST · ESPN · Famous Idaho Potato Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-c50fb79954879d7a.html"><span class="pick"><b>Delaware vs. Miami (Ohio)</b></span><span class="sport">College Football · Tue, Dec 22 · 12:30 PM CST · ESPN · Puerto Rico Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-89c4ae50aabc9339.html"><span class="pick"><b>Toledo vs. Georgia Southern</b></span><span class="sport">College Football · Tue, Dec 22 · 4:00 PM CST · ESPN · Cure Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-2fd04b46a3c86a0a.html"><span class="pick"><b>Arizona State vs. Washington</b></span><span class="sport">College Football · Tue, Dec 22 · 7:30 PM CST · ESPN · Independence Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-79f80015f9a32ed1.html"><span class="pick"><b>Louisiana vs. Jacksonville State</b></span><span class="sport">College Football · Wed, Dec 23 · 1:00 PM CST · ESPN · New Orleans Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-c5aba9ef4e8f1752.html"><span class="pick"><b>UTSA vs. Air Force</b></span><span class="sport">College Football · Wed, Dec 23 · 4:30 PM CST · ESPN · Armed Forces Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-39379e666c3a250b.html"><span class="pick"><b>Stanford vs. Oregon State</b></span><span class="sport">College Football · Wed, Dec 23 · 6:30 PM CST · The CW · Poinsettia Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-bd086c29d8bff823.html"><span class="pick"><b>Liberty vs. New Mexico</b></span><span class="sport">College Football · Wed, Dec 23 · 8:00 PM CST · ESPN · Frisco Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-bb3ccf3182ea662d.html"><span class="pick"><b>Wyoming vs. Tulane</b></span><span class="sport">College Football · Thu, Dec 24 · 1:30 PM CST · ESPN · New Mexico Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-68329919966a2224.html"><span class="pick"><b>San Diego State vs. UNLV</b></span><span class="sport">College Football · Thu, Dec 24 · 6:00 PM CST · ESPN · Hawai&#x27;i Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-e4bce42356c0e703.html"><span class="pick"><b>Virginia vs. Northwestern</b></span><span class="sport">College Football · Sat, Dec 26 · 11:00 AM CST · ABC · Pinstripe Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-cc97b481f7bc89d1.html"><span class="pick"><b>James Madison vs. Pittsburgh</b></span><span class="sport">College Football · Sat, Dec 26 · 1:00 PM CST · ESPN · Fenway Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-1401ed6cef6913c4.html"><span class="pick"><b>Illinois vs. North Carolina</b></span><span class="sport">College Football · Sat, Dec 26 · 2:30 PM CST · ABC · Duke&#x27;s Mayo Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-af016f5d2fd65f8e.html"><span class="pick"><b>Marshall vs. Central Michigan</b></span><span class="sport">College Football · Sat, Dec 26 · 4:30 PM CST · ESPN · 68 Ventures Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-7b02fe718c6ff664.html"><span class="pick"><b>Minnesota vs. UCF</b></span><span class="sport">College Football · Sat, Dec 26 · 6:30 PM CST · ABC · Cactus Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-3ed172a8091a8398.html"><span class="pick"><b>Army vs. Virginia Tech</b></span><span class="sport">College Football · Mon, Dec 28 · 1:00 PM CST · ESPN · Military Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-8f886ba03d4fae3d.html"><span class="pick"><b>Duke vs. Arizona</b></span><span class="sport">College Football · Mon, Dec 28 · 4:00 PM CST · The CW · Holiday Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-1fec75dd9c07e8dd.html"><span class="pick"><b>East Carolina vs. South Carolina</b></span><span class="sport">College Football · Tue, Dec 29 · 1:00 PM CST · ESPN · Birmingham Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-5de7df9d2f3684e5.html"><span class="pick"><b>Oklahoma State vs. Clemson</b></span><span class="sport">College Football · Tue, Dec 29 · 4:30 PM CST · ESPN · Pop-Tarts Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-cdac83c16797943b.html"><span class="pick"><b>Houston vs. Oregon</b></span><span class="sport">College Football · Tue, Dec 29 · 8:00 PM CST · ESPN · Alamo Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-7ad4bf596abb5182.html"><span class="pick"><b>Louisville vs. Auburn</b></span><span class="sport">College Football · Wed, Dec 30 · 10:30 AM CST · ESPN · Gator Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-116ab0b05e163cd6.html"><span class="pick"><b>Penn State vs. Kentucky</b></span><span class="sport">College Football · Wed, Dec 30 · 2:00 PM CST · ESPN · Music City Bowl</span><span class="tag lean">Preview</span></a>
-<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>No. 2 Utah vs. Texas Tech/Miami winner</b></span><span class="sport">College Football · Wed, Dec 30 · 6:30 PM CST · TNT/HBO Max · Fiesta Bowl · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
-<a class="strong-row grow" data-sport="cfb" href="dive-4f8616384091829d.html"><span class="pick"><b>Florida vs. Nebraska</b></span><span class="sport">College Football · Thu, Dec 31 · 11:00 AM CST · ESPN · ReliaQuest Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-d9077bd0e3b71308.html"><span class="pick"><b>SMU vs. UCLA</b></span><span class="sport">College Football · Thu, Dec 31 · 1:00 PM CST · CBS · Sun Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-4ab783dd967dcf99.html"><span class="pick"><b>USC vs. Ole Miss</b></span><span class="sport">College Football · Thu, Dec 31 · 2:45 PM CST · ESPN · Las Vegas Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-47a6870479bfe4e4.html"><span class="pick"><b>Baylor vs. Missouri</b></span><span class="sport">College Football · Thu, Dec 31 · 6:30 PM CST · ESPN · Texas Bowl</span><span class="tag lean">Preview</span></a>
-<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>No. 3 Notre Dame vs. Iowa/Tennessee winner</b></span><span class="sport">College Football · Fri, Jan 1 · 11:00 AM CST · TNT/HBO Max · Cotton Bowl · Posts 10:00 AM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>No. 1 Georgia vs. Indiana/BYU winner</b></span><span class="sport">College Football · Fri, Jan 1 · 3:00 PM CST · ABC/ESPN · Peach Bowl · Posts 2:00 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>No. 4 Wake Forest vs. Boise State/Texas winner</b></span><span class="sport">College Football · Fri, Jan 1 · 7:00 PM CST · ABC/ESPN · Rose Bowl · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
-<a class="strong-row grow" data-sport="cfb" href="dive-036c1ae16be2428e.html"><span class="pick"><b>Oklahoma vs. Wisconsin</b></span><span class="sport">College Football · Sat, Jan 2 · 11:00 AM CST · ABC · Citrus Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-e9e14de18f837719.html"><span class="pick"><b>Memphis vs. Louisiana Tech</b></span><span class="sport">College Football · Sat, Jan 2 · 2:30 PM CST · ABC · First Responder Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-08bac7247a2ed116.html"><span class="pick"><b>Ohio vs. North Dakota State</b></span><span class="sport">College Football · Sat, Jan 2 · 3:30 PM CST · The CW · Arizona Bowl</span><span class="tag lean">Preview</span></a>
-<a class="strong-row grow" data-sport="cfb" href="dive-2e8409916f611593.html"><span class="pick"><b>Iowa State vs. LSU</b></span><span class="sport">College Football · Sat, Jan 2 · 6:30 PM CST · ABC · Liberty Bowl</span><span class="tag lean">Preview</span></a>
-<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>Matchup TBD — set after the quarterfinals</b></span><span class="sport">College Football · Thu, Jan 14 · 6:30 PM CST · TNT/HBO Max · Orange Bowl · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>Matchup TBD — set after the quarterfinals</b></span><span class="sport">College Football · Fri, Jan 15 · 6:30 PM CST · ABC/ESPN · Sugar Bowl · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
-<div class="strong-row grow" data-sport="cfb"><span class="pick"><b>Matchup TBD — set after the semifinals</b></span><span class="sport">College Football · Mon, Jan 25 · 6:30 PM CST · ABC · CFP National Championship · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
     </div>
   </section>
-
   <footer class="foot">
     <div class="fb">FAT TONY'S PICKS &middot; THE DEEP DIVE &middot; FAT TONYSPICKS.COM</div>
     <div class="tagline">Bet the data, not your heart.</div>
@@ -333,63 +310,6 @@
   <button type="button" id="famNavRefresh" aria-label="Refresh this page">&#10227;</button>
 </div>
 
-<script>
-(function () {
-  var view = 'picks';
-  var filter = 'all';
-  var tpRows = Array.prototype.slice.call(document.querySelectorAll('#tpList .tprow'));
-  var gRows = Array.prototype.slice.call(document.querySelectorAll('#hublist .grow'));
-  var dividers = Array.prototype.slice.call(document.querySelectorAll('#tpList .sport-divider'));
-  var tpEmpty = document.getElementById('tpEmpty');
-  var tpNS = document.getElementById('tpNoStrong');
-  var gamesec = document.getElementById('gamesec');
-  function render() {
-    var matchTp = 0, anyTp = false;
-    tpRows.forEach(function (r) {
-      var match = (filter === 'all' || r.getAttribute('data-sport') === filter);
-      var show = false;
-      if (match) { show = matchTp < 10; matchTp++; }
-      r.style.display = show ? '' : 'none';
-      if (show) anyTp = true;
-    });
-    dividers.forEach(function (d) {
-      var s = d.getAttribute('data-sport');
-      var any = tpRows.some(function (r) {
-        return r.getAttribute('data-sport') === s && r.style.display !== 'none';
-      });
-      d.style.display = (filter === 'all' || filter === s) && (any || s === 'nfl' && filter === 'nfl') ? '' : 'none';
-    });
-    var emptySport = (filter !== 'all' && !anyTp);
-    tpEmpty.style.display = emptySport ? '' : 'none';
-    if (tpNS) tpNS.style.display = (filter === 'nfl') ? '' : 'none';
-    var showGames = (view === 'all' || emptySport);
-    gamesec.style.display = showGames ? '' : 'none';
-    gRows.forEach(function (r) {
-      var match = (filter === 'all' || r.getAttribute('data-sport') === filter);
-      r.style.display = (showGames && match) ? '' : 'none';
-    });
-  }
-  Array.prototype.slice.call(document.querySelectorAll('[data-view]')).forEach(function (b) {
-    b.addEventListener('click', function () {
-      view = b.getAttribute('data-view');
-      Array.prototype.slice.call(document.querySelectorAll('[data-view]')).forEach(function (x) {
-        x.classList.toggle('active', x === b);
-      });
-      render();
-    });
-  });
-  Array.prototype.slice.call(document.querySelectorAll('[data-filter]')).forEach(function (b) {
-    b.addEventListener('click', function () {
-      filter = b.getAttribute('data-filter');
-      Array.prototype.slice.call(document.querySelectorAll('[data-filter]')).forEach(function (x) {
-        x.classList.toggle('active', x === b);
-      });
-      render();
-    });
-  });
-  render();
-})();
-</script>
 <script>
 (function () {
   var back = document.getElementById('famNavBack');
