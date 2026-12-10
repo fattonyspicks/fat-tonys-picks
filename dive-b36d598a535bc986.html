@@ -121,10 +121,13 @@
 .ftread { font-size: 16px; line-height: 1.5; margin: 0 0 10px; }
 .ftread b { color: #e8bc3a; }
 .howto-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2.5px; color: #e8bc3a; font-size: 23px; font-weight: 700; display: block; margin-bottom: 6px; }
-.toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #9b978a; font-size: 16px; font-weight: 700; display: block; margin-top: 14px; }
-.toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-.toc a { color: #e8bc3a; text-decoration: none; border: 1px solid #3a3b42; background: #121317; border-radius: 20px; padding: 5px 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing:.8px; font-size: 16px; }
-.navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 12px 16px 14px; }
+.toc-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.6px; color: #9b978a; font-size: 13px; font-weight: 700; display: block; margin-top: 14px; }
+.toc { display: grid; grid-auto-flow: column; column-gap: 20px; margin-top: 5px; }
+  .toc.n10 { grid-template-rows: repeat(5, auto); }
+  .toc.n6 { grid-template-rows: repeat(3, auto); }
+.toc a { color: #f0efe9; text-decoration: none; display: flex; align-items: center; gap: 7px; min-height: 31px; padding: 2px 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .6px; font-size: 15px; }
+  .toc a .tn { color: #e8bc3a; font-weight: 700; min-width: 17px; }
+.navbar { background: #1a1b1f; border: 1px solid #2c2d33; border-radius: 12px; padding: 10px 16px 8px; }
 .navbar.toc-lbl { margin-top: 0; }
   section[id] { scroll-margin-top: 54px; }
 .gamestrip { position: sticky; top: 0; z-index: 60; margin: 18px -30px 0; padding: 0 30px 0 18px;
@@ -186,8 +189,8 @@
 <div class="page">
   <div class="sample-banner"><span class="sb-title">REVIEW COPY &mdash; PRE-BUILD</span>The full data pack for Monday night's game, built the way every paid dive is built: every number verified, or it doesn't print.</div>
   <header class="brand"><img src="fat-tony-logo-family.png" alt="Fat Tony's Picks logo"><div class="wordmark"><div class="wm-name">FAT TONY'S PICKS</div><div class="wm-sub">THE DEEP DIVE</div><div class="wm-url">fattonyspicks.com</div></div></header>
-  <section style="margin-top:22px;"><div class="navbar"><span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span><div class="toc">
-        <a href="#sec-cover">1 &middot; Cover Card</a><a href="#sec-cut">2 &middot; Fat Tony's Cut</a><a href="#sec-lines">3 &middot; Game Lines</a><a href="#sec-props">4 &middot; Offensive Props</a><a href="#sec-defense">5 &middot; Defensive Props</a><a href="#sec-totals">6 &middot; Team Totals</a><a href="#sec-kickers">7 &middot; Kickers</a><a href="#sec-specials">8 &middot; Defense &amp; Specials</a><a href="#sec-combos">9 &middot; Quads &amp; Combos</a><a href="#sec-personnel">10 &middot; Personnel &amp; Usage</a></div></div></section>
+  <section style="margin-top:22px;"><div class="navbar"><span class="toc-lbl">WHERE EVERYTHING LIVES &mdash; TAP TO JUMP</span><div class="toc n10">
+        <a href="#sec-cover"><span class="tn">1</span>Cover Card</a><a href="#sec-cut"><span class="tn">2</span>Fat Tony's Cut</a><a href="#sec-lines"><span class="tn">3</span>Game Lines</a><a href="#sec-props"><span class="tn">4</span>Offensive Props</a><a href="#sec-defense"><span class="tn">5</span>Defensive Props</a><a href="#sec-totals"><span class="tn">6</span>Team Totals</a><a href="#sec-kickers"><span class="tn">7</span>Kickers</a><a href="#sec-specials"><span class="tn">8</span>Defense &amp; Specials</a><a href="#sec-combos"><span class="tn">9</span>Quads &amp; Combos</a><a href="#sec-personnel"><span class="tn">10</span>Personnel &amp; Usage</a></div></div></section>
   <div class="gamestrip"><a class="gs-back" id="gs-back" href="https://fattonyspicks.com/deep-dive.html">&larr; BACK</a><span class="gs-line"><span class="gs-match">PITTSBURGH STEELERS <span class="at">AT</span> JACKSONVILLE JAGUARS</span><span class="gs-when"> &middot; MON DEC 14 &middot; 7:15 PM CST</span></span></div>
   <script>(function(){var b=document.getElementById('gs-back');if(!b)return;b.addEventListener('click',function(e){if(window.history.length>1){e.preventDefault();window.history.back();}});})();</script>
   <section id="sec-cover"><div class="sec-head"><h2>1 &middot; Cover Card</h2></div><div class="card gold-edge"><div class="cover-flex"><img src="logo.png" alt="Fat Tony's Picks"><div style="flex:1;">
@@ -368,7 +371,11 @@
     if (window.history.length > 1) { window.history.back(); }
     else { window.location.href = 'https://fattonyspicks.com/testers-d10c91e441373774.html'; }
   });
-  if (refresh) refresh.addEventListener('click', function () { window.location.reload(); });
+  if (refresh) refresh.addEventListener('click', function () {
+    window.history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+    window.location.reload();
+  });
 })();
 </script>
 <!-- /fam-nav -->
