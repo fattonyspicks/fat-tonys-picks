@@ -53,10 +53,10 @@
 .matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
 .cover-flex { display: flex; gap: 20px; align-items: center; }
 .cover-flex img { width: 170px; height: 170px; flex: none; }
-.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
 .weather { display: flex; gap: 10px; flex-wrap: wrap; }
 .weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
 .weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
@@ -82,7 +82,8 @@
 .legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
 .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
 .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+.cut-verdict { font-weight: 700; color: #a3a093; }
 .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
 .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
 .leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
@@ -268,10 +269,10 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p><b class="gold">Let's get one thing straight:</b> the most interesting number in this game is a number you cannot bet. Stats Insider's own simulation has the Jets +3.5 covering 61% of the time. The market offers +3 at DraftKings and BetMGM and +2.5 at FanDuel, Caesars and Pinnacle. A cover rate priced at a line that does not exist is trivia, not an edge, and we are not going to pretend otherwise.</p>
-      <p><span class="tag nobet">Spread · Below the bar</span> &nbsp;<b>Spread, Denver -2.5 to -3: nothing cleared the bar.</b> Stats Insider published Wednesday at Broncos 22-20, joining Covers AI by 6 and Dimers by 1. My Number settles at Broncos -3, exactly where the market's best price sits. Zero daylight at the number that actually exists.</p>
-      <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total, Over/Under 42.5: nothing cleared the bar.</b> My Total is 43.5, one point over the market, with the models at 46 / 42 / 43. One point of daylight with the room spread across both sides is under the bar. Pass.</p>
-      <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> Our model gives Denver a 59% win probability. The market charges -140 to -154, roughly a 58 to 61% price. Both sides price out to about what our number says they are worth. Pass.</p>
-      <p><span class="tag nobet">Below the bar</span> &nbsp;<b>Coleman (DEN) anytime touchdown: verified prices, no pick.</b> FanDuel -130, DraftKings -130, Caesars -141, BetMGM -145. Published probability reads put him around 58-59% to score; -130 implies 56.5%. A gap of about 2 points is below the 5-point bar for a touchdown pick. The prices print in Section 4 because they are verified. The pick does not, because it did not clear.</p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>Denver -2.5 to -3: nothing cleared the bar.</b> Stats Insider published Wednesday at Broncos 22-20, joining Covers AI by 6 and Dimers by 1. My Number settles at Broncos -3, exactly where the market's best price sits. Zero daylight at the number that actually exists.</p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>Over/Under 42.5: nothing cleared the bar.</b> My Total is 43.5, one point over the market, with the models at 46 / 42 / 43. One point of daylight with the room spread across both sides is under the bar. Pass.</p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>nothing cleared the bar.</b> Our model gives Denver a 59% win probability. The market charges -140 to -154, roughly a 58 to 61% price. Both sides price out to about what our number says they are worth. Pass.</p>
+      <p><b class="gold">Coleman (DEN) anytime touchdown: verified prices</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>no pick.</b> FanDuel -130, DraftKings -130, Caesars -141, BetMGM -145. Published probability reads put him around 58-59% to score; -130 implies 56.5%. A gap of about 2 points is below the 5-point bar for a touchdown pick. The prices print in Section 4 because they are verified. The pick does not, because it did not clear.</p>
       <p class="small muted">The Cut is the board's official calls, built from the board card's reasoning. Watch items and verified prices that did not clear the bar are labeled for exactly what they are. There is a difference, and around here we print it instead of hiding it in the fine print.</p>
     </div>
     <div class="topplays">
