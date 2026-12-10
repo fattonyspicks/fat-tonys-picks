@@ -54,11 +54,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -210,9 +211,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>Fresh Basketora moved toward Toronto this morning and killed what was left of the Milwaukee look from Monday &mdash; and the afternoon changed nothing. Models and market describe the same game on the side, and the total drifted away from the model, not toward a play.</p>
-      <p><span class="tag nobet">Spread &middot; Below the bar</span> &nbsp;<b>Spread &mdash; My Number is Toronto &minus;6.0 against a market &minus;6.5, which makes Milwaukee +6.5 a half-point edge: no bet. Spread verdict: Below the bar.</b></p>
-      <p><span class="tag nobet">Total &middot; Below the bar</span> &nbsp;<b>Total &mdash; My Total is 226.4 against a market 227.5: a 1.1-point edge on the Under, inside the no-edge band. Total verdict: Below the bar.</b></p>
-      <p><span class="tag nobet">Moneyline &middot; Below the bar</span> &nbsp;<b>Moneyline &mdash; My Number gives Toronto about a 71% win chance; the no-vig market (DraftKings &minus;276/+226) prices Toronto at about 70%. Model and market agree. Moneyline verdict: Below the bar.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number is Toronto &minus;6.0 against a market &minus;6.5, which makes Milwaukee +6.5 a half-point edge: no bet. Spread verdict: Below the bar.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Total is 226.4 against a market 227.5: a 1.1-point edge on the Under, inside the no-edge band. Total verdict: Below the bar.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number gives Toronto about a 71% win chance; the no-vig market (DraftKings &minus;276/+226) prices Toronto at about 70%. Model and market agree. Moneyline verdict: Below the bar.</b></p>
     </div>
     <div class="card">
       <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
