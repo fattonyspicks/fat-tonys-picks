@@ -53,10 +53,10 @@
 .matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
 .cover-flex { display: flex; gap: 20px; align-items: center; }
 .cover-flex img { width: 170px; height: 170px; flex: none; }
-.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
 .weather { display: flex; gap: 10px; flex-wrap: wrap; }
 .weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
 .weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
@@ -82,7 +82,8 @@
 .legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
 .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
 .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+.cut-verdict { font-weight: 700; color: #a3a093; }
 .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
 .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
 .leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
@@ -269,10 +270,10 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p><b class="gold">Let's get one thing straight:</b> this is the quietest card on the slate. The numbers have not moved since Tuesday, the models all take the same team by roughly the same margin, and the one verified touchdown price on the game is priced, by the books' own math, exactly right. Quiet cards are where discipline pays rent. We print everything and pick nothing.</p>
-      <p><span class="tag nobet">Spread · Below the bar</span> &nbsp;<b>Spread, Carolina -5.5: nothing cleared the bar.</b> Rattler starts for New Orleans, with Shough out at least a few weeks. Dimers joined at Panthers by 6 (26-20) and FPI gives Carolina a 71.3% win chance, so the room reads by 7 / by 5 / by 6 against a -5.5 market. My Number holds at Panthers -6. Half a point is below the bar, full stop.</p>
-      <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total, 45.5 to 46.5: nothing cleared the bar.</b> My Total is 45, half a point to a point and a half under the market depending on the book. The same story as the spread: a shade, not an edge.</p>
-      <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> Our model gives Carolina a 67% win probability; FPI is higher at 71.3%; the market charges -235 to -250, roughly a 70 to 71% price. The books have already collected the difference between our number and FPI's. Pass.</p>
-      <p><span class="tag nobet">Below the bar</span> &nbsp;<b>Hubbard (CAR) anytime touchdown: verified prices, no pick.</b> DraftKings -165, Caesars -176, BetMGM -190, FanDuel -195. The models put him at 62-63% to score (Stats Insider 62.1%, Dimers 63.2%); the best price, -165, implies 62.3%. The books have this one priced exactly right. The prices print in Section 4 because they are verified. The pick does not, because there is nothing to pick.</p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>Carolina -5.5: nothing cleared the bar.</b> Rattler starts for New Orleans, with Shough out at least a few weeks. Dimers joined at Panthers by 6 (26-20) and FPI gives Carolina a 71.3% win chance, so the room reads by 7 / by 5 / by 6 against a -5.5 market. My Number holds at Panthers -6. Half a point is below the bar, full stop.</p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>45.5 to 46.5: nothing cleared the bar.</b> My Total is 45, half a point to a point and a half under the market depending on the book. The same story as the spread: a shade, not an edge.</p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>nothing cleared the bar.</b> Our model gives Carolina a 67% win probability; FPI is higher at 71.3%; the market charges -235 to -250, roughly a 70 to 71% price. The books have already collected the difference between our number and FPI's. Pass.</p>
+      <p><b class="gold">Hubbard (CAR) anytime touchdown: verified prices</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>no pick.</b> DraftKings -165, Caesars -176, BetMGM -190, FanDuel -195. The models put him at 62-63% to score (Stats Insider 62.1%, Dimers 63.2%); the best price, -165, implies 62.3%. The books have this one priced exactly right. The prices print in Section 4 because they are verified. The pick does not, because there is nothing to pick.</p>
       <p class="small muted">The Cut is the board's official calls, built from the board card's reasoning. Watch items and verified prices that did not clear the bar are labeled for exactly what they are. There is a difference, and around here we print it instead of hiding it in the fine print.</p>
     </div>
     <div class="topplays">
