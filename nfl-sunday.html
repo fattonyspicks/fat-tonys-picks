@@ -99,8 +99,7 @@ body{padding-bottom:88px}
 footer .foot-brand{text-align:center}
 footer .ftp-social-h{text-align:center}
 footer .ftp-social{justify-content:center}
-footer.foot .fb,footer.foot .tagline{text-align:center}
-}</style>
+footer.foot .fb,footer.foot .tagline{text-align:center}}</style>
 
 <style>
 .ftp-social-wrap{margin:16px 0 4px}
@@ -116,8 +115,7 @@ footer.foot .fb,footer.foot .tagline{text-align:center}
 footer .foot-brand{text-align:center}
 footer .ftp-social-h{text-align:center}
 footer .ftp-social{justify-content:center}
-footer.foot .fb,footer.foot .tagline{text-align:center}
-}</style>
+footer.foot .fb,footer.foot .tagline{text-align:center}}</style>
 
 <style>
 .ftp-topbar{position:sticky;top:0;z-index:999;background:rgba(12,13,15,.97);border-bottom:2px solid #c9a227;font-family:Arial,Helvetica,sans-serif}
@@ -153,10 +151,9 @@ img.ftp-mark{object-fit:cover;background:none}
       <span class="ftp-name">Fat Tony's <em>Picks</em></span>
     </a>
     <nav class="ftp-nav" aria-label="Site">
-      <span class="dd-wrap"><a href="index.html#strong" class="dd-link" aria-haspopup="true">Strong Picks</a><span class="dd-pop"><span class="dd-t">STRONG PICKS</span><span class="dd-b">The best of today's boards in one place. Only the picks that cleared the bar, every sport, ranked by the size of the gap.</span></span></span>
-      <span class="ftp-drop"><a class="ftp-drop-link" href="index.html#boards" aria-haspopup="true">Boards <span class="ftp-caret">▾</span></a><span class="ftp-menu"><a href="index.html#boards">All Boards</a><a href="nfl-sunday.html">NFL Sunday</a><a href="nfl-thursday-night.html">NFL Thursday Night</a><a href="nfl-sunday-night.html">NFL Sunday Night</a><a href="nfl-monday-night.html">NFL Monday Night</a><a href="college-football.html">College Football</a><a href="nba.html">NBA</a><a href="college-basketball.html">College Basketball</a></span></span>
-      <span class="dd-wrap"><a href="deep-dive.html" class="ftp-dd dd-link" aria-haspopup="true">Deep Dive</a><span class="dd-pop"><span class="dd-t">THE DEEP DIVE</span><span class="dd-b">Every game on the board, taken apart. Every prop for both teams at verified prices, and Fat Tony's Cut on top. $10 a game, or grab a bundle. In your inbox 1 hour before the game.</span></span></span>
-      <span class="dd-wrap"><a href="index.html#method" class="dd-link" aria-haspopup="true">The Method</a><span class="dd-pop"><span class="dd-t">THE METHOD</span><span class="dd-b">How every number gets built. Model first, then the price gets shopped across five books, then the pick gets ranked. No number, no pick.</span><span class="dd-rows" style="margin-top:9px;border-top:1px solid #2c2d33;padding-top:6px"><a class="dd-row" href="index.html#method"><span class="dd-pname">The Method</span><span class="dd-handle">How the number is built</span></a><a class="dd-row" href="index.html#terms"><span class="dd-pname">The Lingo</span><span class="dd-handle">The words, in plain English</span></a></span></span></span>
+      <span class="dd-wrap"><a href="strong-picks.html" class="dd-link" aria-haspopup="true">The Picks</a><span class="dd-pop"><span class="dd-t">THE PICKS</span><span class="dd-b">The Strong and Leans from today's boards, all in one place.</span><span class="dd-rows" style="margin-top:9px;border-top:1px solid #2c2d33;padding-top:6px"><a class="dd-row" href="index.html#method"><span class="dd-pname">The Method</span><span class="dd-handle">How the number is built</span></a><a class="dd-row" href="index.html#terms"><span class="dd-pname">The Lingo</span><span class="dd-handle">The words, in plain English</span></a></span></span></span>
+      <span class="ftp-drop"><a class="ftp-drop-link" href="index.html#boards" aria-haspopup="true">The Boards</a><span class="ftp-menu"><a href="index.html#boards">All Boards</a><a href="nfl-sunday.html">NFL Sunday</a><a href="nfl-thursday-night.html">NFL Thursday Night</a><a href="nfl-sunday-night.html">NFL Sunday Night</a><a href="nfl-monday-night.html">NFL Monday Night</a><a href="college-football.html">College Football</a><a href="nba.html">NBA</a><a href="college-basketball.html">College Basketball</a></span></span>
+      <span class="dd-wrap"><a href="family.html" class="ftp-dd dd-link" aria-haspopup="true">The Family</a><span class="dd-pop"><span class="dd-t">JOIN THE FAMILY</span><span class="dd-b">The Deep Dive is what's inside: every game on the board, taken apart, every prop for both teams at verified prices, and Fat Tony's Cut on top. In your inbox 1 hour before the game.</span></span></span>
     </nav>
   </div>
 </header>
@@ -413,7 +410,31 @@ img.ftp-mark{object-fit:cover;background:none}
   setInterval(divePillCutoff, 60000);
 })();
 </script>
+<!-- fam-nav: back/refresh controls (standalone app mode) -->
+<style>
+.fam-nav { position: fixed; left: 14px; bottom: 76px; z-index: 1190; display: flex; gap: 2px; padding: 4px; background: rgba(16,17,20,.94); border: 1.5px solid #c9a227; border-radius: 999px; box-shadow: 0 8px 20px rgba(0,0,0,.55); }
+.fam-nav button { width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0; border: none; border-radius: 999px; background: transparent; color: #e8bc3a; font-size: 23px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
+.fam-nav button:active { background: rgba(201,162,39,.25); color: #ffd94d; }</style>
+<div class="fam-nav" role="navigation" aria-label="Back and refresh">
+  <button type="button" id="famNavBack" aria-label="Go back">&#8592;</button>
+  <button type="button" id="famNavRefresh" aria-label="Refresh this page">&#10227;</button>
+</div>
 <script>
+(function () {
+  var back = document.getElementById('famNavBack');
+  var refresh = document.getElementById('famNavRefresh');
+  if (back) back.addEventListener('click', function () {
+    if (window.history.length > 1) { window.history.back(); }
+    else { window.location.href = 'https://fattonyspicks.com/'; }
+  });
+  if (refresh) refresh.addEventListener('click', function () {
+    window.history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+    window.location.reload();
+  });
+})();
+</script>
+<!-- /fam-nav --><script>
 (function(){
 function clampPop(w){var p=w.querySelector('.dd-pop');if(!p)return;p.style.transform='translateX(-50%)';var r=p.getBoundingClientRect();var shift=0;if(r.left<8){shift=8-r.left;}else if(r.right>window.innerWidth-8){shift=(window.innerWidth-8)-r.right;}if(shift){p.style.transform='translateX(calc(-50% + '+shift+'px))';}}
 function closePops(){document.querySelectorAll('.dd-wrap.open').forEach(function(o){o.classList.remove('open');});}
@@ -435,31 +456,5 @@ document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mo
 }
 })();
 </script>
-<!-- fam-nav: back/refresh controls (standalone app mode) -->
-<style>
-.fam-nav { position: fixed; left: 14px; bottom: 76px; z-index: 1190; display: flex; gap: 2px; padding: 4px; background: rgba(16,17,20,.94); border: 1.5px solid #c9a227; border-radius: 999px; box-shadow: 0 8px 20px rgba(0,0,0,.55); }
-.fam-nav button { width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0; border: none; border-radius: 999px; background: transparent; color: #e8bc3a; font-size: 23px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
-.fam-nav button:active { background: rgba(201,162,39,.25); color: #ffd94d; }
-</style>
-<div class="fam-nav" role="navigation" aria-label="Back and refresh">
-  <button type="button" id="famNavBack" aria-label="Go back">&#8592;</button>
-  <button type="button" id="famNavRefresh" aria-label="Refresh this page">&#10227;</button>
-</div>
-<script>
-(function () {
-  var back = document.getElementById('famNavBack');
-  var refresh = document.getElementById('famNavRefresh');
-  if (back) back.addEventListener('click', function () {
-    if (window.history.length > 1) { window.history.back(); }
-    else { window.location.href = 'https://fattonyspicks.com/'; }
-  });
-  if (refresh) refresh.addEventListener('click', function () {
-    window.history.scrollRestoration = 'manual';
-    window.scrollTo(0, 0);
-    window.location.reload();
-  });
-})();
-</script>
-<!-- /fam-nav -->
 </body>
 </html>
