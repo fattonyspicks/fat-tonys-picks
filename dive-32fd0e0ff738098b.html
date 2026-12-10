@@ -53,10 +53,10 @@
 .matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
 .cover-flex { display: flex; gap: 20px; align-items: center; }
 .cover-flex img { width: 170px; height: 170px; flex: none; }
-.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
 .weather { display: flex; gap: 10px; flex-wrap: wrap; }
 .weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
 .weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
@@ -82,7 +82,8 @@
 .legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
 .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
 .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+.cut-verdict { font-weight: 700; color: #a3a093; }
 .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
 .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
 .leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
@@ -213,9 +214,9 @@
     <div class="card"><h3 class="cond" style="margin:0 0 8px; font-size:23px; letter-spacing:1px; color:#e8bc3a;">WEATHER &mdash; FORD FIELD, INDOOR</h3><p style="margin:6px 0;">Ford Field is indoor. There is no weather strip for this game because there is no weather in this game. The board lists it as Indoor, and that is the whole forecast.</p></div>
     <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div></section>
   <section id="sec-cut"><div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
-    <div class="card gold-edge read"><p><b class="gold">Let's get one thing straight:</b> the board looked at this game with the full model room it has on a Wednesday, and nothing cleared the bar. That is the call. What follows is the reasoning, with the model names and figures exactly as the board printed them.</p><p><span class="tag nobet">Spread · Below the bar</span> &nbsp;<b>Spread &mdash; Detroit &minus;7.5 to &minus;8.5 / Tennessee +7.5 to +8.5: nothing cleared the bar.</b> My Number blends to Lions &minus;12. Against a market at &minus;7.5 to &minus;8.5 that looks like a big edge. It is not one. The drift down has a cause: Sewell is out and Gibbs is day to day. Stats Insider projects Lions by 13 (34&ndash;21) and its own cover simulation makes the spread a 50/50 coin flip. Covers AI says by 11. Dimers published only a 79% win chance, no score. A model arguing with itself is not a pick.</p>
-<p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total &mdash; Over/Under 54.5: nothing cleared the bar.</b> My Total is 53, a point and a half under the market's 54.5 at four books and a point under Pinnacle's 54. Under the floor for a Lean, in a game whose biggest offensive name is day to day.</p>
-<p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> Our model gives Detroit an 81% win probability and Dimers published a 79% win chance. The market prices Detroit from &minus;420 at Caesars to &minus;490 at DraftKings. Agreement at those prices leaves nothing to take.</p>
+    <div class="card gold-edge read"><p><b class="gold">Let's get one thing straight:</b> the board looked at this game with the full model room it has on a Wednesday, and nothing cleared the bar. That is the call. What follows is the reasoning, with the model names and figures exactly as the board printed them.</p><p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>Detroit &minus;7.5 to &minus;8.5 / Tennessee +7.5 to +8.5: nothing cleared the bar.</b> My Number blends to Lions &minus;12. Against a market at &minus;7.5 to &minus;8.5 that looks like a big edge. It is not one. The drift down has a cause: Sewell is out and Gibbs is day to day. Stats Insider projects Lions by 13 (34&ndash;21) and its own cover simulation makes the spread a 50/50 coin flip. Covers AI says by 11. Dimers published only a 79% win chance, no score. A model arguing with itself is not a pick.</p>
+<p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>Over/Under 54.5: nothing cleared the bar.</b> My Total is 53, a point and a half under the market's 54.5 at four books and a point under Pinnacle's 54. Under the floor for a Lean, in a game whose biggest offensive name is day to day.</p>
+<p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>nothing cleared the bar.</b> Our model gives Detroit an 81% win probability and Dimers published a 79% win chance. The market prices Detroit from &minus;420 at Caesars to &minus;490 at DraftKings. Agreement at those prices leaves nothing to take.</p>
 <p class="small muted">The Cut is the board's official calls, verbatim in substance. Angles are labeled angles. There are no angles printed as picks in this pack.</p></div>
     <div class="topplays"><h3>&#9733; TOP PLAYS FROM THE DATA</h3><p class="small muted" style="margin:0 0 4px;">No prop in this pack is priced this run, so there is no ranked Top Plays list to print. Mike Clay's Week 14 Playbook is not published and the prop projections are incomplete, so player props are not priced. Inventing a ranking off incomplete projections is how other people's packs get built.</p></div>
     <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div></section>
