@@ -54,11 +54,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -210,9 +211,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>A demotion from this morning stands, and the afternoon changed nothing: the line never moved off 232.5, the model number never moved off 228.4, and what is left &mdash; 4.1 points &mdash; is Lean band on the totals bar.</p>
-      <p><span class="tag lean">Spread &middot; Alternate</span> &nbsp;<b>Spread &mdash; My Number is Indiana &minus;2.1 against a market of &minus;5.5, which makes Washington +5.5 a 3.4-point edge, model probability about 62%, best price DraftKings &minus;104. It stays an alternate, not a second position: the edge grew from 2.4 only because the spread moved back to &minus;5.5 through the reused number, and a Washington cover usually comes with a slower, lower-scoring Indiana night &mdash; it is correlated with the Under, and the Under is the cleaner play. Spread verdict: Alternate &mdash; Washington +5.5, behind the Under.</b></p>
-      <p><span class="tag lean">Total &middot; Lean</span> &nbsp;<b>Total &mdash; My Total is 228.4 against a market 232.5, a 4.1-point edge, model probability about 63%, EV about +0.24. Demoted from Strong this morning: the fresh Basketora update raised its total from 228 to 231, and 4.1 sits in the totals Lean band (2 to under 5). The floor passes &mdash; the highest grouping total (231) is still 1.5 under the market. The line never moved; the model did. Total verdict: Lean &mdash; Under 232.5, DraftKings &minus;105.</b></p>
-      <p><span class="tag nobet">Moneyline &middot; Below the bar</span> &nbsp;<b>Moneyline &mdash; My Number gives Indiana about a 58% win chance; the no-vig market (DraftKings &minus;216/+179) prices Indiana at about 66%. The graded edges in this game are the total and the alternate spread. Moneyline verdict: Below the bar.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Alternate</span> &middot; <b>My Number is Indiana &minus;2.1 against a market of &minus;5.5, which makes Washington +5.5 a 3.4-point edge, model probability about 62%, best price DraftKings &minus;104. It stays an alternate, not a second position: the edge grew from 2.4 only because the spread moved back to &minus;5.5 through the reused number, and a Washington cover usually comes with a slower, lower-scoring Indiana night &mdash; it is correlated with the Under, and the Under is the cleaner play. Spread verdict: Alternate &mdash; Washington +5.5, behind the Under.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Lean</span> &middot; <b>My Total is 228.4 against a market 232.5, a 4.1-point edge, model probability about 63%, EV about +0.24. Demoted from Strong this morning: the fresh Basketora update raised its total from 228 to 231, and 4.1 sits in the totals Lean band (2 to under 5). The floor passes &mdash; the highest grouping total (231) is still 1.5 under the market. The line never moved; the model did. Total verdict: Lean &mdash; Under 232.5, DraftKings &minus;105.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number gives Indiana about a 58% win chance; the no-vig market (DraftKings &minus;216/+179) prices Indiana at about 66%. The graded edges in this game are the total and the alternate spread. Moneyline verdict: Below the bar.</b></p>
     </div>
     <div class="card">
       <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
