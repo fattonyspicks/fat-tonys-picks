@@ -53,10 +53,10 @@
 .matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
 .cover-flex { display: flex; gap: 20px; align-items: center; }
 .cover-flex img { width: 170px; height: 170px; flex: none; }
-.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
 .weather { display: flex; gap: 10px; flex-wrap: wrap; }
 .weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
 .weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
@@ -82,7 +82,8 @@
 .legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
 .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
 .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+.cut-verdict { font-weight: 700; color: #a3a093; }
 .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
 .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
 .leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
@@ -269,9 +270,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p><b class="gold">Let's get one thing straight:</b> three published models looked at this game and landed within a point of each other, and the market sits right on top of them. That is not a market to beat. That is a market that has done its homework. The side, the total and the moneyline are all a pass, and the quarterback news is already in the price: Penix Jr. is out for Atlanta, Dalton starts, and Cleveland still only lays a field goal and change at home.</p>
-      <p><span class="tag nobet">Spread · Below the bar</span> &nbsp;<b>Spread, Cleveland -3.5 to -4.5: nothing cleared the bar.</b> My Number is Browns -3. Dimers joined Wednesday at Browns by 3 (18-15), joining Covers AI by 2 and Stats Insider by 3. The market drifting toward my number, DraftKings down to -3.5, is movement, not new information. You do not get paid for agreeing with a line after it moves to you.</p>
-      <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total, 35.5 to 36.5: nothing cleared the bar.</b> My Total is 35.5, which only touches the bottom of the market range, and the models sit at 40 / 33 / 33, on both sides of the number. The wet, gusty Cleveland forecast argues low; one model at 40 argues back. A shade is not an edge.</p>
-      <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> Our model gives Cleveland a 59% win probability, and the market charges -201 to -213 for it, roughly a 67% price. The favorite is priced past what our own number says it is worth, and the underdog side has no model support behind it. Pass.</p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>Cleveland -3.5 to -4.5: nothing cleared the bar.</b> My Number is Browns -3. Dimers joined Wednesday at Browns by 3 (18-15), joining Covers AI by 2 and Stats Insider by 3. The market drifting toward my number, DraftKings down to -3.5, is movement, not new information. You do not get paid for agreeing with a line after it moves to you.</p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>35.5 to 36.5: nothing cleared the bar.</b> My Total is 35.5, which only touches the bottom of the market range, and the models sit at 40 / 33 / 33, on both sides of the number. The wet, gusty Cleveland forecast argues low; one model at 40 argues back. A shade is not an edge.</p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>nothing cleared the bar.</b> Our model gives Cleveland a 59% win probability, and the market charges -201 to -213 for it, roughly a 67% price. The favorite is priced past what our own number says it is worth, and the underdog side has no model support behind it. Pass.</p>
       <p class="small muted">The Cut is the board's official calls, built from the board card's reasoning. Watch items and verified prices that did not clear the bar are labeled for exactly what they are. There is a difference, and around here we print it instead of hiding it in the fine print.</p>
     </div>
     <div class="topplays">
