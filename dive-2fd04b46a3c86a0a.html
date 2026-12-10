@@ -55,10 +55,10 @@
 .matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
 .cover-flex { display: flex; gap: 20px; align-items: center; }
 .cover-flex img { width: 170px; height: 170px; flex: none; }
-.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
 .weather { display: flex; gap: 10px; flex-wrap: wrap; }
 .weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
 .weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
@@ -84,7 +84,8 @@
 .legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
 .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
 .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+.cut-verdict { font-weight: 700; color: #a3a093; }
 .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
 .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
 .leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
@@ -257,9 +258,9 @@ Washington is the board's one Lean in this group of games, and the personnel new
 <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
 <div class="card gold-edge read">
 <p><b class="gold">Here is the one game in this batch where the board actually likes something,</b> and even here the house keeps its hand on the brake. My Number, the SP+ and FPI blend, makes Washington 8.4 points better than Arizona State. The books hang 4.5. In a lot of shops that is a Strong pick and a victory lap. In this house it is a Lean, because a model that disagrees with the entire market by that much has to prove it is the market that is wrong, and the extreme-gap doctrine caps it until it does.</p>
-<p><span class="tag lean">LEAN</span> &nbsp;<b>Spread &mdash; Washington &minus;4.5 at FanDuel, &minus;110.</b> The board's graded pick, verbatim: edge +11.4 pts on the board's card, EV +$0.17, cover probability 61.4%. BetMGM hangs the same &minus;4.5 at &minus;110, and Caesars hangs &minus;4.5 at &minus;112. It stays a Lean, capped under the extreme-gap doctrine: the blend (&minus;8.4) sits well clear of the market (&minus;4.5). The news runs with this pick, not against it: Arizona State's top receiver is out (Section 10).</p>
-<p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total &mdash; market 47.5 at FanDuel: nothing cleared the bar.</b> Bowls carry no My Total in this house, and the board made no graded total call on this game. A market number with no number of our own to measure it against is not a pick, it is a guess wearing a suit. Pass.</p>
-<p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> The board published no graded moneyline call and no verified moneyline price for this game, so none prints as a call. Our model's 73.3% win probability for Washington is on the cover where it belongs, as model output, not as a bet.</p>
+<p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Lean</span> &middot; <b>Washington &minus;4.5 at FanDuel, &minus;110.</b> The board's graded pick, verbatim: edge +11.4 pts on the board's card, EV +$0.17, cover probability 61.4%. BetMGM hangs the same &minus;4.5 at &minus;110, and Caesars hangs &minus;4.5 at &minus;112. It stays a Lean, capped under the extreme-gap doctrine: the blend (&minus;8.4) sits well clear of the market (&minus;4.5). The news runs with this pick, not against it: Arizona State's top receiver is out (Section 10).</p>
+<p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>market 47.5 at FanDuel: nothing cleared the bar.</b> Bowls carry no My Total in this house, and the board made no graded total call on this game. A market number with no number of our own to measure it against is not a pick, it is a guess wearing a suit. Pass.</p>
+<p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>nothing cleared the bar.</b> The board published no graded moneyline call and no verified moneyline price for this game, so none prints as a call. Our model's 73.3% win probability for Washington is on the cover where it belongs, as model output, not as a bet.</p>
 <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles, research that did not clear the bar for a published pick. There is a difference, and around here we print it instead of hiding it in the fine print.</p>
 </div>
 <div class="topplays">
