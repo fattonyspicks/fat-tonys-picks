@@ -88,6 +88,12 @@
     .price span{font-size:11px}}
   @media (max-width:640px){ .strong-row{flex-wrap:wrap} .strong-row .pick b{white-space:normal;overflow:visible;text-overflow:clip}}
   @media (max-width:400px){ .strong-row .pick b{font-size:13px}}
+  /* ===== per-sport Strong / Leans block headings (homepage sec-head, copied from index.html) ===== */
+  .sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:20px 0 8px}
+  .sec-head h2{font-size:clamp(28px,4vw,38px);font-weight:700;text-transform:uppercase;letter-spacing:.02em;margin:0;line-height:1}
+  .sec-head .rule{flex:1;height:2px;background:var(--gold);min-width:40px;align-self:center;opacity:.85}
+  .sec-head.first{margin-top:12px}
+  .games-list{margin-top:14px}
   .sport-divider{display:flex;align-items:center;gap:10px;padding:12px 2px 0;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
   .sport-divider::after{content:"";flex:1;height:1px;background:var(--line-strong)}
   /* game rows keep the muted meta readable when the tag hides on small screens */
@@ -138,7 +144,7 @@
     <div class="prep">Access: Fat Tony's D-gens (tester crew) &middot; Live through December 21</div>
   </div>
 
-  <div class="mock-note"><b>MOCK</b> &mdash; the Family Board as one list: each sport together, its Strong and Lean picks up top, then the rest of its games below, all in the homepage's skinny rows. The buttons up top just jump you down to a sport. Nothing here replaces the live board.</div>
+  <div class="mock-note"><b>MOCK</b> &mdash; the Family Board as one list: each sport together, its Strong Picks and Leans broken out in their own blocks like the main board, then the rest of its games below, all in the homepage's skinny rows. The buttons up top just jump you down to a sport. Nothing here replaces the live board.</div>
 
   <div class="ftp-latest" id="ftp-latest">
     <span class="ftp-latest-lbl">Latest in the House</span>
@@ -158,10 +164,20 @@
   </div>
 
   <section class="toppicks" id="boardlist">
-    <div class="strong-list" id="mainList">
+    <div id="mainList">
 <div class="sport-divider" id="sec-nfl" data-sport="nfl">NFL</div>
+<div class="strong-list">
 <div class="strong-row no-pick" data-sport="nfl">No Strong picks today — nothing cleared the bar. What's below is Leans: real edges, just smaller.</div>
+</div>
+<div class="sec-head first"><h2>Strong Picks</h2><span class="rule" aria-hidden="true"></span></div>
+<div class="strong-list">
+<div class="strong-row no-pick" data-sport="nfl"><span class="pick">No Strong picks</span></div>
+</div>
+<div class="sec-head"><h2>Leans</h2><span class="rule" aria-hidden="true"></span></div>
+<div class="strong-list">
 <a class="strong-row tprow" data-sport="nfl" href="dive-257c0a6c707d3654.html"><span class="rank" aria-hidden="true">1</span><span class="pick"><b>Nico Collins (Texans) anytime TD vs Commanders</b></span><span class="prob">TD 46%</span><span class="price"><b>+180</b><span>DraftKings</span></span><span class="tag lean">Lean · Medium</span></a>
+</div>
+<div class="strong-list games-list">
 <a class="strong-row grow" data-sport="nfl" href="dive-d8c90ce8e67d6de9.html"><span class="pick"><b>Minnesota Vikings at New England Patriots</b></span><span class="sport">NFL · Thu, Dec 10 · 7:15 PM CST · Prime Video · Thursday Night Football</span><span class="tag lean">Preview</span></a>
 <a class="strong-row grow" data-sport="nfl" href="dive-6b7bcfcd4ff3248c.html"><span class="pick"><b>Atlanta Falcons at Cleveland Browns</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
 <a class="strong-row grow" data-sport="nfl" href="dive-50672c33daa71c4c.html"><span class="pick"><b>Denver Broncos at New York Jets</b></span><span class="sport">NFL · Sun, Dec 13 · 12:00 PM CST · CBS · NFL Week 14</span><span class="tag lean">Preview</span></a>
@@ -176,16 +192,24 @@
 <a class="strong-row grow" data-sport="nfl" href="dive-7d2316e600ede353.html"><span class="pick"><b>New York Giants at Seattle Seahawks</b></span><span class="sport">NFL · Sun, Dec 13 · 3:25 PM CST · FOX · NFL Week 14</span><span class="tag lean">Preview</span></a>
 <a class="strong-row grow" data-sport="nfl" href="dive-848c9665a6f08cfb.html"><span class="pick"><b>Buffalo Bills at Green Bay Packers</b></span><span class="sport">NFL · Sun, Dec 13 · 7:20 PM CST · NBC · Sunday Night Football</span><span class="tag lean">Preview</span></a>
 <a class="strong-row grow" data-sport="nfl" href="dive-b36d598a535bc986.html"><span class="pick"><b>Pittsburgh Steelers at Jacksonville Jaguars</b></span><span class="sport">NFL · Mon, Dec 14 · 7:15 PM CST · ESPN · Monday Night Football</span><span class="tag lean">Preview</span></a>
+</div>
 <div class="sport-divider" id="sec-cfb" data-sport="cfb">College Football Bowl Games</div>
+<div class="sec-head first"><h2>Strong Picks</h2><span class="rule" aria-hidden="true"></span></div>
+<div class="strong-list">
 <a class="strong-row tprow" data-sport="cfb" href="dive-0745b0c91321a0dc.html"><span class="rank" aria-hidden="true">1</span><span class="pick"><b>Fresno State −5.5 vs South Alabama</b></span><span class="prob">Cover 60%</span><span class="price"><b>−108</b><span>BetMGM</span></span><span class="tag">Strong · High</span></a>
 <a class="strong-row tprow" data-sport="cfb" href="dive-033b8f495b1b21b9.html"><span class="rank" aria-hidden="true">2</span><span class="pick"><b>Indiana +1.5 vs BYU</b></span><span class="prob">Cover 57%</span><span class="price"><b>−104</b><span>FanDuel</span></span><span class="tag">Strong · High</span></a>
 <a class="strong-row tprow" data-sport="cfb" href="dive-2ff2b2e964b3dcd4.html"><span class="rank" aria-hidden="true">3</span><span class="pick"><b>Tulsa −7 vs Kennesaw State</b></span><span class="prob">Cover 58%</span><span class="price"><b>−110</b><span>BetMGM</span></span><span class="tag">Strong · High</span></a>
-<a class="strong-row tprow" data-sport="cfb" href="dive-6e926204c97c95d5.html"><span class="rank" aria-hidden="true">4</span><span class="pick"><b>Florida Atlantic +3 vs UConn</b></span><span class="prob">Cover 69%</span><span class="price"><b>−114</b><span>Caesars</span></span><span class="tag lean">Lean · Medium</span></a>
-<a class="strong-row tprow" data-sport="cfb" href="dive-116ab0b05e163cd6.html"><span class="rank" aria-hidden="true">5</span><span class="pick"><b>Penn State +3.5 vs Kentucky</b></span><span class="prob">Cover 69%</span><span class="price"><b>−120</b><span>FanDuel</span></span><span class="tag lean">Lean · Medium</span></a>
-<a class="strong-row tprow" data-sport="cfb" href="dive-4f8616384091829d.html"><span class="rank" aria-hidden="true">6</span><span class="pick"><b>Nebraska +3 vs Florida</b></span><span class="prob">Cover 63%</span><span class="price"><b>−118</b><span>DraftKings</span></span><span class="tag lean">Lean · Medium</span></a>
-<a class="strong-row tprow" data-sport="cfb" href="dive-cdac83c16797943b.html"><span class="rank" aria-hidden="true">7</span><span class="pick"><b>Oregon moneyline vs Houston</b></span><span class="prob">Win 70%</span><span class="price"><b>−142</b><span>FanDuel</span></span><span class="tag lean">Lean · Medium</span></a>
-<a class="strong-row tprow" data-sport="cfb" href="dive-2fd04b46a3c86a0a.html"><span class="rank" aria-hidden="true">8</span><span class="pick"><b>Washington −4.5 vs Arizona State</b></span><span class="prob">Cover 61%</span><span class="price"><b>−112</b><span>FanDuel</span></span><span class="tag lean">Lean · Medium</span></a>
-<a class="strong-row tprow" data-sport="cfb" href="dive-39d048cc431368d5.html"><span class="rank" aria-hidden="true">9</span><span class="pick"><b>Tennessee −4 vs Iowa</b></span><span class="prob">Cover 53%</span><span class="price"><b>−110</b><span>Caesars</span></span><span class="tag lean">Lean · Medium</span></a>
+</div>
+<div class="sec-head"><h2>Leans</h2><span class="rule" aria-hidden="true"></span></div>
+<div class="strong-list">
+<a class="strong-row tprow" data-sport="cfb" href="dive-6e926204c97c95d5.html"><span class="rank" aria-hidden="true">1</span><span class="pick"><b>Florida Atlantic +3 vs UConn</b></span><span class="prob">Cover 69%</span><span class="price"><b>−114</b><span>Caesars</span></span><span class="tag lean">Lean · Medium</span></a>
+<a class="strong-row tprow" data-sport="cfb" href="dive-116ab0b05e163cd6.html"><span class="rank" aria-hidden="true">2</span><span class="pick"><b>Penn State +3.5 vs Kentucky</b></span><span class="prob">Cover 69%</span><span class="price"><b>−120</b><span>FanDuel</span></span><span class="tag lean">Lean · Medium</span></a>
+<a class="strong-row tprow" data-sport="cfb" href="dive-4f8616384091829d.html"><span class="rank" aria-hidden="true">3</span><span class="pick"><b>Nebraska +3 vs Florida</b></span><span class="prob">Cover 63%</span><span class="price"><b>−118</b><span>DraftKings</span></span><span class="tag lean">Lean · Medium</span></a>
+<a class="strong-row tprow" data-sport="cfb" href="dive-cdac83c16797943b.html"><span class="rank" aria-hidden="true">4</span><span class="pick"><b>Oregon moneyline vs Houston</b></span><span class="prob">Win 70%</span><span class="price"><b>−142</b><span>FanDuel</span></span><span class="tag lean">Lean · Medium</span></a>
+<a class="strong-row tprow" data-sport="cfb" href="dive-2fd04b46a3c86a0a.html"><span class="rank" aria-hidden="true">5</span><span class="pick"><b>Washington −4.5 vs Arizona State</b></span><span class="prob">Cover 61%</span><span class="price"><b>−112</b><span>FanDuel</span></span><span class="tag lean">Lean · Medium</span></a>
+<a class="strong-row tprow" data-sport="cfb" href="dive-39d048cc431368d5.html"><span class="rank" aria-hidden="true">6</span><span class="pick"><b>Tennessee −4 vs Iowa</b></span><span class="prob">Cover 53%</span><span class="price"><b>−110</b><span>Caesars</span></span><span class="tag lean">Lean · Medium</span></a>
+</div>
+<div class="strong-list games-list">
 <a class="strong-row grow" data-sport="cfb" href="dive-d80df0c330e01c78.html"><span class="pick"><b>South Carolina State vs. Prairie View A&amp;M</b></span><span class="sport">College Football · Sat, Dec 12 · 11:00 AM CST · ABC · Celebration Bowl (FCS)</span><span class="tag lean">Preview</span></a>
 <a class="strong-row grow" data-sport="cfb" href="dive-8b9db6027c27c69c.html"><span class="pick"><b>North Texas vs. Buffalo</b></span><span class="sport">College Football · Tue, Dec 15 · 8:00 PM CST · ESPN · Frisco Football Classic</span><span class="tag lean">Preview</span></a>
 <a class="strong-row grow" data-sport="cfb" href="dive-6bc5ba71999a853b.html"><span class="pick"><b>Cincinnati vs. Alabama</b></span><span class="sport">College Football · Fri, Dec 18 · 1:30 PM CST · ESPN · Gasparilla Bowl</span><span class="tag lean">Preview</span></a>
@@ -225,8 +249,17 @@
 <div class="strong-row grow" data-sport="cfb"><span class="pick"><b>Matchup TBD — set after the quarterfinals</b></span><span class="sport">College Football · Thu, Jan 14 · 6:30 PM CST · TNT/HBO Max · Orange Bowl · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cfb"><span class="pick"><b>Matchup TBD — set after the quarterfinals</b></span><span class="sport">College Football · Fri, Jan 15 · 6:30 PM CST · ABC/ESPN · Sugar Bowl · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cfb"><span class="pick"><b>Matchup TBD — set after the semifinals</b></span><span class="sport">College Football · Mon, Jan 25 · 6:30 PM CST · ABC · CFP National Championship · Posts 5:30 PM CST</span><span class="tag lean">Posts</span></div>
+</div>
 <div class="sport-divider" id="sec-nba" data-sport="nba">NBA</div>
-<div class="strong-row no-pick" data-sport="nba">No Top Picks for this sport right now. The games are below.</div>
+<div class="sec-head first"><h2>Strong Picks</h2><span class="rule" aria-hidden="true"></span></div>
+<div class="strong-list">
+<div class="strong-row no-pick" data-sport="nba"><span class="pick">No Strong picks</span></div>
+</div>
+<div class="sec-head"><h2>Leans</h2><span class="rule" aria-hidden="true"></span></div>
+<div class="strong-list">
+<div class="strong-row no-pick" data-sport="nba"><span class="pick">No Lean picks</span></div>
+</div>
+<div class="strong-list games-list">
 <div class="strong-row grow" data-sport="nba"><span class="pick"><b>New York Knicks at Charlotte Hornets</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="nba"><span class="pick"><b>Chicago Bulls at Orlando Magic</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="nba"><span class="pick"><b>Indiana Pacers at Washington Wizards</b></span><span class="sport">NBA · Thu, Dec 10 · 6:00 PM CST · NBA Regular Season · Posts 5:00 PM CST</span><span class="tag lean">Posts</span></div>
@@ -240,10 +273,21 @@
 <div class="strong-row grow" data-sport="nba"><span class="pick"><b>Utah Jazz at Los Angeles Lakers</b></span><span class="sport">NBA · Thu, Dec 10 · 9:00 PM CST · NBA Regular Season · Posts 8:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="nba"><span class="pick"><b>Minnesota Timberwolves at Sacramento Kings</b></span><span class="sport">NBA · Thu, Dec 10 · 9:00 PM CST · NBA Regular Season · Posts 8:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="nba"><span class="pick"><b>Houston Rockets at LA Clippers</b></span><span class="sport">NBA · Thu, Dec 10 · 9:30 PM CST · NBA Regular Season · Posts 8:30 PM CST</span><span class="tag lean">Posts</span></div>
+</div>
 <div class="sport-divider" id="sec-cbb" data-sport="cbb">College Basketball</div>
+<div class="strong-list">
 <div class="strong-row no-pick" data-sport="cbb">No Strong picks today — nothing cleared the bar. What's below is Leans: real edges, just smaller.</div>
+</div>
+<div class="sec-head first"><h2>Strong Picks</h2><span class="rule" aria-hidden="true"></span></div>
+<div class="strong-list">
+<div class="strong-row no-pick" data-sport="cbb"><span class="pick">No Strong picks</span></div>
+</div>
+<div class="sec-head"><h2>Leans</h2><span class="rule" aria-hidden="true"></span></div>
+<div class="strong-list">
 <a class="strong-row tprow" data-sport="cbb" href="dive-b70d27f3342941cd.html"><span class="rank" aria-hidden="true">1</span><span class="pick"><b>Michigan State −4.5 at Maryland</b></span><span class="prob">Cover 59%</span><span class="price"><b>−110</b><span>BetMGM</span></span><span class="tag lean">Lean · Medium</span></a>
 <a class="strong-row tprow" data-sport="cbb" href="dive-b70d27f3342941cd.html"><span class="rank" aria-hidden="true">2</span><span class="pick"><b>Coen Carr Over 11.5 points — Michigan State at Maryland</b></span><span class="price"><b>−110</b><span>FanDuel</span></span><span class="tag lean">Lean · Medium</span></a>
+</div>
+<div class="strong-list games-list">
 <a class="strong-row grow" data-sport="cbb" href="dive-4703325be824b8cf.html"><span class="pick"><b>UMass Lowell at Sacred Heart</b></span><span class="sport">College Basketball · Wed, Dec 9 · 10:00 AM CST · ESPN+</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-45b72186d62392e9.html"><span class="pick"><b>Washington State at Weber State</b></span><span class="sport">College Basketball · Wed, Dec 9 · 1:00 PM CST · ESPN+</span><span class="tag">Ready</span></a>
 <a class="strong-row grow" data-sport="cbb" href="dive-c44ea2de1afe3d8a.html"><span class="pick"><b>Sam Houston at Denver</b></span><span class="sport">College Basketball · Wed, Dec 9 · 3:00 PM CST</span><span class="tag">Ready</span></a>
@@ -296,6 +340,7 @@
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Air Force at Austin Peay</b></span><span class="sport">College Basketball · Thu, Dec 10 · 7:00 PM CST · ESPN+ · Posts 6:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Cal State Fullerton at Idaho State</b></span><span class="sport">College Basketball · Thu, Dec 10 · 8:00 PM CST · ESPN+ · Posts 7:00 PM CST</span><span class="tag lean">Posts</span></div>
 <div class="strong-row grow" data-sport="cbb"><span class="pick"><b>Southeastern Louisiana at California</b></span><span class="sport">College Basketball · Thu, Dec 10 · 9:00 PM CST · ACCNX · Posts 8:00 PM CST</span><span class="tag lean">Posts</span></div>
+</div>
     </div>
   </section>
   <footer class="foot">
