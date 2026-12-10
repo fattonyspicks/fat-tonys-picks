@@ -396,7 +396,11 @@ img.ftp-mark{object-fit:cover;background:none}
     if (window.history.length > 1) { window.history.back(); }
     else { window.location.href = 'https://fattonyspicks.com/'; }
   });
-  if (refresh) refresh.addEventListener('click', function () { window.location.reload(); });
+  if (refresh) refresh.addEventListener('click', function () {
+    window.history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+    window.location.reload();
+  });
 })();
 </script>
 <!-- /fam-nav -->
