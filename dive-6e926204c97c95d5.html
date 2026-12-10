@@ -55,10 +55,10 @@
 .matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
 .cover-flex { display: flex; gap: 20px; align-items: center; }
 .cover-flex img { width: 170px; height: 170px; flex: none; }
-.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
 .weather { display: flex; gap: 10px; flex-wrap: wrap; }
 .weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
 .weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
@@ -84,7 +84,8 @@
 .legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
 .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
 .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+.cut-verdict { font-weight: 700; color: #a3a093; }
 .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
 .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
 .leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
@@ -266,9 +267,9 @@
   <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
   <div class="card gold-edge read">
     <p><b class="gold">Let's get one thing straight:</b> when our number and the market disagree by seven points, somebody is wrong by a lot, and this house does not bet the rent on being the smartest guy in the room. The edge is real, the ticket is good, and the label says Lean because the formula caps extreme gaps. That cap is not a lack of conviction. It is the reason the record is what it is.</p>
-    <p><span class="tag lean">LEAN</span> &nbsp;<b>Spread &mdash; Florida Atlantic +3 at Caesars (&minus;110).</b> My Number is FAU &minus;4.1 (with +2.5 true-home field; SP+ + FPI blend), the graded edge is +18.8 points, the cover probability is 68.8% and the EV is +$0.34. It stays a Lean: the market crashed toward FAU all morning (UConn &minus;6.5 down to &minus;3), but the 7.1-point disagreement between the blend and the market is exactly the extreme-gap case that caps this game no matter how big the paper EV gets. The +3 at &minus;110 is the better ticket: FanDuel's +3.5 at &minus;122 (cover 71.3%, EV +$0.30) charges too much for the extra half point. BetMGM matches Caesars at +3 (&minus;110).</p>
-    <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total &mdash; Over/Under 50.5: nothing cleared the bar.</b> Bowls carry no My Total in this house, and the board graded no total pick for this game. The total prints in Section 3 as market information and that is where it stays.</p>
-    <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> Our blend gives Florida Atlantic a 61.9% win probability as a market underdog, a loud number that the board did not grade: no moneyline price for this game was verified at the five books, and the same extreme gap that caps the spread caps everything else in the game.</p>
+    <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Lean</span> &middot; <b>Florida Atlantic +3 at Caesars (&minus;110).</b> My Number is FAU &minus;4.1 (with +2.5 true-home field; SP+ + FPI blend), the graded edge is +18.8 points, the cover probability is 68.8% and the EV is +$0.34. It stays a Lean: the market crashed toward FAU all morning (UConn &minus;6.5 down to &minus;3), but the 7.1-point disagreement between the blend and the market is exactly the extreme-gap case that caps this game no matter how big the paper EV gets. The +3 at &minus;110 is the better ticket: FanDuel's +3.5 at &minus;122 (cover 71.3%, EV +$0.30) charges too much for the extra half point. BetMGM matches Caesars at +3 (&minus;110).</p>
+    <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>Over/Under 50.5: nothing cleared the bar.</b> Bowls carry no My Total in this house, and the board graded no total pick for this game. The total prints in Section 3 as market information and that is where it stays.</p>
+    <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>nothing cleared the bar.</b> Our blend gives Florida Atlantic a 61.9% win probability as a market underdog, a loud number that the board did not grade: no moneyline price for this game was verified at the five books, and the same extreme gap that caps the spread caps everything else in the game.</p>
     <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles, research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
   </div>
   <div class="topplays">
