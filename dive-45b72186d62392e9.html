@@ -52,11 +52,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -217,9 +218,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>Fat Tony's Cut: both of these teams are bad, and the retrieved numbers do not pretend otherwise — Washington State −0.7 net, Weber State −13.4, two defenses ranked 228th and 344th. The only question the number has to answer is whether a 4-7 team on a 3-game skid, fresh off allowing 95 at home to North Dakota State, should be laying points on the road at elevation. My Number says yes, barely. The panel says yes, a little more.</p>
-      <p><span class="tag nobet">Spread · Below the bar</span> &nbsp;<b>Spread &mdash; My Number is Washington State −6.0. The reported podcast line from Dec 7 was Washington State −7.5, and the model panel runs from −5.9 (Depth Chart) to −6.5 (Hardwood Bricks) — My Number sits inside that range, within 1.5 points of the reported line, inside the Lean bar even if the reported line were a verified price, which it is not. Spread verdict: Nothing cleared the bar.</b></p>
-      <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total &mdash; My Number total is 166.0, the highest in this six-game set, against Hardwood Bricks' 162.4 and College Hoops Lab's 158 (82-76). Two defenses at 110.5 and 115.6 per 100 will do that in a formula build. The panel disagreement (158 to 166) plus no verified book total means the total verdict is: Nothing cleared the bar.</b></p>
-      <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline &mdash; My Number gives Weber State a 30% home win — Washington State 70% — against prediction markets retrieved at 72-73% Washington State (Kalshi 72%, Polymarket 72.5%, via PodiumOracle) and College Hoops Lab's 68%. No verified sportsbook moneyline was retrieved. Moneyline verdict: Nothing cleared the bar.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number is Washington State −6.0. The reported podcast line from Dec 7 was Washington State −7.5, and the model panel runs from −5.9 (Depth Chart) to −6.5 (Hardwood Bricks) — My Number sits inside that range, within 1.5 points of the reported line, inside the Lean bar even if the reported line were a verified price, which it is not. Spread verdict: Nothing cleared the bar.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number total is 166.0, the highest in this six-game set, against Hardwood Bricks' 162.4 and College Hoops Lab's 158 (82-76). Two defenses at 110.5 and 115.6 per 100 will do that in a formula build. The panel disagreement (158 to 166) plus no verified book total means the total verdict is: Nothing cleared the bar.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number gives Weber State a 30% home win — Washington State 70% — against prediction markets retrieved at 72-73% Washington State (Kalshi 72%, Polymarket 72.5%, via PodiumOracle) and College Hoops Lab's 68%. No verified sportsbook moneyline was retrieved. Moneyline verdict: Nothing cleared the bar.</b></p>
       <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle, not a pick: a defense in a documented slide, laying road points.</b> Washington State just allowed 95 points at home to North Dakota State, scoring 1.484 points per possession allowed — the program's sixth-worst defensive efficiency game of the KenPom era per CougCenter's Dec 8 report, with four of the bottom ten now under coach David Riley. A defense in that kind of documented slide, laying points on the road at elevation, is a real pattern — labeled an angle, not a cleared pick.</p>
       <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
     </div>
