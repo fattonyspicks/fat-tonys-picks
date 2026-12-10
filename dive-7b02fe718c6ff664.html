@@ -55,10 +55,10 @@
 .matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
 .cover-flex { display: flex; gap: 20px; align-items: center; }
 .cover-flex img { width: 170px; height: 170px; flex: none; }
-.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
 .weather { display: flex; gap: 10px; flex-wrap: wrap; }
 .weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
 .weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
@@ -84,7 +84,8 @@
 .legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
 .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
 .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+.cut-verdict { font-weight: 700; color: #a3a093; }
 .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
 .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
 .leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
@@ -250,9 +251,9 @@
 
 <div class="card gold-edge read">
 <p>Fat Tony will pass a game for a thin edge or a missing price. This one offers both, plus a quarterback walking out the door. The Cut is short because the case is short.</p>
-<p><span class="tag nobet">Spread · Below the bar</span> &nbsp;<b>Spread, UCF &minus;3.1 (My Number): nothing cleared the bar.</b> No line of any kind was found at any book, so no pick is possible. My Number is also compromised: Minnesota's rating was built with starting QB Drake Lindsey, who intends to enter the transfer portal, and Minnesota has not named a bowl starter. A number built on a quarterback who is leaving does not get graded.</p>
-<p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total: nothing cleared the bar.</b> The board carries no My Total for bowl games and no market total was found for this game, so there is no total to grade and none is printed.</p>
-<p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> No moneyline was found at any book and the board published no win probability for this game, so there is nothing to price either side against.</p>
+<p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>UCF &minus;3.1 (My Number): nothing cleared the bar.</b> No line of any kind was found at any book, so no pick is possible. My Number is also compromised: Minnesota's rating was built with starting QB Drake Lindsey, who intends to enter the transfer portal, and Minnesota has not named a bowl starter. A number built on a quarterback who is leaving does not get graded.</p>
+<p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>nothing cleared the bar.</b> The board carries no My Total for bowl games and no market total was found for this game, so there is no total to grade and none is printed.</p>
+<p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>nothing cleared the bar.</b> No moneyline was found at any book and the board published no win probability for this game, so there is nothing to price either side against.</p>
 <p class="small muted">The Cut is the board's official calls, verbatim in substance. Angles, when the data flags one, are labeled angles. This game produced no graded pick and no angle the data itself flags.</p>
 </div>
 <div class="brandline">Fat Tony's Picks &middot; The Deep Dive &middot; fattonyspicks.com</div></section>
