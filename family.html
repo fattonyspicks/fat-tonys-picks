@@ -334,7 +334,11 @@ document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mo
     if (window.history.length > 1) { window.history.back(); }
     else { window.location.href = 'https://fattonyspicks.com/'; }
   });
-  if (refresh) refresh.addEventListener('click', function () { window.location.reload(); });
+  if (refresh) refresh.addEventListener('click', function () {
+    window.history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+    window.location.reload();
+  });
 })();
 </script>
 <!-- /fam-nav -->
