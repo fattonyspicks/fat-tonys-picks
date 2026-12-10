@@ -52,11 +52,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -217,9 +218,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>Start with My Number, because there is no market to hide behind yet: Utah −12.5, total 149.5, Utah at 87%. The panel leans the same general direction, but a model agreeing with a model is not a price.</p>
-      <p><span class="tag nobet">Spread · Below the bar</span> &nbsp;<b>Spread &mdash; On the spread, the bar is a 3-point gap against a posted market line. No US book had posted a spread when this was checked on Tuesday afternoon, so there is nothing to measure My Number against. Nothing cleared the bar on the spread.</b></p>
-      <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total &mdash; On the total, the bar is a 5-point gap against a posted market total. No US book had posted a total when this was checked, so there is no market total to fade or follow. Nothing cleared the bar on the total.</b></p>
-      <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline &mdash; On the moneyline, the bar is a 3-point spread-equivalent gap against a posted price. No US book had posted a moneyline when this was checked, so there is no price to take. Nothing cleared the bar on the moneyline.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>On the spread, the bar is a 3-point gap against a posted market line. No US book had posted a spread when this was checked on Tuesday afternoon, so there is nothing to measure My Number against. Nothing cleared the bar on the spread.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>On the total, the bar is a 5-point gap against a posted market total. No US book had posted a total when this was checked, so there is no market total to fade or follow. Nothing cleared the bar on the total.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>On the moneyline, the bar is a 3-point spread-equivalent gap against a posted price. No US book had posted a moneyline when this was checked, so there is no price to take. Nothing cleared the bar on the moneyline.</b></p>
       <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: the total disagreement.</b> The formula total (149.5) sits about 15 points above College Hoops Lab (134) and The Low Post (135). If a book opens near the panel's number, the total is the first market to re-check — as an angle to revisit, not a pick today.</p>
       <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
     </div>
