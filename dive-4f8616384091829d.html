@@ -55,10 +55,10 @@
 .matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
 .cover-flex { display: flex; gap: 20px; align-items: center; }
 .cover-flex img { width: 170px; height: 170px; flex: none; }
-.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
 .weather { display: flex; gap: 10px; flex-wrap: wrap; }
 .weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
 .weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
@@ -84,7 +84,8 @@
 .legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
 .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
 .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+.cut-verdict { font-weight: 700; color: #a3a093; }
 .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
 .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
 .leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
@@ -258,9 +259,9 @@
   <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
   <div class="card gold-edge read">
     <p><b class="gold">Two teams, no news, and a 5.1-point argument between the models and the market.</b> December football does not owe anybody an explanation. The price is the price, the gap is the gap, and the cap on this one is printed in the same size type as the pick.</p>
-    <p><span class="tag lean">LEAN</span> &nbsp;<b>Spread, Nebraska +3.5 at FanDuel, &minus;124 &#9733;: the board's pick.</b> My Number makes Nebraska a 1.6-point favorite; the market hangs Florida &minus;3.5. Edge +14.7 points on the board's math, EV +$0.17, cover probability 64.7%. It stays a Lean under the extreme-gap hold: the models make Nebraska the favorite, the market makes Florida &minus;3.5, and no named reason for the gap has been found yet. The board re-checked FanDuel live on Dec 8: Florida &minus;3.5 stands, and the Nebraska price moved from &minus;110 to &minus;124 to get here.</p>
-    <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total, 46.5: nothing cleared the bar.</b> The board carries no My Total for bowl games, so there is no house number to grade this market against, and we do not grade what we cannot number.</p>
-    <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> No moneyline call is graded on the board for this game. Nebraska's +128 at FanDuel is printed in Section 3 for the record; the play is the spread above.</p>
+    <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Lean</span> &middot; <b>Nebraska +3.5 at FanDuel, &minus;124 &#9733;: the board's pick.</b> My Number makes Nebraska a 1.6-point favorite; the market hangs Florida &minus;3.5. Edge +14.7 points on the board's math, EV +$0.17, cover probability 64.7%. It stays a Lean under the extreme-gap hold: the models make Nebraska the favorite, the market makes Florida &minus;3.5, and no named reason for the gap has been found yet. The board re-checked FanDuel live on Dec 8: Florida &minus;3.5 stands, and the Nebraska price moved from &minus;110 to &minus;124 to get here.</p>
+    <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>46.5: nothing cleared the bar.</b> The board carries no My Total for bowl games, so there is no house number to grade this market against, and we do not grade what we cannot number.</p>
+    <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>nothing cleared the bar.</b> No moneyline call is graded on the board for this game. Nebraska's +128 at FanDuel is printed in Section 3 for the record; the play is the spread above.</p>
     <p class="small muted">The Cut is the board's official calls, verbatim in substance. Angles are labeled angles, and a Lean is a Lean: real edge, smaller size, printed as what it is instead of dressed up as something louder.</p>
   </div>
   <div class="topplays">
