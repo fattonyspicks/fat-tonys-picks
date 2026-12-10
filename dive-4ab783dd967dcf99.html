@@ -55,10 +55,10 @@
 .matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
 .cover-flex { display: flex; gap: 20px; align-items: center; }
 .cover-flex img { width: 170px; height: 170px; flex: none; }
-.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
 .weather { display: flex; gap: 10px; flex-wrap: wrap; }
 .weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
 .weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
@@ -84,7 +84,8 @@
 .legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
 .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
 .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+.cut-verdict { font-weight: 700; color: #a3a093; }
 .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
 .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
 .leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
@@ -263,9 +264,9 @@
   <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
   <div class="card gold-edge read">
     <p><b class="gold">Listen:</b> this game had a Strong pick on it, and then the market did what the market does. FanDuel moved, the price moved, and the edge that made it a Strong shrank down to Lean size. Around here, when the number goes, the label goes with it. Nobody keeps the fancy tag because it looked good on Monday.</p>
-    <p><span class="tag lean">LEAN</span> &nbsp;<b>Spread &mdash; Ole Miss +1.5 at FanDuel (&minus;120).</b> The board's graded pick. My Number (the SP+ and FPI blend) makes Ole Miss &minus;1.3, the cover probability is 58.2%, and the EV is +$0.07. Why a Lean and not a Strong: FanDuel moved with the market to USC &minus;1.5 (checked live Dec 8), and at +1.5 the disagreement is 2.8 points, which is Lean band. DraftKings makes Ole Miss the favorite at &minus;1.5 (number only, no price retrieved), so no book offers a better Ole Miss price. Both models clear the bar on their own, SP+ at a 57.1% cover price and FPI at 64.7%, and it still prints as a Lean. The price is the price.</p>
-    <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total &mdash; Over/Under 57.5: nothing cleared the bar.</b> The board carries no My Total for bowl games, so there is no model number to set against the market's 57.5, and this house does not grade a total off a vibe. The number prints in Section 3 for the record. The call is a pass.</p>
-    <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline: nothing cleared the bar.</b> The board posted no moneyline call on this game. For the record, FanDuel prices it USC &minus;110 / Ole Miss &minus;108, a coin flip with a cover charge, against our 53.8% Ole Miss win probability. The graded play in this game is the spread, and it is the Lean above.</p>
+    <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Lean</span> &middot; <b>Ole Miss +1.5 at FanDuel (&minus;120).</b> The board's graded pick. My Number (the SP+ and FPI blend) makes Ole Miss &minus;1.3, the cover probability is 58.2%, and the EV is +$0.07. Why a Lean and not a Strong: FanDuel moved with the market to USC &minus;1.5 (checked live Dec 8), and at +1.5 the disagreement is 2.8 points, which is Lean band. DraftKings makes Ole Miss the favorite at &minus;1.5 (number only, no price retrieved), so no book offers a better Ole Miss price. Both models clear the bar on their own, SP+ at a 57.1% cover price and FPI at 64.7%, and it still prints as a Lean. The price is the price.</p>
+    <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>Over/Under 57.5: nothing cleared the bar.</b> The board carries no My Total for bowl games, so there is no model number to set against the market's 57.5, and this house does not grade a total off a vibe. The number prints in Section 3 for the record. The call is a pass.</p>
+    <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>nothing cleared the bar.</b> The board posted no moneyline call on this game. For the record, FanDuel prices it USC &minus;110 / Ole Miss &minus;108, a coin flip with a cover charge, against our 53.8% Ole Miss win probability. The graded play in this game is the spread, and it is the Lean above.</p>
     <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles: research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
   </div>
   <div class="topplays">
