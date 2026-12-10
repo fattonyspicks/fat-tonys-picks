@@ -34,10 +34,11 @@
   .board-card:hover .bc-btn { background:#f2cd5f; }
   @keyframes bc-pulse { 0%,100% { box-shadow:0 0 10px rgba(232,188,58,.45), 0 0 3px rgba(232,188,58,.5); } 50% { box-shadow:0 0 24px rgba(232,188,58,.8), 0 0 7px rgba(232,188,58,.7); } }
   @media (prefers-reduced-motion: reduce) { .board-card .bc-btn { animation:none; } }
-  .accept-btn { display:block; margin-top:18px; text-align:center; background:#e8bc3a; color:#101114; font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:19px; letter-spacing:.1em; text-transform:uppercase; padding:11px 26px; border-radius:9px; text-decoration:none; cursor:pointer; box-shadow:0 0 16px rgba(232,188,58,.55), 0 0 4px rgba(232,188,58,.6); animation:bc-pulse 2.2s ease-in-out infinite; transition:background .15s ease; }
-  .accept-btn:hover { background:#f2cd5f; }
-  .accept-btn:focus-visible { outline:3px solid #e8bc3a; outline-offset:3px; }
-  @media (prefers-reduced-motion: reduce) { .accept-btn { animation:none; } }
+  .open-btn-wrap { margin-top:30px; text-align:center; }
+  .open-btn { display:inline-block; text-align:center; background:#e8bc3a; color:#101114; font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:22px; letter-spacing:.1em; text-transform:uppercase; padding:15px 46px; min-height:54px; line-height:24px; border-radius:10px; text-decoration:none; cursor:pointer; box-shadow:0 0 16px rgba(232,188,58,.55), 0 0 4px rgba(232,188,58,.6); animation:bc-pulse 2.2s ease-in-out infinite; transition:background .15s ease; }
+  .open-btn:hover { background:#f2cd5f; }
+  .open-btn:focus-visible { outline:3px solid #e8bc3a; outline-offset:3px; }
+  @media (prefers-reduced-motion: reduce) { .open-btn { animation:none; } }
   .welcome-line { font-size:19px; line-height:1.5; color:#f0ead6; margin-top:38px; }
   .accept { display:block; margin-top:18px; width:100%; background:#c9a227; color:#101114; font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:28px; letter-spacing:.06em; text-align:center; padding:17px 16px; border-radius:11px; text-decoration:none; }
   .accept:hover { background:#e8bc3a; }
@@ -163,20 +164,12 @@ footer.foot .fb,footer.foot .tagline{text-align:center}
     <div class="ftp-social-wrap"><div class="ftp-social"><a href="https://x.com/FatTonysPicks" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>X</span></a><a href="https://instagram.com/FatTonysPicks" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.5" r="1.15" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://tiktok.com/@FatTonysPicks" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 18.2V6.1L19.5 4v11.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.8" cy="18.2" r="2.7" fill="currentColor"/><circle cx="16.8" cy="15.7" r="2.7" fill="currentColor"/></svg><span>TikTok</span></a><a href="https://www.youtube.com/channel/UC1MfDz2VGcsMu2BNrN7ZiWw" target="_blank" rel="noopener" aria-label="Fat Tony's Picks on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.2 9.3v5.4L15.3 12z" fill="currentColor"/></svg><span>YouTube</span></a></div></div>
     <p>Want to stay a part of the family? Be a part of the family.</p>
 
-    <!-- YOUR BOARD -->
-    <div class="sec-h">Your Board</div>
-    <a class="board-card" href="https://fattonyspicks.com/testers-d10c91e441373774.html" aria-label="Open the Family Board">
-      <img src="fat-tony-logo-family.png" alt="Fat Tony's Picks family crest">
-      <div class="bc-main">
-        <div class="bc-name">The Family Board</div>
-        <div class="bc-sub">Full access · Every Deep Dive</div>
-      </div>
-    </a>
+    <!-- OPEN YOUR BOARD -->
+    <div class="open-btn-wrap">
+      <a class="open-btn" href="https://fattonyspicks.com/testers-d10c91e441373774.html" aria-label="Accept and open the Family Board">OPEN YOUR BOARD</a>
+    </div>
 
-    <!-- ACCEPT -->
-    <a class="accept-btn" href="https://fattonyspicks.com/testers-d10c91e441373774.html" aria-label="Accept and open the Family Board">Accept</a>
-
-    <!-- Sign-off + the one action -->
+    <!-- Sign-off -->
     <p class="welcome-line">Welcome to the family.</p>
     <p class="sign-tag">Bet the data, not your heart.</p>
     <p class="sign-name">Fat Tony's Picks</p>
