@@ -52,11 +52,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -217,9 +218,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>Fat Tony's Cut: when four models agree within a point and a half, the game is priced in everybody's head already — the only edge would come from a book posting something silly. As of this read, no book had posted anything at all.</p>
-      <p><span class="tag nobet">Spread · Below the bar</span> &nbsp;<b>Spread &mdash; My Number is Toledo −4.5 (78-73), a half-point past the widest panel number (Hardwood Bricks −4.1). That is agreement, not edge. Against no posted spread, the verdict is Nothing cleared the bar — and if the opener lands anywhere from −3 to −5, it still will not clear the 3-point Strong bar against My Number.</b></p>
-      <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total &mdash; My total is 151.0 against a split panel: 146 (The Breakdown) versus 140-141 (College Hoops Lab, Hardwood Bricks). My formula credits Toledo's pace (73.8) more than the other models do. Totals need 5 points against a posted price for Strong; nothing is posted, so the verdict is Nothing cleared the bar — and the honest note is the models disagree with each other here more than they disagree with me.</b></p>
-      <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline &mdash; No moneyline was posted at any US book. Prediction-market prices — Polymarket US 37% on EMU (price only) and Fanatics Markets 68% on Toledo — sit right on My Number's 66% Toledo win probability. No gap, no play: Nothing cleared the bar.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number is Toledo −4.5 (78-73), a half-point past the widest panel number (Hardwood Bricks −4.1). That is agreement, not edge. Against no posted spread, the verdict is Nothing cleared the bar — and if the opener lands anywhere from −3 to −5, it still will not clear the 3-point Strong bar against My Number.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My total is 151.0 against a split panel: 146 (The Breakdown) versus 140-141 (College Hoops Lab, Hardwood Bricks). My formula credits Toledo's pace (73.8) more than the other models do. Totals need 5 points against a posted price for Strong; nothing is posted, so the verdict is Nothing cleared the bar — and the honest note is the models disagree with each other here more than they disagree with me.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>No moneyline was posted at any US book. Prediction-market prices — Polymarket US 37% on EMU (price only) and Fanatics Markets 68% on Toledo — sit right on My Number's 66% Toledo win probability. No gap, no play: Nothing cleared the bar.</b></p>
       <p><span class="tag angle">ANGLE &mdash; NOT A BOARD PICK</span> &nbsp;<b>Angle: the turnover war.</b> Angle only, not a pick: EMU forces turnovers on 21.3% of possessions (No. 21) and commits them on 19.4% (No. 315); Toledo commits them on just 12.5% (No. 11). Whichever extreme wins decides whether this is a Toledo track meet or an EMU rock fight — and it is the first thing to check in the live box score, because the pregame models cannot settle it.</p>
       <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
     </div>
