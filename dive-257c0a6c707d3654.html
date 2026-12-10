@@ -53,10 +53,10 @@
 .matchup.meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
 .cover-flex { display: flex; gap: 20px; align-items: center; }
 .cover-flex img { width: 170px; height: 170px; flex: none; }
-.mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-.mynum.box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
-.mynum.box.lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
-.mynum.box.val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
+.mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+.mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
+.mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
 .weather { display: flex; gap: 10px; flex-wrap: wrap; }
 .weather.hr { flex: 1; min-width: 118px; background: #121317; border: 1px solid #2c2d33; border-radius: 9px; padding: 10px 12px; text-align: center; }
 .weather.hr.t { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; color: #c9a227; font-weight: 700; }
@@ -82,7 +82,8 @@
 .legend.lg-lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 2px; color: #e8bc3a; font-size: 16px; font-weight: 700; display: block; margin-bottom: 3px; }
 .top3 { border: 1.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 14px 18px 6px; margin-bottom: 16px; }
 .top3 h3 { margin: 0 0 4px; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; }
-.mynum.box.mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing:.5px; }
+.mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+.cut-verdict { font-weight: 700; color: #a3a093; }
 .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
 .leak { border: 2.5px solid #c9a227; background: #17181c; border-radius: 12px; padding: 20px 22px; margin-top: 34px; }
 .leak.stamp { font-family: 'Barlow Condensed', sans-serif; font-size: 23px; letter-spacing: 1px; color: #e8bc3a; border-bottom: 1px dashed #c9a227; padding-bottom: 8px; margin-bottom: 10px; }
@@ -264,7 +265,7 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p><b class="gold">Let's get one thing straight:</b> the team markets in this game are priced to the penny, and we are not going to pretend otherwise. The one honest disagreement on this card is in the touchdown market, and it is the only pick on the game. Everything else in this pack is the full data, printed straight, so you can see exactly why the rest is a pass.</p>
-      <p><span class="tag nobet">Below the bar</span> &nbsp;<b>Team markets, spread, total and moneyline: nothing cleared the bar.</b> My Number makes Houston −2.5, the market's exact number at four of the five books, with BetMGM at −3. The model room agrees with itself and with the market: Covers AI Texans by 4, Stats Insider by 2, Dimers by 2. The totals agree too, 44 across the room against a market of 44.5 to 45.5. Zero daylight is zero daylight. The quarterback watch is real, Daniels expected to practice with optimism he starts, and if that flips this card gets rebuilt Thursday, but a watch item is not a pick.</p>
+      <p><b class="gold">Team markets</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>spread, total and moneyline: nothing cleared the bar.</b> My Number makes Houston −2.5, the market's exact number at four of the five books, with BetMGM at −3. The model room agrees with itself and with the market: Covers AI Texans by 4, Stats Insider by 2, Dimers by 2. The totals agree too, 44 across the room against a market of 44.5 to 45.5. Zero daylight is zero daylight. The quarterback watch is real, Daniels expected to practice with optimism he starts, and if that flips this card gets rebuilt Thursday, but a watch item is not a pick.</p>
       <p><b>Touchdown market, the pick:</b> <b>LEAN, Nico Collins (HOU) anytime TD, DraftKings +180 &#9733;</b> (best price; Caesars +169, BetMGM +165; not listed at FanDuel). Two models put Collins at about 46% to score: Stats Insider 46.6%, and Dimers' fair price +120, about 46%. The +180 price implies 35.7%. That is a 10-point gap, the widest on the slate, and the published hit probability is 46%. Why a Lean and not a Strong? Both probabilities were published Tuesday. The gap is real, the sourcing is a day old, and this house grades its own homework before it shouts.</p>
       <p class="small muted">The Cut is the board's official calls, in the board's own reasoning. Angles are labeled angles, research that did not clear the bar for a published pick. There is a difference, and around here we print it instead of hiding it in the fine print.</p>
     </div>
