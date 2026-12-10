@@ -289,6 +289,13 @@ img.ftp-mark{object-fit:cover;background:none}
 .fj-lede b{color:#f0efe9}
 .dd-join h2{margin-top:34px}
 .dd-join .fj-title{margin-top:0}
+/* --- membership button (2026-12-09 mock): OPEN YOUR BOARD gold treatment, full width --- */
+@keyframes bc-pulse { 0%,100% { box-shadow:0 0 10px rgba(232,188,58,.45), 0 0 3px rgba(232,188,58,.5); } 50% { box-shadow:0 0 24px rgba(232,188,58,.8), 0 0 7px rgba(232,188,58,.7); } }
+.fj-member { display:block; text-align:center; margin-top:22px; background:#e8bc3a; color:#101114; font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:clamp(30px,5vw,44px); letter-spacing:.06em; text-transform:uppercase; line-height:1.1; padding:24px 18px; min-height:64px; border-radius:12px; text-decoration:none; cursor:pointer; box-shadow:0 0 16px rgba(232,188,58,.55), 0 0 4px rgba(232,188,58,.6); animation:bc-pulse 2.2s ease-in-out infinite; transition:background .15s ease; }
+.fj-member:hover { background:#f2cd5f; }
+.fj-member:focus-visible { outline:3px solid #e8bc3a; outline-offset:3px; }
+@media (prefers-reduced-motion: reduce) { .fj-member { animation:none; } }
+.fj-member-line { text-align:center; color:#d8d5cb; font-size:17px; line-height:1.45; margin:14px auto 0; max-width:56ch; }
 </style>
 </head>
   <body>
@@ -383,10 +390,10 @@ img.ftp-mark{object-fit:cover;background:none}
     </div>
     <div class="pcard">
       <div class="ptag">48 GAMES &middot; EVERY POSTSEASON GAME</div>
-      <div class="pname">ALL BOWL SEASON</div>
+      <div class="pname">COLLEGE BOWL SEASON</div>
       <div class="pprice">$75</div>
       <p class="pdesc">The whole postseason in one shot: every regular bowl plus every Playoff game. Nothing left out.</p>
-      <a class="pbtn bundle-checkout" data-bundle="CFBALL" href="https://buy.stripe.com/7sY6oIdYa4uN0i83Xd8og06">GET ALL BOWL SEASON</a>
+      <a class="pbtn bundle-checkout" data-bundle="CFBALL" href="https://buy.stripe.com/7sY6oIdYa4uN0i83Xd8og06">GET COLLEGE BOWL SEASON</a>
     </div>
     <div class="pcard">
       <div class="ptag">THU DEC 10 &ndash; MON DEC 14</div>
@@ -394,13 +401,6 @@ img.ftp-mark{object-fit:cover;background:none}
       <div class="pprice">$50</div>
       <p class="pdesc">Every NFL game of the week, Thursday night through Monday night. The whole league, handled.</p>
       <a class="pbtn bundle-checkout" data-bundle="NFL" href="https://buy.stripe.com/00w28s8DQ5yR5Cs51h8og03">GET ALL NFL</a>
-    </div>
-    <div class="pcard">
-      <div class="ptag">11 GAMES</div>
-      <div class="pname">THE PLAYOFF</div>
-      <div class="pprice">$40</div>
-      <p class="pdesc">The College Football Playoff, all of it: the first round, the quarterfinals, the semifinals and the national championship.</p>
-      <a class="pbtn bundle-checkout" data-bundle="CFP" href="https://buy.stripe.com/9B63cw4nA5yR0i80L18og04">GET THE PLAYOFF</a>
     </div>
     <div class="pcard">
       <div class="ptag">THU DEC 10 &ndash; MON DEC 14</div>
@@ -417,6 +417,8 @@ img.ftp-mark{object-fit:cover;background:none}
       <a class="pbtn bundle-checkout" data-bundle="CBB" href="https://buy.stripe.com/bJe00kg6i8L3d4U3Xd8og08">GET ALL CBB</a>
     </div>
   </div>
+    <a class="fj-member" href="#">JOIN THE FAMILY &mdash; $100 / MONTH</a>
+    <p class="fj-member-line">Every board, every dive, all month. The whole family room.</p>
     <h2>What's inside every dive</h2>
   <div class="inside">
     <div><b>The cover card</b> &mdash; matchup, My Number against the market, the Key Takeaway, who's out tonight, and the weather. Game-night information only &mdash; the defensive-allowed table lives down with the defensive props, where it sets up the matchup read.</div>
