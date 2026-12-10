@@ -49,7 +49,13 @@
     .freedoor { flex-direction:column; align-items:stretch; gap:12px; margin-top:18px; padding:14px 16px; }
     .freedoor .fd-text { font-size:17px; text-align:center; }
     .freedoor .fd-btn { font-size:14px; padding:11px 0; }}
-  .prices { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:24px auto 0; max-width:none; }
+  @keyframes bc-pulse { 0%,100% { box-shadow:0 0 10px rgba(232,188,58,.45), 0 0 3px rgba(232,188,58,.5); } 50% { box-shadow:0 0 24px rgba(232,188,58,.8), 0 0 7px rgba(232,188,58,.7); } }
+  .fj-member { display:block; text-align:center; margin-top:22px; background:#e8bc3a; color:#101114; font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:clamp(30px,5vw,44px); letter-spacing:.06em; text-transform:uppercase; line-height:1.1; padding:24px 18px; min-height:64px; border-radius:12px; text-decoration:none; cursor:pointer; box-shadow:0 0 16px rgba(232,188,58,.55), 0 0 4px rgba(232,188,58,.6); animation:bc-pulse 2.2s ease-in-out infinite; transition:background .15s ease; }
+  .fj-member:hover { background:#f2cd5f; }
+  .fj-member:focus-visible { outline:3px solid #e8bc3a; outline-offset:3px; }
+  @media (prefers-reduced-motion: reduce) { .fj-member { animation:none; }}
+  .fj-member-line { text-align:center; color:#d8d5cb; font-size:17px; line-height:1.45; margin:14px auto 0; max-width:56ch; }
+  .prices { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:24px auto 0; max-width:none; }
   .pcard { background:#1a1b1f; border:1px solid #2c2d33; border-radius:12px; padding:16px 14px; display:flex; flex-direction:column; min-width:0; transition:border-color .18s ease, background-color .18s ease, color .18s ease; }
   .pcard:hover { border-color:#c9a227; background:#c9a227; color:#101114; }
   .pcard:hover .ptag, .pcard:hover .pprice { color:#101114; }
@@ -198,8 +204,7 @@ button.sport-div .chev { margin-left:auto; font-size:19px; line-height:1; transi
 footer .foot-brand{text-align:center}
 footer .ftp-social-h{text-align:center}
 footer .ftp-social{justify-content:center}
-footer.foot .fb,footer.foot .tagline{text-align:center}
-}</style>
+footer.foot .fb,footer.foot .tagline{text-align:center}}</style>
 
 <style>
 .ftp-social-wrap{margin:16px 0 4px}
@@ -215,8 +220,7 @@ footer.foot .fb,footer.foot .tagline{text-align:center}
 footer .foot-brand{text-align:center}
 footer .ftp-social-h{text-align:center}
 footer .ftp-social{justify-content:center}
-footer.foot .fb,footer.foot .tagline{text-align:center}
-}</style>
+footer.foot .fb,footer.foot .tagline{text-align:center}}</style>
 
 <style>
 .ftp-topbar{position:sticky;top:0;z-index:999;background:rgba(12,13,15,.97);border-bottom:2px solid #c9a227;font-family:Arial,Helvetica,sans-serif}
@@ -252,10 +256,9 @@ img.ftp-mark{object-fit:cover;background:none}
       <span class="ftp-name">Fat Tony's <em>Picks</em></span>
     </a>
     <nav class="ftp-nav" aria-label="Site">
-      <span class="dd-wrap"><a href="index.html#strong" class="dd-link" aria-haspopup="true">Strong Picks</a><span class="dd-pop"><span class="dd-t">STRONG PICKS</span><span class="dd-b">The best of today's boards in one place. Only the picks that cleared the bar, every sport, ranked by the size of the gap.</span></span></span>
-      <span class="ftp-drop"><a class="ftp-drop-link" href="index.html#boards" aria-haspopup="true">Boards <span class="ftp-caret">▾</span></a><span class="ftp-menu"><a href="index.html#boards">All Boards</a><a href="nfl-sunday.html">NFL Sunday</a><a href="nfl-thursday-night.html">NFL Thursday Night</a><a href="nfl-sunday-night.html">NFL Sunday Night</a><a href="nfl-monday-night.html">NFL Monday Night</a><a href="college-football.html">College Football</a><a href="nba.html">NBA</a><a href="college-basketball.html">College Basketball</a></span></span>
-      <span class="dd-wrap"><a href="deep-dive.html" class="ftp-dd dd-link" aria-haspopup="true">Deep Dive</a><span class="dd-pop"><span class="dd-t">THE DEEP DIVE</span><span class="dd-b">Every game on the board, taken apart. Every prop for both teams at verified prices, and Fat Tony's Cut on top. $10 a game, or grab a bundle. In your inbox 1 hour before the game.</span></span></span>
-      <span class="dd-wrap"><a href="index.html#method" class="dd-link" aria-haspopup="true">The Method</a><span class="dd-pop"><span class="dd-t">THE METHOD</span><span class="dd-b">How every number gets built. Model first, then the price gets shopped across five books, then the pick gets ranked. No number, no pick.</span><span class="dd-rows" style="margin-top:9px;border-top:1px solid #2c2d33;padding-top:6px"><a class="dd-row" href="index.html#method"><span class="dd-pname">The Method</span><span class="dd-handle">How the number is built</span></a><a class="dd-row" href="index.html#terms"><span class="dd-pname">The Lingo</span><span class="dd-handle">The words, in plain English</span></a></span></span></span>
+      <span class="dd-wrap"><a href="strong-picks.html" class="dd-link" aria-haspopup="true">The Picks</a><span class="dd-pop"><span class="dd-t">THE PICKS</span><span class="dd-b">The Strong and Leans from today's boards, all in one place.</span><span class="dd-rows" style="margin-top:9px;border-top:1px solid #2c2d33;padding-top:6px"><a class="dd-row" href="index.html#method"><span class="dd-pname">The Method</span><span class="dd-handle">How the number is built</span></a><a class="dd-row" href="index.html#terms"><span class="dd-pname">The Lingo</span><span class="dd-handle">The words, in plain English</span></a></span></span></span>
+      <span class="ftp-drop"><a class="ftp-drop-link" href="index.html#boards" aria-haspopup="true">The Boards</a><span class="ftp-menu"><a href="index.html#boards">All Boards</a><a href="nfl-sunday.html">NFL Sunday</a><a href="nfl-thursday-night.html">NFL Thursday Night</a><a href="nfl-sunday-night.html">NFL Sunday Night</a><a href="nfl-monday-night.html">NFL Monday Night</a><a href="college-football.html">College Football</a><a href="nba.html">NBA</a><a href="college-basketball.html">College Basketball</a></span></span>
+      <span class="dd-wrap"><a href="family.html" class="ftp-dd dd-link" aria-haspopup="true">The Family</a><span class="dd-pop"><span class="dd-t">JOIN THE FAMILY</span><span class="dd-b">The Deep Dive is what's inside: every game on the board, taken apart, every prop for both teams at verified prices, and Fat Tony's Cut on top. In your inbox 1 hour before the game.</span></span></span>
     </nav>
   </div>
 </header>
@@ -302,49 +305,37 @@ img.ftp-mark{object-fit:cover;background:none}
       <p class="pdesc">Tap any six games in the list below &mdash; bowls, playoffs, all of it. They ride along to checkout with you.</p>
       <a class="pbtn p6-checkout" href="https://buy.stripe.com/aFa14o2fsbXf8OE65l8og01">PICK YOUR 6</a>
     </div>
-    <div class="pcard">
-      <div class="ptag">ANY 15 GAMES &middot; ANY SPORT</div>
-      <div class="pname">PICK 15</div>
-      <div class="pprice">$50</div>
-      <p class="pdesc">Tap any fifteen games in the list below, any sport, bowls to basketball. One flat price. They ride along to checkout with you.</p>
-      <a class="pbtn p15-checkout" href="https://buy.stripe.com/8x26oI7zM2mFgh6alB8og09">PICK YOUR 15</a>
-    </div>
-    <div class="pcard">
+        <div class="pcard">
       <div class="ptag">48 GAMES &middot; EVERY POSTSEASON GAME</div>
-      <div class="pname">ALL BOWL SEASON</div>
+      <div class="pname">COLLEGE BOWL SEASON</div>
       <div class="pprice">$75</div>
       <p class="pdesc">The whole postseason in one shot: every regular bowl plus every Playoff game. Nothing left out.</p>
-      <a class="pbtn bundle-checkout" data-bundle="CFBALL" href="https://buy.stripe.com/7sY6oIdYa4uN0i83Xd8og06">GET ALL BOWL SEASON</a>
+      <a class="pbtn bundle-checkout" data-bundle="CFBALL" href="https://buy.stripe.com/7sY6oIdYa4uN0i83Xd8og06">GET COLLEGE BOWL SEASON</a>
     </div>
     <div class="pcard">
       <div class="ptag">THU DEC 10 &ndash; MON DEC 14</div>
-      <div class="pname">ALL NFL</div>
+      <div class="pname">NFL WEEKEND</div>
       <div class="pprice">$50</div>
       <p class="pdesc">Every NFL game of the week, Thursday night through Monday night. The whole league, handled.</p>
-      <a class="pbtn bundle-checkout" data-bundle="NFL" href="https://buy.stripe.com/00w28s8DQ5yR5Cs51h8og03">GET ALL NFL</a>
+      <a class="pbtn bundle-checkout" data-bundle="NFL" href="https://buy.stripe.com/00w28s8DQ5yR5Cs51h8og03">GET NFL WEEKEND</a>
     </div>
-    <div class="pcard">
-      <div class="ptag">11 GAMES</div>
-      <div class="pname">THE PLAYOFF</div>
-      <div class="pprice">$40</div>
-      <p class="pdesc">The College Football Playoff, all of it: the first round, the quarterfinals, the semifinals and the national championship.</p>
-      <a class="pbtn bundle-checkout" data-bundle="CFP" href="https://buy.stripe.com/9B63cw4nA5yR0i80L18og04">GET THE PLAYOFF</a>
-    </div>
-    <div class="pcard">
+        <div class="pcard">
       <div class="ptag">THU DEC 10 &ndash; MON DEC 14</div>
-      <div class="pname">ALL NBA</div>
+      <div class="pname">NBA WEEK</div>
       <div class="pprice">$50</div>
       <p class="pdesc">Every NBA game from Thursday through Monday. Five days of slates, every dive included.</p>
-      <a class="pbtn bundle-checkout" data-bundle="NBA" href="https://buy.stripe.com/3cIcN68DQ2mF5CseBR8og07">GET ALL NBA</a>
+      <a class="pbtn bundle-checkout" data-bundle="NBA" href="https://buy.stripe.com/3cIcN68DQ2mF5CseBR8og07">GET NBA WEEK</a>
     </div>
     <div class="pcard">
       <div class="ptag">THU DEC 10 &ndash; MON DEC 14</div>
-      <div class="pname">ALL COLLEGE BASKETBALL</div>
+      <div class="pname">CBB WEEK</div>
       <div class="pprice">$50</div>
       <p class="pdesc">Every game on the Deep Dive list from Thursday through Monday. If it is on the list, its dive is in the bundle.</p>
-      <a class="pbtn bundle-checkout" data-bundle="CBB" href="https://buy.stripe.com/bJe00kg6i8L3d4U3Xd8og08">GET ALL CBB</a>
+      <a class="pbtn bundle-checkout" data-bundle="CBB" href="https://buy.stripe.com/bJe00kg6i8L3d4U3Xd8og08">GET CBB WEEK</a>
     </div>
   </div>
+  <a class="fj-member" href="https://buy.stripe.com/14A6oI1bo3qJgh6alB8og0a">JOIN THE FAMILY &mdash; $100 / MONTH</a>
+  <p class="fj-member-line">Every board, every dive, all month. The whole family room.</p>
 
   <h2>What's inside every dive</h2>
   <div class="inside">
@@ -364,13 +355,13 @@ img.ftp-mark{object-fit:cover;background:none}
 
   <h2>How it works</h2>
   <div class="how">
-    <div class="hstep"><div class="n">1</div><p><b>Tap your games.</b> Pick them right on this page &mdash; a single dive on its own row, tap six games for the Pick 6, fifteen for the Pick 15, or take a whole sport with a bundle up top. Your picks ride along to checkout automatically. Nothing to type.</p></div>
+    <div class="hstep"><div class="n">1</div><p><b>Tap your games.</b> Pick them right on this page &mdash; a single dive on its own row, tap six games for the Pick 6, or take a whole sport with a bundle up top. Your picks ride along to checkout automatically. Nothing to type.</p></div>
     <div class="hstep"><div class="n">2</div><p><b>Orders close 1 hour before kickoff.</b> No exceptions &mdash; the dive is written after inactives are announced.</p></div>
     <div class="hstep"><div class="n">3</div><p><b>It's in your email 1 hour before kickoff.</b> Fresh prices, final lineups, nothing stale.</p></div>
   </div>
 
   <h2 id="games">Games in line</h2>
-  <p class="pickhint">Tap <b>+ PICK</b> on games to build a dive: one game for $10, a Pick 6 for $30, a Pick 15 for $50. The bar at the bottom checks you out.</p>
+  <p class="pickhint">Tap <b>+ PICK</b> on games to build a dive: one game for $10, a Pick 6 for $30. The bar at the bottom checks you out.</p>
   <div class="filterbar" id="filterbar" aria-label="Filter games by sport">
     <button class="fbtn active" type="button" data-filter="all">All</button>
     <button class="fbtn" type="button" data-filter="nfl">NFL</button>
@@ -625,7 +616,6 @@ img.ftp-mark{object-fit:cover;background:none}
 (function () {
   var BASE_SINGLE = 'https://buy.stripe.com/7sYcN67zM3qJ3uk51h8og00';
   var BASE_P6 = 'https://buy.stripe.com/aFa14o2fsbXf8OE65l8og01';
-  var BASE_P15 = 'https://buy.stripe.com/8x26oI7zM2mFgh6alB8og09';
   var BASE_BUNDLES = {
     NFL: 'https://buy.stripe.com/00w28s8DQ5yR5Cs51h8og03',
     CFP: 'https://buy.stripe.com/9B63cw4nA5yR0i80L18og04',
@@ -636,7 +626,6 @@ img.ftp-mark{object-fit:cover;background:none}
   var CUTOFF_MS = 60 * 60 * 1000; // orders close 1 hour before kickoff
   var picked = {}; // code -> true
   var pickedCount = 0;
-  var mode = 'p6'; // 'p6' (cap 6) or 'p15' (cap 15); the card and bar checkout buttons switch it
   var games = Array.prototype.slice.call(document.querySelectorAll('.game[data-code]'));
   var status = document.getElementById('pbStatus');
   var note = document.getElementById('pbNote');
@@ -654,7 +643,7 @@ img.ftp-mark{object-fit:cover;background:none}
     return out;
   }
 
-  function cap() { return mode === 'p15' ? 15 : 6; }
+  function cap() { return 6; }
 
   function flashNote() {
     note.textContent = 'That\u2019s ' + cap() + ' \u2014 unpick one to swap.';
@@ -665,29 +654,20 @@ img.ftp-mark{object-fit:cover;background:none}
 
   function updateBar() {
     var n = pickedCount;
-    var p6armed = (mode === 'p6' && n === 6);
+    var p6armed = (n === 6);
     var p6href = p6armed
       ? BASE_P6 + '?client_reference_id=P6:' + codesInOrder().join(',')
       : '#games';
     Array.prototype.forEach.call(document.querySelectorAll('.p6-checkout'), function (btn) {
       btn.setAttribute('href', p6href);
     });
-    // PICK 15 (2026-12-08): in pick15 mode the same selection builds to 15; the
-    // checkout arms at exactly 15 and stamps the Pick 15 link with P15:<codes>.
-    var p15armed = (mode === 'p15' && n === 15);
-    var p15href = p15armed
-      ? BASE_P15 + '?client_reference_id=P15:' + codesInOrder().join(',')
-      : '#games';
-    Array.prototype.forEach.call(document.querySelectorAll('.p15-checkout'), function (btn) {
-      btn.setAttribute('href', p15href);
-    });
     // ONE DOOR (2026-12-08): the bar carries a single checkout button whose
     // identity follows the pick count. One pick makes it the single dive;
-    // a full Pick 6 or Pick 15 build arms its own checkout; anything in
-    // between sleeps and says what is being built. At zero picks the
-    // checkout hides and the bar carries one live door instead: PICK THE
-    // GAMES, which jumps to the list (2026-12-08). The Sport Bundles door
-    // left the bar: the bundles live as cards on the page.
+    // a full Pick 6 build arms its own checkout; anything in between sleeps
+    // and says what is being built. At zero picks the checkout hides and the
+    // bar carries one live door instead: PICK THE GAMES, which jumps to the
+    // list (2026-12-08). The Sport Bundles door left the bar: the bundles
+    // live as cards on the page.
     var coArmed = false, coHref = '#games', coLabel = '';
     if (n === 1) {
       coArmed = true;
@@ -697,14 +677,6 @@ img.ftp-mark{object-fit:cover;background:none}
       coArmed = true;
       coHref = p6href;
       coLabel = 'PICK 6 \u2014 $30 \u00b7 6 PICKED \u2713';
-    } else if (p15armed) {
-      coArmed = true;
-      coHref = p15href;
-      coLabel = 'PICK 15 \u2014 $50 \u00b7 15 PICKED \u2713';
-    } else if (mode === 'p15') {
-      coLabel = 'PICK 15 \u2014 $50 \u00b7 ' + n + ' OF 15';
-    } else if (n > 6) {
-      coLabel = 'PICK 6 \u2014 $30 \u00b7 ' + n + ' PICKED';
     } else {
       coLabel = 'PICK 6 \u2014 $30 \u00b7 ' + n + ' OF 6';
     }
@@ -713,22 +685,12 @@ img.ftp-mark{object-fit:cover;background:none}
     checkoutBtn.setAttribute('href', coHref);
     checkoutBtn.classList.toggle('ready', coArmed);
     checkoutBtn.textContent = coLabel;
-    if (mode === 'p15') {
-      if (n === 0) {
-        status.innerHTML = '';
-      } else if (n < 15) {
-        status.innerHTML = '<b>Pick 15:</b> ' + n + ' of 15 picked \u2014 pick ' + (15 - n) + ' more.';
-      } else {
-        status.innerHTML = '<b>Pick 15 ready</b> \u2014 15 games picked. They ride along to checkout automatically.';
-      }
-    } else if (n === 0) {
+    if (n === 0) {
       status.innerHTML = '';
     } else if (n < 6) {
       status.innerHTML = '<b>Pick 6:</b> ' + n + ' of 6 picked \u2014 pick ' + (6 - n) + ' more.';
-    } else if (n === 6) {
-      status.innerHTML = '<b>Pick 6 ready</b> \u2014 6 games picked. They ride along to checkout automatically.';
     } else {
-      status.innerHTML = '<b>' + n + ' picked</b> \u2014 unpick down to 6 for the Pick 6, or switch to the Pick 15 and build to 15.';
+      status.innerHTML = '<b>Pick 6 ready</b> \u2014 6 games picked. They ride along to checkout automatically.';
     }
   }
 
@@ -786,21 +748,6 @@ img.ftp-mark{object-fit:cover;background:none}
     if (code && BASE_BUNDLES[code]) {
       btn.setAttribute('href', BASE_BUNDLES[code] + '?client_reference_id=B:' + code);
     }
-  });
-
-  // PICK 15 MODE (2026-12-08): tapping a Pick 6 or Pick 15 checkout button while it
-  // is not armed switches the picker to that mode (its href is '#games' then, so the
-  // tap also lands the buyer on the list). An armed button is left alone to check out.
-  // Picks already made carry across the switch.
-  Array.prototype.forEach.call(document.querySelectorAll('.p6-checkout'), function (btn) {
-    btn.addEventListener('click', function () {
-      if (mode !== 'p6') { mode = 'p6'; updateBar(); }
-    });
-  });
-  Array.prototype.forEach.call(document.querySelectorAll('.p15-checkout'), function (btn) {
-    btn.addEventListener('click', function () {
-      if (mode !== 'p15') { mode = 'p15'; updateBar(); }
-    });
   });
 
   // AUTO-PICK (2026-12-07): arriving via a game-card button (#<code>) pre-picks that game in the Pick 6 selection
@@ -901,7 +848,7 @@ img.ftp-mark{object-fit:cover;background:none}
 (function () {
   // Touch cards (2026-12-08): the whole pricing card is the tap target. A
   // tap anywhere on the card performs its button's own action (Single/Pick
-  // 6/Pick 15 start their pick modes exactly as their buttons do; bundle
+  // 6 start their pick modes exactly as their buttons do; bundle
   // cards follow their button's checkout link). A tap that lands on the
   // button itself is left alone, so nothing double-fires. The gold fill
   // fires on :active as the press feedback (see the stylesheet above).
@@ -915,7 +862,31 @@ img.ftp-mark{object-fit:cover;background:none}
   });
 })();
 </script>
+<!-- fam-nav: back/refresh controls (standalone app mode) -->
+<style>
+.fam-nav { position: fixed; left: 14px; bottom: 110px; z-index: 1190; display: flex; gap: 2px; padding: 4px; background: rgba(16,17,20,.94); border: 1.5px solid #c9a227; border-radius: 999px; box-shadow: 0 8px 20px rgba(0,0,0,.55); }
+.fam-nav button { width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0; border: none; border-radius: 999px; background: transparent; color: #e8bc3a; font-size: 23px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
+.fam-nav button:active { background: rgba(201,162,39,.25); color: #ffd94d; }</style>
+<div class="fam-nav" role="navigation" aria-label="Back and refresh">
+  <button type="button" id="famNavBack" aria-label="Go back">&#8592;</button>
+  <button type="button" id="famNavRefresh" aria-label="Refresh this page">&#10227;</button>
+</div>
 <script>
+(function () {
+  var back = document.getElementById('famNavBack');
+  var refresh = document.getElementById('famNavRefresh');
+  if (back) back.addEventListener('click', function () {
+    if (window.history.length > 1) { window.history.back(); }
+    else { window.location.href = 'https://fattonyspicks.com/'; }
+  });
+  if (refresh) refresh.addEventListener('click', function () {
+    window.history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+    window.location.reload();
+  });
+})();
+</script>
+<!-- /fam-nav --><script>
 (function(){
 function clampPop(w){var p=w.querySelector('.dd-pop');if(!p)return;p.style.transform='translateX(-50%)';var r=p.getBoundingClientRect();var shift=0;if(r.left<8){shift=8-r.left;}else if(r.right>window.innerWidth-8){shift=(window.innerWidth-8)-r.right;}if(shift){p.style.transform='translateX(calc(-50% + '+shift+'px))';}}
 function closePops(){document.querySelectorAll('.dd-wrap.open').forEach(function(o){o.classList.remove('open');});}
@@ -937,31 +908,5 @@ document.querySelectorAll('.dd-wrap').forEach(function(d){d.addEventListener('mo
 }
 })();
 </script>
-<!-- fam-nav: back/refresh controls (standalone app mode) -->
-<style>
-.fam-nav { position: fixed; left: 14px; bottom: 110px; z-index: 1190; display: flex; gap: 2px; padding: 4px; background: rgba(16,17,20,.94); border: 1.5px solid #c9a227; border-radius: 999px; box-shadow: 0 8px 20px rgba(0,0,0,.55); }
-.fam-nav button { width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0; border: none; border-radius: 999px; background: transparent; color: #e8bc3a; font-size: 23px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
-.fam-nav button:active { background: rgba(201,162,39,.25); color: #ffd94d; }
-</style>
-<div class="fam-nav" role="navigation" aria-label="Back and refresh">
-  <button type="button" id="famNavBack" aria-label="Go back">&#8592;</button>
-  <button type="button" id="famNavRefresh" aria-label="Refresh this page">&#10227;</button>
-</div>
-<script>
-(function () {
-  var back = document.getElementById('famNavBack');
-  var refresh = document.getElementById('famNavRefresh');
-  if (back) back.addEventListener('click', function () {
-    if (window.history.length > 1) { window.history.back(); }
-    else { window.location.href = 'https://fattonyspicks.com/'; }
-  });
-  if (refresh) refresh.addEventListener('click', function () {
-    window.history.scrollRestoration = 'manual';
-    window.scrollTo(0, 0);
-    window.location.reload();
-  });
-})();
-</script>
-<!-- /fam-nav -->
 </body>
 </html>
