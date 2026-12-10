@@ -54,11 +54,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -210,9 +211,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>Brown is out, the reports have settled, and this afternoon the number itself moved: Basketora's 12:01 PM update trimmed Philadelphia to &minus;2, the midpoint followed to &minus;1.5, and Detroit's cushion re-measured at 3.0 points. A Lean, on a fresh number &mdash; no steam cap, no stale figure.</p>
-      <p><span class="tag lean">Spread &middot; Lean</span> &nbsp;<b>Spread &mdash; My Number is Philadelphia &minus;1.5 against a market &minus;4.5, which makes Detroit +4.5 a 3.0-point edge at a verified price. Model probability about 61%, EV about +0.17. The number was recomputed this afternoon off Basketora's fresh update (Philadelphia &minus;2, with DRatings at &minus;1.0), so the edge is measured against a current number. The floor passes &mdash; the lowest grouping (Philadelphia &minus;1.0) leaves Detroit 3.5 points of room. Spread verdict: Lean &mdash; Detroit +4.5, BetMGM &minus;108.</b></p>
-      <p><span class="tag lean">Total &middot; Alternate</span> &nbsp;<b>Total &mdash; My Total is 218.7 against DraftKings' 213.5, a 5.2-point edge, model probability about 66%, EV about +0.28 at DraftKings &minus;115. It stays an alternate, not a second position: it is correlated with the Detroit spread Lean (Detroit's offense drives both), and most of the edge's growth since this morning is the market total falling, not the models moving. (The FanDuel, BetMGM and Caesars totals conflicted between the afternoon snapshots &mdash; 213.5 vs 214.5 &mdash; and do not print; the alternate is priced off DraftKings' double-verified 213.5.) Total verdict: Alternate &mdash; Over 213.5, behind the spread Lean.</b></p>
-      <p><span class="tag nobet">Moneyline &middot; Below the bar</span> &nbsp;<b>Moneyline &mdash; My Number gives Philadelphia about a 55% win chance; the no-vig market (DraftKings &minus;190/+159) prices Philadelphia at about 63%. The disagreement between model and market lives in the spread, which is where the graded play is. Moneyline verdict: Below the bar.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Lean</span> &middot; <b>My Number is Philadelphia &minus;1.5 against a market &minus;4.5, which makes Detroit +4.5 a 3.0-point edge at a verified price. Model probability about 61%, EV about +0.17. The number was recomputed this afternoon off Basketora's fresh update (Philadelphia &minus;2, with DRatings at &minus;1.0), so the edge is measured against a current number. The floor passes &mdash; the lowest grouping (Philadelphia &minus;1.0) leaves Detroit 3.5 points of room. Spread verdict: Lean &mdash; Detroit +4.5, BetMGM &minus;108.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Alternate</span> &middot; <b>My Total is 218.7 against DraftKings' 213.5, a 5.2-point edge, model probability about 66%, EV about +0.28 at DraftKings &minus;115. It stays an alternate, not a second position: it is correlated with the Detroit spread Lean (Detroit's offense drives both), and most of the edge's growth since this morning is the market total falling, not the models moving. (The FanDuel, BetMGM and Caesars totals conflicted between the afternoon snapshots &mdash; 213.5 vs 214.5 &mdash; and do not print; the alternate is priced off DraftKings' double-verified 213.5.) Total verdict: Alternate &mdash; Over 213.5, behind the spread Lean.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number gives Philadelphia about a 55% win chance; the no-vig market (DraftKings &minus;190/+159) prices Philadelphia at about 63%. The disagreement between model and market lives in the spread, which is where the graded play is. Moneyline verdict: Below the bar.</b></p>
     </div>
     <div class="card">
       <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
