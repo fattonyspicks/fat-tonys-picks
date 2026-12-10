@@ -52,11 +52,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -212,9 +213,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>Fat Tony&rsquo;s Cut: the fresh numbers pulled this game back to the market &mdash; the spread computes 0.3 and the Under 0.8. Nothing cleared the bar.</p>
-      <p><span class="tag nobet">Spread · Below the bar</span> &nbsp;<b>Spread &mdash; the blended edge is 0.3 points (My Number Fullerton −1.2 against a −1.5 market), and the models still disagree on the winner. No graded edge. Spread verdict: Nothing cleared the bar.</b></p>
-      <p><span class="tag nobet">Total · Below the bar</span> &nbsp;<b>Total &mdash; the Under at 166.5 computes 0.8 against My Number (165.7) &mdash; under the Lean floor. Total verdict: Nothing cleared the bar.</b></p>
-      <p><span class="tag nobet">Moneyline · Below the bar</span> &nbsp;<b>Moneyline &mdash; My Number gives Fullerton a 56% win probability; the market prices the Titans at −125 to −132. A slight favorite priced like one. Moneyline verdict: Nothing cleared the bar.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>the blended edge is 0.3 points (My Number Fullerton −1.2 against a −1.5 market), and the models still disagree on the winner. No graded edge. Spread verdict: Nothing cleared the bar.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>the Under at 166.5 computes 0.8 against My Number (165.7) &mdash; under the Lean floor. Total verdict: Nothing cleared the bar.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number gives Fullerton a 56% win probability; the market prices the Titans at −125 to −132. A slight favorite priced like one. Moneyline verdict: Nothing cleared the bar.</b></p>
       <p class="small muted">The Cut is the board's official calls, verbatim. Angles are labeled angles &mdash; research we found interesting that did not clear the bar for a published pick. There's a difference, and around here we print it instead of hiding it in the fine print.</p>
     </div>
     <div class="card">
