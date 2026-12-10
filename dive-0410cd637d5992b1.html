@@ -54,11 +54,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -210,9 +211,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>The Lean that repriced &mdash; again. Murray is confirmed back, the grouping that prices him in still totals 229, and this afternoon the market total rose two more points to 233.5. The edge grew to 6.5 without a single model moving, and that is exactly the case the steam cap exists for.</p>
-      <p><span class="tag nobet">Spread &middot; Below the bar</span> &nbsp;<b>Spread &mdash; My Number is Denver &minus;1.2 against a market &minus;1.5, which makes Golden State +1.5 a 0.3-point edge: no bet. Spread verdict: Below the bar.</b></p>
-      <p><span class="tag lean">Total &middot; Lean</span> &nbsp;<b>Total &mdash; My Total is 227.0 against a market 233.5, a 6.5-point edge, model probability about 71%, EV about +0.34. It stays a Lean &mdash; the steam cap: the whole growth from 4.5 to 6.5 is the market total rising two points (231.5 to 233.5) through this morning's number, and no model grouping has published a new update for this game (Basketora's afternoon update left it at 229; DRatings is at 225.0). Line movement alone never creates a Strong. The floor passes: the highest grouping total (Basketora's 229) is 4.5 points under the market. Total verdict: Lean &mdash; Under 233.5, FanDuel &minus;112.</b></p>
-      <p><span class="tag nobet">Moneyline &middot; Below the bar</span> &nbsp;<b>Moneyline &mdash; My Number gives Denver about a 54% win chance; the no-vig market (DraftKings &minus;121/+103) prices Denver at about 53%. No moneyline edge is published. Moneyline verdict: Below the bar.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number is Denver &minus;1.2 against a market &minus;1.5, which makes Golden State +1.5 a 0.3-point edge: no bet. Spread verdict: Below the bar.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Lean</span> &middot; <b>My Total is 227.0 against a market 233.5, a 6.5-point edge, model probability about 71%, EV about +0.34. It stays a Lean &mdash; the steam cap: the whole growth from 4.5 to 6.5 is the market total rising two points (231.5 to 233.5) through this morning's number, and no model grouping has published a new update for this game (Basketora's afternoon update left it at 229; DRatings is at 225.0). Line movement alone never creates a Strong. The floor passes: the highest grouping total (Basketora's 229) is 4.5 points under the market. Total verdict: Lean &mdash; Under 233.5, FanDuel &minus;112.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number gives Denver about a 54% win chance; the no-vig market (DraftKings &minus;121/+103) prices Denver at about 53%. No moneyline edge is published. Moneyline verdict: Below the bar.</b></p>
     </div>
     <div class="card">
       <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
