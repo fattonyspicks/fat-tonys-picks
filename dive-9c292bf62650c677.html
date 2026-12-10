@@ -54,11 +54,12 @@
   .matchup .meta { color: #c9c6ba; font-size: 19px; margin-top: 6px; font-weight: 600; }
   .cover-flex { display: flex; gap: 20px; align-items: center; }
   .cover-flex img { width: 170px; height: 170px; flex: none; }
-  .mynum { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
-  .mynum .box { flex: 1; min-width: 180px; background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
+  .mynum { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .mynum .box { background: #121317; border: 1.5px solid #c9a227; border-radius: 10px; padding: 12px 16px; text-align: center; }
   .mynum .box .lbl { font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; color: #9b978a; font-size: 16px; text-transform: uppercase; }
   .mynum .box .val { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 700; color: #e8bc3a; line-height: 1.1; }
   .mynum .box .mkt { font-size: 13px; color: #9b978a; margin-top: 3px; font-weight: 600; letter-spacing: .5px; }
+  .cut-verdict { font-weight: 700; color: #a3a093; }
   .mynum-read { text-align: center; color: #c9c6ba; font-size: 16px; margin-top: 10px; font-weight: 600; }
   .brandline { text-align: center; color: #6f6c61; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin: 18px 0 0; text-transform: uppercase; }
   .read p { margin: 8px 0; }
@@ -210,9 +211,9 @@
     <div class="sec-head"><h2>2 &middot; Fat Tony's Cut</h2></div>
     <div class="card gold-edge read">
       <p>Recomputed, and the Lean survives its own re-measurement: Basketora's afternoon update cut its total to 218 and stretched its margin to &minus;10, the midpoint followed to 221.2, and against a market that also fell (to 216.5) the Over's edge is 4.7 &mdash; the totals Lean band, on a fresh number.</p>
-      <p><span class="tag nobet">Spread &middot; Below the bar</span> &nbsp;<b>Spread &mdash; My Number is Minnesota &minus;9.8 against a market &minus;10.5, which makes Sacramento +10.5 a 0.7-point edge: no bet. Spread verdict: Below the bar.</b></p>
-      <p><span class="tag lean">Total &middot; Lean</span> &nbsp;<b>Total &mdash; My Total is 221.2 against a market 216.5, a 4.7-point edge, model probability about 65%, EV about +0.27. The edge is measured against a number recomputed this afternoon off Basketora's fresh update (218, down from 219) with DRatings at 224.4, so no steam cap applies; 4.7 sits in the totals Lean band on its own. The floor passes (the lowest grouping total, 218, is 1.5 over the market). The standing script note rides along: if Minnesota runs away early, its starters may sit the fourth. Total verdict: Lean &mdash; Over 216.5, Caesars &minus;105.</b></p>
-      <p><span class="tag nobet">Moneyline &middot; Below the bar</span> &nbsp;<b>Moneyline &mdash; My Number gives Minnesota about an 81% win chance; the no-vig market (DraftKings &minus;440/+343) prices Minnesota at about 78%. The graded play in this game is the total. Moneyline verdict: Below the bar.</b></p>
+      <p><b class="gold">Spread</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number is Minnesota &minus;9.8 against a market &minus;10.5, which makes Sacramento +10.5 a 0.7-point edge: no bet. Spread verdict: Below the bar.</b></p>
+      <p><b class="gold">Total</b> &middot; <span class="cut-verdict">Lean</span> &middot; <b>My Total is 221.2 against a market 216.5, a 4.7-point edge, model probability about 65%, EV about +0.27. The edge is measured against a number recomputed this afternoon off Basketora's fresh update (218, down from 219) with DRatings at 224.4, so no steam cap applies; 4.7 sits in the totals Lean band on its own. The floor passes (the lowest grouping total, 218, is 1.5 over the market). The standing script note rides along: if Minnesota runs away early, its starters may sit the fourth. Total verdict: Lean &mdash; Over 216.5, Caesars &minus;105.</b></p>
+      <p><b class="gold">Moneyline</b> &middot; <span class="cut-verdict">Below the bar</span> &middot; <b>My Number gives Minnesota about an 81% win chance; the no-vig market (DraftKings &minus;440/+343) prices Minnesota at about 78%. The graded play in this game is the total. Moneyline verdict: Below the bar.</b></p>
     </div>
     <div class="card">
       <p class="rankline">The Model Panel &mdash; Every Published Number We Could Source</p>
