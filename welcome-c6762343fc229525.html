@@ -34,6 +34,10 @@
   .board-card:hover .bc-btn { background:#f2cd5f; }
   @keyframes bc-pulse { 0%,100% { box-shadow:0 0 10px rgba(232,188,58,.45), 0 0 3px rgba(232,188,58,.5); } 50% { box-shadow:0 0 24px rgba(232,188,58,.8), 0 0 7px rgba(232,188,58,.7); } }
   @media (prefers-reduced-motion: reduce) { .board-card .bc-btn { animation:none; } }
+  .accept-btn { display:block; margin-top:18px; text-align:center; background:#e8bc3a; color:#101114; font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:19px; letter-spacing:.1em; text-transform:uppercase; padding:11px 26px; border-radius:9px; text-decoration:none; cursor:pointer; box-shadow:0 0 16px rgba(232,188,58,.55), 0 0 4px rgba(232,188,58,.6); animation:bc-pulse 2.2s ease-in-out infinite; transition:background .15s ease; }
+  .accept-btn:hover { background:#f2cd5f; }
+  .accept-btn:focus-visible { outline:3px solid #e8bc3a; outline-offset:3px; }
+  @media (prefers-reduced-motion: reduce) { .accept-btn { animation:none; } }
   .welcome-line { font-size:19px; line-height:1.5; color:#f0ead6; margin-top:38px; }
   .accept { display:block; margin-top:18px; width:100%; background:#c9a227; color:#101114; font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:28px; letter-spacing:.06em; text-align:center; padding:17px 16px; border-radius:11px; text-decoration:none; }
   .accept:hover { background:#e8bc3a; }
@@ -143,6 +147,11 @@ footer.foot .fb,footer.foot .tagline{text-align:center}
     You're a friend of ours.<br>
     Fat Tony takes care of his own.</p>
 
+    <!-- PUT THE BUTTON ON YOUR PHONE -->
+    <div class="sec-h">Put the Button on Your Phone</div>
+    <p><strong>iPhone:</strong> open your board in Safari, tap the Share button, then Add to Home Screen. The family crest lands on your home screen like an app, all on its own. One tap and you are in.</p>
+    <p><strong>Android:</strong> open your board in Chrome, tap the three-dot menu, then Add to Home screen. Same button, same door.</p>
+
     <!-- HOW IT RUNS -->
     <div class="sec-h">How It Runs</div>
     <p>Dives go up early as a <strong>PREVIEW</strong>, built off the first full pass at the game. From there the page updates on the house's regular runs as lineups, injuries, and prices move. Every refresh lands on the same page. One hour before the game, after the final pass, the row flips to <strong>READY</strong>. That is the finished dive. When a fresh slate loads, word goes out to the crew by email. One email per slate, never a flood. Don't want the emails? Reply NO EMAILS to any of them and they stop. The board is yours either way.</p>
@@ -156,19 +165,16 @@ footer.foot .fb,footer.foot .tagline{text-align:center}
 
     <!-- YOUR BOARD -->
     <div class="sec-h">Your Board</div>
-    <a class="board-card" href="https://fattonyspicks.com/testers-d10c91e441373774.html" aria-label="Accept and open the Family Board">
+    <a class="board-card" href="https://fattonyspicks.com/testers-d10c91e441373774.html" aria-label="Open the Family Board">
       <img src="fat-tony-logo-family.png" alt="Fat Tony's Picks family crest">
       <div class="bc-main">
         <div class="bc-name">The Family Board</div>
         <div class="bc-sub">Full access · Every Deep Dive</div>
-        <span class="bc-btn">ACCEPT</span>
       </div>
     </a>
 
-    <!-- PUT THE BUTTON ON YOUR PHONE -->
-    <div class="sec-h">Put the Button on Your Phone</div>
-    <p><strong>iPhone:</strong> open your board in Safari, tap the Share button, then Add to Home Screen. The family crest lands on your home screen like an app, all on its own. One tap and you are in.</p>
-    <p><strong>Android:</strong> open your board in Chrome, tap the three-dot menu, then Add to Home screen. Same button, same door.</p>
+    <!-- ACCEPT -->
+    <a class="accept-btn" href="https://fattonyspicks.com/testers-d10c91e441373774.html" aria-label="Accept and open the Family Board">Accept</a>
 
     <!-- Sign-off + the one action -->
     <p class="welcome-line">Welcome to the family.</p>
